@@ -2,10 +2,13 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:easy_localization/easy_localization.dart';
+import 'package:showcaseview/showcaseview.dart';
 import '../models/question_bank.dart';
 import '../services/storage_service.dart';
 import '../services/csv_service.dart';
 import '../services/opentdb_service.dart';
+import '../services/onboarding_service.dart';
 import 'game_page.dart';
 import 'settings_page.dart';
 
@@ -25,10 +28,77 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
   bool _isLoading = true;
   String _searchQuery = '';
 
+  // Showcase keys for tutorial
+  final GlobalKey _searchKey = GlobalKey();
+  final GlobalKey _importKey = GlobalKey();
+  final GlobalKey _downloadKey = GlobalKey();
+  final GlobalKey _settingsKey = GlobalKey();
+  final GlobalKey _banksListKey = GlobalKey();
+
   @override
   void initState() {
     super.initState();
     _loadQuestionBanks();
+    _checkAndShowOnboarding();
+  }
+
+  Future<void> _checkAndShowOnboarding() async {
+    // Wait a bit for the UI to settle
+    await Future.delayed(const Duration(milliseconds: 500));
+
+    final hasSeenOnboarding = await OnboardingService.hasSeenHomeOnboarding();
+    final tutorialEnabled = await OnboardingService.isTutorialEnabled();
+
+    if (!hasSeenOnboarding && tutorialEnabled && mounted) {
+      _showWelcomeDialog();
+    }
+  }
+
+  Future<void> _showWelcomeDialog() async {
+    final startTour = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => AlertDialog(
+        title: Text('welcome_title'.tr()),
+        content: Text('welcome_message'.tr()),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text('skip'.tr()),
+          ),
+          ElevatedButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text('start_tour'.tr()),
+          ),
+        ],
+      ),
+    );
+
+    await OnboardingService.setHomeOnboardingSeen();
+
+    if (startTour == true && mounted) {
+      // Small delay before starting showcase
+      await Future.delayed(const Duration(milliseconds: 300));
+      if (mounted) {
+        ShowCaseWidget.of(context).startShowCase([
+          _banksListKey,
+          _searchKey,
+          _importKey,
+          _downloadKey,
+          _settingsKey,
+        ]);
+      }
+    }
+  }
+
+  void startTutorial() {
+    ShowCaseWidget.of(context).startShowCase([
+      _banksListKey,
+      _searchKey,
+      _importKey,
+      _downloadKey,
+      _settingsKey,
+    ]);
   }
 
   Future<void> _loadQuestionBanks() async {
@@ -171,8 +241,8 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
 
   Future<void> _deleteBank(QuestionBank bank) async {
     final confirm = await _showConfirmDialog(
-      'Delete Question Bank',
-      'Are you sure you want to delete "${bank.title}"?',
+      'delete_bank'.tr(),
+      'delete_confirm'.tr(namedArgs: {'title': bank.title}),
     );
 
     if (confirm != true) return;
@@ -183,11 +253,11 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
 
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Question bank deleted')),
+          SnackBar(content: Text('deleted'.tr())),
         );
       }
     } catch (e) {
-      _showError('Failed to delete bank: $e');
+      _showError('delete_failed'.tr(namedArgs: {'error': e.toString()}));
     }
   }
 
@@ -200,9 +270,11 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
       Navigator.push(
         context,
         MaterialPageRoute(
-          builder: (context) => GamePage(
-            questionBank: bank,
-            questionsPerGame: questionsPerGame,
+          builder: (context) => ShowCaseWidget(
+            builder: (context) => GamePage(
+              questionBank: bank,
+              questionsPerGame: questionsPerGame,
+            ),
           ),
         ),
       );
@@ -253,22 +325,28 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Seku Dual'),
+        title: Text('app_title'.tr()),
         actions: [
-          IconButton(
-            icon: const Icon(Icons.settings),
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => const SettingsPage()),
-              );
-            },
-            tooltip: 'Settings',
+          Showcase(
+            key: _settingsKey,
+            title: 'showcase_settings_title'.tr(),
+            description: 'showcase_settings_desc'.tr(),
+            targetBorderRadius: BorderRadius.circular(40),
+            child: IconButton(
+              icon: const Icon(Icons.settings),
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const SettingsPage()),
+                );
+              },
+              tooltip: 'settings'.tr(),
+            ),
           ),
           IconButton(
             icon: const Icon(Icons.refresh),
             onPressed: _loadQuestionBanks,
-            tooltip: 'Refresh',
+            tooltip: 'refresh'.tr(),
           ),
         ],
       ),
@@ -277,15 +355,20 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
           // Search bar
           Padding(
             padding: const EdgeInsets.all(16.0),
-            child: TextField(
-              decoration: InputDecoration(
-                hintText: 'Search question banks...',
-                prefixIcon: const Icon(Icons.search),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12),
+            child: Showcase(
+              key: _searchKey,
+              title: 'showcase_search_title'.tr(),
+              description: 'showcase_search_desc'.tr(),
+              child: TextField(
+                decoration: InputDecoration(
+                  hintText: 'search'.tr(),
+                  prefixIcon: const Icon(Icons.search),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
                 ),
+                onChanged: (value) => setState(() => _searchQuery = value),
               ),
-              onChanged: (value) => setState(() => _searchQuery = value),
             ),
           ),
 
@@ -295,18 +378,28 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
             child: Row(
               children: [
                 Expanded(
-                  child: ElevatedButton.icon(
-                    onPressed: _isLoading ? null : _importCsv,
-                    icon: const Icon(Icons.file_upload),
-                    label: const Text('Import CSV'),
+                  child: Showcase(
+                    key: _importKey,
+                    title: 'showcase_import_title'.tr(),
+                    description: 'showcase_import_desc'.tr(),
+                    child: ElevatedButton.icon(
+                      onPressed: _isLoading ? null : _importCsv,
+                      icon: const Icon(Icons.file_upload),
+                      label: Text('import_csv'.tr()),
+                    ),
                   ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
-                  child: ElevatedButton.icon(
-                    onPressed: _isLoading ? null : _downloadFromOpenTDB,
-                    icon: const Icon(Icons.download),
-                    label: const Text('Download'),
+                  child: Showcase(
+                    key: _downloadKey,
+                    title: 'showcase_download_title'.tr(),
+                    description: 'showcase_download_desc'.tr(),
+                    child: ElevatedButton.icon(
+                      onPressed: _isLoading ? null : _downloadFromOpenTDB,
+                      icon: const Icon(Icons.download),
+                      label: Text('download'.tr()),
+                    ),
                   ),
                 ),
               ],
@@ -321,13 +414,18 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
                 ? const Center(child: CircularProgressIndicator())
                 : _filteredBanks.isEmpty
                     ? _buildEmptyState()
-                    : ListView.builder(
-                        itemCount: _filteredBanks.length,
-                        padding: const EdgeInsets.symmetric(horizontal: 16),
-                        itemBuilder: (context, index) {
-                          final bank = _filteredBanks[index];
-                          return _buildBankCard(bank);
-                        },
+                    : Showcase(
+                        key: _banksListKey,
+                        title: 'showcase_banks_title'.tr(),
+                        description: 'showcase_banks_desc'.tr(),
+                        child: ListView.builder(
+                          itemCount: _filteredBanks.length,
+                          padding: const EdgeInsets.symmetric(horizontal: 16),
+                          itemBuilder: (context, index) {
+                            final bank = _filteredBanks[index];
+                            return _buildBankCard(bank);
+                          },
+                        ),
                       ),
           ),
         ],
@@ -343,16 +441,14 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
           Icon(Icons.quiz, size: 64, color: Colors.grey[600]),
           const SizedBox(height: 16),
           Text(
-            _searchQuery.isEmpty
-                ? 'No question banks yet'
-                : 'No banks match your search',
+            _searchQuery.isEmpty ? 'no_banks_yet'.tr() : 'no_match'.tr(),
             style: Theme.of(context).textTheme.titleLarge,
           ),
           const SizedBox(height: 8),
           Text(
             _searchQuery.isEmpty
-                ? 'Import a CSV or download questions to get started'
-                : 'Try a different search term',
+                ? 'no_banks_message'.tr()
+                : 'try_different'.tr(),
             style: Theme.of(context).textTheme.bodyMedium,
           ),
         ],
@@ -417,12 +513,13 @@ class _QuestionBanksPageState extends State<QuestionBanksPage> {
                 Row(
                   children: [
                     Text(
-                      '${bank.questionCount} questions',
+                      'questions_count'.tr(
+                          namedArgs: {'count': bank.questionCount.toString()}),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                     const Spacer(),
                     Text(
-                      'Swipe left to delete',
+                      'swipe_to_delete'.tr(),
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                             color: Colors.grey[600],
                             fontSize: 10,

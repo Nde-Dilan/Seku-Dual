@@ -1,9 +1,12 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:easy_localization/easy_localization.dart';
+import 'package:showcaseview/showcaseview.dart';
 import '../models/question.dart';
 import '../models/question_bank.dart';
 import '../services/sound_service.dart';
+import '../services/onboarding_service.dart';
 
 class GamePage extends StatefulWidget {
   final QuestionBank questionBank;
@@ -21,8 +24,11 @@ class GamePage extends StatefulWidget {
 
 class _GamePageState extends State<GamePage> {
   late List<Question> _gameQuestions;
-  late List<String> _displayStatements; // True or False statements
-  late List<bool> _correctAnswers; // Whether displayed statement is correct
+  late List<int>
+      _playerAQuestionOrder; // Randomized question indices for Player A
+  late List<int>
+      _playerBQuestionOrder; // Randomized question indices for Player B
+  bool _isMCQMode = false; // Detect if questions are MCQ type
 
   // Player names from settings
   String _playerAName = 'Player A';
@@ -38,19 +44,73 @@ class _GamePageState extends State<GamePage> {
   int _playerAStreak = 0;
   int _playerBStreak = 0;
 
-  bool? _playerAAnswer;
-  bool? _playerBAnswer;
+  String? _playerAAnswer; // Changed to String to support MCQ answers
+  String? _playerBAnswer;
   bool _playerAShowingResult = false;
   bool _playerBShowingResult = false;
 
   bool _playerAFinished = false;
   bool _playerBFinished = false;
 
+  // Showcase keys for game tutorial
+  final GlobalKey _playerAControlsKey = GlobalKey();
+  final GlobalKey _playerBControlsKey = GlobalKey();
+  final GlobalKey _questionDisplayKey = GlobalKey();
+  final GlobalKey _progressKey = GlobalKey();
+
   @override
   void initState() {
     super.initState();
     _loadSettings();
     _setupGame();
+    _checkAndShowGameOnboarding();
+  }
+
+  Future<void> _checkAndShowGameOnboarding() async {
+    // Wait for UI to settle
+    await Future.delayed(const Duration(milliseconds: 800));
+
+    final hasSeenOnboarding = await OnboardingService.hasSeenGameOnboarding();
+    final tutorialEnabled = await OnboardingService.isTutorialEnabled();
+
+    if (!hasSeenOnboarding && tutorialEnabled && mounted) {
+      _showGameWelcomeDialog();
+    }
+  }
+
+  Future<void> _showGameWelcomeDialog() async {
+    final startTour = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (context) => AlertDialog(
+        title: Text('game_tutorial_title'.tr()),
+        content: Text('game_tutorial_message'.tr()),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text('skip'.tr()),
+          ),
+          ElevatedButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text('start_tour'.tr()),
+          ),
+        ],
+      ),
+    );
+
+    await OnboardingService.setGameOnboardingSeen();
+
+    if (startTour == true && mounted) {
+      await Future.delayed(const Duration(milliseconds: 300));
+      if (mounted) {
+        ShowCaseWidget.of(context).startShowCase([
+          _progressKey,
+          _questionDisplayKey,
+          _playerBControlsKey,
+          _playerAControlsKey,
+        ]);
+      }
+    }
   }
 
   Future<void> _loadSettings() async {
@@ -69,34 +129,24 @@ class _GamePageState extends State<GamePage> {
     final count = min(widget.questionsPerGame, allQuestions.length);
     _gameQuestions = allQuestions.take(count).toList();
 
-    // Generate display statements (50/50 correct or incorrect)
-    _displayStatements = [];
-    _correctAnswers = [];
+    // Detect if MCQ mode (check if all incorrect answers are non-empty and different)
+    _isMCQMode = _gameQuestions.isNotEmpty &&
+        _gameQuestions.first.incorrect.every((ans) => ans.trim().isNotEmpty) &&
+        _gameQuestions.first.incorrect.toSet().length >= 3;
 
-    final random = Random();
-    for (var question in _gameQuestions) {
-      final showCorrect = random.nextBool();
-      if (showCorrect) {
-        _displayStatements.add(question.correct);
-        _correctAnswers.add(true);
-      } else {
-        // Pick random incorrect answer
-        final wrongAnswer =
-            question.incorrect[random.nextInt(question.incorrect.length)];
-        _displayStatements.add(wrongAnswer);
-        _correctAnswers.add(false);
-      }
-    }
+    // Create randomized question order for each player (different order!)
+    _playerAQuestionOrder = List.generate(count, (i) => i)..shuffle();
+    _playerBQuestionOrder = List.generate(count, (i) => i)..shuffle();
   }
 
-  void _handlePlayerAAnswer(bool answer) {
+  void _handlePlayerAAnswer(String answer) {
     if (_playerAAnswer != null || _playerAShowingResult || _playerAFinished)
       return;
     setState(() => _playerAAnswer = answer);
     _checkPlayerAAnswer();
   }
 
-  void _handlePlayerBAnswer(bool answer) {
+  void _handlePlayerBAnswer(String answer) {
     if (_playerBAnswer != null || _playerBShowingResult || _playerBFinished)
       return;
     setState(() => _playerBAnswer = answer);
@@ -116,9 +166,13 @@ class _GamePageState extends State<GamePage> {
 
     setState(() => _playerAShowingResult = true);
 
+    // Get the actual question for this player based on their randomized order
+    final questionIdx = _playerAQuestionOrder[_playerAQuestionIndex];
+    final question = _gameQuestions[questionIdx];
+
     // Check if answer is correct
-    final correctAnswer = _correctAnswers[_playerAQuestionIndex];
-    if (_playerAAnswer == correctAnswer) {
+    final isCorrect = _playerAAnswer == question.correct;
+    if (isCorrect) {
       _playerAScore++;
       _playerAStreak++;
       _triggerHapticFeedback(true);
@@ -150,9 +204,13 @@ class _GamePageState extends State<GamePage> {
 
     setState(() => _playerBShowingResult = true);
 
+    // Get the actual question for this player based on their randomized order
+    final questionIdx = _playerBQuestionOrder[_playerBQuestionIndex];
+    final question = _gameQuestions[questionIdx];
+
     // Check if answer is correct
-    final correctAnswer = _correctAnswers[_playerBQuestionIndex];
-    if (_playerBAnswer == correctAnswer) {
+    final isCorrect = _playerBAnswer == question.correct;
+    if (isCorrect) {
       _playerBScore++;
       _playerBStreak++;
       _triggerHapticFeedback(true);
@@ -197,28 +255,36 @@ class _GamePageState extends State<GamePage> {
     // Determine winner
     String winnerText;
     if (_playerAScore > _playerBScore) {
-      winnerText = '🏆 $_playerAName Wins!';
+      winnerText = '🏆 ${'wins'.tr(namedArgs: {'player': _playerAName})}';
     } else if (_playerBScore > _playerAScore) {
-      winnerText = '🏆 $_playerBName Wins!';
+      winnerText = '🏆 ${'wins'.tr(namedArgs: {'player': _playerBName})}';
     } else {
-      winnerText = '🤝 It\'s a Tie!';
+      winnerText = '🤝 ${'tie'.tr()}';
     }
 
     showDialog(
       context: context,
       barrierDismissible: false,
       builder: (context) => AlertDialog(
-        title: const Text('Game Over!'),
+        title: Text('game_over'.tr()),
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(
-              '$_playerAName: $_playerAScore / ${_gameQuestions.length}',
+              'score_display'.tr(namedArgs: {
+                'name': _playerAName,
+                'score': _playerAScore.toString(),
+                'total': _gameQuestions.length.toString(),
+              }),
               style: Theme.of(context).textTheme.titleLarge,
             ),
             const SizedBox(height: 8),
             Text(
-              '$_playerBName: $_playerBScore / ${_gameQuestions.length}',
+              'score_display'.tr(namedArgs: {
+                'name': _playerBName,
+                'score': _playerBScore.toString(),
+                'total': _gameQuestions.length.toString(),
+              }),
               style: Theme.of(context).textTheme.titleLarge,
             ),
             const SizedBox(height: 16),
@@ -235,7 +301,7 @@ class _GamePageState extends State<GamePage> {
               Navigator.pop(context); // Close dialog
               Navigator.pop(context); // Return to banks page
             },
-            child: const Text('Back to Banks'),
+            child: Text('back_to_banks'.tr()),
           ),
           ElevatedButton(
             onPressed: () {
@@ -254,7 +320,7 @@ class _GamePageState extends State<GamePage> {
               });
               _setupGame();
             },
-            child: const Text('Play Again'),
+            child: Text('play_again'.tr()),
           ),
         ],
       ),
@@ -281,6 +347,7 @@ class _GamePageState extends State<GamePage> {
                 child: _buildPlayerSection(
                   playerName: _playerAName,
                   questionIndex: _playerAQuestionIndex,
+                  questionOrder: _playerAQuestionOrder,
                   totalQuestions: totalQuestions,
                   score: _playerAScore,
                   streak: _playerAStreak,
@@ -306,6 +373,7 @@ class _GamePageState extends State<GamePage> {
               child: _buildPlayerSection(
                 playerName: _playerBName,
                 questionIndex: _playerBQuestionIndex,
+                questionOrder: _playerBQuestionOrder,
                 totalQuestions: totalQuestions,
                 score: _playerBScore,
                 streak: _playerBStreak,
@@ -371,20 +439,25 @@ class _GamePageState extends State<GamePage> {
   Widget _buildPlayerSection({
     required String playerName,
     required int questionIndex,
+    required List<int> questionOrder,
     required int totalQuestions,
     required int score,
     required int streak,
-    required bool? answer,
-    required Function(bool) onAnswer,
+    required String? answer,
+    required Function(String) onAnswer,
     required bool showingResult,
     required bool finished,
     required Color color,
   }) {
-    // Get current question data for this player
+    // Get current question data for this player based on their random order
     final hasQuestion = questionIndex < _gameQuestions.length;
-    final currentQuestion = hasQuestion ? _gameQuestions[questionIndex] : null;
-    final correctAnswer = hasQuestion ? _correctAnswers[questionIndex] : false;
-    final isCorrect = answer == correctAnswer;
+    if (!hasQuestion) {
+      return Container();
+    }
+
+    final questionIdx = questionOrder[questionIndex];
+    final currentQuestion = _gameQuestions[questionIdx];
+    final isCorrect = answer == currentQuestion.correct;
 
     return Container(
       color: finished ? Colors.grey[900] : color.withOpacity(0.1),
@@ -472,33 +545,23 @@ class _GamePageState extends State<GamePage> {
                   ],
                 ),
 
-                const SizedBox(height: 16),
+                const SizedBox(height: 12),
 
-                // Question text
+                // Question text - larger for MCQ mode
                 Expanded(
                   child: Center(
-                    child: Text(
-                      currentQuestion?.question ?? '',
-                      style: Theme.of(context).textTheme.titleMedium,
-                      textAlign: TextAlign.center,
-                      maxLines: 6,
-                      overflow: TextOverflow.ellipsis,
+                    child: SingleChildScrollView(
+                      child: Text(
+                        currentQuestion.question,
+                        style:
+                            Theme.of(context).textTheme.titleMedium?.copyWith(
+                                  fontSize: _isMCQMode ? 11 : 16,
+                                ),
+                        textAlign: TextAlign.center,
+                      ),
                     ),
                   ),
                 ),
-
-                // Category chip
-                if (currentQuestion != null &&
-                    currentQuestion.category.isNotEmpty)
-                  Chip(
-                    label: Text(
-                      currentQuestion.category,
-                      style: const TextStyle(fontSize: 10),
-                    ),
-                    padding:
-                        const EdgeInsets.symmetric(horizontal: 8, vertical: 0),
-                    materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  ),
 
                 // Result indicator
                 if (showingResult) ...[
@@ -507,48 +570,116 @@ class _GamePageState extends State<GamePage> {
                     padding:
                         const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                     decoration: BoxDecoration(
-                      color: correctAnswer ? Colors.green : Colors.red,
+                      color: isCorrect ? Colors.green : Colors.red,
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: Text(
-                      correctAnswer ? '✓ TRUE' : '✗ FALSE',
+                      isCorrect ? 'correct_answer'.tr() : 'wrong_answer'.tr(),
                       style: const TextStyle(
                         color: Colors.white,
                         fontWeight: FontWeight.bold,
-                        fontSize: 12,
+                        fontSize: 10,
                       ),
                     ),
                   ),
                 ],
 
-                const SizedBox(height: 16),
+                const SizedBox(height: 12),
 
-                // Answer buttons
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                  children: [
-                    _buildAnswerButton(
-                      icon: Icons.check,
-                      isSelected: answer == true,
-                      isCorrect: showingResult && answer == true && isCorrect,
-                      isWrong: showingResult && answer == true && !isCorrect,
-                      onTap: () => onAnswer(true),
-                      color: Colors.green,
-                      enabled: !showingResult,
-                    ),
-                    _buildAnswerButton(
-                      icon: Icons.close,
-                      isSelected: answer == false,
-                      isCorrect: showingResult && answer == false && isCorrect,
-                      isWrong: showingResult && answer == false && !isCorrect,
-                      onTap: () => onAnswer(false),
-                      color: Colors.red,
-                      enabled: !showingResult,
-                    ),
-                  ],
-                ),
+                // Answer buttons - different layouts for T/F vs MCQ
+                if (_isMCQMode)
+                  _buildMCQAnswers(currentQuestion, answer, showingResult,
+                      isCorrect, onAnswer)
+                else
+                  _buildTrueFalseAnswers(
+                      answer, showingResult, isCorrect, onAnswer),
+
+                const SizedBox(height: 8),
               ],
             ),
+    );
+  }
+
+  Widget _buildTrueFalseAnswers(
+    String? answer,
+    bool showingResult,
+    bool isCorrect,
+    Function(String) onAnswer,
+  ) {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+      children: [
+        _buildAnswerButton(
+          icon: Icons.check,
+          isSelected: answer == 'True',
+          isCorrect: showingResult && answer == 'True' && isCorrect,
+          isWrong: showingResult && answer == 'True' && !isCorrect,
+          onTap: () => onAnswer('True'),
+          color: Colors.green,
+          enabled: !showingResult,
+        ),
+        _buildAnswerButton(
+          icon: Icons.close,
+          isSelected: answer == 'False',
+          isCorrect: showingResult && answer == 'False' && isCorrect,
+          isWrong: showingResult && answer == 'False' && !isCorrect,
+          onTap: () => onAnswer('False'),
+          color: Colors.red,
+          enabled: !showingResult,
+        ),
+      ],
+    );
+  }
+
+  Widget _buildMCQAnswers(
+    Question question,
+    String? answer,
+    bool showingResult,
+    bool isCorrect,
+    Function(String) onAnswer,
+  ) {
+    // Get all options (correct + incorrect) and shuffle them
+    final allOptions = [question.correct, ...question.incorrect]..shuffle();
+
+    return Column(
+      children: allOptions.map((option) {
+        final isSelected = answer == option;
+        final isThisCorrect = option == question.correct;
+
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 8),
+          child: Material(
+            color: showingResult && isSelected
+                ? (isCorrect ? Colors.green : Colors.red)
+                : (showingResult && isThisCorrect
+                    ? Colors.green.withOpacity(0.3)
+                    : Colors.grey[800]),
+            borderRadius: BorderRadius.circular(8),
+            elevation: isSelected ? 4 : 1,
+            child: InkWell(
+              onTap: !showingResult ? () => onAnswer(option) : null,
+              borderRadius: BorderRadius.circular(8),
+              child: Container(
+                width: double.infinity,
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+                child: Text(
+                  option,
+                  style: TextStyle(
+                    fontSize: 10,
+                    color: Colors.white,
+                    fontWeight:
+                        isSelected ? FontWeight.bold : FontWeight.normal,
+                  ),
+                  textAlign: TextAlign.center,
+                  maxLines: 3,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ),
+            ),
+          ),
+        );
+      }).toList(),
     );
   }
 

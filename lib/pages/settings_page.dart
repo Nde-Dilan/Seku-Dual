@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:easy_localization/easy_localization.dart';
+import '../services/onboarding_service.dart';
 
 class SettingsPage extends StatefulWidget {
   const SettingsPage({super.key});
@@ -13,6 +15,7 @@ class _SettingsPageState extends State<SettingsPage> {
   final TextEditingController _playerBController = TextEditingController();
 
   int _questionsPerGame = 10;
+  bool _tutorialEnabled = true;
   bool _isLoading = true;
 
   @override
@@ -31,10 +34,12 @@ class _SettingsPageState extends State<SettingsPage> {
   Future<void> _loadSettings() async {
     try {
       final prefs = await SharedPreferences.getInstance();
+      final tutorialEnabled = await OnboardingService.isTutorialEnabled();
       setState(() {
         _playerAController.text = prefs.getString('playerAName') ?? 'Player A';
         _playerBController.text = prefs.getString('playerBName') ?? 'Player B';
         _questionsPerGame = prefs.getInt('questionsPerGame') ?? 10;
+        _tutorialEnabled = tutorialEnabled;
         _isLoading = false;
       });
     } catch (e) {
@@ -56,11 +61,12 @@ class _SettingsPageState extends State<SettingsPage> {
               ? 'Player B'
               : _playerBController.text.trim());
       await prefs.setInt('questionsPerGame', _questionsPerGame);
+      await OnboardingService.setTutorialEnabled(_tutorialEnabled);
 
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text('Settings saved'),
+          SnackBar(
+            content: Text('settings_saved'.tr()),
             backgroundColor: Colors.green,
           ),
         );
@@ -69,7 +75,7 @@ class _SettingsPageState extends State<SettingsPage> {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text('Failed to save settings: $e'),
+            content: Text('save_failed'.tr(namedArgs: {'error': e.toString()})),
             backgroundColor: Colors.red,
           ),
         );
@@ -81,16 +87,16 @@ class _SettingsPageState extends State<SettingsPage> {
     final confirm = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Reset Settings'),
-        content: const Text('Reset all settings to default values?'),
+        title: Text('reset_settings'.tr()),
+        content: Text('reset_confirm'.tr()),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Cancel'),
+            child: Text('cancel'.tr()),
           ),
           TextButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Reset'),
+            child: Text('reset'.tr()),
           ),
         ],
       ),
@@ -101,8 +107,10 @@ class _SettingsPageState extends State<SettingsPage> {
         _playerAController.text = 'Player A';
         _playerBController.text = 'Player B';
         _questionsPerGame = 10;
+        _tutorialEnabled = true;
       });
       await _saveSettings();
+      await OnboardingService.resetOnboarding();
     }
   }
 
@@ -116,12 +124,12 @@ class _SettingsPageState extends State<SettingsPage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Settings'),
+        title: Text('settings'.tr()),
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh),
             onPressed: _resetToDefaults,
-            tooltip: 'Reset to defaults',
+            tooltip: 'reset_defaults'.tr(),
           ),
         ],
       ),
@@ -136,14 +144,14 @@ class _SettingsPageState extends State<SettingsPage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Player Names',
+                    'player_names'.tr(),
                     style: Theme.of(context).textTheme.titleLarge,
                   ),
                   const SizedBox(height: 16),
                   TextField(
                     controller: _playerAController,
                     decoration: InputDecoration(
-                      labelText: 'Player A Name',
+                      labelText: 'player_a_name'.tr(),
                       hintText: 'Player A',
                       prefixIcon: Icon(Icons.person, color: Colors.blue[300]),
                       border: const OutlineInputBorder(),
@@ -154,7 +162,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   TextField(
                     controller: _playerBController,
                     decoration: InputDecoration(
-                      labelText: 'Player B Name',
+                      labelText: 'player_b_name'.tr(),
                       hintText: 'Player B',
                       prefixIcon: Icon(Icons.person, color: Colors.orange[300]),
                       border: const OutlineInputBorder(),
@@ -176,7 +184,7 @@ class _SettingsPageState extends State<SettingsPage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Game Options',
+                    'game_options'.tr(),
                     style: Theme.of(context).textTheme.titleLarge,
                   ),
                   const SizedBox(height: 16),
@@ -185,7 +193,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      const Text('Questions per game:'),
+                      Text('questions_per_game'.tr()),
                       Text(
                         '$_questionsPerGame',
                         style:
@@ -209,10 +217,41 @@ class _SettingsPageState extends State<SettingsPage> {
                     },
                   ),
                   Text(
-                    'Set the number of questions for each game (5-50)',
+                    'questions_description'.tr(),
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
                           color: Colors.grey,
                         ),
+                  ),
+                  const SizedBox(height: 24),
+                  const Divider(),
+                  const SizedBox(height: 8),
+
+                  // Tutorial toggle
+                  SwitchListTile(
+                    value: _tutorialEnabled,
+                    onChanged: (value) {
+                      setState(() => _tutorialEnabled = value);
+                    },
+                    title: Text('enable_tutorial'.tr()),
+                    subtitle: Text('tutorial_description'.tr()),
+                    contentPadding: EdgeInsets.zero,
+                    secondary: const Icon(Icons.school_outlined),
+                  ),
+
+                  const SizedBox(height: 16),
+                  const Divider(),
+                  const SizedBox(height: 8),
+
+                  // Language switcher
+                  ListTile(
+                    leading: const Icon(Icons.language),
+                    title: Text('app_language'.tr()),
+                    subtitle: Text(context.locale.languageCode == 'en'
+                        ? 'English'
+                        : 'Français'),
+                    trailing: const Icon(Icons.chevron_right),
+                    contentPadding: EdgeInsets.zero,
+                    onTap: () => _showLanguagePicker(context),
                   ),
                 ],
               ),
@@ -229,29 +268,29 @@ class _SettingsPageState extends State<SettingsPage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'About',
+                    'about'.tr(),
                     style: Theme.of(context).textTheme.titleLarge,
                   ),
                   const SizedBox(height: 16),
-                  const ListTile(
-                    leading: Icon(Icons.info_outline),
-                    title: Text('Seku Dual'),
-                    subtitle: Text('Version 1.0.0'),
+                  ListTile(
+                    leading: const Icon(Icons.info_outline),
+                    title: const Text('Seku Dual'),
+                    subtitle: Text('version'.tr()),
                     contentPadding: EdgeInsets.zero,
                   ),
                   const Divider(),
-                  const ListTile(
-                    leading: Icon(Icons.quiz_outlined),
-                    title: Text('Questions powered by OpenTDB'),
-                    subtitle: Text('Open Trivia Database\nopentdb.com'),
+                  ListTile(
+                    leading: const Icon(Icons.quiz_outlined),
+                    title: Text('powered_by'.tr()),
+                    subtitle: Text('opentdb_desc'.tr()),
                     contentPadding: EdgeInsets.zero,
                     isThreeLine: true,
                   ),
                   const Divider(),
                   ListTile(
                     leading: const Icon(Icons.description_outlined),
-                    title: const Text('How to Play'),
-                    subtitle: const Text('Face-to-face two-player quiz game'),
+                    title: Text('how_to_play'.tr()),
+                    subtitle: Text('face_to_face'.tr()),
                     contentPadding: EdgeInsets.zero,
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => _showHowToPlay(context),
@@ -267,10 +306,66 @@ class _SettingsPageState extends State<SettingsPage> {
           FilledButton.icon(
             onPressed: _saveSettings,
             icon: const Icon(Icons.save),
-            label: const Text('Save Settings'),
+            label: Text('save_settings'.tr()),
             style: FilledButton.styleFrom(
               padding: const EdgeInsets.all(16),
             ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _showLanguagePicker(BuildContext context) {
+    showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text('app_language'.tr()),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ListTile(
+              leading:
+                  const Icon(Icons.check_circle, color: Colors.transparent),
+              title: const Text('English'),
+              trailing: context.locale.languageCode == 'en'
+                  ? const Icon(Icons.check_circle, color: Colors.green)
+                  : null,
+              onTap: () {
+                context.setLocale(const Locale('en'));
+                Navigator.pop(context);
+                _showLanguageNote(context);
+              },
+            ),
+            ListTile(
+              leading:
+                  const Icon(Icons.check_circle, color: Colors.transparent),
+              title: const Text('Français'),
+              trailing: context.locale.languageCode == 'fr'
+                  ? const Icon(Icons.check_circle, color: Colors.green)
+                  : null,
+              onTap: () {
+                context.setLocale(const Locale('fr'));
+                Navigator.pop(context);
+                _showLanguageNote(context);
+              },
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  void _showLanguageNote(BuildContext context) {
+    showDialog(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text('language_note'.tr()),
+        content: Text('language_note_message'.tr()),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: Text('got_it'.tr()),
           ),
         ],
       ),
@@ -281,54 +376,54 @@ class _SettingsPageState extends State<SettingsPage> {
     showDialog(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('How to Play'),
-        content: const SingleChildScrollView(
+        title: Text('how_to_play_title'.tr()),
+        content: SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                '1. Download Questions',
-                style: TextStyle(fontWeight: FontWeight.bold),
+                'step_1_title'.tr(),
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-              Text('Get questions from OpenTDB or import CSV files'),
-              SizedBox(height: 12),
+              Text('step_1_desc'.tr()),
+              const SizedBox(height: 12),
               Text(
-                '2. Start a Game',
-                style: TextStyle(fontWeight: FontWeight.bold),
+                'step_2_title'.tr(),
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-              Text('Select a question bank and tap to start'),
-              SizedBox(height: 12),
+              Text('step_2_desc'.tr()),
+              const SizedBox(height: 12),
               Text(
-                '3. Face-to-Face Play',
-                style: TextStyle(fontWeight: FontWeight.bold),
+                'step_3_title'.tr(),
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-              Text('Sit opposite each other with the device between you'),
-              SizedBox(height: 12),
+              Text('step_3_desc'.tr()),
+              const SizedBox(height: 12),
               Text(
-                '4. Answer Questions',
-                style: TextStyle(fontWeight: FontWeight.bold),
+                'step_4_title'.tr(),
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-              Text('Tap ✓ for True or ✗ for False'),
-              SizedBox(height: 12),
+              Text('step_4_desc'.tr()),
+              const SizedBox(height: 12),
               Text(
-                '5. Independent Progress',
-                style: TextStyle(fontWeight: FontWeight.bold),
+                'step_5_title'.tr(),
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-              Text('Each player advances at their own pace'),
-              SizedBox(height: 12),
+              Text('step_5_desc'.tr()),
+              const SizedBox(height: 12),
               Text(
-                '6. Win!',
-                style: TextStyle(fontWeight: FontWeight.bold),
+                'step_6_title'.tr(),
+                style: const TextStyle(fontWeight: FontWeight.bold),
               ),
-              Text('Game ends when first player finishes. Highest score wins!'),
+              Text('step_6_desc'.tr()),
             ],
           ),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context),
-            child: const Text('Got it!'),
+            child: Text('got_it'.tr()),
           ),
         ],
       ),

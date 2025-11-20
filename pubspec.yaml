@@ -44,6 +44,9 @@ dependencies:
   vibration: ^2.0.0      # Haptic feedback
   shared_preferences: ^2.2.0  # Settings storage
   audioplayers: ^5.2.0   # Sound effects
+  google_fonts: ^6.1.0   # Press Start 2P font
+  showcaseview: ^3.0.0   # Onboarding tutorial
+  easy_localization: ^3.0.0  # Internationalization
 
 dev_dependencies:
   flutter_test:
@@ -72,6 +75,9 @@ flutter:
   assets:
     - assets/sample_questions.csv
     - assets/logo.png
+    - assets/preloaded_truefalse.csv
+    - assets/preloaded_mcq.csv
+    - assets/translations/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
