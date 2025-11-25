@@ -30,7 +30,7 @@ android {
         applicationId = "com.sekudual.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = 21  // Lowered for better device compatibility
+        minSdkVersion = flutter.minSdkVersion  // Lowered for better device compatibility
         targetSdk = 35
         versionCode = flutter.versionCode
         versionName = flutter.versionName

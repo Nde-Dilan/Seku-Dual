@@ -2,7 +2,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:showcaseview/showcaseview.dart';
+import '../services/showcase_service.dart';
 import '../models/question.dart';
 import '../models/question_bank.dart';
 import '../services/sound_service.dart';
@@ -103,7 +103,9 @@ class _GamePageState extends State<GamePage> {
     if (startTour == true && mounted) {
       await Future.delayed(const Duration(milliseconds: 300));
       if (mounted) {
-        ShowCaseWidget.of(context).startShowCase([
+        // Use ShowcaseService to start the tutorial; it will safely post-frame
+        // and start the ShowCase sequence.
+        await ShowcaseService.startShowcase(context, [
           _progressKey,
           _questionDisplayKey,
           _playerBControlsKey,
