@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Californie
+** [ Le rêve américain ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: À San Francisco, quel lieu est le premier pôle mondial des hautes technologies ?
+A > Silicon Valley *
+B > Inland Empire
+C > Gold Country
+D > Côte centrale
+Anecdote: Silicon Valley a inspiré bon nombre de technopoles en Europe, dont Aerospace Valley, Sophia Antipolis, Inovallée ou EuraTechnologie.
+
+[2 - Débutant]
+Question: Quelle ville de Californie est devenue la capitale mondiale du cinéma ?
+A > Los Angeles *
+B > San Francisco
+C > Sacramento
+D > Long Beach
+Anecdote: Hollywood est un quartier de la ville américaine de Los Angeles, en Californie, situé au nord-ouest de Downtown Los Angeles.
+
+[3 - Débutant]
+Question: Quelle île hébergea une prison fédérale de haute sécurité jusqu'en 1963 ?
+A > Alvatraz *
+B > Santa Cruz
+C > San Miguel
+D > Anacapa
+Anecdote: Le complexe d'Alcatraz est aujourd'hui reconverti en un site historique géré par le service des parcs nationaux des États-Unis.
+
+[4 - Débutant]
+Question: Quelle riviera américaine possède une série télévisée à son nom ?
+A > Santa Barbara *
+B > Santa Clarita
+C > Santa Rosa
+D > Santa Monica
+Anecdote: Elle est aussi connue pour être le lieu de résidence de nombreuses personnalités d'Hollywood ou du monde des médias californiens.
+
+[5 - Débutant]
+Question: Dans quel océan se jettent la majorité des cours d'eau de la Californie ?
+A > Pacifique *
+B > Atlantique
+C > Indien
+D > Arctique
+Anecdote: Les rivières et les fleuves côtiers coulent de façon parallèle aux chaînes, jusqu'à ce qu'ils se fraient un passage vers le Pacifique.
+
+[6 - Débutant]
+Question: Quelle ville de Californie est devenue la capitale mondiale de la haute technologie ?
+A > San Francisco *
+B > Santa Monica
+C > San Marino
+D > Santa Clara
+Anecdote: La région de La Baie diffère des métropoles américaines par son intégration de plusieurs centres urbains et banlieues distincts.
+
+[7 - Débutant]
+Question: Quel conifère géant est recensé en Californie, dans la Sierra Nevada ?
+A > Séquoia géant *
+B > Noyer noir
+C > Sapin gracieux
+D > Frêne blanc
+Anecdote: Le chef indien Sequoyah le Cherokee, inventeur de l'alphabet cherokee, a donné son nom à l'arbre en raison de sa force.
+
+[8 - Débutant]
+Question: Quelle est, depuis 1986, la langue officielle de la Californie ?
+A > Anglais *
+B > Espagnol
+C > Chinois
+D > Italien
+Anecdote: La variante d'anglais américain local, l'anglais de Californie, possède des particularités par rapport à l'anglais de l'est des États-Unis.
+
+[9 - Débutant]
+Question: Quel immense parc à thèmes est situé dans la ville d'Anaheim, en Californie ?
+A > Disneyland *
+B > Pacific Park
+C > Gilroy Gardens
+D > Belmont Park
+Anecdote: Certains de ses écosystèmes menacés subissent l'urbanisation, l'exploitation forestière et l'introduction d'espèces exotiques.
+
+[10 - Débutant]
+Question: Pour quelle démocrate la Californie avait-elle majoritairement voté en 2016 ?
+A > Hillary Clinton *
+B > Barbara Bush
+C > Michelle Obama
+D > Nancy Reagan
+Anecdote: Historiquement, la Californie est divisée entre une moitié nord plutôt démocrate et une moitié sud plutôt républicaine.
+
+[11 - Confirmé]
+Question: Quelle est la plus grande ville de la région de la baie de San Francisco ?
+A > San José *
+B > Sacramento
+C > Oakland
+D > Riverside
+Anecdote: Troisième plus grande ville de Californie, siège du comté de Santa Clara, San José est aussi la capitale de la Silicon Valley.
+
+[12 - Confirmé]
+Question: Combien d'habitants environ compte la Californie de nos jours ?
+A > 40 millions *
+B > 30 millions
+C > 50 millions
+D > 60 millions
+Anecdote: En 2013, les métropoles les plus peuplées de l'État sont le Grand Los Angeles, San Francisco, San Diego et Sacramento.
+
+[13 - Confirmé]
+Question: Quelle ville est la capitale de l'État américain de Californie ?
+A > Sacramento *
+B > Denver
+C > Atlanta
+D > Nashville
+Anecdote: Sacramento s'est développée à partir de la ruée vers l'or, durant laquelle elle était un centre commercial et agricole important.
+
+[14 - Confirmé]
+Question: Quel pourcentage du territoire californien est couvert de forêts ?
+A > 40 % *
+B > 30 %
+C > 20 %
+D > 50 %
+Anecdote: Certains de ses écosystèmes menacés subissent l'urbanisation, l'exploitation forestière et l'introduction d'espèces exotiques.
+
+[15 - Confirmé]
+Question: Quelle est la religion la plus pratiquée dans l'État de Californie ?
+A > Catholicisme *
+B > Bouddhisme
+C > Judaïsme
+D > Hindouisme
+Anecdote: L'histoire religieuse de l'État remonte au temps des missions espagnoles, qui convertirent les Amérindiens au christianisme.
+
+[16 - Confirmé]
+Question: Combien de millions de touristes environ visitent chaque année la Californie ?
+A > 20 millions *
+B > 15 millions
+C > 25 millions
+D > 30 millions
+Anecdote: Le parc Disneyland et le parc d'attractions marin de SeaWorld à San Diego sont les deux principaux parcs d'attraction de l'État.
+
+[17 - Confirmé]
+Question: Quelle activité de production a pour but d'élever des truites et des saumons ?
+A > Aquaculture *
+B > Ostréiculture
+C > Conchyliculture
+D > Mytiliculture
+Anecdote: L'aquaculture est l'une des réponses apportées à la surpêche constatée en Californie et aux besoins croissants de poisson.
+
+[18 - Confirmé]
+Question: Quel parc à thème spécialisé dans le monde marin se situe à Orlando, en Californie ?
+A > SeaWorld *
+B > Everland
+C > Epcot
+D > Magic Kingdom
+Anecdote: Les représentants de la mascotte du parc (l'orque Shamu) s'exécutent dans un spectacle qui existe depuis l'ouverture du parc.
+
+[19 - Confirmé]
+Question: Combien de procès sont traités chaque année par le système judiciaire de la Californie ?
+A > 8 millions *
+B > 6 millions
+C > 10 millions
+D > 12 millions
+Anecdote: Ayant son siège à San Francisco, la Californie dispose d'une Cour suprême composée d'un président et de six autres juges.
+
+[20 - Confirmé]
+Question: Dans quelle vallée de Californie se situe le point le plus bas des États-Unis ?
+A > Vallée de la Mort *
+B > Vallée de Conejo
+C > Vallée impériale
+D > Vallée de Pomona
+Anecdote: La température la plus élevée enregistrée sur Terre l'a été le 10 juillet 1913 à Furnace Creek avec 56,7 °C.
+
+[21 - Expert]
+Question: Quel mammifère terrestre fut choisi comme symbole vivant de la Californie ?
+A > Grizzli *
+B > Antilope
+C > Bison
+D > Cheval
+Anecdote: L'empreinte du grizzli se reconnaît à son coussin de forme ovale avec 5 orteils au sommet de l'empreinte de la patte arrière.
+
+[22 - Expert]
+Question: Quel fleuve marque la frontière géographique entre la Californie et l'Arizona ?
+A > Colorado *
+B > Hudson
+C > Potomac
+D > Mississippi
+Anecdote: Le Colorado est à l'origine du creusement du Grand Canyon et traverse des paysages très marqués par l'érosion.
+
+[23 - Expert]
+Question: Quel massif montagneux élevé constitue le château d'eau de la Californie ?
+A > Sierra Nevada *
+B > Monts Bodie
+C > Monts Laguna
+D > Pyramid Hills
+Anecdote: Situé à 1 867 mètres d'altitude, le lac Tahoe mesure 19 km de large et 35 km de long, pour une superficie d'environ 502 km2.
+
+[24 - Expert]
+Question: Quelle base a servi de piste d'atterrissage de secours pour la NASA ?
+A > Base Edwards *
+B > Fort Irwin
+C > Fort Ord
+D > Base Hamilton
+Anecdote: Cette base était utilisée quand la météo sur le Centre spatial Kennedy en Floride ne permettait pas à l'avion spatial de se poser.
+
+[25 - Expert]
+Question: Par quel désert, réputé pour ses cactus allongés, la Californie est-elle bordée au sud ?
+A > Sonora *
+B > Alvord
+C > Amargosa
+D > Mojaves
+Anecdote: Avec une superficie de 320 000 km², la désert de Sonora est la plus grande zone désertique de l'Amérique du Nord.
+
+[26 - Expert]
+Question: Quel est le port d'attache de la plus grande flotte navale du monde ?
+A > San Diego *
+B > Oakland
+C > San Francisco
+D > Long Beach
+Anecdote: On y trouve 53 navires et 35 000 marins, soldats, employés civils et contractuels du Département de la Défense des États-Unis.
+
+[27 - Expert]
+Question: Quelle est la capitale agricole de l'État de Californie, dans la vallée de San Joaquin ?
+A > Fresno *
+B > Tucson
+C > San Antonio
+D > Denver
+Anecdote: En septembre 1958, Bank of America y lanca un produit innovant, la Bank Americard, celle qui s'appellera plus tard la VISA.
+
+[28 - Expert]
+Question: Combien d'éoliennes comptabilisait-on en 2021 à Altamont Pass, près de San Francisco ?
+A > 4 800 *
+B > 3 700
+C > 2 600
+D > 1 500
+Anecdote: La Californie produit 80 % de l'énergie qu'elle consomme, le reste étant importé d'autres États américains ou du Canada.
+
+[29 - Expert]
+Question: Quel démocrate fut gouverneur de Californie en 2010, puis réélu en 2014 ?
+A > Jerry Brown *
+B > Gavin Newsom
+C > Gray Davis
+D > Pete Wilson
+Anecdote: Fils du gouverneur Pat Brown, il sera élu secrétaire d'État de Californie de 1971 à 1975 avant d'accéder au gouvernorat.
+
+[30 - Expert]
+Question: Quel domaine du magnat William Randolph Hearst est situé à San Simeon ?
+A > Hearst Castle *
+B > Bishop Castle
+C > Scotty's Castle
+D > Beacon Towers
+Anecdote: Le palais, évoqué dans le film « Citizen Kane », est à la démesure des palais mythiques de l'Antiquité transposés au coeur de la Californie.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In San Francisco, where is the world's leading high-tech hub ?
+A > Silicon Valley *
+B > Inland Empire
+C > Gold Country
+D > Central Coast
+Anecdote: Silicon Valley has inspired many technopoles in Europe, including Aerospace Valley, Sophia Antipolis, Inovallée or EuraTechnologie.
+
+[2 - Débutant]
+Question: Which city in California has become the cinema capital of the world ?
+A > Los Angeles *
+B > San Francisco
+C > Sacramento
+D > Long Beach
+Anecdote: Hollywood is a neighborhood in the American city of Los Angeles, California, located northwest of Downtown Los Angeles.
+
+[3 - Débutant]
+Question: Which island housed a high security federal prison until 1963 ?
+A > Alvatraz *
+B > Santa Cruz
+C > San Miguel
+D > Anacapa
+Anecdote: The Alcatraz complex is now converted into a historic site managed by the United States National Park Service.
+
+[4 - Débutant]
+Question: Which American Riviera has a television series in its name ?
+A > Santa Barbara *
+B > Santa Clarita
+C > Santa Rosa
+D > Santa Monica
+Anecdote: It is also known to be the place of residence of many personalities of Hollywood or the world of the Californian media.
+
+[5 - Débutant]
+Question: What ocean do most of California's waterways flow into ?
+A > Pacific *
+B > Atlantic
+C > Indian
+D > Arctic
+Anecdote: Rivers and coastal rivers flow parallel to the chains, until they make their way to the Pacific.
+
+[6 - Débutant]
+Question: Which city in California has become the high-tech capital of the world ?
+A > San Francisco *
+B > Santa Monica
+C > San Marino
+D > Santa Clara
+Anecdote: The La Baie region differs from American metropolises by its integration of several distinct urban centers and suburbs.
+
+[7 - Débutant]
+Question: Which giant conifer is found in California, in the Sierra Nevada ?
+A > Giant sequoia *
+B > Black walnut
+C > Graceful fir
+D > White ash
+Anecdote: Indian chief Sequoyah the Cherokee, inventor of the Cherokee alphabet, gave the tree its name because of its strength.
+
+[8 - Débutant]
+Question: What has been the official language of California since 1986 ?
+A > English *
+B > Spanish
+C > Chinese
+D > Italian
+Anecdote: The local American English variant, California English, has some peculiarities compared to English in the eastern United States.
+
+[9 - Débutant]
+Question: What huge theme park is located in the city of Anaheim, California ?
+A > Disneyland *
+B > Pacific Park
+C > Gilroy Gardens
+D > Belmont Park
+Anecdote: Some of its threatened ecosystems are subject to urbanization, logging and the introduction of exotic species.
+
+[10 - Débutant]
+Question: Which Democrat did California mostly vote for in 2016 ?
+A > Hillary Clinton *
+B > Barbara Bush
+C > Michelle Obama
+D > Nancy Reagan
+Anecdote: Historically, California has been divided between a more Democratic northern half and a more Republican southern half.
+
+[11 - Confirmé]
+Question: What is the largest city in the San Francisco Bay Area ?
+A > San José *
+B > Sacramento
+C > Oakland
+D > Riverside
+Anecdote: Third largest city in California, seat of Santa Clara County, San José is also the capital of Silicon Valley.
+
+[12 - Confirmé]
+Question: Approximately how many people do California have today ?
+A > 40 million *
+B > 30 million
+C > 50 million
+D > 60 million
+Anecdote: As of 2013, the most populous metropolises in the state are Greater Los Angeles, San Francisco, San Diego and Sacramento.
+
+[13 - Confirmé]
+Question: What city is the capital of the US state of California ?
+A > Sacramento *
+B > Denver
+C > Atlanta
+D > Nashville
+Anecdote: Sacramento developed from the Gold Rush, during which it was an important commercial and agricultural center.
+
+[14 - Confirmé]
+Question: What percentage of California's land is forested ?
+A > 40% *
+B > 30%
+C > 20%
+D > 50%
+Anecdote: Some of its threatened ecosystems are subject to urbanization, logging and the introduction of exotic species.
+
+[15 - Confirmé]
+Question: What is the most widely practiced religion in the state of California ?
+A > Catholicism *
+B > Buddhism
+C > Judaism
+D > Hinduism
+Anecdote: The religious history of the state dates back to the days of the Spanish missions, which converted Native Americans to Christianity.
+
+[16 - Confirmé]
+Question: How many millions of tourists or so visit California each year ?
+A > 20 million *
+B > 15 million
+C > 25 million
+D > 30 million
+Anecdote: Disneyland Park and SeaWorld Marine Amusement Park in San Diego are the two main theme parks in the state.
+
+[17 - Confirmé]
+Question: What production activity aims to breed trout and salmon ?
+A > Aquaculture *
+B > Oyster farming
+C > Shellfish farming
+D > Mussel farming
+Anecdote: Aquaculture is one of the responses to the overfishing observed in California and the growing needs for fish.
+
+[18 - Confirmé]
+Question: Which marine theme park is located in Orlando, California ?
+A > SeaWorld *
+B > Everland
+C > Epcot
+D > Magic Kingdom
+Anecdote: Representatives of the park mascot (the orca Shamu) perform in a show that has been around since the park opened.
+
+[19 - Confirmé]
+Question: How many lawsuits are processed by the California court system each year ?
+A > 8 million *
+B > 6 million
+C > 10 million
+D > 12 million
+Anecdote: Headquartered in San Francisco, California has a Supreme Court made up of a president and six other justices.
+
+[20 - Confirmé]
+Question: Which valley in California is the lowest point in the United States ?
+A > Death Valley *
+B > Conejo Valley
+C > Imperial Valley
+D > Pomona Valley
+Anecdote: The highest temperature recorded on Earth was on July 10, 1913 at Furnace Creek with 56.7 ° C.
+
+[21 - Expert]
+Question: Which land mammal was chosen as the living symbol of California ?
+A > Grizzly Bear *
+B > Antelope
+C > Bison
+D > Horse
+Anecdote: The grizzly bear's print can be recognized by its oval shaped cushion with 5 toes at the top of the hind paw print.
+
+[22 - Expert]
+Question: Which river marks the geographic border between California and Arizona ?
+A > Colorado *
+B > Hudson
+C > Potomac
+D > Mississippi
+Anecdote: Colorado is at the origin of the digging of the Grand Canyon and crosses landscapes very marked by erosion.
+
+[23 - Expert]
+Question: What high mountain range constitutes in a way the water tower of California ?
+A > Sierra Nevada *
+B > Bodie Mountains
+C > Laguna Mountains
+D > Pyramid Hills
+Anecdote: Located at 1,867 meters above sea level, Lake Tahoe is 19 km wide and 35 km long, with an area of approximately 502 km2.
+
+[24 - Expert]
+Question: Which base served as a back-up airstrip for NASA ?
+A > Base Edwards *
+B > Fort Irwin
+C > Fort Ord
+D > Hamilton Base
+Anecdote: This base was used when the weather at Kennedy Space Center in Florida did not allow the spacecraft to land.
+
+[25 - Expert]
+Question: By which desert, famous for its elongated cacti, is California bordered to the south ?
+A > Sonora *
+B > Alvord
+C > Amargosa
+D > Mojaves
+Anecdote: With an area of 320,000 km², the Sonoran Desert is the largest desert area in North America.
+
+[26 - Expert]
+Question: What is the home port of the world's largest naval fleet ?
+A > San Diego *
+B > Oakland
+C > San Francisco
+D > Long Beach
+Anecdote: There are 53 ships and 35,000 sailors, soldiers, civilian and contract employees of the United States Department of Defense.
+
+[27 - Expert]
+Question: What is the agricultural capital of the State of California, in the heart of the San Joaquin Valley ?
+A > Fresno *
+B > Tucson
+C > San Antonio
+D > Denver
+Anecdote: In September 1958, Bank of America launched an innovative product there, Bank Americard, later known as VISA.
+
+[28 - Expert]
+Question: How many wind turbines were there in 2021 at Altamont Pass, east of San Francisco ?
+A > 4,800 *
+B > 3,700
+C > 2,600
+D > 1,500
+Anecdote: California produces 80% of the energy it consumes, the rest being imported from other US states or Canada.
+
+[29 - Expert]
+Question: Which Democrat was Governor of California in 2010, then re-elected in 2014 ?
+A > Jerry Brown *
+B > Gavin Newsom
+C > Gray Davis
+D > Pete Wilson
+Anecdote: Son of Governor Pat Brown, he was elected Secretary of State of California from 1971 to 1975 before becoming governor.
+
+[30 - Expert]
+Question: What lavish estate of magnate William Randolph Hearst is located in San Simeon ?
+A > Hearst Castle *
+B > Bishop's Castle
+C > Scotty's Castle
+D > Beacon Towers
+Anecdote: The palace, evoked in the film « Citizen Kane », is in excess of the mythical palaces of Antiquity transposed to the heart of California.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wo befindet sich in San Francisco der weltweit führende Hightech-Hub ?
+A > Silicon Valley *
+B > Binnenreich
+C > Goldland
+D > Zentralküste
+Anecdote: Silicon Valley hat viele Technopole in Europa inspiriert, darunter Aerospace Valley, Sophia Antipolis, Inovallée oder EuraTechnologie.
+
+[2 - Débutant]
+Question: Welche Stadt in Kalifornien ist zur Kinohauptstadt der Welt geworden ?
+A > Los Angeles *
+B > San Francisco
+C > Sacramento
+D > Long Beach
+Anecdote: Hollywood ist ein Stadtteil in der amerikanischen Stadt Los Angeles, Kalifornien, nordwestlich von Downtown Los Angeles.
+
+[3 - Débutant]
+Question: Auf welcher Insel befand sich bis 1963 ein Hochsicherheitsgefängnis des Bundes ?
+A > Alvatraz *
+B > Santa Cruz
+C > San Miguel
+D > Anacapa
+Anecdote: Der Alcatraz-Komplex wird jetzt in eine historische Stätte umgewandelt, die vom United States National Park Service verwaltet wird.
+
+[4 - Débutant]
+Question: Welche amerikanische Riviera hat eine Fernsehserie im Namen ?
+A > Santa Barbara *
+B > Santa Clarita
+C > Santa Rosa
+D > Santa Monica
+Anecdote: Es ist auch als Wohnort vieler Persönlichkeiten Hollywoods oder der kalifornischen Medienwelt bekannt.
+
+[5 - Débutant]
+Question: In welchen Ozean münden die meisten kalifornischen Wasserstraßen ?
+A > Pazifik *
+B > Atlantik
+C > Inder
+D > Arktis
+Anecdote: Flüsse und Küstenflüsse fließen parallel zu den Ketten, bis sie ihren Weg in den Pazifik finden.
+
+[6 - Débutant]
+Question: Welche Stadt in Kalifornien hat sich zur Hightech-Hauptstadt der Welt entwickelt ?
+A > San Francisco *
+B > Santa Monica
+C > San Marino
+D > Santa Clara
+Anecdote: Die Region La Baie unterscheidet sich von amerikanischen Metropolen durch die Integration mehrerer unterschiedlicher urbaner Zentren und Vororte.
+
+[7 - Débutant]
+Question: Welcher Riesennadelbaum kommt in Kalifornien in der Sierra Nevada vor ?
+A > Riesenmammutbaum *
+B > Schwarznuss
+C > Anmutige Tanne
+D > Weiße Asche
+Anecdote: Der Indianerhäuptling Sequoyah the Cherokee, Erfinder des Cherokee-Alphabets, gab dem Baum seinen Namen wegen seiner Stärke.
+
+[8 - Débutant]
+Question: Was ist seit 1986 die offizielle Sprache Kaliforniens ?
+A > Englisch *
+B > Spanisch
+C > Chinesisch
+D > Italienisch
+Anecdote: Die lokale Variante des amerikanischen Englischen, California English, weist im Vergleich zum Englischen im Osten der USA einige Besonderheiten auf.
+
+[9 - Débutant]
+Question: Welcher riesige Themenpark befindet sich in der Stadt Anaheim, Kalifornien ?
+A > Disneyland *
+B > Pacific Park
+C > Gilroy-Gärten
+D > Belmont Park
+Anecdote: Einige seiner bedrohten Ökosysteme unterliegen der Urbanisierung, Abholzung und der Einführung exotischer Arten.
+
+[10 - Débutant]
+Question: Welchen Demokraten hat Kalifornien 2016 am häufigsten gewählt ?
+A > Hillary Clinton *
+B > Barbara Busch
+C > Michelle Obama
+D > Nancy Reagan
+Anecdote: Historisch gesehen wurde Kalifornien in eine eher demokratische Nordhälfte und eine eher republikanische Südhälfte geteilt.
+
+[11 - Confirmé]
+Question: Was ist die größte Stadt in der San Francisco Bay Area ?
+A > San José *
+B > Sacramento
+C > Oakland
+D > Flussufer
+Anecdote: San José, die drittgrößte Stadt Kaliforniens, Sitz des Santa Clara County, ist auch die Hauptstadt des Silicon Valley.
+
+[12 - Confirmé]
+Question: Wie viele Einwohner hat Kalifornien heute ungefähr ?
+A > 40 Millionen *
+B > 30 Millionen
+C > 50 Millionen
+D > 60 Millionen
+Anecdote: Ab 2013 sind die bevölkerungsreichsten Metropolen des Bundesstaates Greater Los Angeles, San Francisco, San Diego und Sacramento.
+
+[13 - Confirmé]
+Question: Welche Stadt ist die Hauptstadt des US-Bundesstaates Kalifornien ?
+A > Sacramento *
+B > Denver
+C > Atlanta
+D > Nashville
+Anecdote: Sacramento entwickelte sich aus dem Goldrausch, in dem es ein wichtiges Handels- und Landwirtschaftszentrum war.
+
+[14 - Confirmé]
+Question: Wie viel Prozent des kalifornischen Landes sind bewaldet ?
+A > 40% *
+B > 30%
+C > 20%
+D > 50%
+Anecdote: Einige seiner bedrohten Ökosysteme unterliegen der Urbanisierung, Abholzung und der Einführung exotischer Arten.
+
+[15 - Confirmé]
+Question: Was ist die am weitesten verbreitete Religion im Bundesstaat Kalifornien ?
+A > Katholizismus *
+B > Buddhismus
+C > Judentum
+D > Hinduismus
+Anecdote: Die religiöse Geschichte des Staates reicht bis in die Zeit der spanischen Missionen zurück, die amerikanische Ureinwohner zum Christentum bekehrten.
+
+[16 - Confirmé]
+Question: Wie viele Millionen Touristen oder so besuchen Kalifornien jedes Jahr ?
+A > 20 Millionen *
+B > 15 Millionen
+C > 25 Millionen
+D > 30 Millionen
+Anecdote: Disneyland Park und SeaWorld Marine Amusement Park in San Diego sind die beiden wichtigsten Themenparks des Staates.
+
+[17 - Confirmé]
+Question: Mit welcher Produktionstätigkeit sollen Forellen und Lachse gezüchtet werden ?
+A > Aquakultur *
+B > Austernzucht
+C > Muschelzucht
+D > Muschelzucht
+Anecdote: Aquakultur ist eine der Antworten auf die in Kalifornien beobachtete Überfischung und den wachsenden Fischbedarf.
+
+[18 - Confirmé]
+Question: Welcher Meeresthemenpark befindet sich in Orlando, Kalifornien ?
+A > SeaWorld *
+B > Everland
+C > Epcot
+D > Magisches Königreich
+Anecdote: Vertreter des Parkmaskottchens (der Orca Shamu) treten in einer Show auf, die es seit der Eröffnung des Parks gibt.
+
+[19 - Confirmé]
+Question: Wie viele Klagen werden jedes Jahr vom kalifornischen Gerichtssystem bearbeitet ?
+A > 8 Millionen *
+B > 6 Millionen
+C > 10 Millionen
+D > 12 Millionen
+Anecdote: Kalifornien hat seinen Hauptsitz in San Francisco und hat einen Obersten Gerichtshof, der aus einem Präsidenten und sechs weiteren Richtern besteht.
+
+[20 - Confirmé]
+Question: Welches Tal in Kalifornien ist der tiefste Punkt der USA ?
+A > Death Valley *
+B > Conejo-Tal
+C > Imperial Valley
+D > Pomona-Tal
+Anecdote: Die höchste auf der Erde gemessene Temperatur wurde am 10. Juli 1913 am Furnace Creek mit 56,7°C gemessen.
+
+[21 - Expert]
+Question: Welches Landsäugetier wurde zum lebenden Symbol Kaliforniens gewählt ?
+A > Grizzlybär *
+B > Antilope
+C > Bison
+D > Pferd
+Anecdote: Der Abdruck des Grizzlybären ist an seinem ovalen Kissen mit 5 Zehen oben am Hinterpfotenabdruck zu erkennen.
+
+[22 - Expert]
+Question: Welcher Fluss markiert die geografische Grenze zwischen Kalifornien und Arizona ?
+A > Colorado *
+B > Hudson
+C > Potomac
+D > Mississippi
+Anecdote: Colorado ist der Ursprung der Ausgrabungen des Grand Canyon und durchquert Landschaften, die stark von Erosion geprägt sind.
+
+[23 - Expert]
+Question: Welches Hochgebirge bildet gewissermaßen den Wasserturm Kaliforniens ?
+A > Sierra Nevada *
+B > Bodie-Berge
+C > Laguna-Gebirge
+D > Pyramidenhügel
+Anecdote: Der Lake Tahoe liegt auf 1.867 Metern über dem Meeresspiegel, ist 19 km breit und 35 km lang und hat eine Fläche von etwa 502 km2.
+
+[24 - Expert]
+Question: Welche Basis diente der NASA als Backup-Landebahn ?
+A > Basis Edwards *
+B > Fort Irwin
+C > Fort Ord
+D > Hamilton-Basis
+Anecdote: Diese Basis wurde verwendet, wenn das Wetter im Kennedy Space Center in Florida die Landung der Raumsonde nicht zuließ.
+
+[25 - Expert]
+Question: An welche Wüste, berühmt für ihre langgestreckten Kakteen, grenzt Kalifornien im Süden ?
+A > Sonora *
+B > Alvord
+C > Amargosa
+D > Mojaves
+Anecdote: Mit einer Fläche von 320.000 km² ist die Sonora-Wüste das größte Wüstengebiet Nordamerikas.
+
+[26 - Expert]
+Question: Was ist der Heimathafen der größten Marineflotte der Welt ?
+A > San Diego *
+B > Oakland
+C > San Francisco
+D > Long Beach
+Anecdote: Es gibt 53 Schiffe und 35.000 Matrosen, Soldaten, Zivil- und Vertragsangestellte des US-Verteidigungsministeriums.
+
+[27 - Expert]
+Question: Was ist die landwirtschaftliche Hauptstadt des Staates Kalifornien im Herzen des San Joaquin Valley ?
+A > Fresno *
+B > Tucson
+C > San Antonio
+D > Denver
+Anecdote: Im September 1958 brachte die Bank of America dort ein innovatives Produkt auf den Markt, Bank Americard, später bekannt als VISA.
+
+[28 - Expert]
+Question: Wie viele Windkraftanlagen gab es 2021 am Altamont Pass, östlich von San Francisco ?
+A > 4.800 *
+B > 3.700
+C > 2.600
+D > 1.500
+Anecdote: Kalifornien produziert 80 % der Energie, die es verbraucht, der Rest wird aus anderen US-Bundesstaaten oder Kanada importiert.
+
+[29 - Expert]
+Question: Welcher Demokrat war 2010 Gouverneur von Kalifornien und wurde 2014 wiedergewählt ?
+A > Jerry Brown *
+B > Gavin Newsom
+C > Gray Davis
+D > Pete Wilson
+Anecdote: Als Sohn von Gouverneur Pat Brown wurde er von 1971 bis 1975 zum Außenminister von Kalifornien gewählt, bevor er Gouverneur wurde.
+
+[30 - Expert]
+Question: Welches prächtige Anwesen des Magnaten William Randolph Hearst befindet sich in San Simeon ?
+A > Hearst-Schloss *
+B > Bischofsburg
+C > Scottys Schloss
+D > Leuchttürme
+Anecdote: Der Palast, der im Film « Citizen Kane » erwähnt wird, ist mehr als die mythischen Paläste der Antike, die ins Herz Kaliforniens versetzt wurden.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: En San Francisco, ¿dónde está el centro de alta tecnología líder en el mundo ?
+A > Silicon Valley *
+B > Inland Empire
+C > País de oro
+D > Costa central
+Anecdote: Silicon Valley ha inspirado muchos tecnopolos en Europa, incluidos Aerospace Valley, Sophia Antipolis, Inovallée o EuraTechnologie.
+
+[2 - Débutant]
+Question: ¿Qué ciudad de California se ha convertido en la capital mundial del cine ?
+A > Los Ángeles *
+B > San Francisco
+C > Sacramento
+D > Long Beach
+Anecdote: Hollywood es un barrio de la ciudad estadounidense de Los Ángeles, California, ubicado al noroeste del centro de Los Ángeles.
+
+[3 - Débutant]
+Question: ¿Qué isla albergó una prisión federal de alta seguridad hasta 1963 ?
+A > Alvatraz *
+B > Santa Cruz
+C > San Miguel
+D > Anacapa
+Anecdote: El complejo de Alcatraz ahora se convierte en un sitio histórico administrado por el Servicio de Parques Nacionales de los Estados Unidos.
+
+[4 - Débutant]
+Question: ¿Qué Riviera Americana tiene una serie de televisión a su nombre ?
+A > Santa Bárbara *
+B > Santa Clarita
+C > Santa Rosa
+D > Santa Monica
+Anecdote: También es conocido por ser el lugar de residencia de muchas personalidades de Hollywood o del mundo de los medios californianos.
+
+[5 - Débutant]
+Question: ¿En qué océano desembocan la mayoría de las vías fluviales de California ?
+A > Pacífico *
+B > Atlántico
+C > Indio
+D > Ártico
+Anecdote: Los ríos y los ríos costeros fluyen paralelos a las cadenas, hasta llegar al Pacífico.
+
+[6 - Débutant]
+Question: ¿Qué ciudad de California se ha convertido en la capital mundial de la alta tecnología ?
+A > San Francisco *
+B > Santa Monica
+C > San Marino
+D > Santa Clara
+Anecdote: La región de La Baie se diferencia de las metrópolis estadounidenses por la integración de varios centros urbanos y suburbios distintos.
+
+[7 - Débutant]
+Question: ¿Qué conífera gigante se encuentra en California, en Sierra Nevada ?
+A > Secuoya gigante *
+B > Nuez negra
+C > Abeto agraciado
+D > Fresno blanco
+Anecdote: El jefe indio Sequoyah the Cherokee, inventor del alfabeto Cherokee, le dio su nombre al árbol debido a su fuerza.
+
+[8 - Débutant]
+Question: ¿Cuál ha sido el idioma oficial de California desde 1986 ?
+A > Inglés *
+B > Español
+C > Chino
+D > Italiano
+Anecdote: La variante local del inglés americano, el inglés de California, tiene algunas peculiaridades en comparación con el inglés del este de los Estados Unidos.
+
+[9 - Débutant]
+Question: ¿Qué enorme parque temático se encuentra en la ciudad de Anaheim, California ?
+A > Disneyland *
+B > Pacific Park
+C > Jardines de Gilroy
+D > Belmont Park
+Anecdote: Algunos de sus ecosistemas amenazados están sujetos a urbanización, tala e introducción de especies exóticas.
+
+[10 - Débutant]
+Question: ¿A qué demócrata votó principalmente California en 2016 ?
+A > Hillary Clinton *
+B > Barbara Bush
+C > Michelle Obama
+D > Nancy Reagan
+Anecdote: Históricamente, California se ha dividido entre una mitad norte más demócrata y una mitad sur más republicana.
+
+[11 - Confirmé]
+Question: ¿Cuál es la ciudad más grande del Área de la Bahía de San Francisco ?
+A > San José *
+B > Sacramento
+C > Oakland
+D > Riverside
+Anecdote: San José, tercera ciudad más grande de California, sede del condado de Santa Clara, es también la capital de Silicon Valley.
+
+[12 - Confirmé]
+Question: Aproximadamente, ¿cuántas personas tiene California en la actualidad ?
+A > 40 millones *
+B > 30 millones
+C > 50 millones
+D > 60 millones
+Anecdote: A partir de 2013, las metrópolis más pobladas del estado son el Gran Los Ángeles, San Francisco, San Diego y Sacramento.
+
+[13 - Confirmé]
+Question: ¿Qué ciudad es la capital del estado estadounidense de California ?
+A > Sacramento *
+B > Denver
+C > Atlanta
+D > Nashville
+Anecdote: Sacramento se desarrolló a partir de la fiebre del oro, durante la cual fue un importante centro comercial y agrícola.
+
+[14 - Confirmé]
+Question: ¿Qué porcentaje de la tierra de California está cubierta de bosques ?
+A > 40% *
+B > 30%
+C > 20%
+D > 50%
+Anecdote: Algunos de sus ecosistemas amenazados están sujetos a urbanización, tala e introducción de especies exóticas.
+
+[15 - Confirmé]
+Question: ¿Cuál es la religión más practicada en el estado de California ?
+A > Catolicismo *
+B > Budismo
+C > Judaísmo
+D > Hinduismo
+Anecdote: La historia religiosa del estado se remonta a los días de las misiones españolas, que convirtieron a los nativos americanos al cristianismo.
+
+[16 - Confirmé]
+Question: ¿Cuántos millones de turistas visitan California cada año ?
+A > 20 millones *
+B > 15 millones
+C > 25 millones
+D > 30 millones
+Anecdote: Disneyland Park y SeaWorld Marine Amusement Park en San Diego son los dos principales parques temáticos del estado.
+
+[17 - Confirmé]
+Question: ¿Qué actividad productiva tiene como objetivo la cría de truchas y salmones ?
+A > Acuicultura *
+B > Cultivo de ostras
+C > Cultivo de mariscos
+D > Cultivo de mejillones
+Anecdote: La acuicultura es una de las respuestas a la sobrepesca observada en California y las crecientes necesidades de peces.
+
+[18 - Confirmé]
+Question: ¿Qué parque temático marino se encuentra en Orlando, California ?
+A > SeaWorld *
+B > Everland
+C > Epcot
+D > Magic Kingdom
+Anecdote: Representantes de la mascota del parque (la orca Shamu) actúan en un espectáculo que ha existido desde que se inauguró el parque.
+
+[19 - Confirmé]
+Question: ¿Cuántas demandas procesa el sistema judicial de California cada año ?
+A > 8 millones *
+B > 6 millones
+C > 10 millones
+D > 12 millones
+Anecdote: Con sede en San Francisco, California, tiene una Corte Suprema compuesta por un presidente y otros seis jueces.
+
+[20 - Confirmé]
+Question: ¿Qué valle de California es el punto más bajo de los Estados Unidos ?
+A > Valle de la Muerte *
+B > Conejo Valley
+C > Valle Imperial
+D > Valle de Pomona
+Anecdote: La temperatura más alta registrada en la Tierra fue el 10 de julio de 1913 en Furnace Creek con 56,7 ° C.
+
+[21 - Expert]
+Question: ¿Qué mamífero terrestre fue elegido como símbolo viviente de California ?
+A > Oso Grizzly *
+B > Antílope
+C > Bison
+D > Caballo
+Anecdote: La huella del oso grizzly se puede reconocer por su cojín de forma ovalada con 5 dedos en la parte superior de la huella de la pata trasera.
+
+[22 - Expert]
+Question: ¿Qué río marca la frontera geográfica entre California y Arizona ?
+A > Colorado *
+B > Hudson
+C > Potomac
+D > Mississippi
+Anecdote: Colorado está en el origen de la excavación del Gran Cañón y atraviesa paisajes muy marcados por la erosión.
+
+[23 - Expert]
+Question: ¿Qué alta cordillera constituye en cierto modo la torre de agua de California ?
+A > Sierra Nevada *
+B > Montañas Bodie
+C > Montañas Laguna
+D > Pyramid Hills
+Anecdote: Ubicado a 1.867 metros sobre el nivel del mar, el lago Tahoe tiene 19 km de ancho y 35 km de largo, con un área de aproximadamente 502 km2.
+
+[24 - Expert]
+Question: ¿Qué base sirvió como pista de aterrizaje de respaldo para la NASA ?
+A > Base Edwards *
+B > Fort Irwin
+C > Fort Ord
+D > Base de Hamilton
+Anecdote: Esta base se utilizó cuando el clima en el Centro Espacial Kennedy en Florida no permitió que la nave aterrizara.
+
+[25 - Expert]
+Question: ¿Por qué desierto, famoso por sus cactus alargados, limita con California al sur ?
+A > Sonora *
+B > Alvord
+C > Amargosa
+D > Mojaves
+Anecdote: Con una superficie de 320 000 km², el desierto de Sonora es la zona desértica más grande de América del Norte.
+
+[26 - Expert]
+Question: ¿Cuál es el puerto base de la flota naval más grande del mundo ?
+A > San Diego *
+B > Oakland
+C > San Francisco
+D > Long Beach
+Anecdote: Hay 53 barcos y 35.000 marineros, soldados, empleados civiles y contratados del Departamento de Defensa de los Estados Unidos.
+
+[27 - Expert]
+Question: ¿Cuál es la capital agrícola del estado de California, en el corazón del Valle de San Joaquín ?
+A > Fresno *
+B > Tucson
+C > San Antonio
+D > Denver
+Anecdote: En septiembre de 1958, Bank of America lanzó allí un producto innovador, Bank Americard, más tarde conocido como VISA.
+
+[28 - Expert]
+Question: ¿Cuántas turbinas eólicas había en 2021 en Altamont Pass, al este de San Francisco ?
+A > 4.800 *
+B > 3.700
+C > 2,600
+D > 1,500
+Anecdote: California produce el 80 % de la energía que consume, siendo el resto importado de otros estados de EE.UU. o Canadá.
+
+[29 - Expert]
+Question: ¿Qué demócrata fue gobernador de California en 2010 y luego reelegido en 2014 ?
+A > Jerry Brown *
+B > Gavin Newsom
+C > Gray Davis
+D > Pete Wilson
+Anecdote: Hijo del gobernador Pat Brown, fue elegido Secretario de Estado de California de 1971 a 1975 antes de convertirse en gobernador.
+
+[30 - Expert]
+Question: ¿Qué lujosa propiedad del magnate William Randolph Hearst se encuentra en San Simeón ?
+A > Castillo Hearst *
+B > Castillo del obispo
+C > Castillo de Scotty
+D > Torres de baliza
+Anecdote: El palacio, evocado en la película « Citizen Kane », supera los míticos palacios de la Antigüedad trasladados al corazón de California.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: A San Francisco, dov'è il principale hub high-tech del mondo ?
+A > Silicon Valley *
+B > Impero interno
+C > Paese d'oro
+D > Costa Centrale
+Anecdote: La Silicon Valley ha ispirato molti tecnopoli in Europa, tra cui Aerospace Valley, Sophia Antipolis, Inovallée o EuraTechnologie.
+
+[2 - Débutant]
+Question: Quale città della California è diventata la capitale mondiale del cinema ?
+A > Los Angeles *
+B > San Francisco
+C > Sacramento
+D > Long Beach
+Anecdote: Hollywood è un quartiere della città americana di Los Angeles, California, situato a nord-ovest del centro di Los Angeles.
+
+[3 - Débutant]
+Question: Quale isola ha ospitato una prigione federale di massima sicurezza fino al 1963 ?
+A > Alvatraz *
+B > Santa Cruz
+C > San Miguel
+D > Anacapa
+Anecdote: Il complesso di Alcatraz è ora convertito in un sito storico gestito dal National Park Service degli Stati Uniti.
+
+[4 - Débutant]
+Question: Quale Riviera americana ha una serie televisiva nel suo nome ?
+A > Santa Barbara *
+B > Santa Clarita
+C > Santa Rosa
+D > Santa Monica
+Anecdote: È anche noto per essere il luogo di residenza di molte personalità di Hollywood o del mondo dei media californiani.
+
+[5 - Débutant]
+Question: In quale oceano sfociano la maggior parte dei corsi d'acqua della California ?
+A > Pacifico *
+B > Atlantico
+C > indiano
+D > Artico
+Anecdote: Fiumi e fiumi costieri scorrono paralleli alle catene, fino a raggiungere il Pacifico.
+
+[6 - Débutant]
+Question: Quale città della California è diventata la capitale mondiale dell'alta tecnologia ?
+A > San Francisco *
+B > Santa Monica
+C > San Marino
+D > Santa Clara
+Anecdote: La regione di La Baie si differenzia dalle metropoli americane per la sua integrazione di diversi centri urbani e periferie distinti.
+
+[7 - Débutant]
+Question: Quale conifera gigante si trova in California, nella Sierra Nevada ?
+A > Sequoia gigante *
+B > Noce nero
+C > Abete grazioso
+D > Frassino bianco
+Anecdote: Il capo indiano Sequoyah the Cherokee, inventore dell'alfabeto Cherokee, ha dato il nome all'albero a causa della sua forza.
+
+[8 - Débutant]
+Question: Qual è stata la lingua ufficiale della California dal 1986 ?
+A > inglese *
+B > spagnolo
+C > cinese
+D > italiano
+Anecdote: La variante locale dell'inglese americano, California English, presenta alcune peculiarità rispetto all'inglese degli Stati Uniti orientali.
+
+[9 - Débutant]
+Question: Quale enorme parco a tema si trova nella città di Anaheim, in California ?
+A > Disneyland *
+B > Parco del Pacifico
+C > Giardini Gilroy
+D > Belmont Park
+Anecdote: Alcuni dei suoi ecosistemi minacciati sono soggetti a urbanizzazione, disboscamento e introduzione di specie esotiche.
+
+[10 - Débutant]
+Question: Per quale democratico ha votato maggiormente la California nel 2016 ?
+A > Hillary Clinton *
+B > Barbara Bush
+C > Michelle Obama
+D > Nancy Reagan
+Anecdote: Storicamente, la California è stata divisa tra una metà settentrionale più democratica e una metà meridionale più repubblicana.
+
+[11 - Confirmé]
+Question: Qual è la città più grande della San Francisco Bay Area ?
+A > San José *
+B > Sacramento
+C > Oakland
+D > Riverside
+Anecdote: Terza città più grande della California, sede della contea di Santa Clara, San José è anche la capitale della Silicon Valley.
+
+[12 - Confirmé]
+Question: Quante persone ci sono approssimativamente in California oggi ?
+A > 40 milioni *
+B > 30 milioni
+C > 50 milioni
+D > 60 milioni
+Anecdote: A partire dal 2013, le metropoli più popolose dello stato sono Greater Los Angeles, San Francisco, San Diego e Sacramento.
+
+[13 - Confirmé]
+Question: Quale città è la capitale dello stato americano della California ?
+A > Sacramento *
+B > Denver
+C > Atlanta
+D > Nashville
+Anecdote: Sacramento si sviluppò dalla corsa all'oro, durante la quale fu un importante centro commerciale e agricolo.
+
+[14 - Confirmé]
+Question: Quale percentuale della terra della California è boscosa ?
+A > 40% *
+B > 30%
+C > 20%
+D > 50%
+Anecdote: Alcuni dei suoi ecosistemi minacciati sono soggetti a urbanizzazione, disboscamento e introduzione di specie esotiche.
+
+[15 - Confirmé]
+Question: Qual è la religione più praticata nello stato della California ?
+A > cattolicesimo *
+B > Buddismo
+C > ebraismo
+D > Induismo
+Anecdote: La storia religiosa dello stato risale ai tempi delle missioni spagnole, che convertirono i nativi americani al cristianesimo.
+
+[16 - Confirmé]
+Question: Quanti milioni di turisti visitano la California ogni anno ?
+A > 20 milioni *
+B > 15 milioni
+C > 25 milioni
+D > 30 milioni
+Anecdote: Disneyland Park e SeaWorld Marine Amusement Park a San Diego sono i due principali parchi a tema dello stato.
+
+[17 - Confirmé]
+Question: Quale attività produttiva mira ad allevare trote e salmoni ?
+A > Acquacoltura *
+B > Allevamento di ostriche
+C > Molluschicoltura
+D > Mitilicoltura
+Anecdote: L'acquacoltura è una delle risposte alla pesca eccessiva osservata in California e alle crescenti esigenze di pesce.
+
+[18 - Confirmé]
+Question: Quale parco a tema marino si trova a Orlando, in California ?
+A > SeaWorld *
+B > Everland
+C > Epcot
+D > Regno magico
+Anecdote: I rappresentanti della mascotte del parco (l'orca Shamu) si esibiscono in uno spettacolo che esiste dall'apertura del parco.
+
+[19 - Confirmé]
+Question: Quante cause vengono processate dal sistema giudiziario della California ogni anno ?
+A > 8 milioni *
+B > 6 milioni
+C > 10 milioni
+D > 12 milioni
+Anecdote: Con sede a San Francisco, in California, ha una Corte Suprema composta da un presidente e altri sei giudici.
+
+[20 - Confirmé]
+Question: Quale valle della California è il punto più basso degli Stati Uniti ?
+A > Valle della Morte *
+B > Valle del Conejo
+C > Valle Imperiale
+D > Val Pomona
+Anecdote: La temperatura più alta registrata sulla Terra è stata il 10 luglio 1913 a Furnace Creek con 56,7 ° C.
+
+[21 - Expert]
+Question: Quale mammifero terrestre è stato scelto come simbolo vivente della California ?
+A > Orso Grizzly *
+B > Antilope
+C > Bisonte
+D > cavallo
+Anecdote: L'impronta dell'orso grizzly può essere riconosciuta dal suo cuscino di forma ovale con 5 dita nella parte superiore dell'impronta della zampa posteriore.
+
+[22 - Expert]
+Question: Quale fiume segna il confine geografico tra California e Arizona ?
+A > Colorado *
+B > Hudson
+C > Potomac
+D > Mississippi
+Anecdote: Il Colorado è all'origine degli scavi del Grand Canyon e attraversa paesaggi molto segnati dall'erosione.
+
+[23 - Expert]
+Question: Quale alta catena montuosa costituisce in qualche modo la torre dell'acqua della California ?
+A > Sierra Nevada *
+B > Monti Bodie
+C > Montagne della Laguna
+D > Pyramid Hills
+Anecdote: Situato a 1.867 metri sul livello del mare, il Lago Tahoe è largo 19 km e lungo 35 km, con una superficie di circa 502 km2.
+
+[24 - Expert]
+Question: Quale base fungeva da pista di atterraggio di riserva per la NASA ?
+A > Base Edwards *
+B > Forte Irwin
+C > Fort Ord
+D > Base Hamilton
+Anecdote: Questa base è stata utilizzata quando il tempo al Kennedy Space Center in Florida non ha permesso alla navicella di atterrare.
+
+[25 - Expert]
+Question: Con quale deserto, famoso per i suoi cactus allungati, confina a sud la California ?
+A > Sonora *
+B > Alvord
+C > Amargosa
+D > Mojaves
+Anecdote: Con una superficie di 320.000 km², il deserto di Sonora è la più grande area desertica del Nord America.
+
+[26 - Expert]
+Question: Qual è l'home port della flotta navale più grande del mondo ?
+A > San Diego *
+B > Oakland
+C > San Francisco
+D > Long Beach
+Anecdote: Ci sono 53 navi e 35.000 marinai, soldati, civili e dipendenti a contratto del Dipartimento della Difesa degli Stati Uniti.
+
+[27 - Expert]
+Question: Qual è la capitale agricola dello Stato della California, nel cuore della San Joaquin Valley ?
+A > Fresno *
+B > Tucson
+C > San Antonio
+D > Denver
+Anecdote: Nel settembre 1958, Bank of America lanciò un prodotto innovativo, Bank Americard, in seguito noto come VISA.
+
+[28 - Expert]
+Question: Quante turbine eoliche c'erano nel 2021 ad Altamont Pass, a est di San Francisco ?
+A > 4.800 *
+B > 3.700
+C > 2.600
+D > 1.500
+Anecdote: La California produce l'80% dell'energia che consuma, il resto viene importato da altri stati degli Stati Uniti o dal Canada.
+
+[29 - Expert]
+Question: Quale democratico è stato governatore della California nel 2010, poi rieletto nel 2014 ?
+A > Jerry Brown *
+B > Gavin Newsom
+C > Gray Davis
+D > Pete Wilson
+Anecdote: Figlio del governatore Pat Brown, è stato eletto Segretario di Stato della California dal 1971 al 1975 prima di diventare governatore.
+
+[30 - Expert]
+Question: Quale sontuosa tenuta del magnate William Randolph Hearst si trova a San Simeone ?
+A > Castello di Hearst *
+B > Castello Vescovile
+C > Il castello di Scotty
+D > Torri faro
+Anecdote: Il palazzo, evocato nel film « Citizen Kane », supera i mitici palazzi dell'antichità trasposti nel cuore della California.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Waar bevindt zich in San Francisco's werelds toonaangevende hightech-hub ?
+A > Silicon Valley *
+B > Inland Empire
+C > Gouden Land
+D > Centrale kust
+Anecdote: Silicon Valley heeft vele technopolen in Europa geïnspireerd, waaronder Aerospace Valley, Sophia Antipolis, Inovallée of EuraTechnologie.
+
+[2 - Débutant]
+Question: Welke stad in Californië is de bioscoophoofdstad van de wereld geworden ?
+A > Los Angeles *
+B > San Francisco
+C > Sacramento
+D > Lang strand
+Anecdote: Hollywood is een wijk in de Amerikaanse stad Los Angeles, Californië, ten noordwesten van Downtown Los Angeles.
+
+[3 - Débutant]
+Question: Op welk eiland was tot 1963 een hoogbeveiligde federale gevangenis ?
+A > Alvatraz *
+B > Santa Cruz
+C > San Miguel
+D > Anacapa
+Anecdote: Het Alcatraz-complex is nu omgebouwd tot een historische site die wordt beheerd door de National Park Service van de Verenigde Staten.
+
+[4 - Débutant]
+Question: Welke Amerikaanse Rivièra heeft een televisieserie op zijn naam ?
+A > Santa Barbara *
+B > Santa Clarita
+C > Santa Rosa
+D > Santa Monica
+Anecdote: Het is ook bekend als de woonplaats van vele persoonlijkheden uit Hollywood of de wereld van de Californische media.
+
+[5 - Débutant]
+Question: In welke oceaan stromen de meeste waterwegen van Californië ?
+A > Stille Oceaan *
+B > Atlantische
+C > Indiaas
+D > Arctisch
+Anecdote: Rivieren en kustrivieren stromen evenwijdig aan de kettingen, totdat ze hun weg vinden naar de Stille Oceaan.
+
+[6 - Débutant]
+Question: Welke stad in Californië is de hightech hoofdstad van de wereld geworden ?
+A > San Francisco *
+B > Santa Monica
+C > San Marino
+D > Santa Clara
+Anecdote: De regio La Baie onderscheidt zich van Amerikaanse metropolen door de integratie van verschillende verschillende stedelijke centra en buitenwijken.
+
+[7 - Débutant]
+Question: Welke reuzenconifeer komt voor in Californië, in de Sierra Nevada ?
+A > Mammoetboom *
+B > Zwarte walnoot
+C > Sierlijke spar
+D > Witte essen
+Anecdote: Het Indiase opperhoofd Sequoyah de Cherokee, uitvinder van het Cherokee-alfabet, gaf de boom zijn naam vanwege zijn kracht.
+
+[8 - Débutant]
+Question: Wat is sinds 1986 de officiële taal van Californië ?
+A > Engels *
+B > Spaans
+C > Chinees
+D > Italiaans
+Anecdote: De lokale Amerikaans-Engelse variant, Californisch Engels, heeft enkele eigenaardigheden in vergelijking met het Engels in het oosten van de Verenigde Staten.
+
+[9 - Débutant]
+Question: Welk enorm themapark ligt in de stad Anaheim, Californië ?
+A > Disneyland *
+B > Pacific Park
+C > Gilroy-tuinen
+D > Belmontpark
+Anecdote: Sommige van de bedreigde ecosystemen zijn onderhevig aan verstedelijking, houtkap en de introductie van exotische soorten.
+
+[10 - Débutant]
+Question: Op welke democraat stemde Californië in 2016 het meest ?
+A > Hillary Clinton *
+B > Barbara Bush
+C > Michelle Obama
+D > Nancy Reagan
+Anecdote: Historisch gezien is Californië verdeeld tussen een meer Democratische noordelijke helft en een meer Republikeinse zuidelijke helft.
+
+[11 - Confirmé]
+Question: Wat is de grootste stad in de San Francisco Bay Area ?
+A > San José *
+B > Sacramento
+C > Oakland
+D > Rivieroever
+Anecdote: De op twee na grootste stad van Californië, zetel van Santa Clara County, San José is ook de hoofdstad van Silicon Valley.
+
+[12 - Confirmé]
+Question: Hoeveel mensen heeft Californië tegenwoordig ongeveer ?
+A > 40 miljoen *
+B > 30 miljoen
+C > 50 miljoen
+D > 60 miljoen
+Anecdote: Vanaf 2013 zijn de meest bevolkte metropolen in de staat Greater Los Angeles, San Francisco, San Diego en Sacramento.
+
+[13 - Confirmé]
+Question: Welke stad is de hoofdstad van de Amerikaanse staat Californië ?
+A > Sacramento *
+B > Denver
+C > Atlanta
+D > Nashville
+Anecdote: Sacramento ontwikkelde zich vanuit de goudkoorts, waarin het een belangrijk commercieel en agrarisch centrum was.
+
+[14 - Confirmé]
+Question: Welk percentage van het land van Californië is bebost ?
+A > 40% *
+B > 30%
+C > 20%
+D > 50%
+Anecdote: Sommige van de bedreigde ecosystemen zijn onderhevig aan verstedelijking, houtkap en de introductie van exotische soorten.
+
+[15 - Confirmé]
+Question: Wat is de meest beoefende religie in de staat Californië ?
+A > katholicisme *
+B > Boeddhisme
+C > Jodendom
+D > hindoeïsme
+Anecdote: De religieuze geschiedenis van de staat gaat terug tot de dagen van de Spaanse missies, die indianen tot het christendom bekeerden.
+
+[16 - Confirmé]
+Question: Hoeveel miljoenen toeristen of zo bezoeken Californië elk jaar ?
+A > 20 miljoen *
+B > 15 miljoen
+C > 25 miljoen
+D > 30 miljoen
+Anecdote: Disneyland Park en SeaWorld Marine Amusement Park in San Diego zijn de twee belangrijkste themaparken in de staat.
+
+[17 - Confirmé]
+Question: Welke productieactiviteit heeft tot doel forel en zalm te kweken ?
+A > Aquacultuur *
+B > Oesterteelt
+C > Schaaldieren kweken
+D > Mosselkweek
+Anecdote: Aquacultuur is een van de reacties op de overbevissing in Californië en de groeiende behoefte aan vis.
+
+[18 - Confirmé]
+Question: Welk maritiem themapark ligt in Orlando, Californië ?
+A > SeaWorld *
+B > Everland
+C > Epcot
+D > Magisch Koninkrijk
+Anecdote: Vertegenwoordigers van de parkmascotte (de orka Shamu) treden op in een show die al bestaat sinds de opening van het park.
+
+[19 - Confirmé]
+Question: Hoeveel rechtszaken worden er elk jaar door het Californische rechtssysteem behandeld ?
+A > 8 miljoen *
+B > 6 miljoen
+C > 10 miljoen
+D > 12 miljoen
+Anecdote: Het hoofdkantoor is gevestigd in San Francisco, Californië, en er is een Hooggerechtshof dat bestaat uit een president en zes andere rechters.
+
+[20 - Confirmé]
+Question: Welke vallei in Californië is het laagste punt van de Verenigde Staten ?
+A > Death Valley *
+B > Conejo-vallei
+C > Keizerlijke Vallei
+D > Pomona-vallei
+Anecdote: De hoogst gemeten temperatuur op aarde was op 10 juli 1913 bij Furnace Creek met 56,7°C.
+
+[21 - Expert]
+Question: Welk landzoogdier werd gekozen als het levende symbool van Californië ?
+A > Grizzlybeer *
+B > Antilope
+C > Bizon
+D > Paard
+Anecdote: De afdruk van de grizzlybeer is te herkennen aan het ovale kussen met 5 tenen bovenaan de achterpootafdruk.
+
+[22 - Expert]
+Question: Welke rivier markeert de geografische grens tussen Californië en Arizona ?
+A > Colorado *
+B > Hudson
+C > Potomac
+D > Mississippi
+Anecdote: Colorado ligt aan de oorsprong van het graven van de Grand Canyon en doorkruist landschappen die erg door erosie zijn getekend.
+
+[23 - Expert]
+Question: Welk hooggebergte vormt in zekere zin de watertoren van Californië ?
+A > Sierra Nevada *
+B > Bodie Bergen
+C > Laguna-gebergte
+D > Piramideheuvels
+Anecdote: Lake Tahoe ligt op 1.867 meter boven zeeniveau en is 19 km breed en 35 km lang, met een oppervlakte van ongeveer 502 km2.
+
+[24 - Expert]
+Question: Welke basis diende als back-up landingsbaan voor NASA ?
+A > Basis Edwards *
+B > Fort Irwin
+C > Fort Ord
+D > Hamilton basis
+Anecdote: Deze basis werd gebruikt toen het weer in het Kennedy Space Center in Florida het ruimtevaartuig niet toestond te landen.
+
+[25 - Expert]
+Question: Aan welke woestijn, beroemd om zijn langgerekte cactussen, grenst Californië in het zuiden ?
+A > Sonora *
+B > Alvord
+C > Amargosa
+D > Mojaves
+Anecdote: Met een oppervlakte van 320.000 km² is de Sonorawoestijn het grootste woestijngebied van Noord-Amerika.
+
+[26 - Expert]
+Question: Wat is de thuishaven van's werelds grootste marinevloot ?
+A > San Diego *
+B > Oakland
+C > San Francisco
+D > Lang strand
+Anecdote: Er zijn 53 schepen en 35.000 matrozen, soldaten, civiele en contractmedewerkers van het Amerikaanse ministerie van Defensie.
+
+[27 - Expert]
+Question: Wat is de agrarische hoofdstad van de staat Californië, in het hart van de San Joaquin Valley ?
+A > Fresno *
+B > Tucson
+C > San Antonio
+D > Denver
+Anecdote: In september 1958 lanceerde Bank of America daar een innovatief product, Bank Americard, later bekend als VISA.
+
+[28 - Expert]
+Question: Hoeveel windturbines stonden er in 2021 op Altamont Pass, ten oosten van San Francisco ?
+A > 4.800 *
+B > 3.700
+C > 2.600
+D > 1.500
+Anecdote: Californië produceert 80% van de energie die het verbruikt, de rest wordt geïmporteerd uit andere Amerikaanse staten of Canada.
+
+[29 - Expert]
+Question: Welke democraat was in 2010 gouverneur van Californië en werd in 2014 herkozen ?
+A > Jerry Brown *
+B > Gavin Newsom
+C > Gray Davis
+D > Pete Wilson
+Anecdote: Als zoon van gouverneur Pat Brown, werd hij van 1971 tot 1975 verkozen tot staatssecretaris van Californië voordat hij gouverneur werd.
+
+[30 - Expert]
+Question: Welk weelderige landgoed van magnaat William Randolph Hearst ligt in San Simeon ?
+A > Kasteel van Hearst *
+B > Bisschopskasteel
+C > Scotty's Castle
+D > Baken Torens
+Anecdote: Het paleis, opgeroepen in de film « Citizen Kane », overtreft de mythische paleizen uit de oudheid die naar het hart van Californië zijn overgebracht.
+
+* = Bonne réponse

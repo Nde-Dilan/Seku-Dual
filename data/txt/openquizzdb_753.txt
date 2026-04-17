@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Rétrospective 2025
+** [ L'année 2025 décryptée sous les projecteurs ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel salon a fait son grand retour à Bruxelles après une année d'absence ?
+A > Salon de l'auto *
+B > Motor Show
+C > Auto Expo
+D > Comic Con
+Anecdote: Les visiteurs ont pu y admirer des prototypes futuristes et des modèles exclusifs présentés pour la première fois en Europe.
+
+[2 - Débutant]
+Question: Quelle plateforme a retiré de son interface son classement global des contenus ?
+A > YouTube *
+B > TikTok
+C > Facebook
+D > Instagram
+Anecdote: YouTube a fermé son onglet « Tendances », un changement notable dans la façon dont on découvre ce qui cartonne sur Internet.
+
+[3 - Débutant]
+Question: Quel sujet technologique fut au coeur des discussions publiques en 2025 ?
+A > Intelligence artificielle *
+B > Téléportation
+C > Blockchain
+D > Réalité augmentée
+Anecdote: Des conférences internationales et des législations ont été mises en place pour encadrer les usages des IA génératives.
+
+[4 - Débutant]
+Question: Quel ancien président français est entré à la prison de la Santé en octobre 2025 ?
+A > Nicolas Sarkozy *
+B > Jacques Chirac
+C > François Hollande
+D > François Bayrou
+Anecdote: C'est la première fois depuis la création de la Ve République qu'un ancien chef d'État français est incarcéré derrière les barreaux.
+
+[5 - Débutant]
+Question: Qui a fait un retour triomphal à la Maison-Blanche en janvier 2025 ?
+A > Donald Trump *
+B > Joe Biden
+C > Barack Obama
+D > George W. Bush
+Anecdote: Après avoir été battu par Joe Biden en 2020, Donald Trump est redevenu président après sa victoire en novembre 2024.
+
+[6 - Débutant]
+Question: Qu'est devenu le cardinal américain Robert Francis Prevost, le 8 mai 2025 ?
+A > Léon XIV *
+B > François
+C > Benoît XVI
+D > Jean-Paul II
+Anecdote: Avant d'être élu pape, Robert Francis Prevost avait passé une grande partie de son ministère comme missionnaire au Pérou.
+
+[7 - Débutant]
+Question: Quelle région des États-Unis a brûlé sur des milliers d'hectares en janvier 2025 ?
+A > Californie *
+B > Arizona
+C > Nord-Dakota
+D > Floride
+Anecdote: Ces feux ont brûlé 23 000 hectares, endommagé plus de 18 000 structures et forcé 200 000 personnes à évacuer leurs maisons.
+
+[8 - Débutant]
+Question: Qui a marqué un salut qui a choqué de nombreuses personnes en janvier 2025 ?
+A > Elon Musk *
+B > Donald Trump
+C > Tucker Carlson
+D > Steve Bannon
+Anecdote: Ce geste, répété deux fois, a été vivement critiqué en Europe, notamment en Allemagne, où ce type de mouvement est illégal.
+
+[9 - Débutant]
+Question: Quelle plateforme de streaming a annoncé vouloir racheter la Warner Bros ?
+A > Netflix *
+B > Prime Video
+C > Apple TV+
+D > Disney+
+Anecdote: Ce rachat marquerait une étape historique dans la « guerre du streaming », rapprochant sous un même toit des franchises à succès.
+
+[10 - Débutant]
+Question: Quel réalisateur d'Avatar est officiellement devenu milliardaire en 2025 ?
+A > James Cameron *
+B > Steven Spielberg
+C > Peter Jackson
+D > George Lucas
+Anecdote: Cette entrée est remarquable car Cameron est l'un des rares cinéastes à avoir accumulé une telle richesse grâce à ses films.
+
+[11 - Confirmé]
+Question: Quel ouragan a semé la destruction dans les Caraïbes le 30 octobre 2025 ?
+A > Melissa *
+B > Fiona
+C > Delta
+D > Samantha
+Anecdote: L'ouragan Melissa s'est formé au large de l'Afrique et a rapidement gagné en intensité pour devenir un ouragan de catégorie 5.
+
+[12 - Confirmé]
+Question: Quelle équipe a remporté le championnat NBA 2025 de façon spectaculaire ?
+A > Oklahoma City *
+B > LA Lakers
+C > Miami Heat
+D > Boston Celtics
+Anecdote: En juin 2025, le Oklahoma City Thunder a remporté le premier titre NBA de son histoire en battant les Indiana Pacers 4 matchs à 3.
+
+[13 - Confirmé]
+Question: Quelle grande Exposition universelle a ouvert ses portes au Japon en avril 2025 ?
+A > Osaka 2025 *
+B > Tokyo 2025
+C > Kyoto 2025
+D > Hiroshima 2025
+Anecdote: L'exposition a attiré des millions de visiteurs avec un thème centré sur la « société du futur pour nos vies », au travers de 160 pays.
+
+[14 - Confirmé]
+Question: Quel artiste latino a battu le record de streaming mondial en 2025 ?
+A > Bad Bunny *
+B > Rauw Alejandro
+C > Rosalia
+D > Karol G
+Anecdote: Le chanteur portoricain s'est en effet imposé comme l'artiste le plus streamé, avec environ vingt milliards d'écoutes mondiales.
+
+[15 - Confirmé]
+Question: Quelle conférence mondiale sur le climat s'est tenue au Brésil en 2025 ?
+A > COP30 *
+B > COP29
+C > COP28
+D > COP27
+Anecdote: La COP30 se déroule à Belém, en Amazonie, un lieu symbolique fort pour l'urgence, les enjeux climatiques et pour la déforestation.
+
+[16 - Confirmé]
+Question: Quel personnage politique français fut au coeur de l'affaire dite « Bétharam » ?
+A > François Bayrou *
+B > Jean-Luc Mélenchon
+C > Élisabeth Borne
+D > Marine Le Pen
+Anecdote: Le Premier ministre François Bayrou, dont les enfants ont fréquenté cette école et dont l'épouse y enseignait, a été fortement critiqué.
+
+[17 - Confirmé]
+Question: Quelle plateforme sociale a dépassé les deux milliards d'utilisateurs actifs en 2025 ?
+A > Instagram *
+B > TikTok
+C > Snapchat
+D > X
+Anecdote: L'application a réussi à séduire toutes les générations grâce à ses nouvelles fonctionnalités vidéo et des outils de commerce social.
+
+[18 - Confirmé]
+Question: Envers qui Donald Trump a-t-il eu une confrontation médiatisée en février 2025 ?
+A > Volodymyr Zelensky *
+B > Vladimir Poutine
+C > Justin Trudeau
+D > Emmanuel Macron
+Anecdote: Après cette altercation, l'administration américaine a suspendu l'aide militaire à l'Ukraine, avant de la reprendre peu après.
+
+[19 - Confirmé]
+Question: Quel film de Sean Baker a remporté cinq statuettes aux Oscar 2025 ?
+A > « Anora » *
+B > « The Brutalist »
+C > « Wicked »
+D > « Conclave »
+Anecdote: « Anora » est l'un des rares films à gagner à la fois la Palme d'or au Festival de Cannes 2024 et le prix du meilleur film aux Oscars.
+
+[20 - Confirmé]
+Question: Durant quel mois de 2025 a-t-on pu assister à une éclipse solaire partielle ?
+A > Mars *
+B > Avril
+C > Mai
+D > Juin
+Anecdote: Elle s'est produite le 29 mars 2025, lorsque la Lune a partiellement masqué le Soleil dans une grande partie de l'hémisphère nord.
+
+[21 - Expert]
+Question: Quel jeu vidéo très attendu était annoncé fin 2025 avant d'être repoussé ?
+A > « GTA 6 » *
+B > « GTA 5 »
+C > « Red Dead 3 »
+D > « Cyberpunk 2 »
+Anecdote: Cette annonce a provoqué beaucoup de réactions en ligne, de spéculations et de débats sur le développement autour du jeu.
+
+[22 - Expert]
+Question: Quel robot libre-flottant a effectué des mouvements autonomes au sein de l'ISS ?
+A > Astrobee *
+B > Vyommitra
+C > Atlas II
+D > Pepper Space
+Anecdote: Ce robot libre-flottant, de la taille d'un grille-pain, a réussi à planifier et exécuter des trajectoires en environnement complexe.
+
+[23 - Expert]
+Question: Quel belge s'est imposé en patron sur la dernière étape du Tour de France 2025 ?
+A > Wout van Aert *
+B > Remco Evenepoel
+C > Tim Merlier
+D > Mathieu van der Poel
+Anecdote: Sous la pluie, il a réussi à distancer le maillot jaune Tadej Pogacar avant de franchir le fameux boulevard des Champs-Élysées.
+
+[24 - Expert]
+Question: Quel composant informatique a connu en 2025 une véritable envolée des prix ?
+A > Mémoire RAM *
+B > Disques durs
+C > Moniteurs
+D > Souris
+Anecdote: Certaines configurations grand public ont vu leurs prix tripler en quelques mois seulement, frappant particulièrement les kits DDR5.
+
+[25 - Expert]
+Question: Quelle actrice belge nous a quitté des suites d'un cancer, à l'âge de 43 ans ?
+A > Émilie Dequenne *
+B > Cécile de France
+C > Marie Gillain
+D > Deborah François
+Anecdote: Sa carrière avait décollé avec le prix d'interprétation féminine à Cannes 1999 pour son rôle dans « Rosetta », des frères Dardenne.
+
+[26 - Expert]
+Question: Dans quelle ville de France l'effondrement d'un immeuble vétuste fit huit morts ?
+A > Marseille *
+B > Lyon
+C > Lille
+D > Strasbourg
+Anecdote: Deux immeubles vétustes se sont écroulés dans le quartier de Noailles, causant la mort de huit personnes et de nombreux blessés.
+
+[27 - Expert]
+Question: Quels avions de chasse modernes la Belgique a-t-elle reçu en octobre 2025 ?
+A > F-35 *
+B > Typhoon
+C > Rafale
+D > JAS-39 Gripen
+Anecdote: Cet événement a été célébré avec une cérémonie officielle, marquant la transition vers des chasseurs de cinquième génération.
+
+[28 - Expert]
+Question: Quel homme politique canadien fut contraint de démissionner en janvier 2025 ?
+A > Justin Trudeau *
+B > Pierre Poilievre
+C > Jagmeet Singh
+D > Chrystia Freeland
+Anecdote: Sa démission en 2025 marque un tournant politique important après une période de domination libérale de presque une décennie.
+
+[29 - Expert]
+Question: Où se sont déroulés les championnats du monde de cyclisme sur route en 2025 ?
+A > Rwanda *
+B > Maroc
+C > Afrique du Sud
+D > Égypte
+Anecdote: C'était la première fois dans l'histoire de la compétition qu'elle se déroulait en Afrique, offrant des paysages uniques de collines.
+
+[30 - Expert]
+Question: Qui fut élu « Entraîneur belge de l'année » pour ses exploits à la tête du Bayern Munich ?
+A > Vincent Kompany *
+B > Thomas Tuchel
+C > Xabi Alonso
+D > Pep Guardiola
+Anecdote: Kompany, qui avait pris les rênes du club bavarois en 2024, a su imposer sa vision tactique et une cohésion d'équipe solide.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which show made its grand return to Brussels after a year of absence ?
+A > Auto Show *
+B > Motor Show
+C > Auto Expo
+D > Comic Con
+Anecdote: Visitors were able to admire futuristic prototypes and exclusive models presented for the first time in Europe.
+
+[2 - Débutant]
+Question: Which platform has removed its overall content ranking from its interface ?
+A > Youtube *
+B > Tiktok
+C > Facebook
+D > Instagram
+Anecdote: YouTube has closed its « Trends » tab, a notable change in the way we discover what's popular on the Internet.
+
+[3 - Débutant]
+Question: What technological subject was at the heart of public discussions in 2025 ?
+A > Artificial Intelligence *
+B > Teleportation
+C > Blockchain
+D > Augmented Reality
+Anecdote: International conferences and legislation have been put in place to regulate the uses of generative AI.
+
+[4 - Débutant]
+Question: Which former French president entered the Health prison in October 2025 ?
+A > Nicolas Sarkozy *
+B > Jacques Chirac
+C > François Hollande
+D > François Bayrou
+Anecdote: This is the first time since the creation of the Fifth Republic that a former French head of state is incarcerated behind bars.
+
+[5 - Débutant]
+Question: Who made a triumphant return to the White House in January 2025 ?
+A > Donald Trump *
+B > Joe Biden
+C > Barack Obama
+D > George W. Bush
+Anecdote: After being defeated by Joe Biden in 2020, Donald Trump became president again after his victory in November 2024.
+
+[6 - Débutant]
+Question: What did the American cardinal Robert Francis Prevost become on May 8, 2025 ?
+A > Léon XIV *
+B > François
+C > Benoît XVI
+D > Jean-Paul II
+Anecdote: Before being elected pope, Robert Francis Prevost had spent a large part of his ministry as a missionary in Peru.
+
+[7 - Débutant]
+Question: Which region of the United States burned thousands of acres in January 2025 ?
+A > California *
+B > Arizona
+C > North Dakota
+D > Florida
+Anecdote: These fires burned 23,000 acres, damaged more than 18,000 structures, and forced 200,000 people to evacuate their homes.
+
+[8 - Débutant]
+Question: Who marked a salute that shocked many people in January 2025 ?
+A > Elon Musk *
+B > Donald Trump
+C > Tucker Carlson
+D > Steve Bannon
+Anecdote: This gesture, repeated twice, was strongly criticized in Europe, particularly in Germany, where this type of movement is illegal.
+
+[9 - Débutant]
+Question: Which streaming platform has announced that it wants to buy Warner Bros ?
+A > Netflix *
+B > Prime Video
+C > Apple Tv+
+D > Disney+
+Anecdote: This acquisition would mark a historic step in the « streaming wars », bringing together successful franchises under one roof.
+
+[10 - Débutant]
+Question: Which Avatar director has officially become a billionaire in 2025 ?
+A > James Cameron *
+B > Steven Spielberg
+C > Peter Jackson
+D > George Lucas
+Anecdote: This entry is notable because Cameron is one of the few filmmakers to have accumulated such wealth through his films.
+
+[11 - Confirmé]
+Question: Which hurricane wreaked destruction in the Caribbean on October 30, 2025 ?
+A > Melissa *
+B > Fiona
+C > Delta
+D > Samantha
+Anecdote: Hurricane Melissa formed off the coast of Africa and quickly gained strength to become a Category 5 hurricane.
+
+[12 - Confirmé]
+Question: Which team won the 2025 NBA championship in spectacular fashion ?
+A > Oklahoma City *
+B > La Lakers
+C > Miami Heat
+D > Boston Celtics
+Anecdote: In June 2025, the Oklahoma City Thunder won the first NBA title in its history by defeating the Indiana Pacers 4 games to 3.
+
+[13 - Confirmé]
+Question: Which major World Expo opened in Japan in April 2025 ?
+A > Osaka 2025 *
+B > Tokyo 2025
+C > Kyoto 2025
+D > Hiroshima 2025
+Anecdote: The exhibition attracted millions of visitors with a theme centered on the « society of the future for our lives », across 160 countries.
+
+[14 - Confirmé]
+Question: Which Latin artist broke the global streaming record in 2025 ?
+A > Bad Bunny *
+B > Rauw Alejandro
+C > Rosalia
+D > Karol G
+Anecdote: The Puerto Rican singer has indeed established himself as the most streamed artist, with around twenty billion global streams.
+
+[15 - Confirmé]
+Question: Which global climate conference was held in Brazil in 2025 ?
+A > Cop30 *
+B > Cop29
+C > Cop28
+D > Cop27
+Anecdote: COP30 is taking place in Belém, in the Amazon, a strong symbolic place for the emergency, climate issues and for deforestation.
+
+[16 - Confirmé]
+Question: Which French political figure was at the heart of the so-called « Bétharam » affair ?
+A > François Bayrou *
+B > Jean-Luc Mélenchon
+C > Élisabeth Borne
+D > Marine Le Pen
+Anecdote: Prime Minister François Bayrou, whose children attended this school and whose wife taught there, was strongly criticized.
+
+[17 - Confirmé]
+Question: Which social platform exceeded 2 billion active users in 2025 ?
+A > Instagram *
+B > Tiktok
+C > Snapchat
+D > X
+Anecdote: The application has managed to appeal to all generations thanks to its new video features and social commerce tools.
+
+[18 - Confirmé]
+Question: With whom did Donald Trump have a publicized confrontation in February 2025 ?
+A > Volodymyr Zelensky *
+B > Vladimir Poutine
+C > Justin Trudeau
+D > Emmanuel Macron
+Anecdote: After this altercation, the American administration suspended military aid to Ukraine, before resuming it shortly after.
+
+[19 - Confirmé]
+Question: Which Sean Baker film won five statuettes at the 2025 Oscars ?
+A > «  Anora  » *
+B > «  The Brutalist  »
+C > «  Wicked  »
+D > «  Conclave  »
+Anecdote: «  Anora  » is one of the rare films to win both the Palme d'Or at the 2024 Cannes Film Festival and the Best Film award at the Oscars.
+
+[20 - Confirmé]
+Question: During which month of 2025 was a partial solar eclipse observed ?
+A > March *
+B > April
+C > May
+D > June
+Anecdote: It occurred on March 29, 2025, when the Moon partially obscured the Sun in a large part of the northern hemisphere.
+
+[21 - Expert]
+Question: What highly anticipated video game was announced at the end of 2025 before being pushed back ?
+A > «  Gta 6  » *
+B > «  Gta 5  »
+C > «  Red Dead 3  »
+D > «  Cyberpunk 2  »
+Anecdote: This announcement caused a lot of online reactions, speculation and debate about the development around the game.
+
+[22 - Expert]
+Question: Which free-floating robot performed autonomous movements within the ISS ?
+A > Astrobee *
+B > Vyommitra
+C > Atlas Ii
+D > Pepper Space
+Anecdote: This free-floating robot, the size of a toaster, successfully planned and executed trajectories in a complex environment.
+
+[23 - Expert]
+Question: Which Belgian emerged as boss on the last stage of the Tour de France 2025 ?
+A > Wout Van Aert *
+B > Remco Evenepoel
+C > Tim Merlier
+D > Mathieu Van Der Poel
+Anecdote: In the rain, he managed to outrun the yellow jersey Tadej Pogacar before crossing the famous boulevard des Champs-Élysées.
+
+[24 - Expert]
+Question: Which computer component experienced a real surge in prices in 2025 ?
+A > Ram Memory *
+B > Hard Drives
+C > Monitors
+D > Mice
+Anecdote: Certain consumer configurations saw their prices triple in just a few months, particularly hitting DDR5 kits.
+
+[25 - Expert]
+Question: Which Belgian actress passed away from cancer at the age of 43 ?
+A > Émilie Dequenne *
+B > Cécile De France
+C > Marie Gillain
+D > Deborah François
+Anecdote: Her career took off with the Best Actress Award at Cannes 1999 for her role in «  Rosetta  », by the Dardenne brothers.
+
+[26 - Expert]
+Question: In which city in France did the collapse of a dilapidated building kill eight people ?
+A > Marseille *
+B > Lyon
+C > Lille
+D > Strasbourg
+Anecdote: Two dilapidated buildings collapsed in the Noailles district, causing the death of eight people and numerous injuries.
+
+[27 - Expert]
+Question: What modern fighter jets did Belgium receive in October 2025 ?
+A > F-35 *
+B > Typhoon
+C > Rafale
+D > Jas-39 Gripen
+Anecdote: This event was celebrated with an official ceremony, marking the transition to fifth generation fighters.
+
+[28 - Expert]
+Question: Which Canadian politician was forced to resign in January 2025 ?
+A > Justin Trudeau *
+B > Pierre Poilievre
+C > Jagmeet Singh
+D > Chrystia Freeland
+Anecdote: His resignation in 2025 marks an important political turning point after a period of liberal domination of almost a decade.
+
+[29 - Expert]
+Question: Where were the road cycling world championships held in 2025 ?
+A > Rwanda *
+B > Morocco
+C > South Africa
+D > Egypt
+Anecdote: It was the first time in the history of the competition that it took place in Africa, offering unique hilly landscapes.
+
+[30 - Expert]
+Question: Who was elected « Belgian Coach of the Year  » for his exploits at the head of Bayern Munich ?
+A > Vincent Kompany *
+B > Thomas Tuchel
+C > Xabi Alonso
+D > Pep Guardiola
+Anecdote: Kompany, who took the reins of the Bavarian club in 2024, was able to impose his tactical vision and solid team cohesion.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Messe feierte nach einem Jahr Abwesenheit ihr großes Comeback in Brüssel ?
+A > Auto Show *
+B > Motor Show
+C > Auto Expo
+D > Comic Con
+Anecdote: Besucher konnten futuristische Prototypen und exklusive Modelle bewundern, die zum ersten Mal in Europa präsentiert wurden.
+
+[2 - Débutant]
+Question: Welche Plattform hat ihr allgemeines Content-Ranking aus ihrer Benutzeroberfläche entfernt ?
+A > Youtube *
+B > Tiktok
+C > Facebook
+D > Instagram
+Anecdote: YouTube hat die Registerkarte « Trends » geschlossen, eine bemerkenswerte Änderung in der Art und Weise, wie wir entdecken, was im Internet beliebt ist.
+
+[3 - Débutant]
+Question: Welches technologische Thema stand im Jahr 2025 im Mittelpunkt der öffentlichen Diskussionen ?
+A > Künstliche Intelligenz *
+B > Teleportation
+C > Blockchain
+D > Augmented Reality
+Anecdote: Es wurden internationale Konferenzen und Gesetze ins Leben gerufen, um den Einsatz generativer KI zu regeln.
+
+[4 - Débutant]
+Question: Welcher ehemalige französische Präsident kam im Oktober 2025 ins Gesundheitsgefängnis ?
+A > Nicolas Sarkozy *
+B > Jacques Chirac
+C > François Hollande
+D > François Bayrou
+Anecdote: Dies ist das erste Mal seit der Gründung der Fünften Republik, dass ein ehemaliges französisches Staatsoberhaupt hinter Gittern sitzt.
+
+[5 - Débutant]
+Question: Wer kehrte im Januar 2025 triumphal ins Weiße Haus zurück ?
+A > Donald Trump *
+B > Joe Biden
+C > Barack Obama
+D > George W. Bush
+Anecdote: Nach seiner Niederlage gegen Joe Biden im Jahr 2020 wurde Donald Trump nach seinem Sieg im November 2024 erneut Präsident.
+
+[6 - Débutant]
+Question: Was wurde der amerikanische Kardinal Robert Francis Prevost am 8. Mai 2025 ?
+A > Léon XIV *
+B > François
+C > Benoît XVI
+D > Jean-Paul II
+Anecdote: Bevor er zum Papst gewählt wurde, hatte Robert Francis Prevost einen großen Teil seines kirchlichen Wirkens als Missionar in Peru verbracht.
+
+[7 - Débutant]
+Question: Welche Region der Vereinigten Staaten brannte im Januar 2025 Tausende Hektar Land nieder ?
+A > Kalifornien *
+B > Arizona
+C > North Dakota
+D > Florida
+Anecdote: Diese Brände brannten 23.000 Hektar nieder, beschädigten mehr als 18.000 Gebäude und zwangen 200.000 Menschen zur Evakuierung ihrer Häuser.
+
+[8 - Débutant]
+Question: Wer markierte im Januar 2025 einen Gruß, der viele Menschen schockierte ?
+A > Elon Musk *
+B > Donald Trump
+C > Tucker Carlson
+D > Steve Bannon
+Anecdote: Diese Geste, die zweimal wiederholt wurde, wurde in Europa heftig kritisiert, insbesondere in Deutschland, wo diese Art von Bewegung illegal ist.
+
+[9 - Débutant]
+Question: Welche Streaming-Plattform hat angekündigt, Warner Bros. kaufen zu wollen ?
+A > Netflix *
+B > Prime Video
+C > Apple Tv+
+D > Disney+
+Anecdote: Diese Übernahme wäre ein historischer Schritt im « Streaming-Krieg » und würde erfolgreiche Franchises unter einem Dach vereinen.
+
+[10 - Débutant]
+Question: Welcher Avatar-Regisseur ist im Jahr 2025 offiziell Milliardär geworden ?
+A > James Cameron *
+B > Steven Spielberg
+C > Peter Jackson
+D > George Lucas
+Anecdote: Dieser Eintrag ist bemerkenswert, weil Cameron einer der wenigen Filmemacher ist, die durch seine Filme einen solchen Reichtum angehäuft haben.
+
+[11 - Confirmé]
+Question: Welcher Hurrikan hat am 30. Oktober 2025 in der Karibik Zerstörung angerichtet ?
+A > Melissa *
+B > Fiona
+C > Delta
+D > Samantha
+Anecdote: Hurrikan Melissa bildete sich vor der Küste Afrikas und entwickelte sich schnell zu einem Hurrikan der Kategorie 5.
+
+[12 - Confirmé]
+Question: Welches Team hat die NBA-Meisterschaft 2025 auf spektakuläre Weise gewonnen ?
+A > Oklahoma City *
+B > La Lakers
+C > Miami Heat
+D > Boston Celtics
+Anecdote: Im Juni 2025 gewannen die Oklahoma City Thunder den ersten NBA-Titel in ihrer Geschichte, indem sie die Indiana Pacers 4 zu 3 besiegten.
+
+[13 - Confirmé]
+Question: Welche große Weltausstellung wurde im April 2025 in Japan eröffnet ?
+A > Osaka 2025 *
+B > Tokio 2025
+C > Kyoto 2025
+D > Hiroshima 2025
+Anecdote: Die Ausstellung zog in 160 Ländern Millionen von Besuchern mit einem Thema rund um die « Gesellschaft der Zukunft unseres Lebens » an.
+
+[14 - Confirmé]
+Question: Welcher lateinamerikanische Künstler hat im Jahr 2025 den globalen Streaming-Rekord gebrochen ?
+A > Bad Bunny *
+B > Rauw Alejandro
+C > Rosalia
+D > Karol G
+Anecdote: Der puerto-ricanische Sänger hat sich mit rund zwanzig Milliarden weltweiten Streams tatsächlich als der am meisten gestreamte Künstler etabliert.
+
+[15 - Confirmé]
+Question: Welche globale Klimakonferenz fand 2025 in Brasilien statt ?
+A > Cop30 *
+B > Cop29
+C > Cop28
+D > Cop27
+Anecdote: COP30 findet in Belém im Amazonasgebiet statt, einem starken symbolischen Ort für den Notstand, Klimaprobleme und die Abholzung der Wälder.
+
+[16 - Confirmé]
+Question: Welche französische politische Persönlichkeit stand im Mittelpunkt der sogenannten « Bétharam »-Affäre ?
+A > François Bayrou *
+B > Jean-Luc Mélenchon
+C > Élisabeth Borne
+D > Marine Le Pen
+Anecdote: Premierminister François Bayrou, dessen Kinder diese Schule besuchten und dessen Frau dort unterrichtete, wurde scharf kritisiert.
+
+[17 - Confirmé]
+Question: Welche soziale Plattform hatte im Jahr 2025 mehr als 2 Milliarden aktive Nutzer ?
+A > Instagram *
+B > Tiktok
+C > Snapchat
+D > X
+Anecdote: Die Anwendung hat es dank ihrer neuen Videofunktionen und Social-Commerce-Tools geschafft, alle Generationen anzusprechen.
+
+[18 - Confirmé]
+Question: Mit wem hatte Donald Trump im Februar 2025 eine öffentliche Konfrontation ?
+A > Volodymyr Zelensky *
+B > Wladimir Poutine
+C > Justin Trudeau
+D > Emmanuel Macron
+Anecdote: Nach dieser Auseinandersetzung stellte die amerikanische Regierung die Militärhilfe für die Ukraine ein, bevor sie sie kurz darauf wieder aufnahm.
+
+[19 - Confirmé]
+Question: Welcher Film von Sean Baker hat bei den Oscars 2025 fünf Statuetten gewonnen ?
+A > «  Anora  » *
+B > «  The Brutalist  »
+C > «  Wicked  »
+D > «  Conclave  »
+Anecdote: «  Anora  » ist einer der seltenen Filme, die sowohl die Goldene Palme bei den Filmfestspielen von Cannes 2024 als auch den Preis für den besten Film bei den Oscars gewonnen haben.
+
+[20 - Confirmé]
+Question: In welchem  ? ?Monat des Jahres 2025 wurde eine partielle Sonnenfinsternis beobachtet ?
+A > März *
+B > April
+C > Mai
+D > Juni
+Anecdote: Sie ereignete sich am 29. März 2025, als der Mond die Sonne in einem großen Teil der nördlichen Hemisphäre teilweise verdeckte.
+
+[21 - Expert]
+Question: Welches mit Spannung erwartete Videospiel wurde Ende 2025 angekündigt, bevor es verschoben wurde ?
+A > «  Gta 6  » *
+B > «  Gta 5  »
+C > «  Red Dead 3  »
+D > «  Cyberpunk 2  »
+Anecdote: Diese Ankündigung löste viele Online-Reaktionen, Spekulationen und Debatten über die Entwicklung rund um das Spiel aus.
+
+[22 - Expert]
+Question: Welcher frei schwebende Roboter führte innerhalb der ISS autonome Bewegungen aus ?
+A > Astrobee *
+B > Vyommitra
+C > Atlas Ii
+D > Pepper Space
+Anecdote: Dieser frei schwebende Roboter von der Größe eines Toasters hat Flugbahnen in einer komplexen Umgebung erfolgreich geplant und ausgeführt.
+
+[23 - Expert]
+Question: Welcher Belgier ging als Boss auf der letzten Etappe der Tour de France 2025 hervor ?
+A > Wout Van Aert *
+B > Remco Evenepoel
+C > Tim Merlier
+D > Mathieu Van Der Poel
+Anecdote: Im Regen gelang es ihm, Tadej Pogacar im Gelben Trikot zu überholen, bevor er den berühmten Boulevard des Champs-Élysées überquerte.
+
+[24 - Expert]
+Question: Welche Computerkomponente erlebte im Jahr 2025 einen regelrechten Preisschub ?
+A > Ram-Speicher *
+B > Festplatten
+C > Monitore
+D > Mäuse
+Anecdote: Bei bestimmten Verbraucherkonfigurationen verdreifachten sich die Preise innerhalb weniger Monate, insbesondere bei DDR5-Kits.
+
+[25 - Expert]
+Question: Welche belgische Schauspielerin ist im Alter von 43 Jahren an Krebs gestorben ?
+A > Émilie Dequenne *
+B > Cécile De France
+C > Marie Gillain
+D > Deborah François
+Anecdote: Ihre Karriere begann mit dem Preis als beste Schauspielerin in Cannes 1999 für ihre Rolle in «  Rosetta  » der Dardenne-Brüder.
+
+[26 - Expert]
+Question: In welcher Stadt in Frankreich kamen beim Einsturz eines baufälligen Gebäudes acht Menschen ums Leben ?
+A > Marseille *
+B > Lyon
+C > Lille
+D > Straßburg
+Anecdote: Zwei baufällige Gebäude stürzten im Stadtteil Noailles ein, was den Tod von acht Menschen und zahlreiche Verletzte verursachte.
+
+[27 - Expert]
+Question: Welche modernen Kampfflugzeuge erhielt Belgien im Oktober 2025 ?
+A > F-35 *
+B > Typhoon
+C > Rafale
+D > Jas-39 Gripen
+Anecdote: Dieses Ereignis wurde mit einer offiziellen Zeremonie gefeiert und markierte den Übergang zu Kampfflugzeugen der fünften Generation.
+
+[28 - Expert]
+Question: Welcher kanadische Politiker musste im Januar 2025 zurücktreten ?
+A > Justin Trudeau *
+B > Pierre Poilievre
+C > Jagmeet Singh
+D > Chrystia Freeland
+Anecdote: Sein Rücktritt im Jahr 2025 markiert einen wichtigen politischen Wendepunkt nach einer Zeit liberaler Vorherrschaft von fast einem Jahrzehnt.
+
+[29 - Expert]
+Question: Wo fanden die Straßenrad-Weltmeisterschaften im Jahr 2025 statt ?
+A > Ruanda *
+B > Marokko
+C > Südafrika
+D > Ägypten
+Anecdote: Zum ersten Mal in der Geschichte des Wettbewerbs fand er in Afrika statt und bot einzigartige Hügellandschaften.
+
+[30 - Expert]
+Question: Wer wurde für seine Leistungen an der Spitze des FC Bayern München zum « belgischen Trainer des Jahres » gewählt ?
+A > Vincent Kompany *
+B > Thomas Tuchel
+C > Xabi Alonso
+D > Pep Guardiola
+Anecdote: Kompany, der 2024 die Leitung des bayerischen Klubs übernahm, konnte seine taktische Vision und seinen starken Teamzusammenhalt durchsetzen.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué salón hizo su gran regreso a Bruselas después de un año de ausencia ?
+A > Salón Del Automóvil *
+B > Salón Del Automóvil
+C > Auto Expo
+D > Comic Con
+Anecdote: Los visitantes pudieron admirar prototipos futuristas y modelos exclusivos presentados por primera vez en Europa.
+
+[2 - Débutant]
+Question: ¿Qué plataforma ha eliminado su clasificación general de contenido de su interfaz ?
+A > Youtube *
+B > Tiktok
+C > Facebook
+D > Instagram
+Anecdote: YouTube ha cerrado su pestaña « Tendencias », un cambio notable en la forma en que descubrimos lo que es popular en Internet.
+
+[3 - Débutant]
+Question: ¿Qué tema tecnológico estuvo en el centro de los debates públicos en 2025 ?
+A > Inteligencia Artificial *
+B > Teletransportación
+C > Blockchain
+D > Realidad Aumentada
+Anecdote: Se han implementado conferencias internacionales y legislación para regular los usos de la IA generativa.
+
+[4 - Débutant]
+Question: ¿Qué expresidente francés ingresó en la prisión de Sanidad en octubre de 2025 ?
+A > Nicolas Sarkozy *
+B > Jacques Chirac
+C > François Hollande
+D > François Bayrou
+Anecdote: Es la primera vez desde la creación de la Quinta República que un exjefe de Estado francés es encarcelado tras las rejas.
+
+[5 - Débutant]
+Question: ¿Quién regresó triunfante a la Casa Blanca en enero de 2025 ?
+A > Donald Trump *
+B > Joe Biden
+C > Barack Obama
+D > George W. Bush
+Anecdote: Después de ser derrotado por Joe Biden en 2020, Donald Trump volvió a ser presidente después de su victoria en noviembre 2024.
+
+[6 - Débutant]
+Question: ¿Qué llegó a ser el cardenal estadounidense Robert Francis Prevost el 8 de mayo de 2025 ?
+A > Léon XIV *
+B > François
+C > Benoît XVI
+D > Jean-Paul II
+Anecdote: Antes de ser elegido papa, Robert Francis Prevost había pasado gran parte de su ministerio como misionero en Perú.
+
+[7 - Débutant]
+Question: ¿Qué región de Estados Unidos quemó miles de acres en enero de 2025 ?
+A > California *
+B > Arizona
+C > Dakota Del Norte
+D > Florida
+Anecdote: Estos incendios quemaron 23.000 acres, dañaron más de 18.000 estructuras y obligaron a 200.000 personas a evacuar sus hogares.
+
+[8 - Débutant]
+Question: ¿Quién marcó un saludo que conmocionó a muchas personas en enero de 2025 ?
+A > Elon Musk *
+B > Donald Trump
+C > Tucker Carlson
+D > Steve Bannon
+Anecdote: Este gesto, repetido dos veces, fue fuertemente criticado en Europa, particularmente en Alemania, donde este tipo de movimiento es ilegal.
+
+[9 - Débutant]
+Question: ¿Qué plataforma de streaming ha anunciado que quiere comprar Warner Bros ?
+A > Netflix *
+B > Prime Video
+C > Apple Tv+
+D > Disney+
+Anecdote: Esta adquisición marcaría un paso histórico en la « guerra del streaming », reuniendo franquicias exitosas bajo un mismo techo.
+
+[10 - Débutant]
+Question: ¿Qué director de Avatar se convertirá oficialmente en multimillonario en 2025 ?
+A > James Cameron *
+B > Steven Spielberg
+C > Peter Jackson
+D > George Lucas
+Anecdote: Esta entrada es notable porque Cameron es uno de los pocos cineastas que ha acumulado tal riqueza a través de sus películas.
+
+[11 - Confirmé]
+Question: ¿Qué huracán causó destrucción en el Caribe el 30 de octubre de 2025 ?
+A > Melissa *
+B > Fiona
+C > Delta
+D > Samantha
+Anecdote: El huracán Melissa se formó frente a la costa de África y rápidamente ganó fuerza hasta convertirse en un huracán de categoría 5.
+
+[12 - Confirmé]
+Question: ¿Qué equipo ganó el campeonato de la NBA de 2025 de manera espectacular ?
+A > Oklahoma City *
+B > La Lakers
+C > Miami Heat
+D > Boston Celtics
+Anecdote: En junio de 2025, el Oklahoma City Thunder ganó el primer título de la NBA de su historia al derrotar a los Indiana Pacers por 4 juegos a 3.
+
+[13 - Confirmé]
+Question: ¿Qué importante exposición mundial se inauguró en Japón en abril de 2025 ?
+A > Osaka 2025 *
+B > Tokio 2025
+C > Kyoto 2025
+D > Hiroshima 2025
+Anecdote: La exposición atrajo a millones de visitantes con un tema centrado en la « sociedad del futuro para nuestras vidas », en 160 países.
+
+[14 - Confirmé]
+Question: ¿Qué artista latino rompió el récord mundial de streaming en 2025 ?
+A > Bad Bunny *
+B > Rauw Alejandro
+C > Rosalia
+D > Karol G
+Anecdote: El cantante puertorriqueño se ha consolidado como el artista más reproducido, con alrededor de veinte mil millones de reproducciones globales.
+
+[15 - Confirmé]
+Question: ¿Qué conferencia mundial sobre el clima se celebró en Brasil en 2025 ?
+A > Cop30 *
+B > Cop29
+C > Cop28
+D > Cop27
+Anecdote: La COP30 se desarrolla en Belém, en la Amazonía, un fuerte lugar simbólico para la emergencia, las cuestiones climáticas y la deforestación.
+
+[16 - Confirmé]
+Question: ¿Qué figura política francesa estuvo en el centro del llamado asunto « Bétharam » ?
+A > François Bayrou *
+B > Jean-Luc Mélenchon
+C > Élisabeth Borne
+D > Marine Le Pen
+Anecdote: El primer ministro François Bayrou, cuyos hijos asistieron a esta escuela y cuya esposa enseñaba allí, fue duramente criticado.
+
+[17 - Confirmé]
+Question: ¿Qué plataforma social superó los 2 mil millones de usuarios activos en 2025 ?
+A > Instagram *
+B > Tiktok
+C > Snapchat
+D > X
+Anecdote: La aplicación ha logrado atraer a todas las generaciones gracias a sus nuevas funciones de vídeo y herramientas de comercio social.
+
+[18 - Confirmé]
+Question: ¿Con quién tuvo Donald Trump un enfrentamiento publicitado en febrero de 2025 ?
+A > Volodymyr Zelensky *
+B > Vladimir Poutine
+C > Justin Trudeau
+D > Emmanuel Macron
+Anecdote: Después de este altercado, la administración estadounidense suspendió la ayuda militar a Ucrania, antes de reanudarla poco después.
+
+[19 - Confirmé]
+Question: ¿Qué película de Sean Baker ganó cinco estatuillas en los Oscar 2025 ?
+A > «  Anora  » *
+B > «  The Brutalist  »
+C > «  Wicked  »
+D > «  Cónclave  »
+Anecdote: «  Anora  » es una de las pocas películas en ganar la Palma de Oro en el Festival de Cine de Cannes de 2024 y el premio a la Mejor Película en los Oscar.
+
+[20 - Confirmé]
+Question: ¿Durante qué mes de 2025 se observó un eclipse solar parcial ?
+A > Marzo *
+B > Abril
+C > Mayo
+D > Junio
+Anecdote: Ocurrió el 29 de marzo de 2025, cuando la Luna oscureció parcialmente al Sol en gran parte del hemisferio norte.
+
+[21 - Expert]
+Question: ¿Qué videojuego tan esperado se anunció a finales de 2025 antes de ser retrasado ?
+A > «  Gta 6  » *
+B > «  Gta 5  »
+C > «  Red Dead 3  »
+D > «  Cyberpunk 2  »
+Anecdote: Este anuncio provocó muchas reacciones en línea, especulaciones y debates sobre el desarrollo del juego.
+
+[22 - Expert]
+Question: ¿Qué robot flotante realizó movimientos autónomos dentro de la ISS ?
+A > Astrobee *
+B > Vyommitra
+C > Atlas Ii
+D > Pepper Space
+Anecdote: Este robot flotante, del tamaño de una tostadora, planificó y ejecutó con éxito trayectorias en un entorno complejo.
+
+[23 - Expert]
+Question: ¿Qué belga se impuso en la última etapa del Tour de Francia 2025 ?
+A > Wout Van Aert *
+B > Remco Evenepoel
+C > Tim Merlier
+D > Mathieu Van Der Poel
+Anecdote: Bajo la lluvia, logró adelantar al maillot amarillo Tadej Pogacar antes de cruzar el famoso bulevar de los Campos Elíseos.
+
+[24 - Expert]
+Question: ¿Qué componente informático experimentó un aumento real de precios en 2025 ?
+A > Memoria Ram *
+B > Discos Duros
+C > Monitores
+D > Ratones
+Anecdote: Ciertas configuraciones de consumo triplicaron sus precios en tan solo unos meses, en particular los kits DDR5.
+
+[25 - Expert]
+Question: ¿Qué actriz belga falleció de cáncer a la edad de 43 años ?
+A > Émilie Dequenne *
+B > Cécile De France
+C > Marie Gillain
+D > Deborah François
+Anecdote: Su carrera despegó con el Premio a la Mejor Actriz en Cannes 1999 por su papel en «  Rosetta  », de los hermanos Dardenne.
+
+[26 - Expert]
+Question: ¿En qué ciudad de Francia el derrumbe de un edificio en ruinas mató a ocho personas ?
+A > Marsella *
+B > Lyon
+C > Lille
+D > Estrasburgo
+Anecdote: Dos edificios en ruinas se derrumbaron en el distrito de Noailles, provocando la muerte de ocho personas y numerosos heridos.
+
+[27 - Expert]
+Question: ¿Qué aviones de combate modernos recibió Bélgica en octubre de 2025 ?
+A > F-35 *
+B > Typhoon
+C > Rafale
+D > Jas-39 Gripen
+Anecdote: Este evento se celebró con una ceremonia oficial, que marcó la transición a los cazas de quinta generación.
+
+[28 - Expert]
+Question: ¿Qué político canadiense se vio obligado a dimitir en enero de 2025 ?
+A > Justin Trudeau *
+B > Pierre Poilievre
+C > Jagmeet Singh
+D > Chrystia Freeland
+Anecdote: Su dimisión en 2025 marca un importante punto de inflexión político tras un período de dominación liberal de casi una década.
+
+[29 - Expert]
+Question: ¿Dónde se celebraron los campeonatos del mundo de ciclismo en ruta en 2025 ?
+A > Ruanda *
+B > Marruecos
+C > Sudáfrica
+D > Egipto
+Anecdote: Fue la primera vez en la historia de la competición que tuvo lugar en África, ofreciendo paisajes montañosos únicos.
+
+[30 - Expert]
+Question: ¿Quién fue elegido « Entrenador belga del año » por sus hazañas al frente del Bayern de Múnich ?
+A > Vincent Kompany *
+B > Thomas Tuchel
+C > Xabi Alonso
+D > Pep Guardiola
+Anecdote: Kompany, que tomó las riendas del club bávaro en 2024, supo imponer su visión táctica y su sólida cohesión de equipo.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale salone ha fatto il suo grande ritorno a Bruxelles dopo un anno di assenza ?
+A > Salone Dell'auto *
+B > Salone Dell'automobile
+C > Auto Expo
+D > Comic Con
+Anecdote: I visitatori hanno potuto ammirare prototipi futuristici e modelli esclusivi presentati per la prima volta in Europa.
+
+[2 - Débutant]
+Question: Quale piattaforma ha rimosso la classifica generale dei contenuti dalla propria interfaccia ?
+A > Youtube *
+B > Tiktok
+C > Facebook
+D > Instagram
+Anecdote: YouTube ha chiuso la scheda « Tendenze », un cambiamento notevole nel modo in cui scopriamo ciò che è popolare su Internet.
+
+[3 - Débutant]
+Question: Quale argomento tecnologico è stato al centro delle discussioni pubbliche nel 2025 ?
+A > Intelligenza Artificiale *
+B > Teletrasporto
+C > Blockchain
+D > Realtà Aumentata
+Anecdote: Conferenze e leggi internazionali sono state messe in atto per regolamentare gli usi dell'IA generativa.
+
+[4 - Débutant]
+Question: Quale ex presidente francese è entrato nel carcere della Salute nell'ottobre del 2025 ?
+A > Nicolas Sarkozy *
+B > Jacques Chirac
+C > François Hollande
+D > François Bayrou
+Anecdote: È la prima volta dalla creazione della Quinta Repubblica che un ex capo di Stato francese viene incarcerato dietro le sbarre.
+
+[5 - Débutant]
+Question: Chi ha fatto un ritorno trionfante alla Casa Bianca nel gennaio 2025 ?
+A > Donald Trump *
+B > Joe Biden
+C > Barack Obama
+D > George W. Bush
+Anecdote: Dopo essere stato sconfitto da Joe Biden nel 2020, Donald Trump è diventato nuovamente presidente dopo la sua vittoria nel novembre 2024.
+
+[6 - Débutant]
+Question: Che cosa è diventato il cardinale americano Robert Francis Prevost l'8 maggio 2025 ?
+A > Léon XIV *
+B > François
+C > Benoît XVI
+D > Jean-Paul II
+Anecdote: Prima di essere eletto papa, Robert Francis Prevost aveva trascorso gran parte del suo ministero come missionario in Perù.
+
+[7 - Débutant]
+Question: Quale regione degli Stati Uniti ha bruciato migliaia di acri nel gennaio 2025 ?
+A > California *
+B > Arizona
+C > Nord Dakota
+D > Florida
+Anecdote: Questi incendi hanno bruciato 23.000 acri, danneggiato più di 18.000 strutture e costretto 200.000 persone a evacuare le proprie case.
+
+[8 - Débutant]
+Question: Chi ha compiuto un saluto che ha scioccato molte persone nel gennaio 2025 ?
+A > Elon Musk *
+B > Donald Trump
+C > Tucker Carlson
+D > Steve Bannon
+Anecdote: Questo gesto, ripetuto due volte, è stato fortemente criticato in Europa, in particolare in Germania, dove questo tipo di movimento è illegale.
+
+[9 - Débutant]
+Question: Quale piattaforma di streaming ha annunciato di voler acquistare Warner Bros ?
+A > Netflix *
+B > Prime Video
+C > Apple Tv+
+D > Disney+
+Anecdote: Questa acquisizione segnerebbe un passo storico nelle « guerre dello streaming », riunendo franchise di successo sotto lo stesso tetto.
+
+[10 - Débutant]
+Question: Quale regista di Avatar è diventato ufficialmente miliardario nel 2025 ?
+A > James Cameron *
+B > Steven Spielberg
+C > Peter Jackson
+D > George Lucas
+Anecdote: Questa voce è degna di nota perché Cameron è uno dei pochi registi ad aver accumulato una tale ricchezza attraverso i suoi film.
+
+[11 - Confirmé]
+Question: Quale uragano ha devastato i Caraibi il 30 ottobre 2025 ?
+A > Melissa *
+B > Fiona
+C > Delta
+D > Samantha
+Anecdote: L'uragano Melissa si è formato al largo delle coste africane e ha rapidamente acquisito forza fino a diventare un uragano di categoria 5.
+
+[12 - Confirmé]
+Question: Quale squadra ha vinto il campionato NBA 2025 in modo spettacolare ?
+A > Oklahoma City *
+B > La Lakers
+C > Miami Heat
+D > Boston Celtics
+Anecdote: Nel giugno 2025, gli Oklahoma City Thunder hanno vinto il primo titolo NBA della loro storia sconfiggendo gli Indiana Pacers per 4 a 3.
+
+[13 - Confirmé]
+Question: Quale grande esposizione mondiale è stata inaugurata in Giappone nell'aprile 2025 ?
+A > Osaka 2025 *
+B > Tokyo 2025
+C > Kyoto 2025
+D > Hiroshima 2025
+Anecdote: La mostra ha attirato milioni di visitatori con un tema incentrato sulla « società del futuro per le nostre vite », in 160 paesi.
+
+[14 - Confirmé]
+Question: Quale artista latino ha battuto il record di streaming globale nel 2025 ?
+A > Bad Bunny *
+B > Rauw Alejandro
+C > Rosalia
+D > Karol G
+Anecdote: Il cantante portoricano si è infatti affermato come l'artista più ascoltato in streaming, con circa venti miliardi di stream globali.
+
+[15 - Confirmé]
+Question: Quale conferenza globale sul clima si è tenuta in Brasile nel 2025 ?
+A > Cop30 *
+B > Cop29
+C > Cop28
+D > Cop27
+Anecdote: La COP30 si svolge a Belém, in Amazzonia, un luogo fortemente simbolico per l'emergenza, le questioni climatiche e per la deforestazione.
+
+[16 - Confirmé]
+Question: Quale figura politica francese fu al centro del cosiddetto caso « Bétharam » ?
+A > François Bayrou *
+B > Jean-Luc Mélenchon
+C > Élisabeth Borne
+D > Marine Le Pen
+Anecdote: Il primo ministro François Bayrou, i cui figli frequentavano questa scuola e la cui moglie insegnava lì, fu fortemente criticato.
+
+[17 - Confirmé]
+Question: Quale piattaforma social ha superato i 2 miliardi di utenti attivi nel 2025 ?
+A > Instagram *
+B > Tiktok
+C > Snapchat
+D > X
+Anecdote: L'applicazione è riuscita ad attrarre tutte le generazioni grazie alle sue nuove funzionalità video e agli strumenti di social commerce.
+
+[18 - Confirmé]
+Question: Con chi Donald Trump ha avuto uno scontro pubblicizzato nel febbraio 2025 ?
+A > Volodymyr Zelensky *
+B > Vladimir Poutine
+C > Justin Trudeau
+D > Emmanuel Macron
+Anecdote: Dopo questo alterco, l'amministrazione americana ha sospeso gli aiuti militari all'Ucraina, per poi riprenderli poco dopo.
+
+[19 - Confirmé]
+Question: Quale film di Sean Baker ha vinto cinque statuette agli Oscar 2025 ?
+A > «  Anora  » *
+B > «  The Brutalist  »
+C > «  Wicked  »
+D > «  Conclave  »
+Anecdote: «  Anora  » è uno dei rari film a vincere sia la Palma d'Oro al Festival di Cannes 2024 che il premio per il Miglior Film agli Oscar.
+
+[20 - Confirmé]
+Question: Durante quale mese del 2025 è stata osservata un'eclissi solare parziale ?
+A > Marzo *
+B > Aprile
+C > Maggio
+D > Giugno
+Anecdote: Si è verificata il 29 marzo 2025, quando la Luna ha parzialmente oscurato il Sole in gran parte dell'emisfero settentrionale.
+
+[21 - Expert]
+Question: Quale videogioco tanto atteso è stato annunciato alla fine del 2025 prima di essere posticipato ?
+A > «  Gta 6  » *
+B > «  Gta 5  »
+C > «  Red Dead 3  »
+D > «  Cyberpunk 2  »
+Anecdote: Questo annuncio ha causato molte reazioni online, speculazioni e dibattiti sullo sviluppo del gioco.
+
+[22 - Expert]
+Question: Quale robot fluttuante ha eseguito movimenti autonomi all'interno della ISS ?
+A > Astrobee *
+B > Vyommitra
+C > Atlas Ii
+D > Pepper Space
+Anecdote: Questo robot fluttuante, delle dimensioni di un tostapane, pianificava ed eseguiva con successo traiettorie in un ambiente complesso.
+
+[23 - Expert]
+Question: Quale belga è emerso come padrone dell'ultima tappa del Tour de France 2025 ?
+A > Wout Van Aert *
+B > Remco Evenepoel
+C > Tim Merlier
+D > Mathieu Van Der Poel
+Anecdote: Sotto la pioggia, è riuscito a superare la maglia gialla Tadej Pogacar prima di attraversare il famoso boulevard des Champs-Élysées.
+
+[24 - Expert]
+Question: Quale componente del computer ha registrato un vero aumento dei prezzi nel 2025 ?
+A > Memoria Ram *
+B > Dischi Rigidi
+C > Monitor
+D > Mouse
+Anecdote: Alcune configurazioni consumer hanno visto i loro prezzi triplicare in pochi mesi, in particolare per quanto riguarda i kit DDR5.
+
+[25 - Expert]
+Question: Quale attrice belga è morta di cancro all'età di 43 anni ?
+A > Émilie Dequenne *
+B > Cécile De France
+C > Marie Gillain
+D > Deborah François
+Anecdote: La sua carriera è decollata con il premio come migliore attrice a Cannes nel 1999 per il suo ruolo in «  Rosetta  », dei fratelli Dardenne.
+
+[26 - Expert]
+Question: In quale città della Francia il crollo di un edificio fatiscente ha ucciso otto persone ?
+A > Marsiglia *
+B > Lione
+C > Lille
+D > Strasburgo
+Anecdote: Due edifici fatiscenti sono crollati nel quartiere di Noailles, provocando la morte di otto persone e numerosi feriti.
+
+[27 - Expert]
+Question: Quali aerei da caccia moderni ha ricevuto il Belgio nell'ottobre 2025 ?
+A > F-35 *
+B > Typhoon
+C > Rafale
+D > Jas-39 Gripen
+Anecdote: Questo evento è stato celebrato con una cerimonia ufficiale, che segna il passaggio ai caccia di quinta generazione.
+
+[28 - Expert]
+Question: Quale politico canadese è stato costretto a dimettersi nel gennaio 2025 ?
+A > Justin Trudeau *
+B > Pierre Poilievre
+C > Jagmeet Singh
+D > Chrystia Freeland
+Anecdote: Le sue dimissioni nel 2025 segnano un importante punto di svolta politica dopo un periodo di dominio liberale durato quasi un decennio.
+
+[29 - Expert]
+Question: Dove si sono svolti i campionati del mondo di ciclismo su strada nel 2025 ?
+A > Ruanda *
+B > Marocco
+C > Sudafrica
+D > Egitto
+Anecdote: È stata la prima volta nella storia della competizione che si è svolta in Africa, offrendo paesaggi collinari unici.
+
+[30 - Expert]
+Question: Chi è stato eletto « allenatore belga dell'anno  » per le sue imprese alla guida del Bayern Monaco ?
+A > Vincent Kompany *
+B > Thomas Tuchel
+C > Xabi Alonso
+D > Pep Guardiola
+Anecdote: Kompany, che ha preso le redini del club bavarese nel 2024, è stato in grado di imporre la sua visione tattica e la solida coesione di squadra.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welk salon maakte na een jaar afwezigheid zijn grote terugkeer naar Brussel ?
+A > Auto Show *
+B > Autosalon
+C > Auto Expo
+D > Comic Con
+Anecdote: Bezoekers konden futuristische prototypes en exclusieve modellen bewonderen die voor het eerst in Europa werden gepresenteerd.
+
+[2 - Débutant]
+Question: Welk platform heeft de algemene inhoudsrangschikking uit de interface verwijderd ?
+A > Youtube *
+B > Tiktok
+C > Facebook
+D > Instagram
+Anecdote: YouTube heeft het tabblad « Trends » gesloten, een opmerkelijke verandering in de manier waarop we ontdekken wat populair is op internet.
+
+[3 - Débutant]
+Question: Welk technologisch onderwerp stond centraal in de publieke discussies in 2025 ?
+A > Kunstmatige Intelligentie *
+B > Teleportatie
+C > Blockchain
+D > Augmented Reality
+Anecdote: Er zijn internationale conferenties en wetgeving ingevoerd om het gebruik van generatieve AI te reguleren.
+
+[4 - Débutant]
+Question: Welke voormalige Franse president ging in oktober 2025 de Health-gevangenis binnen ?
+A > Nicolas Sarkozy *
+B > Jacques Chirac
+C > François Hollande
+D > François Bayrou
+Anecdote: Dit is de eerste keer sinds de oprichting van de Vijfde Republiek dat een voormalig Frans staatshoofd achter de tralies wordt opgesloten.
+
+[5 - Débutant]
+Question: Wie keerde in januari 2025 triomfantelijk terug naar het Witte Huis ?
+A > Donald Trump *
+B > Joe Biden
+C > Barack Obama
+D > George W. Bush
+Anecdote: Nadat hij in 2020 werd verslagen door Joe Biden, werd Donald Trump opnieuw president na zijn overwinning in november 2024.
+
+[6 - Débutant]
+Question: Wat is de Amerikaanse kardinaal Robert Francis Prevost geworden op 8 mei 2025 ?
+A > Léon XIV *
+B > François
+C > Benoît XVI
+D > Jean-Paul II
+Anecdote: Voordat hij tot paus werd gekozen, had Robert Francis Prevost een groot deel van zijn ambt doorgebracht als missionaris in Peru.
+
+[7 - Débutant]
+Question: In welke regio van de Verenigde Staten zijn in januari 2025 duizenden hectaren verbrand ?
+A > Californië *
+B > Arizona
+C > North Dakota
+D > Florida
+Anecdote: Deze branden verbrandden 23.000 hectaren, beschadigden meer dan 18.000 bouwwerken en dwongen 200.000 mensen hun huizen te evacueren.
+
+[8 - Débutant]
+Question: Wie bracht in januari 2025 een groet die veel mensen schokte ?
+A > Elon Musk *
+B > Donald Trump
+C > Tucker Carlson
+D > Steve Bannon
+Anecdote: Dit gebaar, dat twee keer werd herhaald, kreeg sterke kritiek in Europa, vooral in Duitsland, waar dit soort bewegingen illegaal is.
+
+[9 - Débutant]
+Question: Welk streamingplatform heeft aangekondigd Warner Bros te willen kopen ?
+A > Netflix *
+B > Prime Video
+C > Apple Tv+
+D > Disney+
+Anecdote: Deze overname zou een historische stap markeren in de « streamingoorlogen », waarbij succesvolle franchises onder één dak worden samengebracht.
+
+[10 - Débutant]
+Question: Welke Avatar-regisseur is officieel miljardair geworden in 2025 ?
+A > James Cameron *
+B > Steven Spielberg
+C > Peter Jackson
+D > George Lucas
+Anecdote: Deze inzending is opmerkelijk omdat Cameron een van de weinige filmmakers is die door zijn films zoveel rijkdom heeft vergaard.
+
+[11 - Confirmé]
+Question: Welke orkaan richtte op 30 oktober 2025 verwoestingen aan in het Caribisch gebied ?
+A > Melissa *
+B > Fiona
+C > Delta
+D > Samantha
+Anecdote: Orkaan Melissa ontstond voor de kust van Afrika en won snel aan kracht om een  ? ?orkaan van categorie 5 te worden.
+
+[12 - Confirmé]
+Question: Welk team won het NBA-kampioenschap van 2025 op spectaculaire wijze ?
+A > Oklahoma City *
+B > La Lakers
+C > Miami Heat
+D > Boston Celtics
+Anecdote: In juni 2025 won de Oklahoma City Thunder de eerste NBA-titel in zijn geschiedenis door de Indiana Pacers met 4 wedstrijden tegen 3 te verslaan.
+
+[13 - Confirmé]
+Question: Welke grote Wereldtentoonstelling werd in april 2025 in Japan geopend ?
+A > Osaka 2025 *
+B > Tokio 2025
+C > Kyoto 2025
+D > Hiroshima 2025
+Anecdote: De tentoonstelling trok miljoenen bezoekers met een thema rond de « samenleving van de toekomst van ons leven », in 160 landen.
+
+[14 - Confirmé]
+Question: Welke Latijns-Amerikaanse artiest brak het wereldwijde streamingrecord in 2025 ?
+A > Bad Bunny *
+B > Rauw Alejandro
+C > Rosalia
+D > Karol G
+Anecdote: De Puerto Ricaanse zanger heeft zichzelf inderdaad gevestigd als de meest gestreamde artiest, met ongeveer twintig miljard wereldwijde streams.
+
+[15 - Confirmé]
+Question: Welke mondiale klimaatconferentie werd in 2025 in Brazilië gehouden ?
+A > Cop30 *
+B > Cop29
+C > Cop28
+D > Cop27
+Anecdote: COP30 vindt plaats in Belém, in het Amazonegebied, een sterke symbolische plaats voor de noodsituatie, klimaatkwesties en voor ontbossing.
+
+[16 - Confirmé]
+Question: Welke Franse politieke figuur stond centraal in de zogenaamde « Bétharam »-affaire ?
+A > François Bayrou *
+B > Jean-Luc Mélenchon
+C > Élisabeth Borne
+D > Marine Le Pen
+Anecdote: Premier François Bayrou, wiens kinderen naar deze school gingen en wiens vrouw daar lesgaf, kreeg zware kritiek.
+
+[17 - Confirmé]
+Question: Welk sociale platform had in 2025 meer dan 2 miljard actieve gebruikers ?
+A > Instagram *
+B > Tiktok
+C > Snapchat
+D > X
+Anecdote: De applicatie is erin geslaagd alle generaties aan te spreken dankzij de nieuwe videofuncties en tools voor sociale handel.
+
+[18 - Confirmé]
+Question: Met wie had Donald Trump in februari 2025 een publieke confrontatie ?
+A > Volodymyr Zelensky *
+B > Vladimir Poutine
+C > Justin Trudeau
+D > Emmanuel Macron
+Anecdote: Na deze woordenwisseling schortte de Amerikaanse regering de militaire hulp aan Oekraïne op, voordat ze deze kort daarna hervatte.
+
+[19 - Confirmé]
+Question: Welke Sean Baker-film won vijf beeldjes tijdens de Oscars van 2025 ?
+A > «  Anora  » *
+B > «  The Brutalist  »
+C > «  Wicked  »
+D > «  Conclave  »
+Anecdote: «  Anora  » is een van de zeldzame films die zowel de Palme d'Or op het filmfestival van Cannes in 2024 als de prijs voor beste film bij de Oscars heeft gewonnen.
+
+[20 - Confirmé]
+Question: In welke maand van 2025 werd een gedeeltelijke zonsverduistering waargenomen ?
+A > Maart *
+B > April
+C > Mei
+D > Juni
+Anecdote: Deze vond plaats op 29 maart 2025, toen de Maan de Zon gedeeltelijk verduisterde op een groot deel van het noordelijk halfrond.
+
+[21 - Expert]
+Question: Welke langverwachte videogame werd eind 2025 aangekondigd voordat deze werd uitgesteld ?
+A > «  Gta 6  » *
+B > «  Gta 5  »
+C > «  Red Dead 3  »
+D > «  Cyberpunk 2  »
+Anecdote: Deze aankondiging veroorzaakte veel online reacties, speculatie en debat over de ontwikkeling rond de game.
+
+[22 - Expert]
+Question: Welke vrij zwevende robot voerde autonome bewegingen uit binnen het ISS ?
+A > Astrobee *
+B > Vyommitra
+C > Atlas Ii
+D > Pepper Space
+Anecdote: Deze vrij zwevende robot, zo groot als een broodrooster, plande en voerde met succes trajecten uit in een complexe omgeving.
+
+[23 - Expert]
+Question: Welke Belg kwam als baas naar voren in de laatste etappe van de Tour de France 2025 ?
+A > Wout Van Aert *
+B > Remco Evenepoel
+C > Tim Merlier
+D > Mathieu Van Der Poel
+Anecdote: In de regen wist hij de gele trui Tadej Pogacar te ontlopen voordat hij de beroemde boulevard des Champs-Élysées overstak.
+
+[24 - Expert]
+Question: Welk computeronderdeel kende een echte prijsstijging in 2025 ?
+A > Ram-Geheugen *
+B > Harde Schijven
+C > Monitoren
+D > Muizen
+Anecdote: Bij bepaalde consumentenconfiguraties verdrievoudigden de prijzen in slechts een paar maanden, vooral bij DDR5-kits.
+
+[25 - Expert]
+Question: Welke Belgische actrice overleed op 43-jarige leeftijd aan kanker ?
+A > Émilie Dequenne *
+B > Cécile De France
+C > Marie Gillain
+D > Deborah François
+Anecdote: Haar carrière begon met de prijs voor beste actrice in Cannes 1999 voor haar rol in «  Rosetta  » van de gebroeders Dardenne.
+
+[26 - Expert]
+Question: In welke stad in Frankrijk kwamen bij de instorting van een vervallen gebouw acht mensen om het leven ?
+A > Marseille *
+B > Lyon
+C > Lille
+D > Straatsburg
+Anecdote: In de wijk Noailles stortten twee vervallen gebouwen in, waarbij acht mensen omkwamen en talloze gewonden vielen.
+
+[27 - Expert]
+Question: Welke moderne straaljagers ontving België in oktober 2025 ?
+A > F-35 *
+B > Typhoon
+C > Rafale
+D > Jas-39 Gripen
+Anecdote: Deze gebeurtenis werd gevierd met een officiële ceremonie, die de overgang naar gevechtsvliegtuigen van de vijfde generatie markeerde.
+
+[28 - Expert]
+Question: Welke Canadese politicus werd in januari 2025 gedwongen af  ? ?te treden ?
+A > Justin Trudeau *
+B > Pierre Poilievre
+C > Jagmeet Singh
+D > Chrystia Freeland
+Anecdote: Zijn aftreden in 2025 markeert een belangrijk politiek keerpunt na een periode van liberale overheersing van bijna tien jaar.
+
+[29 - Expert]
+Question: Waar werden de wereldkampioenschappen wielrennen op de weg gehouden in 2025 ?
+A > Rwanda *
+B > Marokko
+C > Zuid-Afrika
+D > Egypte
+Anecdote: Het was de eerste keer in de geschiedenis van de competitie dat deze plaatsvond in Afrika, met unieke heuvelachtige landschappen.
+
+[30 - Expert]
+Question: Wie werd verkozen tot « Belgische Coach van het Jaar » vanwege zijn prestaties aan het hoofd van Bayern München ?
+A > Vincent Kompany *
+B > Thomas Tuchel
+C > Xabi Alonso
+D > Pep Guardiola
+Anecdote: Kompany, die in 2024 de teugels van de Beierse club overnam, kon zijn tactische visie en solide teamcohesie opleggen.
+
+* = Bonne réponse

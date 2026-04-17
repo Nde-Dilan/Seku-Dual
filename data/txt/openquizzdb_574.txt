@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Héros de Kaamelott
+** [ C'est pas faux ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Damien Ponnelle
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Dans la série « Kaamelott », qui s'est fait appeler Provencal le Gaulois ?
+A > Perceval *
+B > Yvain
+C > Karadoc
+D > Gauvain
+Anecdote: Perceval de Galles, qui ne sait ni lire ni écrire, est souvent perçu comme un personnage idiot, est en fait simplement naïf mais lucide.
+
+[2 - Débutant]
+Question: À quel célèbre roi la reine Guenièvre est-elle mariée ?
+A > Roi Arthur *
+B > Roi Loth
+C > Roi Léodagan
+D > Roi Calogrenant
+Anecdote: Guenièvre, reine de Bretagne, est la femme d'Arthur, ainsi que la fille de Léodagan et Séli mais également la soeur aînée d'Yvain.
+
+[3 - Débutant]
+Question: Lequel de ces surnoms peut-on attribuer à Lancelot du Lac ?
+A > Chevalier Blanc *
+B > Chevalier Courage
+C > Chevalier Pur
+D > Chevalier du Lac
+Anecdote: Lancelot du Lac, interprété par Thomas Cousseau, est l'un des meilleurs chevaliers de la Table Ronde et bras droit d'Arthur.
+
+[4 - Débutant]
+Question: Marié à Séli, Léodagan est le roi de quelle contrée ?
+A > Carmélide *
+B > Logres
+C > Calédonie
+D > Orcanie
+Anecdote: Inspiré du Léodagan des légendes arthuriennes, il est le roi du royaume de Carmélide et fait partie des chevaliers de la Table ronde.
+
+[5 - Débutant]
+Question: Quel est le lien de parenté entre Lancelot du Lac et la Dame du Lac ?
+A > Aucun *
+B > Frère et soeur
+C > Cousin et cousine
+D > Fils et mère
+Anecdote: Envoyée pour lui confier la quête du Graal, seul Roi Arthur peut voir, entendre et converser avec la Dame du Lac.
+
+[6 - Débutant]
+Question: Quel est le grade de Caius dans la série télévisée « Kaamelott » ?
+A > Centurion *
+B > Simple soldat
+C > Décurion
+D > Général
+Anecdote: Arthur le retrouvera à plusieurs reprises dans un camp romain abandonné, en uniforme de centurion, et allongé sur une couche.
+
+[7 - Débutant]
+Question: Quel surnom Attila, chef des Huns, porte-t-il dans la série « Kaamelott » ?
+A > Fléau de Dieu *
+B > Le Sanguinaire
+C > Le Cruel
+D > Le Désherbant
+Anecdote: On dit de lui que là où il passe, l'herbe ne repousse jamais. Dans Kaamelott, néanmoins, le seul chevalier à le redouter est Bohort.
+
+[8 - Débutant]
+Question: Combien de femmes Arthur prend-il en mariage au cours de la série ?
+A > Deux *
+B > Une seule
+C > Trois
+D > Quatre
+Anecdote: Arthur Pendragon est le roi légendaire de l'île de Bretagne et le souverain de Logres (s'étendant de l'Orcanie à l'Aquitaine).
+
+[9 - Débutant]
+Question: Laquelle de ces affirmations concernant Karadoc est fausse ?
+A > Frère de Kradoc *
+B > Époux de Mevanwi
+C > Mari de Guenièvre
+D > Roi de Bretagne
+Anecdote: Karadoc de Vannes est le meilleur ami de Perceval et est aussi incompétent que lui en ce qui concerne les quêtes et les combats.
+
+[10 - Débutant]
+Question: Quel personnage féerique se cache derrière le titre de Dame du Lac ?
+A > Fée Viviane *
+B > Fée Morgane
+C > Fée Moirhir
+D > Demetra
+Anecdote: La Dame du Lac confie souvent à Arthur des missions annexes, comme de tuer des monstres ou de retrouver des trésors.
+
+[11 - Confirmé]
+Question: Avec quel compagnon Yvain partage-t-il la plupart de ses aventures ?
+A > Gauvain *
+B > Bohort
+C > Dagonet
+D > Kadoc
+Anecdote: Yvain est l'incarnation du jeune homme fainéant, passionné, naïf et très craintif, qui n'a pas encore terminé sa crise d'adolescence.
+
+[12 - Confirmé]
+Question: En dehors d'Arthur, avec quel autre personnage Excalibur semble-t-elle réagir ?
+A > Perceval *
+B > Lancelot du Lac
+C > Karadoc
+D > Bohort
+Anecdote: Certains considèrent qu'Excalibur et l'Épée du Rocher (preuve du lignage d'Arthur) ne sont qu'une seule et même arme.
+
+[13 - Confirmé]
+Question: Avec qui Demetra s'est-elle mariée après qu'Arthur ait quitté le trône ?
+A > Yvain *
+B > Gauvain
+C > Caïus
+D > Loth
+Anecdote: Consciente de sa condition, Demetra s'efforce de remplir son rôle et de satisfaire le roi, ce qu'elle semble bien réussir.
+
+[14 - Confirmé]
+Question: Bien que détestée, qui est Cryda de Tintagel par rapport à Arthur ?
+A > Sa tante *
+B > Sa mère
+C > Sa fille
+D > Sa soeur
+Anecdote: Cryda de Tintagel est la belle-soeur d'Uther Pendragon, soeur d'Ygerne de Tintagel et donc tante d'Anna et du Roi Arthur.
+
+[15 - Confirmé]
+Question: Dans la série « Kaamelott », comment se prénomme la Duchesse d'Aquitaine ?
+A > On ne sait pas *
+B > Séfriane
+C > Mehben
+D > Berlewen
+Anecdote: L'ambitieuse duchesse d'Aquitaine remplace l'ancienne femme qui est morte d'obésité, achevée à coups de lance par un garde.
+
+[16 - Confirmé]
+Question: Quel être spectral est chargé de transporter les cadavres vers l'au-delà ?
+A > L'Ankou *
+B > Breccan
+C > Madenn
+D > Nessa
+Anecdote: La mort subite d'un serviteur de Kaamelott lui donne l'occasion de s'entretenir avec le Roi Arthur sur des soucis d'ordre pratique.
+
+[17 - Confirmé]
+Question: Quel artisan a fabriqué la célèbre table ronde dans la série « Kaamelott » ?
+A > Breccan *
+B > Uther
+C > Ferghus
+D > Venec
+Anecdote: Breccan est un artisan irlandais, spécialisé dans la sculpture et la menuiserie (il aurait livré quatre cents dolmens à Winchester).
+
+[18 - Confirmé]
+Question: Arthur Pendragon est le fils de Uther Pendragon et de quel autre personnage ?
+A > Ygerne de Tintagel *
+B > Cryda de Tintagel
+C > Anna de Tintagel
+D > Hagop d'Arménie
+Anecdote: Grâce à une potion, Uther Pendragon avait pris l'apparence du mari d'Ygerne pour passer une nuit avec elle et concevoir Arthur.
+
+[19 - Confirmé]
+Question: Quel est le surnom de Goustan de Carmélide dans la série « Kaamelott » ?
+A > Le Cruel *
+B > Le Sanguinaire
+C > L'Impitoyable
+D > Le Pur
+Anecdote: Goustan a une façon de s'exprimer peu flatteuse pour ses interlocuteurs et déteste que l'on critique les dieux celtes.
+
+[20 - Confirmé]
+Question: Quelle suivante de Guenièvre a remplacé Angharad auprès d'Arthur ?
+A > Nessa *
+B > Julia
+C > Drusilla
+D > Berlewen
+Anecdote: Nessa est tellement agaçante qu'il est possible qu'Angharad l'ait choisie avant son départ chez Lancelot pour torturer Arthur.
+
+[21 - Expert]
+Question: Qui fut le père adoptif du jeune Arthur avant son départ pour Rome ?
+A > Anton *
+B > Uther
+C > Guethenoc
+D > Roparzh
+Anecdote: Anton vit avec son fils naturel, Keu, qu'il considère comme un étranger et qu'il ne se prive pas d'insulter et de dénigrer en public.
+
+[22 - Expert]
+Question: Quel personnage de « Kaamelott » est le fils d'un démon et d'une pucelle ?
+A > Merlin *
+B > Léodagan
+C > Gauvain
+D > Karadoc
+Anecdote: Il est concepteur de la potion de guérison des ongles incarnés et auteur du parchemin « Le Druidisme expliqué aux personnes âgées ».
+
+[23 - Expert]
+Question: Laquelle de ces femmes n'est pas connue pour être une maîtresse d'Arthur ?
+A > Angharad *
+B > Aélis
+C > Azénor
+D > Demetra
+Anecdote: Angharad est la dévouée suivante de Guenièvre qu'elle cherche souvent à conseiller et à soutenir dans ses problèmes.
+
+[24 - Expert]
+Question: Comment le peuple surnomme-t-il le maître d'armes, dont on ne connaît pas le nom ?
+A > Cavalier Courage *
+B > Mangeur de graines
+C > Professeur
+D > Dieu aux Epées
+Anecdote: Le maître d'armes fait preuve d'une rigueur exemplaire en ce qui concerne l'hygiène corporelle, en suivant un régime strict.
+
+[25 - Expert]
+Question: Comment se prénomment les jumelles du pêcheur dans la série « Kaamelott » ?
+A > Aziliz et Tumet *
+B > Aélis et Azenor
+C > Demetra et Prisca
+D > Aconia et Drusilla
+Anecdote: Illustrant le goût du roi pour les Latines brunes aux longs cheveux, ce sont de vraies jumelles qu'Arthur parvient à différencier.
+
+[26 - Expert]
+Question: Quel est le principal métier exercé par Verinus dans la série « Kaamelott » ?
+A > Vendeur de citrons *
+B > Soldat romain
+C > Sénateur
+D > Garde du corps
+Anecdote: Un jour, un autre marchand, Venec, s'installe dans la même rue que lui, une rivalité éclate alors entre les deux protagonistes.
+
+[27 - Expert]
+Question: Parmi ces différents rois, lequel n'existe pas dans la série « Kaamelott » ?
+A > Rostan d'Aquitaine *
+B > Hoël d'Armorique
+C > Ketchatar d'Irlande
+D > Bohort de Gaunes
+Anecdote: L'origine du nom de la série est la cité de Camelot, avec une orthographe particulière faisant ressortir les initiales AA de l'auteur.
+
+[28 - Expert]
+Question: Dans « Kaamelott », qui est la seule femme à porter le titre de Chevalier ?
+A > Edern *
+B > Séfriane
+C > Anna
+D > Eon
+Anecdote: Très proche de Bohort, Edern est la fille d'un ami de Léodagan et en effet la seule femme à être Chevalier de la Table Ronde.
+
+[29 - Expert]
+Question: Quel personnage de Kaamelott se surnomme lui-même l'homme goujon ?
+A > Urgan *
+B > Herveig
+C > Robyn
+D > Nathair
+Anecdote: Venec a présenté Urgan à Arthur dans la taverne, au cas où le roi aurait besoin de quelqu'un pour éliminer son épouse.
+
+[30 - Expert]
+Question: De qui Madenn, une maîtresse officieuse d'Arthur, est-elle la fille ?
+A > Guethenoc *
+B > Roparzh
+C > Karadoc
+D > Léodagan
+Anecdote: Dans le Livre I, son père vient en séance de doléance en soupçonnant le roi Arthur d'avoir mis enceinte Madenn.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In the series « Kaamelott », who called himself Provencal le Gaulois ?
+A > Percival *
+B > yvain
+C > Karadok
+D > Gawain
+Anecdote: Perceval of Wales, who can neither read nor write, is often perceived as an idiotic character, is in fact simply naive but lucid.
+
+[2 - Débutant]
+Question: Which famous king is Queen Guinevere married to ?
+A > King Arthur *
+B > King Lot
+C > King Leodagan
+D > King Calogrenant
+Anecdote: Guinevere, Queen of Brittany, is Arthur's wife, as well as the daughter of Léodagan and Séli but also the older sister of Yvain.
+
+[3 - Débutant]
+Question: Which of these nicknames can Lancelot du Lac be given ?
+A > White Knight *
+B > Knight Courage
+C > Pure Knight
+D > Knight of the Lake
+Anecdote: Lancelot du Lac, played by Thomas Cousseau, is one of the best knights of the Round Table and Arthur's right-hand man.
+
+[4 - Débutant]
+Question: Married to Séli, Léodagan is the king of which country ?
+A > Carmelide *
+B > Logres
+C > Caledonia
+D > Orcania
+Anecdote: Inspired by the Leodagan of Arthurian legends, he is the king of the kingdom of Carmelide and is one of the Knights of the Round Table.
+
+[5 - Débutant]
+Question: What is the relationship between Lancelot du Lac and the Lady of the Lake ?
+A > None *
+B > Brother and sister
+C > Cousin and cousin
+D > Son and mother
+Anecdote: Sent to entrust her with the quest for the Grail, only King Arthur can see, hear and converse with the Lady of the Lake.
+
+[6 - Débutant]
+Question: What is Caius' rank in the TV series « Kaamelott » ?
+A > Centurions *
+B > Single soldier
+C > Decurion
+D > General
+Anecdote: Arthur will find him several times in an abandoned Roman camp, in a centurion's uniform, and lying on a couch.
+
+[7 - Débutant]
+Question: What nickname does Attila, leader of the Huns, have in the « Kaamelott » series ?
+A > Scourge of God *
+B > The Bloodthirsty
+C > The Cruel
+D > The Weedkiller
+Anecdote: It is said of him that wherever he goes, the grass never grows back. In Kaamelott, however, the only knight to fear him is Bohort.
+
+[8 - Débutant]
+Question: How many women does Arthur marry during the series ?
+A > Two *
+B > Only one
+C > Three
+D > Four
+Anecdote: Arthur Pendragon is the legendary king of the island of Brittany and ruler of Logres (stretching from Orcania to Aquitaine).
+
+[9 - Débutant]
+Question: Which of these claims about Karadoc is false ?
+A > Brother of Kradoc *
+B > Husband of Mevanwi
+C > Husband of Guinevere
+D > King of Brittany
+Anecdote: Karadoc of Vannes is Perceval's best friend and is as incompetent as him when it comes to questing and combat.
+
+[10 - Débutant]
+Question: What magical character hides behind the title Lady of the Lake ?
+A > Fairy Viviane *
+B > Morgana Fairy
+C > Moirhir Fairy
+D > Demetra
+Anecdote: The Lady of the Lake often entrusts Arthur with side missions, such as killing monsters or finding treasures.
+
+[11 - Confirmé]
+Question: With which companion does Yvain share most of his adventures ?
+A > Gawain *
+B > Bohort
+C > Dagonet
+D > kadoc
+Anecdote: Yvain is the embodiment of the lazy, passionate, naive and very fearful young man who has not yet finished his teenage crisis.
+
+[12 - Confirmé]
+Question: Besides Arthur, what other character does Excalibur seem to react to ?
+A > Percival *
+B > Lancelot of the Lake
+C > Karadok
+D > Bohort
+Anecdote: Some consider Excalibur and the Sword of the Rock (proof of Arthur's lineage) to be one and the same weapon.
+
+[13 - Confirmé]
+Question: Who did Demetra marry after Arthur left the throne ?
+A > yvain *
+B > Gawain
+C > Caius
+D > Lot
+Anecdote: Aware of her condition, Demetra strives to fulfill her role and satisfy the king, which she seems to be doing well.
+
+[14 - Confirmé]
+Question: Although hated, who is Cryda of Tintagel compared to Arthur ?
+A > His aunt *
+B > His mother
+C > His daughter
+D > His sister
+Anecdote: Cryda of Tintagel is the sister-in-law of Uther Pendragon, sister of Ygerne of Tintagel and therefore aunt of Anna and King Arthur.
+
+[15 - Confirmé]
+Question: In the « Kaamelott » series, what is the name of the Duchess of Aquitaine ?
+A > We don't know *
+B > Sefriane
+C > Mehben
+D > Berlin
+Anecdote: The ambitious Duchess of Aquitaine replaces the former woman who died of obesity, finished off with spears by a guard.
+
+[16 - Confirmé]
+Question: What spectral being is in charge of transporting corpses to the afterlife ?
+A > The Ankou *
+B > Breccan
+C > Madenn
+D > nessa
+Anecdote: The sudden death of a servant of Kaamelott gives him the opportunity to talk to King Arthur about practical matters.
+
+[17 - Confirmé]
+Question: Which craftsman made the famous round table in the « Kaamelott » series ?
+A > Breccan *
+B > uther
+C > Fergus
+D > Venec
+Anecdote: Breccan is an Irish craftsman, specialized in sculpture and carpentry (he would have delivered four hundred dolmens to Winchester).
+
+[18 - Confirmé]
+Question: Arthur Pendragon is the son of Uther Pendragon and what other character ?
+A > Ygerne de Tintagel *
+B > Cryda of Tintagel
+C > Anna of Tintagel
+D > Hagop of Armenia
+Anecdote: Thanks to a potion, Uther Pendragon had taken on the appearance of Ygerne's husband to spend a night with her and conceive Arthur.
+
+[19 - Confirmé]
+Question: What is Goustan de Carmélide's nickname in the « Kaamelott » series ?
+A > The Cruel *
+B > The Bloodthirsty
+C > The Ruthless
+D > The Pure
+Anecdote: Goustan has a way of expressing himself that is unflattering for his interlocutors and hates criticism of the Celtic gods.
+
+[20 - Confirmé]
+Question: Which Guinevere attendant replaced Angharad with Arthur ?
+A > nessa *
+B > Julia
+C > drusilla
+D > Berlin
+Anecdote: Nessa is so annoying that it's possible Angharad chose her before she left for Lancelot to torture Arthur.
+
+[21 - Expert]
+Question: Who was young Arthur's adoptive father before he left for Rome ?
+A > Anthony *
+B > uther
+C > Guéthenoc
+D > Roparzh
+Anecdote: Anton lives with his illegitimate son, Keu, whom he considers a foreigner and whom he does not hesitate to insult and denigrate in public.
+
+[22 - Expert]
+Question: Which « Kaamelott » character is the son of a demon and a virgin ?
+A > Merlin *
+B > Leodagan
+C > Gawain
+D > Karadok
+Anecdote: He is the designer of the potion for healing ingrown nails and author of the scroll « Druidism explained to the elderly ».
+
+[23 - Expert]
+Question: Which of these women is not known to be a mistress of Arthur ?
+A > Angharad *
+B > Aelis
+C > Azenor
+D > Demetra
+Anecdote: Angharad is Guinevere's devoted attendant whom she often seeks to advise and support in her troubles.
+
+[24 - Expert]
+Question: How do the people call the fencing master, whose name we do not know ?
+A > Courage Rider *
+B > Seed Eater
+C > Professor
+D > God of Swords
+Anecdote: The fencing master demonstrates exemplary rigor with regard to personal hygiene, following a strict diet.
+
+[25 - Expert]
+Question: What are the names of the fisherman's twins in the « Kaamelott » series ?
+A > Aziliz and Tumet *
+B > Aelis and Azenor
+C > Demetra and Prisca
+D > Aconia and Drusilla
+Anecdote: Illustrating the king's fondness for brunette Latinas with long hair, they are identical twins that Arthur manages to tell apart.
+
+[26 - Expert]
+Question: What is Verinus' main job in the « Kaamelott » series ?
+A > Lemon seller *
+B > Roman soldier
+C > Senator
+D > Bodyguard
+Anecdote: One day, another merchant, Venec, settles in the same street as him, a rivalry then breaks out between the two protagonists.
+
+[27 - Expert]
+Question: Which of these different kings does not exist in the « Kaamelott » series ?
+A > Rostan of Aquitaine *
+B > Hoël d'Armorique
+C > Ketchatar from Ireland
+D > Borort de Gaunes
+Anecdote: The origin of the name of the series is the city of Camelot, with a particular spelling highlighting the initials AA of the author.
+
+[28 - Expert]
+Question: In « Kaamelott », who is the only woman with the title of Knight ?
+A > Eden *
+B > Sefriane
+C > Anna
+D > eon
+Anecdote: Very close to Bohort, Edern is the daughter of a friend of Léodagan and indeed the only woman to be a Knight of the Round Table.
+
+[29 - Expert]
+Question: Which Kaamelott character calls himself the stud man ?
+A > urgan *
+B > Hervéig
+C > Robin
+D > Nathair
+Anecdote: Venec introduced Urgan to Arthur in the tavern, in case the king needed someone to eliminate his wife.
+
+[30 - Expert]
+Question: Whose daughter is Madenn, an unofficial mistress of Arthur ?
+A > Guéthenoc *
+B > Roparzh
+C > Karadok
+D > Leodagan
+Anecdote: In Book I, her father comes to a grieving session suspecting King Arthur of having made Madenn pregnant.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wer nannte sich in der Serie « Kaamelott » Provencal le Gaulois ?
+A > Perzival *
+B > Yvain
+C > Karadok
+D > Gawain
+Anecdote: Perceval of Wales, der weder lesen noch schreiben kann, wird oft als idiotischer Charakter wahrgenommen, ist eigentlich einfach naiv, aber klar.
+
+[2 - Débutant]
+Question: Mit welchem berühmten König ist Königin Guinevere verheiratet ?
+A > König Arthur *
+B > König Lot
+C > König Leodagan
+D > König Calogrenant
+Anecdote: Guinevere, Königin der Bretagne, ist Arthurs Frau, sowie die Tochter von Léodagan und Séli, aber auch die ältere Schwester von Yvain.
+
+[3 - Débutant]
+Question: Welchen dieser Spitznamen kann man Lancelot du Lac geben ?
+A > Weißer Ritter *
+B > Rittermut
+C > Reiner Ritter
+D > Ritter des Sees
+Anecdote: Lancelot du Lac, gespielt von Thomas Cousseau, ist einer der besten Ritter der Tafelrunde und Arthurs rechte Hand.
+
+[4 - Débutant]
+Question: Léodagan ist mit Séli verheiratet und König welchen Landes ?
+A > Karmelide *
+B > Logres
+C > Kaledonien
+D > Orcania
+Anecdote: Inspiriert vom Leodagan der Artuslegenden ist er der König des Königreichs Karmelide und einer der Ritter der Tafelrunde.
+
+[5 - Débutant]
+Question: Welche Beziehung besteht zwischen Lancelot du Lac und der Dame des Sees ?
+A > Keine *
+B > Bruder und Schwester
+C > Cousine und Cousine
+D > Sohn und Mutter
+Anecdote: Gesendet, um sie mit der Suche nach dem Gral zu betrauen, kann nur König Artus die Lady of the Lake sehen, hören und sich mit ihr unterhalten.
+
+[6 - Débutant]
+Question: Welchen Rang hat Caius in der Fernsehserie « Kaamelott » ?
+A > Zenturios *
+B > Einzelner Soldat
+C > Dekurion
+D > Allgemeines
+Anecdote: Arthur wird ihn mehrmals in einem verlassenen römischen Lager finden, in der Uniform eines Hauptmanns und auf einer Couch liegend.
+
+[7 - Débutant]
+Question: Welchen Spitznamen hat Attila, der Anführer der Hunnen, in der Serie « Kaamelott » ?
+A > Geißel Gottes *
+B > Der Blutrünstige
+C > Der Grausame
+D > Der Unkrautvernichter
+Anecdote: Man sagt von ihm, dass das Gras nie wieder nachwächst, wohin er auch geht. In Kaamelott jedoch ist Boort der einzige Ritter, der ihn fürchtet.
+
+[8 - Débutant]
+Question: Wie viele Frauen heiratet Arthur während der Serie ?
+A > zwei *
+B > Nur ein
+C > Drei
+D > Vier
+Anecdote: Arthur Pendragon ist der legendäre König der Bretagne und Herrscher von Logres (von Orcania bis Aquitanien).
+
+[9 - Débutant]
+Question: Welche dieser Behauptungen über Karadoc ist falsch ?
+A > Bruder von Kradoc *
+B > Ehemann von Mevanwi
+C > Ehemann von Guinevere
+D > König der Bretagne
+Anecdote: Karadoc de Vannes ist Percevals bester Freund und genauso inkompetent wie er, wenn es um Quests und Kämpfe geht.
+
+[10 - Débutant]
+Question: Welche magische Figur verbirgt sich hinter dem Titel Lady of the Lake ?
+A > Fee Viviane *
+B > Morgana-Fee
+C > Moirhir-Fee
+D > Demetra
+Anecdote: Die Lady of the Lake vertraut Arthur oft Nebenmissionen an, wie das Töten von Monstern oder das Finden von Schätzen.
+
+[11 - Confirmé]
+Question: Mit welchem Gefährten teilt Yvain die meisten seiner Abenteuer ?
+A > Gawain *
+B > Bohart
+C > Dagonet
+D > Kadoc
+Anecdote: Yvain ist die Verkörperung des faulen, leidenschaftlichen, naiven und sehr ängstlichen jungen Mannes, der seine Teenagerkrise noch nicht überstanden hat.
+
+[12 - Confirmé]
+Question: Auf welche andere Figur außer Arthur scheint Excalibur zu reagieren ?
+A > Perzival *
+B > Lancelot des Sees
+C > Karadok
+D > Bohart
+Anecdote: Einige betrachten Excalibur und das Schwert des Felsens (Beweis für Arthurs Abstammung) als ein und dieselbe Waffe.
+
+[13 - Confirmé]
+Question: Wen hat Demetra geheiratet, nachdem Arthur den Thron verlassen hatte ?
+A > Yvain *
+B > Gawain
+C > Kaius
+D > Los
+Anecdote: Demetra ist sich ihres Zustands bewusst und bemüht sich, ihre Rolle zu erfüllen und den König zufriedenzustellen, was ihr anscheinend gut gelingt.
+
+[14 - Confirmé]
+Question: Obwohl gehasst, wer ist Cryda von Tintagel im Vergleich zu Arthur ?
+A > Seine Tante *
+B > Seine Mutter
+C > Seine Tochter
+D > Seine Schwester
+Anecdote: Cryda von Tintagel ist die Schwägerin von Uther Pendragon, Schwester von Ygerne von Tintagel und damit Tante von Anna und König Artus.
+
+[15 - Confirmé]
+Question: Wie heißt die Herzogin von Aquitanien in der Serie « Kaamelott » ?
+A > Wir wissen nicht *
+B > Sefriane
+C > Mehben
+D > Berlin
+Anecdote: Die ehrgeizige Herzogin von Aquitanien ersetzt die ehemalige Frau, die an Fettleibigkeit starb, von einem Wächter mit Speeren erledigt.
+
+[16 - Confirmé]
+Question: Welches spektrale Wesen ist dafür verantwortlich, Leichen ins Jenseits zu transportieren ?
+A > Die Ankou *
+B > Brekka
+C > Maden
+D > nessa
+Anecdote: Der plötzliche Tod eines Dieners von Kaamelott gibt ihm die Gelegenheit, mit König Artus über praktische Angelegenheiten zu sprechen.
+
+[17 - Confirmé]
+Question: Welcher Handwerker hat den berühmten runden Tisch der Serie « Kaamelott » hergestellt ?
+A > Brekka *
+B > uther
+C > Fergus
+D > Venec
+Anecdote: Breccan ist ein irischer Handwerker, der sich auf Bildhauerei und Zimmerei spezialisiert hat (er hätte vierhundert Dolmen nach Winchester geliefert).
+
+[18 - Confirmé]
+Question: Arthur Pendragon ist der Sohn von Uther Pendragon und welcher andere Charakter ?
+A > Ygerne de Tintagel *
+B > Cryda von Tintagel
+C > Anna von Tintagel
+D > Hagop von Armenien
+Anecdote: Dank eines Tranks hatte Uther Pendragon das Aussehen von Ygernes Ehemann angenommen, um eine Nacht mit ihr zu verbringen und Arthur zu empfangen.
+
+[19 - Confirmé]
+Question: Wie lautet Goustan de Carmélides Spitzname in der Serie « Kaamelott » ?
+A > Der Grausame *
+B > Der Blutrünstige
+C > Der Rücksichtslose
+D > Das Reine
+Anecdote: Goustan hat eine für seine Gesprächspartner wenig schmeichelhafte Ausdrucksweise und hasst Kritik an den keltischen Göttern.
+
+[20 - Confirmé]
+Question: Welcher Guinevere-Begleiter ersetzte Angharad durch Arthur ?
+A > nessa *
+B > Julia
+C > Drusilla
+D > Berlin
+Anecdote: Nessa ist so nervig, dass es möglich ist, dass Angharad sie ausgewählt hat, bevor sie nach Lancelot aufbrach, um Arthur zu foltern.
+
+[21 - Expert]
+Question: Wer war der Adoptivvater des jungen Arthur, bevor er nach Rom ging ?
+A > Antonius *
+B > uther
+C > Guéthenoc
+D > Roparsch
+Anecdote: Anton lebt mit seinem unehelichen Sohn Keu zusammen, den er als Ausländer betrachtet und den er nicht zögert, öffentlich zu beleidigen und zu verunglimpfen.
+
+[22 - Expert]
+Question: Welche « Kaamelott »-Figur ist der Sohn eines Dämons und einer Jungfrau ?
+A > Merlin *
+B > Leodagan
+C > Gawain
+D > Karadok
+Anecdote: Er ist der Designer des Tranks zur Heilung eingewachsener Nägel und Autor der Schriftrolle « Druidismus den älteren Menschen erklärt ».
+
+[23 - Expert]
+Question: Welche dieser Frauen ist nicht als Geliebte von Arthur bekannt ?
+A > Angharad *
+B > Aelis
+C > Azenor
+D > Demetra
+Anecdote: Angharad ist Guineveres hingebungsvolle Begleiterin, die sie oft in ihren Schwierigkeiten zu beraten und zu unterstützen sucht.
+
+[24 - Expert]
+Question: Wie nennt man den Fechtmeister, dessen Namen wir nicht kennen ?
+A > Mut Reiter *
+B > Samenfresser
+C > Professor
+D > Gott der Schwerter
+Anecdote: Der Fechtmeister beweist vorbildliche Strenge in Bezug auf die persönliche Hygiene und hält sich an eine strenge Diät.
+
+[25 - Expert]
+Question: Wie heißen die Zwillinge des Fischers in der Serie « Kaamelott » ?
+A > Aziliz und Tumet *
+B > Aelis und Azenor
+C > Demetra und Priska
+D > Aconia und Drusilla
+Anecdote: Sie veranschaulichen die Vorliebe des Königs für brünette Latinas mit langen Haaren, sie sind eineiige Zwillinge, die Arthur auseinanderhalten kann.
+
+[26 - Expert]
+Question: Was ist Verinus' Hauptaufgabe in der « Kaamelott »-Reihe ?
+A > Zitronenverkäufer *
+B > Römischer Soldat
+C > Senatorin
+D > Leibwächter
+Anecdote: Eines Tages lässt sich ein anderer Kaufmann, Venec, in derselben Straße wie er nieder, woraufhin eine Rivalität zwischen den beiden Protagonisten ausbricht.
+
+[27 - Expert]
+Question: Welcher dieser verschiedenen Könige kommt in der « Kaamelott »-Reihe nicht vor ?
+A > Rostan von Aquitanien *
+B > Hoël d'Armorique
+C > Ketchatar aus Irland
+D > Borort de Gaunes
+Anecdote: Der Ursprung des Namens der Serie ist die Stadt Camelot, wobei eine besondere Schreibweise die Initialen AA des Autors hervorhebt.
+
+[28 - Expert]
+Question: Wer ist in « Kaamelott » die einzige Frau mit dem Rittertitel ?
+A > Eden *
+B > Sefriane
+C > Anna
+D > Äon
+Anecdote: Edern, die Bohart sehr nahe steht, ist die Tochter eines Freundes von Léodagan und tatsächlich die einzige Frau, die ein Ritter der Tafelrunde ist.
+
+[29 - Expert]
+Question: Welche Kaamelott-Figur nennt sich selbst den Hengst ?
+A > Urgan *
+B > Herveig
+C > Rotkehlchen
+D > Nathair
+Anecdote: Venec stellte Arthur Urgan in der Taverne vor, falls der König jemanden brauchte, der seine Frau eliminierte.
+
+[30 - Expert]
+Question: Wessen Tochter ist Madenn, eine inoffizielle Geliebte von Arthur ?
+A > Guéthenoc *
+B > Roparsch
+C > Karadok
+D > Leodagan
+Anecdote: In Buch I kommt ihr Vater zu einer Trauersitzung und verdächtigt König Arthur, Madenn geschwängert zu haben.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: En la serie « Kaamelott », ¿quién se hacía llamar Provencal le Gaulois ?
+A > percival *
+B > yvain
+C > Karadok
+D > Gawain
+Anecdote: Perceval de Gales, que no sabe leer ni escribir, suele ser percibido como un personaje idiota, en realidad es simplemente ingenuo pero lúcido.
+
+[2 - Débutant]
+Question: ¿Con qué rey famoso está casada la reina Ginebra ?
+A > Rey Arturo *
+B > Lote Rey
+C > Rey Leodagan
+D > Rey Calogrenante
+Anecdote: Ginebra, reina de Bretaña, es la esposa de Arturo, así como la hija de Léodagan y Séli, pero también la hermana mayor de Yvain.
+
+[3 - Débutant]
+Question: ¿Cuál de estos apodos se le puede dar a Lancelot du Lac ?
+A > Caballero Blanco *
+B > Coraje de caballero
+C > Caballero Puro
+D > Caballero del Lago
+Anecdote: Lancelot du Lac, interpretado por Thomas Cousseau, es uno de los mejores caballeros de la Mesa Redonda y la mano derecha de Arturo.
+
+[4 - Débutant]
+Question: Casado con Séli, ¿Léodagan es el rey de qué país ?
+A > Carmelida *
+B > Logres
+C > Caledonia
+D > Orcania
+Anecdote: Inspirado en el Leodagan de las leyendas artúricas, es el rey del reino de Carmelide y es uno de los Caballeros de la Mesa Redonda.
+
+[5 - Débutant]
+Question: ¿Cuál es la relación entre Lancelot du Lac y la Dama del Lago ?
+A > Ninguno *
+B > Hermano y hermana
+C > primo y primo
+D > Hijo y madre
+Anecdote: Enviado para confiarle la búsqueda del Grial, solo el Rey Arturo puede ver, oír y conversar con la Dama del Lago.
+
+[6 - Débutant]
+Question: ¿Cuál es el rango de Caius en la serie de televisión « Kaamelott » ?
+A > centuriones *
+B > Soldado soltero
+C > Decurión
+D > generales
+Anecdote: Arthur lo encontrará varias veces en un campamento romano abandonado, con el uniforme de un centurión y acostado en un sofá.
+
+[7 - Débutant]
+Question: ¿Qué apodo tiene Atila, líder de los hunos, en la serie « Kaamelott » ?
+A > Azote de Dios *
+B > El sanguinario
+C > El Cruel
+D > El herbicida
+Anecdote: Se dice de él que donde quiera que vaya, la hierba nunca vuelve a crecer. En Kaamelott, sin embargo, el único caballero que le teme es Bohort.
+
+[8 - Débutant]
+Question: ¿Con cuántas mujeres se casa Arthur durante la serie ?
+A > Dos *
+B > Solo uno
+C > Tres
+D > Cuatro
+Anecdote: Arthur Pendragon es el legendario rey de la isla de Bretaña y gobernante de Logres (que se extiende desde Orcania hasta Aquitania).
+
+[9 - Débutant]
+Question: ¿Cuál de estas afirmaciones sobre Karadoc es falsa ?
+A > Hermano de Kradoc *
+B > Esposo de Mevanwi
+C > Esposo de Ginebra
+D > Rey de Bretaña
+Anecdote: Karadoc de Vannes es el mejor amigo de Perceval y es tan incompetente como él cuando se trata de misiones y combates.
+
+[10 - Débutant]
+Question: ¿Qué personaje mágico se esconde detrás del título Lady of the Lake ?
+A > Hada Viviana *
+B > hada morgana
+C > Hada Moirhir
+D > Demétra
+Anecdote: La Dama del Lago a menudo le confía a Arthur misiones secundarias, como matar monstruos o encontrar tesoros.
+
+[11 - Confirmé]
+Question: ¿Con qué compañero comparte Yvain la mayoría de sus aventuras ?
+A > Gawain *
+B > bohort
+C > Dagonet
+D > kadoc
+Anecdote: Yvain es la encarnación del joven vago, apasionado, ingenuo y muy temeroso que aún no ha terminado su crisis adolescente.
+
+[12 - Confirmé]
+Question: Además de Arthur, ¿a qué otro personaje parece reaccionar Excalibur ?
+A > percival *
+B > Lancelot del lago
+C > Karadok
+D > bohort
+Anecdote: Algunos consideran que Excalibur y la Espada de la Roca (prueba del linaje de Arthur) son la misma arma.
+
+[13 - Confirmé]
+Question: ¿Con quién se casó Demetra después de que Arturo dejó el trono ?
+A > yvain *
+B > Gawain
+C > Cayo
+D > Lote
+Anecdote: Consciente de su condición, Demetra se esfuerza por cumplir su papel y satisfacer al rey, lo que parece estar haciendo bien.
+
+[14 - Confirmé]
+Question: Aunque odiada, ¿quién es Cryda de Tintagel en comparación con Arthur ?
+A > su tía *
+B > su madre
+C > su hija
+D > su hermana
+Anecdote: Cryda de Tintagel es la cuñada de Uther Pendragon, hermana de Ygerne de Tintagel y, por tanto, tía de Anna y el rey Arturo.
+
+[15 - Confirmé]
+Question: En la serie « Kaamelott », ¿cómo se llama la duquesa de Aquitania ?
+A > No sabemos *
+B > Sefriane
+C > Mehben
+D > Berlín
+Anecdote: La ambiciosa duquesa de Aquitania reemplaza a la ex mujer que murió de obesidad, rematada con lanzas por un guardia.
+
+[16 - Confirmé]
+Question: ¿Qué ser espectral se encarga de transportar cadáveres al más allá ?
+A > El Ankou *
+B > Brecan
+C > Madena
+D > nessa
+Anecdote: La repentina muerte de un sirviente de Kaamelott le da la oportunidad de hablar con el Rey Arturo sobre asuntos prácticos.
+
+[17 - Confirmé]
+Question: ¿Qué artesano hizo la famosa mesa redonda de la serie « Kaamelott » ?
+A > Brecan *
+B > utero
+C > Fergus
+D > Venecia
+Anecdote: Breccan es un artesano irlandés, especializado en escultura y carpintería (habría entregado cuatrocientos dólmenes a Winchester).
+
+[18 - Confirmé]
+Question: Arthur Pendragon es hijo de Uther Pendragon y que otro personaje ?
+A > Ygerne de Tintagel *
+B > Cryda de Tintagel
+C > Ana de Tintagel
+D > Hagop de Armenia
+Anecdote: Gracias a una poción, Uther Pendragon había tomado la apariencia del esposo de Ygerne para pasar una noche con ella y concebir a Arthur.
+
+[19 - Confirmé]
+Question: ¿Cuál es el apodo de Goustan de Carmélide en la serie « Kaamelott » ?
+A > El Cruel *
+B > El sanguinario
+C > el despiadado
+D > El Puro
+Anecdote: Goustan tiene una forma de expresarse poco halagüeña para sus interlocutores y detesta las críticas a los dioses celtas.
+
+[20 - Confirmé]
+Question: ¿Qué asistente de Ginebra reemplazó a Angharad con Arthur ?
+A > nessa *
+B > julia
+C > drusilla
+D > Berlín
+Anecdote: Nessa es tan molesta que es posible que Angharad la haya elegido antes de irse a Lancelot para torturar a Arthur.
+
+[21 - Expert]
+Question: ¿Quién fue el padre adoptivo del joven Arturo antes de partir hacia Roma ?
+A > antonio *
+B > utero
+C > Guéthenoc
+D > Roparzh
+Anecdote: Anton vive con su hijo ilegítimo, Keu, al que considera extranjero y al que no duda en insultar y denigrar en público.
+
+[22 - Expert]
+Question: ¿Qué personaje de « Kaamelott » es hijo de un demonio y una virgen ?
+A > Merlín *
+B > Leodagan
+C > Gawain
+D > Karadok
+Anecdote: Es el diseñador de la poción para curar las uñas encarnadas y autor del pergamino « El druidismo explicado a los ancianos ».
+
+[23 - Expert]
+Question: ¿Cuál de estas mujeres no es conocida por ser amante de Arturo ?
+A > Angharad *
+B > Aelis
+C > Azénor
+D > Demétra
+Anecdote: Angharad es la devota asistente de Guinevere a quien a menudo busca para aconsejarla y apoyarla en sus problemas.
+
+[24 - Expert]
+Question: ¿Cómo llama la gente al maestro de esgrima, cuyo nombre no sabemos ?
+A > Jinete de coraje *
+B > Devorador de semillas
+C > Profesor
+D > Dios de espadas
+Anecdote: El maestro de esgrima demuestra un rigor ejemplar en lo que respecta a la higiene personal, siguiendo una dieta estricta.
+
+[25 - Expert]
+Question: ¿Cómo se llaman los gemelos pescadores de la serie « Kaamelott » ?
+A > Aziliz y Tumet *
+B > Aelis y Azenor
+C > Demetra y Prisca
+D > Aconia y Drusila
+Anecdote: Ilustrando la afición del rey por las latinas morenas con cabello largo, son gemelas idénticas que Arthur logra diferenciar.
+
+[26 - Expert]
+Question: ¿Cuál es el trabajo principal de Verinus en la serie « Kaamelott » ?
+A > Vendedor de limón *
+B > soldado romano
+C > Senador
+D > guardaespaldas
+Anecdote: Un día, otro comerciante, Venec, se instala en la misma calle que él, estalla entonces una rivalidad entre los dos protagonistas.
+
+[27 - Expert]
+Question: ¿Cuál de estos diferentes reyes no existe en la serie « Kaamelott » ?
+A > Rostan de Aquitania *
+B > Hoel d'Armorique
+C > Ketchatar de Irlanda
+D > Borort de Gaunes
+Anecdote: El origen del nombre de la serie es la ciudad de Camelot, con una grafía particular destacando las iniciales AA del autor.
+
+[28 - Expert]
+Question: En « Kaamelott », ¿quién es la única mujer con el título de Caballero ?
+A > Edén *
+B > Sefriane
+C > Ana
+D > eón
+Anecdote: Muy cercana a Bohort, Edern es la hija de un amigo de Léodagan y, de hecho, la única mujer en ser Caballero de la Mesa Redonda.
+
+[29 - Expert]
+Question: ¿Qué personaje de Kaamelott se hace llamar semental ?
+A > Urgan *
+B > Hervéig
+C > Petirrojo
+D > Nathair
+Anecdote: Venec le presentó a Urgan a Arthur en la taberna, en caso de que el rey necesitara a alguien para eliminar a su esposa.
+
+[30 - Expert]
+Question: ¿De quién es la hija de Madenn, una amante no oficial de Arthur ?
+A > Guéthenoc *
+B > Roparzh
+C > Karadok
+D > Leodagan
+Anecdote: En el Libro I, su padre llega a una sesión de duelo sospechando que el Rey Arturo ha dejado embarazada a Madenn.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Nella serie « Kaamelott », chi si faceva chiamare provenzale le Gaulois ?
+A > Percivale *
+B > yvain
+C > Karadok
+D > Gawain
+Anecdote: Perceval of Wales, che non sa né leggere né scrivere, è spesso percepito come un personaggio idiota, in realtà è semplicemente ingenuo ma lucido.
+
+[2 - Débutant]
+Question: Con quale famoso re è sposata la regina Ginevra ?
+A > Re Artù *
+B > Re Lotto
+C > Re Leodagan
+D > Re Calogrenante
+Anecdote: Ginevra, regina di Bretagna, è la moglie di Artù, nonché la figlia di Léodagan e Séli ma anche la sorella maggiore di Yvain.
+
+[3 - Débutant]
+Question: Quale di questi soprannomi può essere dato a Lancelot du Lac ?
+A > Cavaliere Bianco *
+B > Cavaliere Coraggio
+C > Puro Cavaliere
+D > Cavaliere del Lago
+Anecdote: Lancelot du Lac, interpretato da Thomas Cousseau, è uno dei migliori cavalieri della Tavola Rotonda e braccio destro di Artù.
+
+[4 - Débutant]
+Question: Sposato con Séli, Léodagan è il re di quale paese ?
+A > Carmelide *
+B > registri
+C > Caledonia
+D > Orcania
+Anecdote: Ispirato al Leodagan delle leggende arturiane, è il re del regno di Carmelide ed è uno dei Cavalieri della Tavola Rotonda.
+
+[5 - Débutant]
+Question: Qual è il rapporto tra Lancelot du Lac e la Signora del Lago ?
+A > Nessuno *
+B > Fratello e sorella
+C > Cugino e cugino
+D > Figlio e madre
+Anecdote: Inviato per affidarle la ricerca del Graal, solo Re Artù può vedere, ascoltare e conversare con la Signora del Lago.
+
+[6 - Débutant]
+Question: Qual è il grado di Caius nella serie TV « Kaamelott » ?
+A > centurioni *
+B > Soldato singolo
+C > Decurione
+D > Generale
+Anecdote: Arthur lo troverà più volte in un accampamento romano abbandonato, in uniforme da centurione, e sdraiato su un divano.
+
+[7 - Débutant]
+Question: Che soprannome ha Attila, leader degli Unni, nella serie « Kaamelott » ?
+A > Flagello di Dio *
+B > Il sanguinario
+C > Il Crudele
+D > Il diserbante
+Anecdote: Di lui si dice che dovunque vada, l'erba non ricresca mai. In Kaamelott, tuttavia, l'unico cavaliere a temerlo è Bohort.
+
+[8 - Débutant]
+Question: Quante donne sposa Arthur durante la serie ?
+A > Due *
+B > Solo uno
+C > Tre
+D > Quattro
+Anecdote: Arthur Pendragon è il leggendario re dell'isola di Bretagna e sovrano di Logres (che si estende da Orcania all'Aquitania).
+
+[9 - Débutant]
+Question: Quale di queste affermazioni su Karadoc è falsa ?
+A > Fratello di Kradoc *
+B > Marito di Mevanwi
+C > Marito di Ginevra
+D > Re di Bretagna
+Anecdote: Karadoc de Vannes è il migliore amico di Perceval ed è incompetente quanto lui quando si tratta di missioni e combattimenti.
+
+[10 - Débutant]
+Question: Quale personaggio magico si nasconde dietro il titolo Lady of the Lake ?
+A > Fata Viviane *
+B > Fata Morgana
+C > Fata Moirhir
+D > Demetra
+Anecdote: La Signora del Lago affida spesso ad Arthur missioni secondarie, come uccidere mostri o trovare tesori.
+
+[11 - Confirmé]
+Question: Con quale compagno Yvain condivide la maggior parte delle sue avventure ?
+A > Gawain *
+B > Bohort
+C > Dagone
+D > kadoc
+Anecdote: Yvain è l'incarnazione del giovane pigro, appassionato, ingenuo e molto pauroso che non ha ancora terminato la sua crisi adolescenziale.
+
+[12 - Confirmé]
+Question: Oltre ad Arthur, a quale altro personaggio sembra reagire Excalibur ?
+A > Percivale *
+B > Lancillotto del Lago
+C > Karadok
+D > Bohort
+Anecdote: Alcuni considerano Excalibur e la spada della roccia (prova del lignaggio di Artù) come la stessa arma.
+
+[13 - Confirmé]
+Question: Chi sposò Demetra dopo che Artù lasciò il trono ?
+A > yvain *
+B > Gawain
+C > Caio
+D > Lotto
+Anecdote: Consapevole della sua condizione, Demetra si sforza di svolgere il suo ruolo e soddisfare il re, cosa che sembra fare bene.
+
+[14 - Confirmé]
+Question: Sebbene odiato, chi è Cryda di Tintagel rispetto ad Arthur ?
+A > Sua zia *
+B > Sua madre
+C > Sua figlia
+D > Sua sorella
+Anecdote: Cryda di Tintagel è la cognata di Uther Pendragon, sorella di Ygerne di Tintagel e quindi zia di Anna e di Re Artù.
+
+[15 - Confirmé]
+Question: Nella serie « Kaamelott », qual è il nome della duchessa d'Aquitania ?
+A > Non lo sappiamo *
+B > Sefriana
+C > Mehben
+D > Berlino
+Anecdote: L'ambiziosa duchessa d'Aquitania sostituisce l'ex donna morta di obesità, uccisa con le lance da una guardia.
+
+[16 - Confirmé]
+Question: Quale essere spettrale è incaricato di trasportare i cadaveri nell'aldilà ?
+A > L'Ankou *
+B > Breccano
+C > Madenn
+D > nessa
+Anecdote: La morte improvvisa di un servitore di Kaamelot gli dà l'opportunità di parlare con Re Artù di questioni pratiche.
+
+[17 - Confirmé]
+Question: Quale artigiano ha realizzato il famoso tavolo rotondo della serie « Kaamelott » ?
+A > Breccano *
+B > altro
+C > Fergo
+D > Venezia
+Anecdote: Breccan è un artigiano irlandese, specializzato in scultura e falegnameria (a Winchester avrebbe consegnato quattrocento dolmen).
+
+[18 - Confirmé]
+Question: Arthur Pendragon è il figlio di Uther Pendragon e quale altro personaggio ?
+A > Ygerne de Tintagel *
+B > Cryda di Tintagel
+C > Anna di Tintagel
+D > Hagop d'Armenia
+Anecdote: Grazie a una pozione, Uther Pendragon aveva assunto le sembianze del marito di Ygerne per passare una notte con lei e concepire Arthur.
+
+[19 - Confirmé]
+Question: Qual è il soprannome di Goustan de Carmélide nella serie « Kaamelott » ?
+A > Il Crudele *
+B > Il sanguinario
+C > Gli spietati
+D > Il puro
+Anecdote: Goustan ha un modo di esprimersi poco lusinghiero per i suoi interlocutori e odia le critiche agli dei celtici.
+
+[20 - Confirmé]
+Question: Quale assistente di Ginevra ha sostituito Angharad con Arthur ?
+A > nessa *
+B > Giulia
+C > drusilla
+D > Berlino
+Anecdote: Nessa è così fastidiosa che è possibile che Angharad l'abbia scelta prima che partisse per Lancillotto per torturare Arthur.
+
+[21 - Expert]
+Question: Chi era il padre adottivo del giovane Arthur prima che partisse per Roma ?
+A > Antonio *
+B > altro
+C > Guéthenoc
+D > Roparz
+Anecdote: Anton vive con il figlio illegittimo, Keu, che considera uno straniero e che non esita a insultare e denigrare in pubblico.
+
+[22 - Expert]
+Question: Quale personaggio di « Kaamelott » è figlio di un demone e di una vergine ?
+A > Merlino *
+B > Leodagan
+C > Gawain
+D > Karadok
+Anecdote: È l'ideatore della pozione per curare le unghie incarnite e l'autore della pergamena « Il druidismo spiegato agli anziani ».
+
+[23 - Expert]
+Question: Quale di queste donne non è nota per essere un'amante di Arthur ?
+A > Angharad *
+B > Elide
+C > Azenor
+D > Demetra
+Anecdote: Angharad è la devota assistente di Ginevra che cerca spesso di consigliare e sostenere nei suoi problemi.
+
+[24 - Expert]
+Question: Come si chiama il popolo il maestro di scherma, di cui non conosciamo il nome ?
+A > Coraggio Cavaliere *
+B > Mangiatore di semi
+C > Professore
+D > Dio delle spade
+Anecdote: Il maestro di scherma dimostra esemplare rigore per quanto riguarda l'igiene personale, seguendo una dieta rigorosa.
+
+[25 - Expert]
+Question: Quali sono i nomi dei gemelli del pescatore della serie « Kaamelott » ?
+A > Aziliz e Tumet *
+B > Aelis e Azenor
+C > Demetra e Prisca
+D > Aconia e Drusilla
+Anecdote: Illustrando la predilezione del re per le latine brune con i capelli lunghi, sono gemelli identici che Arthur riesce a distinguere.
+
+[26 - Expert]
+Question: Qual è il lavoro principale di Verinus nella serie « Kaamelott » ?
+A > Venditore di limoni *
+B > Soldato romano
+C > Senatore
+D > Guardia del corpo
+Anecdote: Un giorno, un altro mercante, Venec, si stabilisce nella sua stessa strada, scoppia poi una rivalità tra i due protagonisti.
+
+[27 - Expert]
+Question: Quale di questi diversi re non esiste nella serie « Kaamelott » ?
+A > Rostan d'Aquitania *
+B > Hoël d'Armoique
+C > Ketchatar dall'Irlanda
+D > Borort de Gaunes
+Anecdote: L'origine del nome della serie è la città di Camelot, con una grafia particolare che evidenzia le iniziali AA dell'autore.
+
+[28 - Expert]
+Question: In « Kaamelott », chi è l'unica donna con il titolo di Cavaliere ?
+A > Eden *
+B > Sefriana
+C > Anna
+D > eon
+Anecdote: Molto legata a Bohort, Edern è la figlia di un'amica di Léodagan e in effetti l'unica donna ad essere un Cavaliere della Tavola Rotonda.
+
+[29 - Expert]
+Question: Quale personaggio di Kaamelott si definisce lo stallone ?
+A > urgano *
+B > Hervéig
+C > Robin
+D > Nathair
+Anecdote: Venec presentò Urgan ad Arthur nella taverna, nel caso in cui il re avesse bisogno di qualcuno per eliminare sua moglie.
+
+[30 - Expert]
+Question: Di chi è la figlia Madenn, un'amante non ufficiale di Arthur ?
+A > Guéthenoc *
+B > Roparz
+C > Karadok
+D > Leodagan
+Anecdote: Nel libro I, suo padre arriva a una sessione di lutto sospettando che Re Artù abbia messo incinta Madenn.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: In de serie « Kaamelott », wie noemde zichzelf Provençaalse le Gaulois ?
+A > Percival *
+B > yvain
+C > Karadok
+D > Gawain
+Anecdote: Perceval of Wales, die niet kan lezen of schrijven, wordt vaak als een idioot beschouwd, is in feite gewoon naïef maar helder.
+
+[2 - Débutant]
+Question: Met welke beroemde koning is koningin Guinevere getrouwd ?
+A > Koning Arthur *
+B > Koning Lot
+C > Koning Leodagan
+D > Koning Calogrenant
+Anecdote: Guinevere, koningin van Bretagne, is de vrouw van Arthur, evenals de dochter van Léodagan en Séli, maar ook de oudere zus van Yvain.
+
+[3 - Débutant]
+Question: Welke van deze bijnamen kan Lancelot du Lac worden gegeven ?
+A > Witte Ridder *
+B > Ridder Moed
+C > Pure Ridder
+D > Ridder van het meer
+Anecdote: Lancelot du Lac, gespeeld door Thomas Cousseau, is een van de beste ridders van de Ronde Tafel en Arthurs rechterhand.
+
+[4 - Débutant]
+Question: Getrouwd met Séli, is Léodagan de koning van welk land ?
+A > Karmelide *
+B > Logres
+C > Caledonië
+D > Orcania
+Anecdote: Geïnspireerd door de Leodagan van Arthur-legenden, is hij de koning van het koninkrijk Carmelide en is hij een van de Ridders van de Ronde Tafel.
+
+[5 - Débutant]
+Question: Wat is de relatie tussen Lancelot du Lac en de Vrouwe van het Meer ?
+A > Geen *
+B > Broer en zus
+C > Neef en neef
+D > Zoon en moeder
+Anecdote: Gestuurd om haar de zoektocht naar de Graal toe te vertrouwen, kan alleen koning Arthur de Vrouwe van het Meer zien, horen en spreken.
+
+[6 - Débutant]
+Question: Wat is de positie van Caius in de tv-serie « Kaamelott » ?
+A > centurio's *
+B > Enkele soldaat
+C > Decurion
+D > Algemeen
+Anecdote: Arthur zal hem verschillende keren vinden in een verlaten Romeins kamp, in het uniform van een centurio en liggend op een bank.
+
+[7 - Débutant]
+Question: Welke bijnaam heeft Attila, leider van de Hunnen, in de serie « Kaamelott » ?
+A > Gesel van God *
+B > De bloeddorstige
+C > De Wrede
+D > De onkruidverdelger
+Anecdote: Er wordt van hem gezegd dat waar hij ook gaat, het gras nooit meer teruggroeit. In Kaamelott is Bohort echter de enige ridder die bang voor hem is.
+
+[8 - Débutant]
+Question: Met hoeveel vrouwen trouwt Arthur tijdens de serie ?
+A > Twee *
+B > Slechts één
+C > drie
+D > Vier
+Anecdote: Arthur Pendragon is de legendarische koning van het eiland Bretagne en heerser van Logres (die zich uitstrekt van Orcania tot Aquitaine).
+
+[9 - Débutant]
+Question: Welke van deze beweringen over Karadoc is onjuist ?
+A > Broer van Kradoc *
+B > Echtgenoot van Mevanwi
+C > Echtgenoot van Guinevere
+D > Koning van Bretagne
+Anecdote: Karadoc de Vannes is de beste vriend van Perceval en is net zo incompetent als hij als het gaat om zoeken en vechten.
+
+[10 - Débutant]
+Question: Welk magisch personage gaat schuil achter de titel Lady of the Lake ?
+A > Fee Viviane *
+B > Morgana Fee
+C > Moirhir Fee
+D > Demetra
+Anecdote: De Vrouwe van het Meer vertrouwt Arthur vaak zijmissies toe, zoals het doden van monsters of het vinden van schatten.
+
+[11 - Confirmé]
+Question: Met welke metgezel deelt Yvain de meeste van zijn avonturen ?
+A > Gawain *
+B > Bohort
+C > Dagonet
+D > kadoc
+Anecdote: Yvain is de belichaming van de luie, gepassioneerde, naïeve en zeer angstige jongeman die zijn tienercrisis nog niet heeft beëindigd.
+
+[12 - Confirmé]
+Question: Op welk ander personage lijkt Excalibur behalve Arthur te reageren ?
+A > Percival *
+B > Lancelot van het meer
+C > Karadok
+D > Bohort
+Anecdote: Sommigen beschouwen Excalibur en het Zwaard van de Rots (bewijs van Arthur's afstamming) als één en hetzelfde wapen.
+
+[13 - Confirmé]
+Question: Met wie trouwde Demetra nadat Arthur de troon verliet ?
+A > yvain *
+B > Gawain
+C > Caius
+D > Lot
+Anecdote: Demetra is zich bewust van haar toestand en streeft ernaar haar rol te vervullen en de koning tevreden te stellen, wat ze goed lijkt te doen.
+
+[14 - Confirmé]
+Question: Hoewel gehaat, wie is Cryda van Tintagel in vergelijking met Arthur ?
+A > Zijn tante *
+B > Zijn moeder
+C > Zijn dochter
+D > Zijn zus
+Anecdote: Cryda van Tintagel is de schoonzus van Uther Pendragon, zus van Ygerne van Tintagel en dus tante van Anna en Koning Arthur.
+
+[15 - Confirmé]
+Question: Wat is de naam van de hertogin van Aquitanië in de serie « Kaamelott » ?
+A > We weten het niet *
+B > Séfriane
+C > Mehben
+D > Berlijn
+Anecdote: De ambitieuze hertogin van Aquitanië vervangt de voormalige vrouw die stierf aan zwaarlijvigheid, afgemaakt met speren door een bewaker.
+
+[16 - Confirmé]
+Question: Welk spectraal wezen heeft de leiding over het vervoer van lijken naar het hiernamaals ?
+A > De Ankou *
+B > Breccan
+C > Maden
+D > nessa
+Anecdote: Het plotselinge overlijden van een dienaar van Kaamelott geeft hem de gelegenheid om met koning Arthur over praktische zaken te praten.
+
+[17 - Confirmé]
+Question: Welke vakman maakte de beroemde ronde tafel in de serie « Kaamelott » ?
+A > Breccan *
+B > anders
+C > Fergus
+D > Venec
+Anecdote: Breccan is een Ierse ambachtsman, gespecialiseerd in beeldhouwkunst en timmerwerk (hij zou vierhonderd hunebedden aan Winchester hebben geleverd).
+
+[18 - Confirmé]
+Question: Arthur Pendragon is de zoon van Uther Pendragon en welk ander personage ?
+A > Ygerne de Tintagel *
+B > Cryda van Tintagel
+C > Anna van Tintagel
+D > Hagop van Armenië
+Anecdote: Dankzij een drankje had Uther Pendragon het uiterlijk van Ygerne's echtgenoot aangenomen om een nacht met haar door te brengen en Arthur te verwekken.
+
+[19 - Confirmé]
+Question: Wat is de bijnaam van Goustan de Carmélide in de serie « Kaamelott » ?
+A > De Wrede *
+B > De bloeddorstige
+C > De meedogenloze
+D > De pure
+Anecdote: Goustan heeft een manier van uiten die niet vleiend is voor zijn gesprekspartners en heeft een hekel aan kritiek op de Keltische goden.
+
+[20 - Confirmé]
+Question: Welke Guinevere-bediende verving Angharad door Arthur ?
+A > nessa *
+B > Julia
+C > drusilla
+D > Berlijn
+Anecdote: Nessa is zo irritant dat het mogelijk is dat Angharad haar koos voordat ze naar Lancelot vertrok om Arthur te martelen.
+
+[21 - Expert]
+Question: Wie was de adoptievader van de jonge Arthur voordat hij naar Rome vertrok ?
+A > Anthony *
+B > anders
+C > Guéthenoc
+D > Roparzj
+Anecdote: Anton woont samen met zijn onwettige zoon Keu, die hij als een buitenlander beschouwt en die hij niet aarzelt om in het openbaar te beledigen en te denigreren.
+
+[22 - Expert]
+Question: Welk « Kaamelott »-personage is de zoon van een demon en een maagd ?
+A > Merlijn *
+B > Leodagan
+C > Gawain
+D > Karadok
+Anecdote: Hij is de ontwerper van het drankje voor het genezen van ingegroeide nagels en auteur van de rol « Druïdisme uitgelegd aan ouderen ».
+
+[23 - Expert]
+Question: Van welke van deze vrouwen is niet bekend dat ze een minnares van Arthur is ?
+A > Angharad *
+B > Aelis
+C > Azenor
+D > Demetra
+Anecdote: Angharad is de toegewijde bediende van Guinevere, die ze vaak probeert te adviseren en te ondersteunen bij haar problemen.
+
+[24 - Expert]
+Question: Hoe noemen de mensen de schermmeester, wiens naam we niet kennen ?
+A > Courage Rider *
+B > Zaadeter
+C > Professor
+D > God van zwaarden
+Anecdote: De schermmeester toont voorbeeldige nauwgezetheid met betrekking tot persoonlijke hygiëne, na een strikt dieet.
+
+[25 - Expert]
+Question: Wat zijn de namen van de visserstweeling in de serie « Kaamelott » ?
+A > Aziliz en Tumet *
+B > Aelis en Azenor
+C > Demetra en Prisca
+D > Aconia en Drusilla
+Anecdote: Ter illustratie van de voorliefde van de koning voor brunette Latina's met lang haar, het zijn identieke tweelingen die Arthur uit elkaar weet te houden.
+
+[26 - Expert]
+Question: Wat is Verinus' hoofdtaak in de « Kaamelott »-reeks ?
+A > Citroenverkoper *
+B > Romeinse soldaat
+C > Senator
+D > Lijfwacht
+Anecdote: Op een dag vestigt een andere koopman, Venec, zich in dezelfde straat als hij, en dan breekt er een rivaliteit uit tussen de twee hoofdrolspelers.
+
+[27 - Expert]
+Question: Welke van deze verschillende koningen komt niet voor in de « Kaamelott »-reeks ?
+A > Rostan van Aquitanië *
+B > Hoël d'Armorique
+C > Ketchatar uit Ierland
+D > Borort de Gaunes
+Anecdote: De oorsprong van de naam van de serie is de stad Camelot, met een bepaalde spelling die de initialen AA van de auteur benadrukt.
+
+[28 - Expert]
+Question: Wie is in « Kaamelott » de enige vrouw met de titel Ridder ?
+A > Eden *
+B > Séfriane
+C > Anna
+D > eon
+Anecdote: Heel dicht bij Bohort is Edern de dochter van een vriend van Léodagan en inderdaad de enige vrouw die Ridder van de Ronde Tafel is.
+
+[29 - Expert]
+Question: Welk Kaamelot-personage noemt zichzelf de stud man ?
+A > urgan *
+B > Hervéig
+C > Robin
+D > Nathair
+Anecdote: Venec stelde Urgan voor aan Arthur in de herberg, voor het geval de koning iemand nodig had om zijn vrouw te elimineren.
+
+[30 - Expert]
+Question: Wiens dochter is Maden, een onofficiële minnares van Arthur ?
+A > Guéthenoc *
+B > Roparzj
+C > Karadok
+D > Leodagan
+Anecdote: In boek I komt haar vader naar een rouwsessie waarbij hij koning Arthur ervan verdenkt Maden zwanger te hebben gemaakt.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Produits belges
+** [ La qualité avant tout ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle friandise chocolatée est emballée dans un papier sulfurisé brun foncé ?
+A > Chokotoff *
+B > Cha-Cha
+C > Pastador
+D > Kwatta
+Anecdote: Produit dans l'usine de Hal (Belgique) depuis sa création, il devait dès 2012 être produit en Lituanie mais restera en Belgique.
+
+[2 - Débutant]
+Question: Quelle entreprise belge produit des sauces, mayonnaises et moutardes ?
+A > Devos Lemmens *
+B > Rustica
+C > Bénédicta
+D > Hellmann
+Anecdote: Aussi dénommée DL, lam arque fait partie du groupe Continental Foods et son site de production se situe à Puurs.
+
+[3 - Débutant]
+Question: Quelle marque de bière est historiquement la grande rivale de Jupiler ?
+A > Stella Artois *
+B > Heineken
+C > Pelforth
+D > Vedett
+Anecdote: En 1987, la brasserie Den Hoorn (la Corne) fusionne avec la brasserie Piedboeuf pour former le groupe Interbrew.
+
+[4 - Débutant]
+Question: Quelle friandise belge comporte des couches de biscuits et de caramel ?
+A > Cha-Cha *
+B > Cuberdon
+C > Sugus
+D > Napoléon
+Anecdote: Commercialisée par la biscuiterie LU, le Cha-Cha a été inventé par Paul Parein en 1958, alors directeur de la biscuiterie Parein.
+
+[5 - Débutant]
+Question: Quel câblo-distributeur belge est né d'une association économique ?
+A > Voo *
+B > Base
+C > Mobistar
+D > Orange
+Anecdote: Le VOOcorder ne permet pas de conserver les enregistrements en cas de problème, aucun backup n'étant possible.
+
+[6 - Débutant]
+Question: Quelle chaîne de supermarchés belge propose ses produits sous la marque Boni ?
+A > Colruyt *
+B > Aldi
+C > Delhaize
+D > Smatch
+Anecdote: Dans la plupart de ses magasins, l'enseigne Colruyt présente un système de caisses très différent de celui des autres magasins.
+
+[7 - Débutant]
+Question: Quel fabricant belge propose un chocolat riche en beurre de cacao ?
+A > Callebaut *
+B > Suchard
+C > Toblerone
+D > Diana
+Anecdote: De nombreux professionnels qui utilisent les chocolats de couverture Callebaut apprécient particulièrement leur maniabilité.
+
+[8 - Débutant]
+Question: Quelle marque de café d'origine liégeoise présente un animal comme logo ?
+A > Chat Noir *
+B > Carte noire
+C > Nescafé
+D > Plantation
+Anecdote: On doit le logo de la marque Chat Noir au graphiste français Cassandre (1901-1968), pseudonyme d'Adolphe Jean Marie Mouron.
+
+[9 - Débutant]
+Question: Quelle marque confectionne quotidiennement un million de pralines à Bruxelles ?
+A > Leonidas *
+B > Guylian
+C > Neuhaus
+D > Godiva
+Anecdote: La marque comptait, en 2012, 1 250 points de vente (dont 350 magasins en Belgique et 340 en France), et ce dans 50 pays.
+
+[10 - Débutant]
+Question: Quelle société belge de production de chicorée a été absorbée par Leroux ?
+A > Pacha *
+B > Plantation
+C > Lima
+D > Favrichon
+Anecdote: La crise des années trente n'entamera pas le succès de la société : le café est trop cher et la chicorée fait recette.
+
+[11 - Confirmé]
+Question: Quelle biscuiterie brevetée, créée en 1885, porte le nom de son fondateur ?
+A > Jules Destrooper *
+B > Le Dréan
+C > Marioni
+D > Du Moulin
+Anecdote: Avec ses 160 employés, la biscuiterie Jules Destrooper génère un chiffre d'affaires annuel d'environ 36 millions d'euros.
+
+[12 - Confirmé]
+Question: Quelle pâte à tartiner, commercialisée par Heinz, est belge depuis 1972 ?
+A > Kwatta *
+B > Reese
+C > Karéléa
+D > Suprema
+Anecdote: Cette marque a été fondée en 1877 par J.G. van Emden et P. de Bondt au Suriname, en Amérique du Sud.
+
+[13 - Confirmé]
+Question: Quelle marque belge propose friteuses, gaufriers et appareils à croque-monsieur ?
+A > Frifri *
+B > Seb
+C > Moulinex
+D > Continental
+Anecdote: Fondée par Denis Dalcq en 1985, la marque Frifri, ayant son siège social à Courcelles, est réputée pour la qualité de ses produits.
+
+[14 - Confirmé]
+Question: Quel fabricant belge est surtout connu pour ses chocolats en coquillage ?
+A > Guylian *
+B > Cailler
+C > Delisse
+D > Lindt
+Anecdote: En 2008, la compagnie sud-coréenne Lotte Confectionery acheta la compagnie Guylian pour 164 millions de dollars.
+
+[15 - Confirmé]
+Question: Quelle fut la première entreprise wallonne à ouvrir un site de vente en ligne ?
+A > Etilux *
+B > Hartman
+C > Conpalux
+D > Marcassou
+Anecdote: Reprise en 1972 par son actuel administrateur, Didier Bronne, la société se spécialisait alors dans la fabrication d'étiquettes.
+
+[16 - Confirmé]
+Question: Quelle marque belge propose des chocolats avec un haut standard de qualité ?
+A > Galler *
+B > Wonka
+C > Poulain
+D > Bonneterre
+Anecdote: L'entreprise propose une variété de plusieurs dizaines de bâtons de chocolats de 70 grammes noir, au lait ou blanc.
+
+[17 - Confirmé]
+Question: Quelle entreprise produit des extraits de racines de chicorée et de graines de pois ?
+A > Cosucra *
+B > Spadel
+C > Lutosa
+D > Pacha
+Anecdote: Ayant totalement abandonné la production de sucre en 2003, ses produits servent d'additifs à l'industrie agro-alimentaire.
+
+[18 - Confirmé]
+Question: Quel fromage d'abbaye à pâte mi-dure et à croûte orangée est vendu depuis 1950 ?
+A > Maredsous *
+B > Troufleur
+C > Damier
+D > Rubens
+Anecdote: Le degré d'humidité de 95 % favorise le développement de la flore responsable de la transformation du caillé en fromage.
+
+[19 - Confirmé]
+Question: Quel concurrent du Nutella a vu sa production s'arrêter en 1990 ?
+A > Pastador *
+B > Salidou
+C > Gianduia
+D > Cenovis
+Anecdote: Quelques sites de militantisme faisant appel au retour de la marque, elle reviendra en grande surface en France en 2013.
+
+[20 - Confirmé]
+Question: Quelle bière belge a la particularité d'être servie dans un verre à cocher ?
+A > Kwak *
+B > Maredsous
+C > Charles-Quint
+D > Omer
+Anecdote: Le nom de la bière proviendrait du bruit que l'on entend quand on boit son verre cul-sec, laissant entendre le fameux kwak.
+
+[21 - Expert]
+Question: Quelle entreprise belge est spécialisée dans les produits ménagers écologiques ?
+A > Ecover *
+B > Labello
+C > Elmex
+D > Protex
+Anecdote: En 2012, Ecover acquiert Method, un acteur dans le secteur du nettoyage écologique sur le continent américain.
+
+[22 - Expert]
+Question: Quelle marque de bière belge de type lambic fut créée par Théophile Vossen ?
+A > Mort Subite *
+B > Lindemans
+C > Tilquin
+D > Oud Berseel
+Anecdote: Le nom Mort Subite provient d'un jeu de dés ou de cartes, le pitjesbak, joué dans un bistrot bruxellois appelé La Cour Royale.
+
+[23 - Expert]
+Question: Quelle moutarde est commercialisée par l'entreprise belge Bister ?
+A > L'Impériale *
+B > Maille
+C > Pommery
+D > Naturalia
+Anecdote: L'entreprise Bister fut créée en 1926 par Franz Bister, à l'époque spécialisée dans la torréfaction de chicorée.
+
+[24 - Expert]
+Question: Quelle compagnie de manufacture de pneumatiques belge fut fondée en 1877 ?
+A > Englebert *
+B > Debica
+C > Hankook
+D > Maxxis
+Anecdote: Les pneumatiques Englebert ont pris part à 61 Grands Prix de Formule 1 de 1950 à 1958 et remporté huit victoires avec Ferrari.
+
+[25 - Expert]
+Question: Quelle bière brassée à Ninove est historiquement liée à l'abbaye de Westmalle ?
+A > Witkap Pater *
+B > Tongerlo
+C > Bornem
+D > Pater Lieven
+Anecdote: La bière Witkap Pater fut brassée dès 1929 par Hendrik Verlinden, le maître brasseur de la brasserie De Drie Linden à Brasschaat.
+
+[26 - Expert]
+Question: Quelle ancienne marque fabriquait des motocyclettes à Herstal en Belgique ?
+A > Saroléa *
+B > Doublettrack
+C > Ridley Bikes
+D > Carad
+Anecdote: L'entreprise fabriqua d'abord des pièces d'armes à feu et des vélos avant de fabriquer des motocyclettes à partir de 1900.
+
+[27 - Expert]
+Question: Quelle entreprise créée à Koekelberg avait comme produit phare le Big Nuts ?
+A > Victoria *
+B > Bruyerre
+C > Clovis
+D > Meurisse
+Anecdote: Le Big Nuts aura été proposé successivement sous les marques Novesia-De Beukelaer, Meurisse puis, en 2008, Côte d'Or.
+
+[28 - Expert]
+Question: Quelle marque est spécialisée dans la production de chocolat bio haut de gamme ?
+A > NewTree *
+B > Blanxart
+C > Kaoka
+D > Valrhona
+Anecdote: L'entreprise NewTree se revendique comme durable, en affirmant que ses tablettes de chocolat sont 100 % CO2 neutre.
+
+[29 - Expert]
+Question: Quelle société située à Achêne propose de l'huile de colza non OGM ?
+A > Alvenat *
+B > Jules
+C > Naturaplan
+D > Rissoline
+Anecdote: L'huile de colza est la deuxième huile alimentaire la plus consommée en Belgique et en France, après le tournesol.
+
+[30 - Expert]
+Question: Quel assaisonnement universel est un clin d'oeil à la cité ardente ?
+A > Pepperron *
+B > Old Bay
+C > Degusta
+D > Goya
+Anecdote: Le Dompteur de taureau, le Perron et le Carré sont trois symboles séculaires et historiques de la ville de Liège.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which chocolate treat is wrapped in dark brown parchment paper ?
+A > Chokotoff *
+B > Cha-Cha
+C > Pastador
+D > Kwatta
+Anecdote: Produced in the Hal plant (Belgium) since its creation, it was to be produced in Lithuania from 2012 but will remain in Belgium.
+
+[2 - Débutant]
+Question: Which Belgian company produces sauces, mayonnaise and mustards ?
+A > Devos Lemmens *
+B > Rustica
+C > Benedicta
+D > Hellmann
+Anecdote: Also called DL, it is part of the Continental Foods group and its production site is located in Puurs.
+
+[3 - Débutant]
+Question: Which brand of beer is historically Jupiler's biggest rival ?
+A > Stella Artois *
+B > Heineken
+C > Pelforth
+D > Vedett
+Anecdote: In 1987, the Den Hoorn (the Horn) brewery merged with the Piedboeuf brewery to form the Interbrew group.
+
+[4 - Débutant]
+Question: Which Belgian treat features layers of cookies and caramel ?
+A > Cha Cha *
+B > Cuberdon
+C > Sugus
+D > Napoleon
+Anecdote: Marketed by the LU biscuit factory, Cha-Cha was invented by Paul Parein in 1958, then director of the Parein biscuit factory.
+
+[5 - Débutant]
+Question: Which Belgian cable distributor was born from an economic association ?
+A > Voo *
+B > Base
+C > Mobistar
+D > Orange
+Anecdote: The VOOcorder does not allow recordings to be kept in the event of a problem, as no backup is possible.
+
+[6 - Débutant]
+Question: Which Belgian supermarket chain offers its products under the Boni brand ?
+A > Colruyt *
+B > Aldi
+C > Delhaize
+D > Smatch
+Anecdote: In most of its stores, the brand has a checkout system that is very different from that of other stores.
+
+[7 - Débutant]
+Question: Which Belgian manufacturer offers a chocolate rich in cocoa butter ?
+A > Callebaut *
+B > Suchard
+C > Toblerone
+D > Diana
+Anecdote: Many professionals who use Callebaut couverture chocolates particularly appreciate their manageability.
+
+[8 - Débutant]
+Question: Which coffee brand from Liège has an animal as its logo ?
+A > Black Cat *
+B > Black card
+C > Nescafe
+D > Planting
+Anecdote: We owe the logo of the Chat Noir brand to the French graphic designer Cassandre (1901-1968), pseudonym of Adolphe Jean Marie Mouron.
+
+[9 - Débutant]
+Question: Which brand makes a million pralines every day in Brussels ?
+A > Leonidas *
+B > Guylian
+C > Neuhaus
+D > Godiva
+Anecdote: In 2012, the brand had 1,250 points of sale (including 350 stores in Belgium and 340 in France) in 50 countries.
+
+[10 - Débutant]
+Question: Which Belgian chicory production company was taken over by Leroux ?
+A > Pacha *
+B > Plantation
+C > Lima
+D > Favrichon
+Anecdote: The crisis of the thirties will not affect the success of the company : coffee is too expensive and chicory is a recipe.
+
+[11 - Confirmé]
+Question: Which patented biscuit factory, created in 1885, bears the name of its founder ?
+A > Jules Destrooper *
+B > Le Drean
+C > Marioni
+D > Du Moulin
+Anecdote: With its 160 employees, the biscuit factory Jules Destrooper generates an annual turnover of approximately 36 million euros.
+
+[12 - Confirmé]
+Question: Which spread, marketed by Heinz, has been Belgian since 1972 ?
+A > Kwatta *
+B > Reese
+C > Karelea
+D > Suprema
+Anecdote: This brand was founded in 1877 by J.G. van Emden and P. de Bondt in Suriname, South America.
+
+[13 - Confirmé]
+Question: Which Belgian brand offers fryers, waffle irons and sandwich makers ?
+A > Frifri *
+B > Seb
+C > Moulinex
+D > Continental
+Anecdote: Founded by Denis Dalcq in 1985, the Frifri brand, headquartered in Courcelles, is renowned for the quality of its products.
+
+[14 - Confirmé]
+Question: Which Belgian manufacturer is best known for its shell chocolates ?
+A > Guylian *
+B > Cailler
+C > Delisse
+D > Lindt
+Anecdote: In 2008, the South Korean company Lotte Confectionery bought the Guylian company for 164 million dollars.
+
+[15 - Confirmé]
+Question: What was the first Walloon company to open an online sales site ?
+A > Etilux *
+B > Hartman
+C > Conpalux
+D > Marcassou
+Anecdote: Taken over in 1972 by its current administrator, Didier Bronne, the company then specialized in the manufacture of labels.
+
+[16 - Confirmé]
+Question: Which Belgian brand offers chocolates with a high quality standard ?
+A > Galler *
+B > Wonka
+C > Poulain
+D > Bonneterre
+Anecdote: The company offers a variety of dozens of 70 gram dark, milk or white chocolate bars.
+
+[17 - Confirmé]
+Question: Which company produces chicory root and pea seed extracts ?
+A > Cosucra *
+B > Spadel
+C > Lutosa
+D > Pacha
+Anecdote: Having totally abandoned the production of sugar in 2003, its products serve as additives to the food industry.
+
+[18 - Confirmé]
+Question: Which semi-hard abbey cheese with an orange rind has been sold since 1950 ?
+A > Maredsous *
+B > Troufleur
+C > Damier
+D > Rubens
+Anecdote: The humidity level of 95% favors the development of the flora responsible for transforming the curd into cheese.
+
+[19 - Confirmé]
+Question: Which Nutella competitor saw its production stop in 1990 ?
+A > Pastador *
+B > Salidou
+C > Gianduia
+D > Cenovis
+Anecdote: Some activism sites calling for the return of the brand, it will return to supermarkets in France in 2013.
+
+[20 - Confirmé]
+Question: Which Belgian beer has the particularity of being served in a ticking glass ?
+A > Kwak *
+B > Maredsous
+C > Charles-Quint
+D > Omer
+Anecdote: The name of the beer would come from the noise that we hear when we drink our glass dry, suggesting the famous kwak.
+
+[21 - Expert]
+Question: Which Belgian company specializes in ecological household products ?
+A > Ecover *
+B > Labello
+C > Elmex
+D > Protex
+Anecdote: In 2012, Ecover acquired Method, a player in the green cleaning sector in the Americas.
+
+[22 - Expert]
+Question: Which brand of Belgian lambic beer was created by Théophile Vossen ?
+A > Mort Subite *
+B > Lindemans
+C > Tilquin
+D > Oud Berseel
+Anecdote: The name Mort Subite comes from a dice or card game, pitjesbak, played in a Brussels bistro called La Cour Royale.
+
+[23 - Expert]
+Question: Which mustard is marketed by the Belgian company Bister ?
+A > L'Impériale *
+B > Maille
+C > Pommery
+D > Naturalia
+Anecdote: The Bister company was created in 1926 by Franz Bister, at the time specializing in the roasting of chicory.
+
+[24 - Expert]
+Question: Which Belgian tire manufacturing company was founded in 1877 ?
+A > Engelbert *
+B > Debica
+C > Hankook
+D > Maxxis
+Anecdote: Englebert tires took part in 61 Formula 1 Grands Prix from 1950 to 1958 and won eight victories with Ferrari.
+
+[25 - Expert]
+Question: Which beer brewed in Ninove is historically linked to Westmalle Abbey ?
+A > Witkap Pater *
+B > Tongerlo
+C > Bornem
+D > Pater Lieven
+Anecdote: Witkap Pater beer was brewed as early as 1929 by Hendrik Verlinden, the master brewer of the De Drie Linden brewery in Brasschaat.
+
+[26 - Expert]
+Question: What old brand manufactured motorcycles in Herstal, Belgium ?
+A > Sarolea *
+B > Doublettrack
+C > Ridley Bikes
+D > Carad
+Anecdote: The company first made gun parts and bicycles before making motorcycles from 1900.
+
+[27 - Expert]
+Question: Which company created in Koekelberg had Big Nuts as its flagship product ?
+A > Victoria *
+B > Bruyerre
+C > Clovis
+D > Meurisse
+Anecdote: Big Nuts was offered successively under the Novesia-De Beukelaer, Meurisse and then, in 2008, Côte d'Or brands.
+
+[28 - Expert]
+Question: Which brand specializes in the production of premium organic chocolate ?
+A > NewTree *
+B > Blanxart
+C > Kaoka
+D > Valrhona
+Anecdote: The NewTree company claims to be sustainable, claiming that its chocolate bars are 100% CO2 neutral.
+
+[29 - Expert]
+Question: Which company located in Achêne offers non-GMO rapeseed oil ?
+A > Alvenat *
+B > Jules
+C > Naturaplan
+D > Rissoline
+Anecdote: Rapeseed oil is the second most consumed edible oil in Belgium and France, after sunflower.
+
+[30 - Expert]
+Question: What universal seasoning is a nod to the Burning City ?
+A > Pepperron *
+B > Old Bay
+C > Degusta
+D > Goya
+Anecdote: The Bull Tamer, the Perron and the Square are three secular and historic symbols of the city of Liège.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher Schokoladengenuss ist in dunkelbraunes Pergamentpapier eingewickelt ?
+A > Chokotoff *
+B > Cha-Cha
+C > Pastador
+D > Kwatta
+Anecdote: Seit seiner Gründung im Werk Hal (Belgien) produziert, sollte es ab 2012 in Litauen produziert werden, bleibt aber in Belgien.
+
+[2 - Débutant]
+Question: Welches belgische Unternehmen stellt Saucen, Mayonnaise und Senf her ?
+A > Devos Lemmens *
+B > Rustica
+C > Benedicta
+D > Hellmann
+Anecdote: Auch DL genannt, ist es Teil der Continental Foods-Gruppe und seine Produktionsstätte befindet sich in Puurs.
+
+[3 - Débutant]
+Question: Welche Biermarke ist historisch der größte Rivale von Jupiler ?
+A > Stella Artois *
+B > Heineken
+C > Pelforth
+D > Vedett
+Anecdote: 1987 fusionierte die Brauerei Den Hoorn (das Horn) mit der Brauerei Piedboeuf zur Interbrew-Gruppe.
+
+[4 - Débutant]
+Question: Welcher belgische Leckerbissen enthält Schichten von Keksen und Karamell ?
+A > Cha Cha *
+B > Cuberdon
+C > Sugus
+D > Napoleon
+Anecdote: Cha-Cha wird von der Keksfabrik LU vermarktet und 1958 von Paul Parein, dem damaligen Direktor der Keksfabrik Parein, erfunden.
+
+[5 - Débutant]
+Question: Welcher belgische Kabelverteiler wurde aus einem Wirtschaftsverband geboren ?
+A > Voo *
+B > Base
+C > Mobistar
+D > Orange
+Anecdote: Der VOOcorder erlaubt keine Aufbewahrung von Aufzeichnungen im Falle eines Problems, da keine Sicherung möglich ist.
+
+[6 - Débutant]
+Question: Welche belgische Supermarktkette bietet ihre Produkte unter der Marke Boni an ?
+A > Colruyt *
+B > Aldi
+C > Delhaize
+D > Smatch
+Anecdote: In den meisten ihrer Filialen hat die Marke ein Kassensystem, das sich stark von dem anderer Filialen unterscheidet.
+
+[7 - Débutant]
+Question: Welcher belgische Hersteller bietet eine kakaobutterreiche Schokolade an ?
+A > Callebaut *
+B > Suchard
+C > Toblerone
+D > Diana
+Anecdote: Viele Profis, die Callebaut Kuvertüre-Pralinen verwenden, schätzen besonders ihre Handhabbarkeit.
+
+[8 - Débutant]
+Question: Welche Kaffeemarke aus Lüttich hat ein Tier als Logo ?
+A > Schwarze Katze *
+B > Schwarze Karte
+C > Nescafé
+D > Pflanzen
+Anecdote: Das Logo der Marke Chat Noir verdanken wir dem französischen Grafikdesigner Cassandre (1901-1968), Pseudonym von Adolphe Jean Marie Mouron.
+
+[9 - Débutant]
+Question: Welche Marke stellt jeden Tag eine Million Pralinen in Brüssel her ?
+A > Leonidas *
+B > Guylian
+C > Neuhaus
+D > Godiva
+Anecdote: 2012 verfügte die Marke über 1.250 Verkaufsstellen (darunter 350 Filialen in Belgien und 340 in Frankreich) in 50 Ländern.
+
+[10 - Débutant]
+Question: Welche belgische Chicorée-Produktionsfirma wurde von Leroux übernommen ?
+A > Pacha *
+B > Plantation
+C > Lima
+D > Favrichon
+Anecdote: Die Krise der dreißiger Jahre wird dem Erfolg des Unternehmens keinen Abbruch tun : Der Kaffee ist zu teuer und der Chicorée ein Rezept.
+
+[11 - Confirmé]
+Question: Welche patentierte Keksfabrik, die 1885 gegründet wurde, trägt den Namen ihres Gründers ?
+A > Jules Destrooper *
+B > Le Drean
+C > Marioni
+D > Du Moulin
+Anecdote: Die Keksfabrik Jules Destrooper erwirtschaftet mit ihren 160 Mitarbeitern einen Jahresumsatz von rund 36 Millionen Euro.
+
+[12 - Confirmé]
+Question: Welcher von Heinz vertriebene Brotaufstrich ist seit 1972 belgisch ?
+A > Kwatta *
+B > Reese
+C > Karelea
+D > Suprema
+Anecdote: Diese Marke wurde 1877 von J. G. van Emden und P. de Bondt in Suriname, Südamerika, gegründet.
+
+[13 - Confirmé]
+Question: Welche belgische Marke bietet Friteusen, Waffeleisen und Sandwichmaker an ?
+A > Frifri *
+B > Seb
+C > Moulinex
+D > Continental
+Anecdote: Die 1985 von Denis Dalcq gegründete Marke Frifri mit Hauptsitz in Courcelles ist für die Qualität ihrer Produkte bekannt.
+
+[14 - Confirmé]
+Question: Welcher belgische Hersteller ist am bekanntesten für seine Muschelschokoladen ?
+A > Guylian *
+B > Cailler
+C > Delisse
+D > Lindt
+Anecdote: 2008 kaufte das südkoreanische Unternehmen Lotte Confectionery die Firma Guylian für 164 Millionen Dollar.
+
+[15 - Confirmé]
+Question: Welches war das erste wallonische Unternehmen, das eine Online-Verkaufsseite eröffnete ?
+A > Etilux *
+B > Hartman
+C > Conpalux
+D > Marcassou
+Anecdote: 1972 von seinem jetzigen Geschäftsführer Didier Bronne übernommen, spezialisierte sich das Unternehmen dann auf die Herstellung von Etiketten.
+
+[16 - Confirmé]
+Question: Welche belgische Marke bietet Pralinen mit hohem Qualitätsstandard ?
+A > Galler *
+B > Wonka
+C > Poulain
+D > Bonneterre
+Anecdote: Das Unternehmen bietet eine Vielzahl von Dutzenden von 70-Gramm-Riegeln aus dunkler, Milch- oder weißer Schokolade an.
+
+[17 - Confirmé]
+Question: Welches Unternehmen stellt Zichorienwurzel- und Erbsensamenextrakte her ?
+A > Cosucra *
+B > Spadel
+C > Lutosa
+D > Pacha
+Anecdote: Nachdem die Zuckerproduktion 2003 vollständig aufgegeben wurde, dienen ihre Produkte als Zusatzstoffe für die Lebensmittelindustrie.
+
+[18 - Confirmé]
+Question: Welcher halbharte Abteikäse mit Orangenrinde wird seit 1950 verkauft ?
+A > Maredsous *
+B > Troufleur
+C > Damier
+D > Rubens
+Anecdote: Die Luftfeuchtigkeit von 95 % begünstigt die Entwicklung der Flora, die für die Umwandlung des Quarks in Käse verantwortlich ist.
+
+[19 - Confirmé]
+Question: Welcher Nutella-Konkurrent musste 1990 seine Produktion einstellen ?
+A > Pastador *
+B > Salidou
+C > Gianduia
+D > Cenovis
+Anecdote: Einige Aktivistenseiten fordern die Rückkehr der Marke, sie wird 2013 in die Supermärkte in Frankreich zurückkehren.
+
+[20 - Confirmé]
+Question: Welches belgische Bier hat die Besonderheit, in einem tickenden Glas serviert zu werden ?
+A > Kwak *
+B > Maredsous
+C > Charles-Quint
+D > Omer
+Anecdote: Der Name des Bieres stammt von dem Geräusch, das wir hören, wenn wir unser Glas trocken trinken, was auf das berühmte Kwak hindeutet.
+
+[21 - Expert]
+Question: Welches belgische Unternehmen ist auf ökologische Haushaltsprodukte spezialisiert ?
+A > Ecover *
+B > Labello
+C > Elmex
+D > Protex
+Anecdote: Im Jahr 2012 erwarb Ecover Method, einen Akteur im Bereich der grünen Reinigung in Amerika.
+
+[22 - Expert]
+Question: Welche belgische Lambic-Biermarke wurde von Théophile Vossen kreiert ?
+A > Mort Subite *
+B > Lindemans
+C > Tilquin
+D > Oud Berseel
+Anecdote: Der Name Mort Subite kommt von einem Würfel- oder Kartenspiel, Pitjesbak, das in einem Brüsseler Bistro namens La Cour Royale gespielt wird.
+
+[23 - Expert]
+Question: Welcher Senf wird von der belgischen Firma Bister vertrieben ?
+A > L'Impériale *
+B > Maille
+C > Pommery
+D > Naturalia
+Anecdote: Die Firma Bister wurde 1926 von Franz Bister gegründet, der sich damals auf das Rösten von Chicorée spezialisierte.
+
+[24 - Expert]
+Question: Welcher belgische Reifenhersteller wurde 1877 gegründet ?
+A > Engelbert *
+B > Debica
+C > Hankook
+D > Maxxis
+Anecdote: Englebert-Reifen nahmen von 1950 bis 1958 an 61 Formel-1-Grand-Prix teil und gewannen mit Ferrari acht Siege.
+
+[25 - Expert]
+Question: Welches in Ninove gebraute Bier ist historisch mit der Abtei von Westmalle verbunden ?
+A > Witkap Pater *
+B > Tongerlo
+C > Bornem
+D > Pater Lieven
+Anecdote: Witkap Pater Bier wurde bereits 1929 von Hendrik Verlinden, dem Braumeister der Brauerei De Drie Linden in Brasschaat, gebraut.
+
+[26 - Expert]
+Question: Welche alte Marke hat Motorräder in Herstal, Belgien, hergestellt ?
+A > Sarolea *
+B > Doublettrack
+C > Ridley Bikes
+D > Carad
+Anecdote: Das Unternehmen stellte zunächst Waffenteile und Fahrräder her, bevor es ab 1900 Motorräder herstellte.
+
+[27 - Expert]
+Question: Welches in Koekelberg gegründete Unternehmen hatte Big Nuts als Flaggschiffprodukt ?
+A > Victoria *
+B > Bruyerre
+C > Clovis
+D > Meurisse
+Anecdote: Big Nuts wurde nacheinander unter den Marken Novesia-De Beukelaer, Meurisse und 2008 dann unter der Marke Côte d'Or angeboten.
+
+[28 - Expert]
+Question: Welche Marke hat sich auf die Herstellung hochwertiger Bio-Schokolade spezialisiert ?
+A > NewTree *
+B > Blanxart
+C > Kaoka
+D > Valrhona
+Anecdote: Das Unternehmen NewTree behauptet, nachhaltig zu sein und behauptet, dass seine Schokoriegel zu 100 % CO2-neutral sind.
+
+[29 - Expert]
+Question: Welches Unternehmen in Achêne bietet gentechnikfreies Rapsöl an ?
+A > Alvenat *
+B > Jules
+C > Naturaplan
+D > Rissoline
+Anecdote: Rapsöl ist nach Sonnenblumen das am zweithäufigsten konsumierte Speiseöl in Belgien und Frankreich.
+
+[30 - Expert]
+Question: Welches universelle Gewürz ist eine Anspielung auf die brennende Stadt ?
+A > Pepperron *
+B > Old Bay
+C > Degusta
+D > Goya
+Anecdote: Der Bull Tamer, der Perron und der Square sind drei weltliche und historische Symbole der Stadt Lüttich.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué golosina de chocolate está envuelta en papel pergamino marrón oscuro ?
+A > Chokotoff *
+B > Cha-Cha
+C > Pastador
+D > Kwatta
+Anecdote: Producido en la planta de Hal (Bélgica) desde su creación, iba a fabricarse en Lituania a partir de 2012 pero permanecerá en Bélgica.
+
+[2 - Débutant]
+Question: ¿Qué empresa belga produce salsas, mayonesas y mostazas ?
+A > Devos Lemmens *
+B > Rustica
+C > Benedicta
+D > Hellmann
+Anecdote: También llamada DL, forma parte del grupo Continental Foods y su sitio de producción está ubicado en Puurs.
+
+[3 - Débutant]
+Question: ¿Qué marca de cerveza es históricamente el mayor rival de Jupiler ?
+A > Stella Artois *
+B > Heineken
+C > Pelforth
+D > Vedett
+Anecdote: En 1987, la cervecería Den Hoorn (el Cuerno) se fusionó con la cervecería Piedboeuf para formar el grupo Interbrew.
+
+[4 - Débutant]
+Question: ¿Qué delicia belga presenta capas de galletas y caramelo ?
+A > Cha Cha *
+B > Cuberdón
+C > Sugus
+D > Napoleón
+Anecdote: Comercializado por la fábrica de galletas LU, Cha-Cha fue inventado por Paul Parein en 1958, entonces director de la fábrica de galletas Parein.
+
+[5 - Débutant]
+Question: ¿Qué distribuidor de cable belga nació de una asociación económica ?
+A > Voo *
+B > Base
+C > Mobistar
+D > Orange
+Anecdote: El VOOcorder no permite conservar las grabaciones en caso de problema, ya que no es posible realizar copias de seguridad.
+
+[6 - Débutant]
+Question: ¿Qué cadena de supermercados belga ofrece sus productos bajo la marca Boni ?
+A > Colruyt *
+B > Aldi
+C > Delhaize
+D > Smatch
+Anecdote: En la mayoría de sus tiendas, la marca cuenta con un sistema de caja muy diferente al de otras tiendas.
+
+[7 - Débutant]
+Question: ¿Qué fabricante belga ofrece un chocolate rico en manteca de cacao ?
+A > Callebaut *
+B > Suchard
+C > Toblerone
+D > Diana
+Anecdote: Muchos profesionales que utilizan los chocolates de cobertura Callebaut aprecian especialmente su manejabilidad.
+
+[8 - Débutant]
+Question: ¿Qué marca de café de Lieja tiene un animal como logo ?
+A > gato negro *
+B > Tarjeta negra
+C > Nescafé
+D > Plantación
+Anecdote: El logo de la marca Chat Noir se lo debemos al diseñador gráfico francés Cassandre (1901-1968), seudónimo de Adolphe Jean Marie Mouron.
+
+[9 - Débutant]
+Question: ¿Qué marca hace un millón de pralinés todos los días en Bruselas ?
+A > Leonidas *
+B > Guylian
+C > Neuhaus
+D > Godiva
+Anecdote: En 2012, la marca contaba con 1.250 puntos de venta (incluidas 350 tiendas en Bélgica y 340 en Francia) en 50 países.
+
+[10 - Débutant]
+Question: ¿Qué empresa belga de producción de achicoria fue absorbida por Leroux ?
+A > Pacha *
+B > Plantation
+C > Lima
+D > Favrichon
+Anecdote: La crisis de los años treinta no afectará al éxito de la empresa : el café es demasiado caro y la achicoria es una receta.
+
+[11 - Confirmé]
+Question: ¿Qué fábrica de galletas patentada, creada en 1885, lleva el nombre de su fundador ?
+A > Jules Destrooper *
+B > Le Drean
+C > Marioni
+D > Du Moulin
+Anecdote: Con sus 160 empleados, la fábrica de galletas Jules Destrooper genera una facturación anual de aproximadamente 36 millones de euros.
+
+[12 - Confirmé]
+Question: ¿Qué pasta, comercializada por Heinz, ha sido belga desde 1972 ?
+A > Kwatta *
+B > Reese
+C > Karelea
+D > Suprema
+Anecdote: Esta marca fue fundada en 1877 por J.G. van Emden y P. de Bondt en Surinam, Sudamérica.
+
+[13 - Confirmé]
+Question: ¿Qué marca belga ofrece freidoras, gofreras y sandwicheras ?
+A > Frifri *
+B > Seb
+C > Moulinex
+D > Continental
+Anecdote: Fundada por Denis Dalcq en 1985, la marca Frifri, con sede en Courcelles, es reconocida por la calidad de sus productos.
+
+[14 - Confirmé]
+Question: ¿Qué fabricante belga es más conocido por sus chocolates de concha ?
+A > Guylian *
+B > Cailler
+C > Delisse
+D > Lindt
+Anecdote: En 2008, la empresa surcoreana Lotte Confectionery compró la empresa Guylian por 164 millones de dólares.
+
+[15 - Confirmé]
+Question: ¿Cuál fue la primera empresa valona en abrir un sitio de ventas en línea ?
+A > Etilux *
+B > Hartman
+C > Conpalux
+D > Marcassou
+Anecdote: Tomada en 1972 por su actual administrador, Didier Bronne, la empresa se especializó entonces en la fabricación de etiquetas.
+
+[16 - Confirmé]
+Question: ¿Qué marca belga ofrece chocolates con un alto estándar de calidad ?
+A > Galler *
+B > Wonka
+C > Poulain
+D > Bonneterre
+Anecdote: La compañía ofrece una variedad de docenas de barras de chocolate negro, con leche o blanco de 70 gramos.
+
+[17 - Confirmé]
+Question: ¿Qué empresa produce extractos de semilla de guisante y raíz de achicoria ?
+A > Cosucra *
+B > Spadel
+C > Lutosa
+D > Pacha
+Anecdote: Habiendo abandonado totalmente la producción de azúcar en 2003, sus productos sirven como aditivos para la industria alimentaria.
+
+[18 - Confirmé]
+Question: ¿Qué queso semiduro de abadía con corteza de naranja se vende desde 1950 ?
+A > Maredsous *
+B > Troufleur
+C > Damier
+D > Rubens
+Anecdote: El nivel de humedad del 95% favorece el desarrollo de la flora encargada de transformar la cuajada en queso.
+
+[19 - Confirmé]
+Question: ¿Qué competidor de Nutella vio detener su producción en 1990 ?
+A > Pastador *
+B > Salidou
+C > gianduia
+D > Cenovis
+Anecdote: Algunos sitios de activismo piden el regreso de la marca, volverá a los supermercados en Francia en 2013.
+
+[20 - Confirmé]
+Question: ¿Qué cerveza belga tiene la particularidad de ser servida en un vaso que hace tictac ?
+A > Kwak *
+B > Maredsous
+C > Charles-Quint
+D > Omer
+Anecdote: El nombre de la cerveza vendría del ruido que escuchamos cuando bebemos nuestro vaso seco, sugiriendo el famoso kwak.
+
+[21 - Expert]
+Question: ¿Qué empresa belga se especializa en productos ecológicos para el hogar ?
+A > Ecover *
+B > Labello
+C > Elmex
+D > Protex
+Anecdote: En 2012, Ecover adquirió Method, un jugador en el sector de limpieza ecológica en las Américas.
+
+[22 - Expert]
+Question: ¿Qué marca de cerveza lambic belga fue creada por Théophile Vossen ?
+A > Mort Subite *
+B > Lindemans
+C > Tilquin
+D > Oud Berseel
+Anecdote: El nombre Mort Subite proviene de un juego de dados o cartas, pitjesbak, que se juega en un bistró de Bruselas llamado La Cour Royale.
+
+[23 - Expert]
+Question: ¿Qué mostaza comercializa la empresa belga Bister ?
+A > L'Impériale *
+B > Maille
+C > Pommery
+D > Naturalia
+Anecdote: La empresa Bister fue creada en 1926 por Franz Bister, en ese momento especializada en el tostado de achicoria.
+
+[24 - Expert]
+Question: ¿Qué empresa belga de fabricación de neumáticos se fundó en 1877 ?
+A > Englebert *
+B > Debica
+C > Hankook
+D > Maxxis
+Anecdote: Los neumáticos Englebert participaron en 61 Grandes Premios de Fórmula 1 entre 1950 y 1958 y obtuvieron ocho victorias con Ferrari.
+
+[25 - Expert]
+Question: ¿Qué cerveza elaborada en Ninove está históricamente vinculada a la abadía de Westmalle ?
+A > Witkap Pater *
+B > Tongerlo
+C > Bornem
+D > Pater Lieven
+Anecdote: La cerveza Witkap Pater fue elaborada ya en 1929 por Hendrik Verlinden, el maestro cervecero de la cervecería De Drie Linden en Brasschaat.
+
+[26 - Expert]
+Question: ¿Qué marca antigua fabricaba motocicletas en Herstal, Bélgica ?
+A > Sarolea *
+B > Doublettrack
+C > Ridley Bikes
+D > Carad
+Anecdote: La compañía primero fabricó piezas de armas y bicicletas antes de fabricar motocicletas a partir de 1900.
+
+[27 - Expert]
+Question: ¿Qué empresa creada en Koekelberg tenía Big Nuts como su producto estrella ?
+A > Victoria *
+B > Bruyerre
+C > Clovis
+D > Meurisse
+Anecdote: Big Nuts se ofreció sucesivamente bajo las marcas Novesia-De Beukelaer, Meurisse y luego, en 2008, Côte d'Or.
+
+[28 - Expert]
+Question: ¿Qué marca se especializa en la producción de chocolate orgánico premium ?
+A > NewTree *
+B > Blanxart
+C > Kaoka
+D > Valrhona
+Anecdote: La empresa NewTree afirma ser sostenible, afirmando que sus barras de chocolate son 100% neutras en CO2.
+
+[29 - Expert]
+Question: ¿Qué empresa ubicada en Achêne ofrece aceite de colza no transgénico ?
+A > Alvenat *
+B > Jules
+C > Naturaplan
+D > Rissoline
+Anecdote: El aceite de colza es el segundo aceite comestible más consumido en Bélgica y Francia, después del girasol.
+
+[30 - Expert]
+Question: ¿Qué condimento universal es un guiño a la Ciudad Ardiente ?
+A > Pepperron *
+B > Old Bay
+C > Degusta
+D > Goya
+Anecdote: El domador de toros, el perron y la plaza son tres símbolos seculares e históricos de la ciudad de Lieja.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale dolcetto al cioccolato è avvolto in carta pergamena marrone scuro ?
+A > Chokotoff *
+B > Cha-Cha
+C > Pastador
+D > Kwatta
+Anecdote: Prodotto nello stabilimento di Hal (Belgio) sin dalla sua creazione, doveva essere prodotto in Lituania a partire dal 2012 ma rimarrà in Belgio.
+
+[2 - Débutant]
+Question: Quale azienda belga produce salse, maionese e mostarde ?
+A > Devos Lemmens *
+B > Rustica
+C > Benedicta
+D > Hellmann
+Anecdote: Chiamato anche DL, fa parte del gruppo Continental Foods e il suo sito produttivo si trova a Puurs.
+
+[3 - Débutant]
+Question: Quale marca di birra è storicamente la più grande rivale di Jupiler ?
+A > Stella Artois *
+B > Heineken
+C > Pelforth
+D > Vedett
+Anecdote: Nel 1987, il birrificio Den Hoorn (l'Horn) si è fuso con il birrificio Piedboeuf per formare il gruppo Interbrew.
+
+[4 - Débutant]
+Question: Quale delizia belga presenta strati di biscotti e caramello ?
+A > Cha Cha *
+B > Cuberdon
+C > Sugus
+D > Napoleone
+Anecdote: Commercializzato dalla fabbrica di biscotti LU, Cha-Cha è stato inventato da Paul Parein nel 1958, allora direttore della fabbrica di biscotti Parein.
+
+[5 - Débutant]
+Question: Quale distributore belga di cavi è nato da un'associazione economica ?
+A > Voo *
+B > Base
+C > Mobistar
+D > Orange
+Anecdote: Il VOOcorder non consente di conservare le registrazioni in caso di problemi, poiché non è possibile eseguire il backup.
+
+[6 - Débutant]
+Question: Quale catena di supermercati belga offre i suoi prodotti a marchio Boni ?
+A > Colruyt *
+B > Aldi
+C > Delhaize
+D > Smatch
+Anecdote: Nella maggior parte dei suoi negozi, il marchio ha un sistema di pagamento molto diverso da quello degli altri negozi.
+
+[7 - Débutant]
+Question: Quale produttore belga propone un cioccolato ricco di burro di cacao ?
+A > Callebaut *
+B > Suchard
+C > Toblerone
+D > Diana
+Anecdote: Molti professionisti che utilizzano i cioccolatini di copertura Callebaut ne apprezzano particolarmente la maneggevolezza.
+
+[8 - Débutant]
+Question: Quale marca di caffè di Liegi ha un animale come logo ?
+A > Gatto nero *
+B > Carta nera
+C > Nescafè
+D > Piantare
+Anecdote: Dobbiamo il logo del marchio Chat Noir al grafico francese Cassandre (1901-1968), pseudonimo di Adolphe Jean Marie Mouron.
+
+[9 - Débutant]
+Question: Quale marca produce un milione di praline ogni giorno a Bruxelles ?
+A > Leonidas *
+B > Guylian
+C > Neuhaus
+D > Godiva
+Anecdote: Nel 2012 il marchio contava 1.250 punti vendita (di cui 350 in Belgio e 340 in Francia) in 50 paesi.
+
+[10 - Débutant]
+Question: Quale azienda belga di produzione di cicoria è stata rilevata da Leroux ?
+A > Pacha *
+B > Plantation
+C > Lima
+D > Favrichon
+Anecdote: La crisi degli anni Trenta non intaccherà il successo dell'azienda : il caffè costa troppo e la cicoria è una ricetta.
+
+[11 - Confirmé]
+Question: Quale biscottificio brevettato, creato nel 1885, porta il nome del suo fondatore ?
+A > Jules Destrooper *
+B > Le Drean
+C > Marioni
+D > Du Moulin
+Anecdote: Con i suoi 160 dipendenti, il biscottificio Jules Destrooper genera un fatturato annuo di circa 36 milioni di euro.
+
+[12 - Confirmé]
+Question: Quale spread, commercializzato da Heinz, è belga dal 1972 ?
+A > Kwatta *
+B > Reese
+C > Karelea
+D > Suprema
+Anecdote: Questo marchio è stato fondato nel 1877 da J.G. van Emden e P. de Bondt in Suriname, Sud America.
+
+[13 - Confirmé]
+Question: Quale marchio belga offre friggitrici, piastre per waffle e macchine per sandwich ?
+A > Frifri *
+B > Seb
+C > Moulinex
+D > Continental
+Anecdote: Fondato da Denis Dalcq nel 1985, il marchio Frifri, con sede a Courcelles, è rinomato per la qualità dei suoi prodotti.
+
+[14 - Confirmé]
+Question: Quale produttore belga è meglio conosciuto per i suoi cioccolatini a conchiglia ?
+A > Guylian *
+B > Cailler
+C > Delisse
+D > Lindt
+Anecdote: Nel 2008, la società sudcoreana Lotte Confectionery ha acquistato l'azienda Guylian per 164 milioni di dollari.
+
+[15 - Confirmé]
+Question: Qual è stata la prima azienda vallone ad aprire un sito di vendita online ?
+A > Etilux *
+B > Hartman
+C > Conpalus
+D > Marcassou
+Anecdote: Rilevata nel 1972 dal suo attuale amministratore, Didier Bronne, l'azienda si specializza poi nella produzione di etichette.
+
+[16 - Confirmé]
+Question: Quale marchio belga offre cioccolatini con un elevato standard di qualità ?
+A > Galler *
+B > Wonka
+C > Poulain
+D > Bonneterre
+Anecdote: L'azienda offre una varietà di dozzine di barrette di cioccolato fondente, al latte o bianco da 70 grammi.
+
+[17 - Confirmé]
+Question: Quale azienda produce estratti di radice di cicoria e semi di pisello ?
+A > Cosucra *
+B > Spadel
+C > Lutosa
+D > Pacha
+Anecdote: Avendo completamente abbandonato la produzione di zucchero nel 2003, i suoi prodotti fungono da additivi per l'industria alimentare.
+
+[18 - Confirmé]
+Question: Quale formaggio d'abbazia semiduro con scorza d'arancia viene venduto dal 1950 ?
+A > Maredsous *
+B > Troufleur
+C > Damier
+D > Rubens
+Anecdote: Il tasso di umidità del 95% favorisce lo sviluppo della flora responsabile della trasformazione della cagliata in formaggio.
+
+[19 - Confirmé]
+Question: Quale concorrente di Nutella ha visto interrompere la produzione nel 1990 ?
+A > Pastador *
+B > Salidou
+C > Gianduia
+D > Cenovis
+Anecdote: Alcuni siti di attivismo che chiedono il ritorno del marchio, tornerà nei supermercati in Francia nel 2013.
+
+[20 - Confirmé]
+Question: Quale birra belga ha la particolarità di essere servita in un bicchiere ticchettante ?
+A > Kwak *
+B > Maredsous
+C > Charles-Quint
+D > Omer
+Anecdote: Il nome della birra deriverebbe dal rumore che sentiamo quando beviamo il nostro bicchiere asciutto, suggerendo il famoso kwak.
+
+[21 - Expert]
+Question: Quale azienda belga è specializzata in prodotti per la casa ecologici ?
+A > Ecover *
+B > Labello
+C > Elmex
+D > Protece
+Anecdote: Nel 2012 Ecover ha acquisito Method, attore nel settore del green cleaning nelle Americhe.
+
+[22 - Expert]
+Question: Quale marca di birra lambic belga è stata creata da Théophile Vossen ?
+A > Mort Subite *
+B > Lindemans
+C > Tilquin
+D > Oud Berseel
+Anecdote: Il nome Mort Subite deriva da un gioco di dadi o di carte, pitjesbak, giocato in un bistrot di Bruxelles chiamato La Cour Royale.
+
+[23 - Expert]
+Question: Quale senape viene commercializzata dall'azienda belga Bister ?
+A > L'Impériale *
+B > Maille
+C > Pommery
+D > Naturalia
+Anecdote: L'azienda Bister è stata fondata nel 1926 da Franz Bister, allora specializzato nella tostatura della cicoria.
+
+[24 - Expert]
+Question: Quale azienda produttrice di pneumatici belga è stata fondata nel 1877 ?
+A > Englebert *
+B > Debica
+C > Hankook
+D > Maxxis
+Anecdote: Gli pneumatici Englebert hanno preso parte a 61 Gran Premi di Formula 1 dal 1950 al 1958 e hanno ottenuto otto vittorie con la Ferrari.
+
+[25 - Expert]
+Question: Quale birra prodotta a Ninove è storicamente legata all'Abbazia di Westmalle ?
+A > Witkap Pater *
+B > Tongerlo
+C > Bornem
+D > Pater Lieven
+Anecdote: La birra Witkap Pater è stata prodotta già nel 1929 da Hendrik Verlinden, il mastro birraio del birrificio De Drie Linden a Brasschaat.
+
+[26 - Expert]
+Question: Quale vecchio marchio produceva motociclette a Herstal, in Belgio ?
+A > Sarolea *
+B > Doublettrack
+C > Ridley Bikes
+D > Carad
+Anecdote: L'azienda produceva per la prima volta parti di armi e biciclette prima di produrre motociclette dal 1900.
+
+[27 - Expert]
+Question: Quale azienda creata a Koekelberg aveva Big Nuts come prodotto di punta ?
+A > Victoria *
+B > Bruyerre
+C > Clovis
+D > Meurisse
+Anecdote: Big Nuts è stato offerto successivamente con i marchi Novesia-De Beukelaer, Meurisse e poi, nel 2008, Côte d'Or.
+
+[28 - Expert]
+Question: Quale marchio è specializzato nella produzione di cioccolato biologico premium ?
+A > NewTree *
+B > Blancart
+C > Kaoka
+D > Valrhona
+Anecdote: L'azienda NewTree afferma di essere sostenibile, affermando che le sue barrette di cioccolato sono neutre al 100% in termini di CO2.
+
+[29 - Expert]
+Question: Quale azienda con sede a Achêne offre olio di colza non OGM ?
+A > Alvenat *
+B > Jules
+C > Naturaplan
+D > Rissoline
+Anecdote: L'olio di colza è il secondo olio commestibile più consumato in Belgio e Francia, dopo il girasole.
+
+[30 - Expert]
+Question: Quale condimento universale è un cenno alla città in fiamme ?
+A > Pepperron *
+B > Old Bay
+C > Degusta
+D > Goya
+Anecdote: Il Bull Tamer, il Perron e la Square sono tre simboli secolari e storici della città di Liegi.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke chocoladetraktatie is verpakt in donkerbruin perkamentpapier ?
+A > Chokotoff *
+B > Cha-Cha
+C > Pastador
+D > Kwatta
+Anecdote: Geproduceerd in de Hal-fabriek (België) sinds de oprichting, zou het vanaf 2012 in Litouwen worden geproduceerd, maar het zal in België blijven.
+
+[2 - Débutant]
+Question: Welk Belgisch bedrijf produceert sauzen, mayonaise en mosterd ?
+A > Devos Lemmens *
+B > Rustica
+C > Benedicta
+D > Hellmann
+Anecdote: Ook wel DL genoemd, maakt deel uit van de Continental Foods-groep en heeft een productielocatie in Puurs.
+
+[3 - Débutant]
+Question: Welk biermerk is historisch gezien de grootste rivaal van Jupiler ?
+A > Stella Artois *
+B > Heineken
+C > Pelforth
+D > Vedett
+Anecdote: In 1987 fuseerde brouwerij Den Hoorn (de Hoorn) met brouwerij Piedboeuf tot de Interbrew-groep.
+
+[4 - Débutant]
+Question: Welke Belgische lekkernij heeft laagjes koekjes en karamel ?
+A > Cha Cha *
+B > Cuberdon
+C > Sugus
+D > Napoleon
+Anecdote: Op de markt gebracht door de LU koekjesfabriek, werd Cha-Cha uitgevonden door Paul Parein in 1958, toen directeur van de Parein koekjesfabriek.
+
+[5 - Débutant]
+Question: Welke Belgische kabeldistributeur is geboren uit een economische vereniging ?
+A > Voo *
+B > Base
+C > Mobistar
+D > Orange
+Anecdote: De VOOcorder staat het bewaren van opnamen bij een probleem niet toe, aangezien er geen back-up mogelijk is.
+
+[6 - Débutant]
+Question: Welke Belgische supermarktketen biedt zijn producten aan onder het merk Boni ?
+A > Colruyt *
+B > Aldi
+C > Delhaize
+D > Smatch
+Anecdote: In de meeste van haar winkels heeft het merk een kassasysteem dat heel anders is dan dat van andere winkels.
+
+[7 - Débutant]
+Question: Welke Belgische fabrikant biedt een chocolade aan die rijk is aan cacaoboter ?
+A > Callebaut *
+B > Suchard
+C > Toblerone
+D > Diana
+Anecdote: Veel professionals die Callebaut couverture chocolaatjes gebruiken, waarderen vooral hun hanteerbaarheid.
+
+[8 - Débutant]
+Question: Welk koffiemerk uit Luik heeft een dier als logo ?
+A > Zwarte kat *
+B > Zwarte kaart
+C > Nescafé
+D > Planten
+Anecdote: Het logo van het merk Chat Noir hebben we te danken aan de Franse grafisch ontwerper Cassandre (1901-1968), pseudoniem van Adolphe Jean Marie Mouron.
+
+[9 - Débutant]
+Question: Welk merk maakt elke dag een miljoen pralines in Brussel ?
+A > Leonidas *
+B > Guylian
+C > Neuhaus
+D > Godiva
+Anecdote: In 2012 had het merk 1.250 verkooppunten (waarvan 350 winkels in België en 340 in Frankrijk) in 50 landen.
+
+[10 - Débutant]
+Question: Welk Belgisch witlofproductiebedrijf werd door Leroux overgenomen ?
+A > Pacha *
+B > Plantation
+C > Lima
+D > Favrichon
+Anecdote: De crisis van de jaren dertig zal het succes van het bedrijf niet aantasten : de koffie is te duur en de witlof is een recept.
+
+[11 - Confirmé]
+Question: Welke gepatenteerde koekjesfabriek, opgericht in 1885, draagt de naam van de oprichter ?
+A > Jules Destrooper *
+B > Le Drean
+C > Marioni
+D > Du Moulin
+Anecdote: Met zijn 160 medewerkers realiseert koekjesfabriek Jules Destrooper een jaaromzet van ongeveer 36 miljoen euro.
+
+[12 - Confirmé]
+Question: Welke spread, op de markt gebracht door Heinz, is Belgisch sinds 1972 ?
+A > Kwatta *
+B > Reese
+C > Karelea
+D > Suprema
+Anecdote: Dit merk is in 1877 opgericht door J.G. van Emden en P. de Bondt in Suriname, Zuid-Amerika.
+
+[13 - Confirmé]
+Question: Welk Belgisch merk biedt friteuses, wafelijzers en tosti-ijzers aan ?
+A > Frifri *
+B > Seb
+C > Moulinex
+D > Continental
+Anecdote: Het merk Frifri, met hoofdzetel in Courcelles, opgericht door Denis Dalcq in 1985, staat bekend om de kwaliteit van zijn producten.
+
+[14 - Confirmé]
+Question: Welke Belgische fabrikant staat vooral bekend om zijn schelpchocolade ?
+A > Guylian *
+B > Cailler
+C > Delisse
+D > Lindt
+Anecdote: In 2008 kocht het Zuid-Koreaanse bedrijf Lotte Confectionery het Guylian-bedrijf voor 164 miljoen dollar.
+
+[15 - Confirmé]
+Question: Wat was het eerste Waalse bedrijf dat een online verkoopsite opende ?
+A > Etilux *
+B > Hartman
+C > Conpalux
+D > Marcassou
+Anecdote: In 1972 overgenomen door de huidige beheerder, Didier Bronne, specialiseerde het bedrijf zich toen in de productie van etiketten.
+
+[16 - Confirmé]
+Question: Welk Belgisch merk biedt pralines van hoge kwaliteit aan ?
+A > Galler *
+B > Wonka
+C > Poulain
+D > Bonneterre
+Anecdote: Het bedrijf biedt een variëteit aan van tientallen 70 gram pure, melk of witte chocoladerepen.
+
+[17 - Confirmé]
+Question: Welk bedrijf produceert extracten van cichoreiwortel en erwtenzaad ?
+A > Cosucra *
+B > Spadel
+C > Lutosa
+D > Pacha
+Anecdote: Nadat de productie van suiker in 2003 volledig was stopgezet, dienen haar producten als additieven voor de voedingsindustrie.
+
+[18 - Confirmé]
+Question: Welke halfharde abdijkaas met sinaasappelschil wordt er sinds 1950 verkocht ?
+A > Maredsous *
+B > Troufleur
+C > Damier
+D > Rubens
+Anecdote: De vochtigheidsgraad van 95% bevordert de ontwikkeling van de flora die verantwoordelijk is voor het omzetten van de wrongel in kaas.
+
+[19 - Confirmé]
+Question: Welke Nutella-concurrent zag zijn productie stoppen in 1990 ?
+A > Pastador *
+B > Salidou
+C > Gianduia
+D > Cenovis
+Anecdote: Sommige activismesites die oproepen tot de terugkeer van het merk, zal in 2013 terugkeren naar supermarkten in Frankrijk.
+
+[20 - Confirmé]
+Question: Welk Belgisch bier heeft de bijzonderheid om geserveerd te worden in een tikkend glas ?
+A > Kwak *
+B > Maredsous
+C > Charles-Quint
+D > Omer
+Anecdote: De naam van het bier zou komen van het geluid dat we horen als we ons glas droog drinken, wat de beroemde kwak suggereert.
+
+[21 - Expert]
+Question: Welk Belgisch bedrijf is gespecialiseerd in ecologische huishoudelijke producten ?
+A > Ecover *
+B > Labello
+C > Elmex
+D > Protex
+Anecdote: In 2012 nam Ecover Method over, een speler in de groene schoonmaaksector in Amerika.
+
+[22 - Expert]
+Question: Welk merk Belgisch lambiekbier werd gecreëerd door Théophile Vossen ?
+A > Mort Subite *
+B > Lindemans
+C > Tilquin
+D > Oud Berseel
+Anecdote: De naam Mort Subite komt van een dobbel- of kaartspel, pitjesbak, gespeeld in een Brusselse bistro genaamd La Cour Royale.
+
+[23 - Expert]
+Question: Welke mosterd wordt op de markt gebracht door het Belgische bedrijf Bister ?
+A > L'Impériale *
+B > Maille
+C > Pommery
+D > Naturalia
+Anecdote: Het bedrijf Bister werd in 1926 opgericht door Franz Bister, destijds gespecialiseerd in het branden van witlof.
+
+[24 - Expert]
+Question: Welk Belgisch bandenfabrikant werd opgericht in 1877 ?
+A > Engelbert *
+B > Debica
+C > Hankook
+D > Maxxis
+Anecdote: Englebert-banden namen van 1950 tot 1958 deel aan 61 Formule 1 Grands Prix en wonnen acht overwinningen met Ferrari.
+
+[25 - Expert]
+Question: Welk bier dat in Ninove wordt gebrouwen, is historisch verbonden met de abdij van Westmalle ?
+A > Witkap Pater *
+B > Tongerlo
+C > Bornem
+D > Pater Lieven
+Anecdote: Witkap Pater bier werd al in 1929 gebrouwen door Hendrik Verlinden, de meesterbrouwer van brouwerij De Drie Linden in Brasschaat.
+
+[26 - Expert]
+Question: Welk oud merk maakte motorfietsen in Herstal, België ?
+A > Sarolea *
+B > Doublettrack
+C > Ridley Bikes
+D > Carad
+Anecdote: Het bedrijf maakte eerst wapenonderdelen en fietsen voordat het vanaf 1900 motorfietsen maakte.
+
+[27 - Expert]
+Question: Welk bedrijf opgericht in Koekelberg had Big Nuts als paradepaardje ?
+A > Victoria *
+B > Bruyerre
+C > Clovis
+D > Meurisse
+Anecdote: Big Nuts werd achtereenvolgens aangeboden onder de merken Novesia-De Beukelaer, Meurisse en vervolgens, in 2008, Côte d'Or.
+
+[28 - Expert]
+Question: Welk merk is gespecialiseerd in de productie van premium biologische chocolade ?
+A > NewTree *
+B > Blanxart
+C > Kaoka
+D > Valrhona
+Anecdote: Het bedrijf NewTree beweert duurzaam te zijn en beweert dat zijn chocoladerepen 100% CO2-neutraal zijn.
+
+[29 - Expert]
+Question: Welk bedrijf in Achêne biedt niet-ggo-koolzaadolie aan ?
+A > Alvenat *
+B > Jules
+C > Naturaplan
+D > Rissoline
+Anecdote: Koolzaadolie is de tweede meest geconsumeerde eetbare olie in België en Frankrijk, na zonnebloem.
+
+[30 - Expert]
+Question: Welke universele smaakmaker is een knipoog naar de brandende stad ?
+A > Pepperron *
+B > Old Bay
+C > Degusta
+D > Goya
+Anecdote: De Bull Tamer, de Perron en het plein zijn drie seculiere en historische symbolen van de stad Luik.
+
+* = Bonne réponse

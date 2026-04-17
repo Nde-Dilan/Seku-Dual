@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Géo du globe
+** [ Une écriture de la terre ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel pont de Florence est aussi une rue piétonne et une galerie marchande ?
+A > Ponte Vecchio *
+B > Santa Trinita
+C > San Niccolo
+D > Vittoria
+Anecdote: Haut lieu de la joaillerie et de l'orfèvrerie de luxe de la ville et de l'Italie, il traverse le fleuve Arno à son point le plus étroit.
+
+[2 - Débutant]
+Question: Quelle mer les Grecs connaissent-ils sous le nom de Pont Euxin ?
+A > Mer Noire *
+B > Mer Égée
+C > Mer Adriatique
+D > Mer Ionienne
+Anecdote: L'adjectif correspondant à la mer Noire est pontique, qui vient du nom antique de cette mer, le Pont Euxin.
+
+[3 - Débutant]
+Question: Quel est le pourcentage d'occupation des mers sur la surface du globe ?
+A > 70 % *
+B > 60 %
+C > 50 %
+D > 80 %
+Anecdote: Sur Terre, l'océan Mondial est communément divisé en cinq océans : Pacifique, Atlantique, Arctique, Austral et Indien.
+
+[4 - Débutant]
+Question: Quelle est la nationalité de la presqu'île du Yucatan, dont la capitale est Mérida ?
+A > Mexicaine *
+B > Cubaine
+C > Colombienne
+D > Bolivienne
+Anecdote: Le Yucatan s'étend sur 38 402 km2 et est bordé par les États de Campeche au sud-ouest et de Quintana Roo à l'est.
+
+[5 - Débutant]
+Question: Quel est, avec ses 7 025 kilomètres, le plus long fleuve au monde ?
+A > Amazone *
+B > Colorado
+C > Saint-Laurent
+D > Danube
+Anecdote: Le fleuve prend sa source dans les Andes, traverse le Pérou, la Colombie et le Brésil, et se jette ensuite dans l'océan Atlantique.
+
+[6 - Débutant]
+Question: Quelle ville portugaise située au bord du Douro a donné son nom à un vin apéritif ?
+A > Porto *
+B > Madère
+C > Dao
+D > Douro
+Anecdote: Le porto est un vin muté portugais, produit uniquement dans la région du Haut Douro, à 100 km en amont de la ville de Porto.
+
+[7 - Débutant]
+Question: Quel viaduc conçu par Norman Foster surplombe la vallée du Tarn ?
+A > Viaduc de Millau *
+B > Viaduc de Gien
+C > Viaduc de Ventabren
+D > Viaduc du Viaur
+Anecdote: Maillon de l'autoroute A75 reliant Clermont-Ferrand à Béziers, ce projet a nécessité 13 ans d'études techniques et financières.
+
+[8 - Débutant]
+Question: Dans quel département français se trouvent les villes de Quimper, Brest et Morlaix ?
+A > Finistère *
+B > Aveyron
+C > Morbihan
+D > Charente
+Anecdote: Le Finistère, situé à l'extrémité ouest de la Bretagne, est bordé par la Manche, la Mer Celtique et l'océan Atlantique.
+
+[9 - Débutant]
+Question: En géographie, quel cours d'eau, grossi par ses affluents, va se jeter dans la mer ?
+A > Fleuve *
+B > Rivière
+C > Ruisseau
+D > Torrent
+Anecdote: Les trois plus longs fleuves au monde sont le Nil avec 6 718 km, l'Amazone avec 6 500 km et le Yangtsé avec 6 300 km.
+
+[10 - Débutant]
+Question: Sur quelle île se trouvait le colosse de la série des sept merveilles du monde ?
+A > Rhodes *
+B > Mykonos
+C > Kassos
+D > Lipsi
+Anecdote: Le colosse de Rhodes était une statue d'Hélios, le dieu Soleil, de trente mètres de haut en bronze, oeuvre de Charès de Lindos.
+
+[11 - Confirmé]
+Question: Face aux côtes de quel pays se déploie dans l'Océan Indien l'archipel de Zanzibar ?
+A > Tanzanie *
+B > Cameroun
+C > Malawi
+D > Botswana
+Anecdote: Le nom de Zanzibar a été donné au Moyen Âge par les navigateurs perses qui désignaient comme Zangibar la terre des noirs.
+
+[12 - Confirmé]
+Question: À l'est de quel État américain se dresse le massif de la Sierra Nevada ?
+A > Californie *
+B > Colorado
+C > Floride
+D > Géorgie
+Anecdote: La chaîne offre plusieurs parcs naturels dont le Yosemite, renommé pour ses forêts, ses cascades et ses falaises granitiques.
+
+[13 - Confirmé]
+Question: Sur quelle île se rendent les vedettes en partance de la pointe de l'Arcouest ?
+A > Île de Bréhat *
+B > Île de Ré
+C > Ouessant
+D > Groix
+Anecdote: L'île possède une seule véritable plage, celle du Guerzido, en arc de cercle, tapissée de sable rose et entourée de rochers granitiques.
+
+[14 - Confirmé]
+Question: Quel est le plus grand département français en terme de superficie ?
+A > Guyane *
+B > Martinique
+C > Guadeloupe
+D > La Réunion
+Anecdote: C'est le seul territoire continental de France en Amérique du Sud et le dernier territoire français en Amérique continentale.
+
+[15 - Confirmé]
+Question: Quel est le troisième pays qui, avec la Corée et le Japon, donne sur la mer du Japon ?
+A > Russie *
+B > Australie
+C > Inde
+D > Pakistan
+Anecdote: Au cours des siècles, cette mer s'est appelée mer de l'Est, mer de Corée, mer du Japon ou encore mer Orientale.
+
+[16 - Confirmé]
+Question: Quel volcan culminant à 3 330 mètres d'altitude est le plus grand d'Europe ?
+A > Etna *
+B > Popocatepetl
+C > Krakatoa
+D > Stromboli
+Anecdote: Il est le plus haut volcan actif d'Europe et l'un des plus actifs du monde avec presque cent éruptions au cours du XXe siècle.
+
+[17 - Confirmé]
+Question: Quelle région autonome d'Italie est aussi la plus grande île de la Méditerranée ?
+A > Sicile *
+B > Sardaigne
+C > Toscane
+D > Lombardie
+Anecdote: La Sicile est également la seule région italienne à compter deux des dix villes les plus peuplées du pays : Palerme et Catane.
+
+[18 - Confirmé]
+Question: Avec lequel de ces pays la république islamique d'Iran n'a-t-elle pas de frontière ?
+A > Syrie *
+B > Irak
+C > Turquie
+D > Afghanistan
+Anecdote: L'Iran est un pays fortement diversifié tant sur le plan des grands ensembles naturels que de sa population et sa culture.
+
+[19 - Confirmé]
+Question: Sur quel continent coule le fleuve Amour, qui se jette dans le détroit de Tatarie ?
+A > Asie *
+B > Europe
+C > Afrique
+D > Océanie
+Anecdote: Long de 4 354 kilomètres, une grande partie du cours du fleuve Amour marque la frontière entre l'extrême-orient russe et la Chine.
+
+[20 - Confirmé]
+Question: Quel fleuve né au Tibet forme un immense delta avant de se jeter dans la mer de Chine ?
+A > Mékong *
+B > Gange
+C > Tigre
+D > Euphrate
+Anecdote: Le fleuve est utilisé pour l'irrigation, comme réceptacle de systèmes de drainage et d'eaux usées, pour la pêche et la pisciculture.
+
+[21 - Expert]
+Question: Quelle capitale de l'Irlande du Nord possède officiellement le statut de cité ?
+A > Belfast *
+B > Derry
+C > Larne
+D > Bangor
+Anecdote: Belfast a été un centre important dans l'industrialisation du lin, du tabac et des chantiers navals, avec la construction du Titanic.
+
+[22 - Expert]
+Question: Quelle rivière longue de 51 kilomètres relie le Lac Sainte-Claire au Lac Érié ?
+A > Détroit *
+B > Kazan
+C > Bonnet Plume
+D > Mattawa
+Anecdote: Aujourd'hui au patrimoine canadien, la rivière Détroit fournit l'eau potable pour plus de cinq millions de personnes.
+
+[23 - Expert]
+Question: Dans quelle région du Portugal peut-on atterrir à l'aéroport international de Faro ?
+A > Algarve *
+B > Alentejo
+C > Açores
+D > Madère
+Anecdote: Le trafic 2007 a atteint 5,5 millions de passagers, classant Faro au second rang des aéroports portugais après Lisbonne-H. Delgado.
+
+[24 - Expert]
+Question: Dans quel pays se trouvent les déserts Victoria, Simson et Gibson ?
+A > Australie *
+B > Chine
+C > Malaisie
+D > Russie
+Anecdote: Le grand désert Victoria fut traversé pour la première fois en 1875 par l'explorateur britannique Ernest Giles.
+
+[25 - Expert]
+Question: Quelle vague déferlante est capable de remonter l'estuaire d'un fleuve ?
+A > Mascaret *
+B > Tsunami
+C > Tourbillon
+D > Atoll
+Anecdote: Ce phénomène de brusque surélévation de l'eau est provoqué par l'onde de la marée montante lors des grandes marées.
+
+[26 - Expert]
+Question: Quelles sont les plus célèbres îles appartenant à la République d'Équateur ?
+A > Galapagos *
+B > Kouriles
+C > San Juan
+D > Mariannes
+Anecdote: L'archipel des îles Galapagos se compose d'une quarantaine d'îles volcaniques formant une province de l'Équateur depuis 1832.
+
+[27 - Expert]
+Question: À l'embouchure de quel fleuve est bâtie la ville portugaise de Lisbonne ?
+A > Tage *
+B > Èbre
+C > Guadalquivir
+D > Douro
+Anecdote: Lisbonne est située entre la côte de l'océan Atlantique à l'ouest et la mer de paille à l'est, dans laquelle se jette le Tage.
+
+[28 - Expert]
+Question: Quelle est la ville de plus d'un million d'habitants la plus septentrionale au monde ?
+A > Saint-Petersbourg *
+B > Kiev
+C > Minsk
+D > Mourmansk
+Anecdote: Saint-Petersbourg est située dans le nord-ouest du pays sur le delta de la Neva, au fond du golfe de Finlande, dans la mer Baltique.
+
+[29 - Expert]
+Question: Dans quelle région d'Espagne se trouve Saint-Jacques-de-Compostelle ?
+A > Galice *
+B > Catalogne
+C > Asturies
+D > Andalousie
+Anecdote: Le pèlerinage sur le tombeau supposé de Jacques, fils de Zébédée, était un des plus importants de la Chrétienté au Moyen Âge.
+
+[30 - Expert]
+Question: Sur quelle île peut-on aller bronzer sur les plages de Saint-Florent ?
+A > Corse *
+B > Mayotte
+C > Martinique
+D > La Réunion
+Anecdote: Capitale de l'ancienne province de Nebbio, l'ancienne cité génoise est bâtie au fond du golfe de Saint-Florent.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which bridge in Florence is also a pedestrian street and a shopping arcade ?
+A > Ponte Vecchio *
+B > santa trinita
+C > San Niccolo
+D > Victoria
+Anecdote: A mecca for luxury jewelry and goldsmithing in the city and in Italy, it crosses the Arno River at its narrowest point.
+
+[2 - Débutant]
+Question: What sea do the Greeks know as Pont Euxin ?
+A > Black Sea *
+B > Aegean Sea
+C > Adriatic Sea
+D > Ionian Sea
+Anecdote: The adjective corresponding to the Black Sea is Pontic, which comes from the ancient name of this sea, Pont Euxin.
+
+[3 - Débutant]
+Question: What is the percentage of occupation of the seas on the surface of the globe ?
+A > 70% *
+B > 60%
+C > 50%
+D > 80%
+Anecdote: On Earth, the World Ocean is commonly divided into five oceans : Pacific, Atlantic, Arctic, Southern, and Indian.
+
+[4 - Débutant]
+Question: What is the nationality of the Yucatan peninsula, whose capital is Mérida ?
+A > Mexican *
+B > Cuban
+C > Colombian
+D > Bolivian
+Anecdote: The Yucatan covers 38,402 km2 and is bordered by the states of Campeche to the southwest and Quintana Roo to the east.
+
+[5 - Débutant]
+Question: What is, at 7,025 kilometres, the longest river in the world ?
+A > Amazon *
+B > colorado
+C > St. Lawrence
+D > danube
+Anecdote: The river originates in the Andes, crosses Peru, Colombia and Brazil, and then empties into the Atlantic Ocean.
+
+[6 - Débutant]
+Question: Which Portuguese town on the banks of the Douro gave its name to an aperitif wine ?
+A > Oporto *
+B > Madeira
+C > dao
+D > Douro
+Anecdote: Port is a Portuguese fortified wine, produced only in the Upper Douro region, 100 km upstream from the city of Porto.
+
+[7 - Débutant]
+Question: Which viaduct designed by Norman Foster overlooks the Tarn valley ?
+A > Millau Viaduct *
+B > Gien Viaduct
+C > Ventabren Viaduct
+D > Viaur Viaduct
+Anecdote: A link in the A75 motorway linking Clermont-Ferrand to Béziers, this project required 13 years of technical and financial studies.
+
+[8 - Débutant]
+Question: In which French department are the cities of Quimper, Brest and Morlaix located ?
+A > Finistere *
+B > Aveyron
+C > Morbihan
+D > Charente
+Anecdote: Finistère, located at the western end of Brittany, is bordered by the English Channel, the Celtic Sea and the Atlantic Ocean.
+
+[9 - Débutant]
+Question: In geography, what stream, swollen by its tributaries, will flow into the sea ?
+A > river *
+B > River
+C > Stream
+D > Torrent
+Anecdote: The three longest rivers in the world are the Nile with 6,718 km, the Amazon with 6,500 km and the Yangtze with 6,300 km.
+
+[10 - Débutant]
+Question: On which island was the colossus belonging to the series of the seven wonders of the world ?
+A > Rhodos *
+B > Mykonos
+C > Kasos
+D > Lipsi
+Anecdote: The Colossus of Rhodes was a bronze statue of Helios, the Sun God, thirty meters high, the work of Chares of Lindos.
+
+[11 - Confirmé]
+Question: Facing the coasts of which country in the Indian Ocean is the archipelago of Zanzibar ?
+A > Tanzania *
+B > Cameroon
+C > Malawi
+D > Botswana
+Anecdote: The name Zanzibar was given in the Middle Ages by Persian navigators who designated Zangibar as the land of the blacks.
+
+[12 - Confirmé]
+Question: To the east of which U.S. state is the Sierra Nevada Mountains ?
+A > California *
+B > colorado
+C > Florida
+D > Georgia
+Anecdote: The chain offers several natural parks including Yosemite, renowned for its forests, waterfalls and granite cliffs.
+
+[13 - Confirmé]
+Question: On which island do the speedboats go from the tip of Arcouest ?
+A > Island of Brehat *
+B > Island of Re
+C > Ushant
+D > groix
+Anecdote: The island has only one real beach, that of Guerzido, in an arc, covered with pink sand and surrounded by granite rocks.
+
+[14 - Confirmé]
+Question: What is the largest French department in terms of area ?
+A > Guyana *
+B > Martinique
+C > Guadeloupe
+D > Reunion
+Anecdote: It is the only continental territory of France in South America and the last French territory in continental America.
+
+[15 - Confirmé]
+Question: What is the third country that, along with Korea and Japan, faces the Sea of Japan ?
+A > Russia *
+B > Australia
+C > India
+D > pakistan
+Anecdote: Over the centuries, this sea has been called the East Sea, the Sea of Korea, the Sea of Japan or the Eastern Sea.
+
+[16 - Confirmé]
+Question: Which volcano culminating at 3,330 meters above sea level is the largest in Europe ?
+A > Etna *
+B > Popocatepetl
+C > krakatoa
+D > Stromboli
+Anecdote: It is the highest active volcano in Europe and one of the most active in the world with almost a hundred eruptions during the 20th century.
+
+[17 - Confirmé]
+Question: Which autonomous region of Italy is also the largest island in the Mediterranean ?
+A > Sicily *
+B > Sardinia
+C > Tuscany
+D > Lombardy
+Anecdote: Sicily is also the only Italian region to have two of the ten most populous cities in the country : Palermo and Catania.
+
+[18 - Confirmé]
+Question: Which of these countries does the Islamic Republic of Iran have no border with ?
+A > Syria *
+B > Iraq
+C > Turkey
+D > Afghanistan
+Anecdote: Iran is a highly diversified country both in terms of large natural areas and its population and culture.
+
+[19 - Confirmé]
+Question: On which continent flows the Amur River, which flows into the Tatar Strait ?
+A > Asia *
+B > Europa
+C > Africa
+D > Oceania
+Anecdote: 4,354 kilometers long, a large part of the course of the Amur River marks the border between the Russian Far East and China.
+
+[20 - Confirmé]
+Question: Which river born in Tibet forms an immense delta before flowing into the China Sea ?
+A > Mekong *
+B > Ganges
+C > tiger
+D > Euphrates
+Anecdote: The river is used for irrigation, as a receptacle for drainage and waste water systems, for fishing and fish farming.
+
+[21 - Expert]
+Question: Which capital of Northern Ireland officially has city status ?
+A > Belfast *
+B > derry
+C > Larn
+D > bangor
+Anecdote: Belfast was an important center in the industrialization of flax, tobacco and shipyards, with the construction of the Titanic.
+
+[22 - Expert]
+Question: Which 51 kilometer long river connects Lake St. Clair to Lake Erie ?
+A > Detroit *
+B > kazan
+C > Feather Beanie
+D > Matawa
+Anecdote: Now a Canadian Heritage Site, the Detroit River provides drinking water for more than five million people.
+
+[23 - Expert]
+Question: In which region of Portugal can I land at Faro International Airport ?
+A > Algarve *
+B > Alentejo
+C > Azores
+D > Madeira
+Anecdote: Traffic in 2007 reached 5.5 million passengers, ranking Faro as the second portuguese airport after Lisbon-H. Delgado.
+
+[24 - Expert]
+Question: In which country are the Victoria, Simson and Gibson deserts located ?
+A > Australia *
+B > China
+C > Malaysia
+D > Russia
+Anecdote: The Great Victoria Desert was first traversed in 1875 by British explorer Ernest Giles.
+
+[25 - Expert]
+Question: What breaking wave is able to travel up the estuary of a river ?
+A > tidal wave *
+B > tsunami
+C > Tourbillon
+D > Atoll
+Anecdote: This phenomenon of sudden elevation of the water is caused by the wave of the rising tide during high tides.
+
+[26 - Expert]
+Question: What are the most famous islands belonging to the Republic of Ecuador ?
+A > Galapagos *
+B > Kurils
+C > San Juan
+D > Marianas
+Anecdote: The Galapagos Islands archipelago consists of about forty volcanic islands forming a province of Ecuador since 1832.
+
+[27 - Expert]
+Question: At the mouth of which river is the Portuguese city of Lisbon built ?
+A > Tagus *
+B > river ebro
+C > Guadalquivir
+D > Douro
+Anecdote: Lisbon is located between the coast of the Atlantic Ocean to the west and the sea of \u200b\u200bstraw to the east, into which the Tagus flows.
+
+[28 - Expert]
+Question: What is the northernmost city of more than a million people in the world ?
+A > Saint-Petersburg *
+B > Kyiv
+C > Minsk
+D > Murmansk
+Anecdote: Saint Petersburg is located in the northwest of the country on the Neva delta, at the bottom of the Gulf of Finland, in the Baltic Sea.
+
+[29 - Expert]
+Question: In which region of Spain is Santiago de Compostela located ?
+A > Galicia *
+B > Catalonia
+C > Asturias
+D > Andalusia
+Anecdote: The pilgrimage to the supposed tomb of James, son of Zebedee, was one of the most important of Christianity in the Middle Ages.
+
+[30 - Expert]
+Question: On which island can you go sunbathing on the beaches of Saint-Florent ?
+A > Corsica *
+B > Mayotte
+C > Martinique
+D > Reunion
+Anecdote: Capital of the former province of Nebbio, the ancient Genoese city is built at the bottom of the Gulf of Saint-Florent.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Brücke in Florenz ist gleichzeitig eine Fußgängerzone und eine Einkaufspassage ?
+A > Ponte Vecchio *
+B > Heilige Dreifaltigkeit
+C > San Niccolò
+D > Viktoria
+Anecdote: Als Mekka für Luxusschmuck und Goldschmiedekunst in der Stadt und in Italien überquert sie den Fluss Arno an seiner schmalsten Stelle.
+
+[2 - Débutant]
+Question: Welches Meer kennen die Griechen als Pont Euxin ?
+A > Schwarzes Meer *
+B > Ägäis
+C > Adriatisches Meer
+D > Ionisches Meer
+Anecdote: Das Adjektiv, das dem Schwarzen Meer entspricht, ist pontisch, was von dem alten Namen dieses Meeres, Pont Euxin, stammt.
+
+[3 - Débutant]
+Question: Wie hoch ist der Prozentsatz der Besetzung der Meere auf der Erdoberfläche ?
+A > 70 % *
+B > 60 %
+C > 50 %
+D > 80 %
+Anecdote: Auf der Erde wird der Weltozean üblicherweise in fünf Ozeane unterteilt : Pazifik, Atlantik, Arktis, Süd und Indisch.
+
+[4 - Débutant]
+Question: Welche Nationalität hat die Halbinsel Yucatan, deren Hauptstadt Mérida ist ?
+A > Mexikanisch *
+B > kubanisch
+C > kolumbianisch
+D > bolivianisch
+Anecdote: Yucatan umfasst 38.
+
+[5 - Débutant]
+Question: Was ist mit 7.025 Kilometern der längste Fluss der Welt ?
+A > Amazonas *
+B > Colorado
+C > St. Laurentius
+D > donau
+Anecdote: Der Fluss entspringt in den Anden, durchquert Peru, Kolumbien und Brasilien und mündet dann in den Atlantischen Ozean.
+
+[6 - Débutant]
+Question: Welche portugiesische Stadt am Ufer des Douro gab einem Aperitifwein seinen Namen ?
+A > Porto *
+B > Madeira
+C > dao
+D > Douro
+Anecdote: Portwein ist ein portugiesischer Likörwein, der nur in der Region Upper Douro, 100 km stromaufwärts von der Stadt Porto, hergestellt wird.
+
+[7 - Débutant]
+Question: Welcher von Norman Foster entworfene Viadukt überblickt das Tarn-Tal ?
+A > Viadukt von Millau *
+B > Gien-Viadukt
+C > Ventabren-Viadukt
+D > Viaur-Viadukt
+Anecdote: Dieses Projekt, eine Verbindung der Autobahn A75, die Clermont-Ferrand mit Béziers verbindet, erforderte 13 Jahre technischer und finanzieller Studien.
+
+[8 - Débutant]
+Question: In welchem französischen Departement liegen die Städte Quimper, Brest und Morlaix ?
+A > Finistère *
+B > Aveyron
+C > Morbihan
+D > Charente
+Anecdote: Finistère, am westlichen Ende der Bretagne gelegen, wird vom Ärmelkanal, der Keltischen See und dem Atlantischen Ozean begrenzt.
+
+[9 - Débutant]
+Question: In der Geographie, welcher Strom, der von seinen Nebenflüssen angeschwollen ist, wird ins Meer fließen ?
+A > Fluss *
+B > Fluss
+C > Streamen
+D > Strom
+Anecdote: Die drei längsten Flüsse der Welt sind der Nil mit 6.
+
+[10 - Débutant]
+Question: Auf welcher Insel befand sich der Koloss aus der Reihe der sieben Weltwunder ?
+A > Rhodos *
+B > Mykonos
+C > Kasos
+D > Lipsi
+Anecdote: Der Koloss von Rhodos war eine dreißig Meter hohe Bronzestatue von Helios, dem Sonnengott, das Werk von Chares von Lindos.
+
+[11 - Confirmé]
+Question: Vor der Küste welchen Landes im Indischen Ozean liegt die Inselgruppe Sansibar ?
+A > Tansania *
+B > Kamerun
+C > Malawi
+D > Botsuana
+Anecdote: Der Name Sansibar wurde im Mittelalter von persischen Seefahrern vergeben, die Sangibar als das Land der Schwarzen bezeichneten.
+
+[12 - Confirmé]
+Question: Östlich von welchem US-Bundesstaat liegt die Sierra Nevada ?
+A > Kalifornien *
+B > Colorado
+C > Florida
+D > Georgien
+Anecdote: Die Kette bietet mehrere Naturparks, darunter Yosemite, das für seine Wälder, Wasserfälle und Granitfelsen bekannt ist.
+
+[13 - Confirmé]
+Question: Auf welcher Insel fahren die Schnellboote von der Spitze von Arcouest ab ?
+A > Insel Brehat *
+B > Insel Re
+C > Uschant
+D > groix
+Anecdote: Die Insel hat nur einen echten Strand, den von Guerzido, der in einem Bogen liegt, mit rosafarbenem Sand bedeckt und von Granitfelsen umgeben ist.
+
+[14 - Confirmé]
+Question: Was ist das flächenmäßig größte französische Departement ?
+A > Guyana *
+B > Martinique
+C > Guadeloupe
+D > Wiedersehen
+Anecdote: Es ist das einzige kontinentale Territorium Frankreichs in Südamerika und das letzte französische Territorium in Kontinentalamerika.
+
+[15 - Confirmé]
+Question: Welches ist das dritte Land, das neben Korea und Japan am Japanischen Meer liegt ?
+A > Russland *
+B > Australien
+C > Indien
+D > Pakistan
+Anecdote: Im Laufe der Jahrhunderte wurde dieses Meer Ostmeer, Koreanisches Meer, Japanisches Meer oder Ostmeer genannt.
+
+[16 - Confirmé]
+Question: Welcher Vulkan mit 3.330 Metern über dem Meeresspiegel ist der größte in Europa ?
+A > Ätna *
+B > Popocatepetl
+C > Krakatau
+D > Stromboli
+Anecdote: Es ist der höchste aktive Vulkan in Europa und einer der aktivsten der Welt mit fast hundert Eruptionen im zwanzigsten Jahrhundert.
+
+[17 - Confirmé]
+Question: Welche autonome Region Italiens ist auch die größte Insel im Mittelmeer ?
+A > Sizilien *
+B > Sardinien
+C > Toskana
+D > Lombardei
+Anecdote: Sizilien ist auch die einzige italienische Region mit zwei der zehn bevölkerungsreichsten Städte des Landes : Palermo und Catania.
+
+[18 - Confirmé]
+Question: An welches dieser Länder grenzt die Islamische Republik Iran nicht ?
+A > Syrien *
+B > Irak
+C > Türkei
+D > Afghanistan
+Anecdote: Der Iran ist ein stark diversifiziertes Land, sowohl in Bezug auf große Naturgebiete als auch auf seine Bevölkerung und Kultur.
+
+[19 - Confirmé]
+Question: Auf welchem Kontinent fließt der Fluss Amur, der in die Tatarenstraße mündet ?
+A > Asien *
+B > Europa
+C > Afrika
+D > Ozeanien
+Anecdote: Mit einer Länge von 4.354 Kilometern markiert ein großer Teil des Amurlaufs die Grenze zwischen dem russischen Fernen Osten und China.
+
+[20 - Confirmé]
+Question: Welcher in Tibet geborene Fluss bildet ein riesiges Delta, bevor er in das Chinesische Meer mündet ?
+A > Mekong *
+B > Ganges
+C > Tiger
+D > Euphrat
+Anecdote: Der Fluss wird zur Bewässerung, als Sammelbecken für Entwässerungs- und Abwassersysteme, zum Fischfang und zur Fischzucht genutzt.
+
+[21 - Expert]
+Question: Welche Hauptstadt Nordirlands hat offiziell den Status einer Stadt ?
+A > Belfast *
+B > Derri
+C > Larn
+D > Bangor
+Anecdote: Belfast war ein wichtiges Zentrum in der Industrialisierung von Flachs, Tabak und Werften mit dem Bau der Titanic.
+
+[22 - Expert]
+Question: Welcher 51 Kilometer lange Fluss verbindet den Lake St. Clair mit dem Lake Erie ?
+A > Detroit *
+B > Kasan
+C > Federmütze
+D > Matawa
+Anecdote: Der Detroit River ist heute ein kanadisches Kulturerbe und versorgt mehr als fünf Millionen Menschen mit Trinkwasser.
+
+[23 - Expert]
+Question: In welcher Region Portugals kann ich am Faro International Airport landen ?
+A > Algarve *
+B > Alentejo
+C > Azoren
+D > Madeira
+Anecdote: Der Verkehr im Jahr 2007 erreichte 5,5 Millionen Passagiere, womit Faro nach Lissabon-H der zweite portugiesische Flughafen ist. Delgado.
+
+[24 - Expert]
+Question: In welchem Land liegen die Wüsten von Victoria, Simson und Gibson ?
+A > Australien *
+B > China
+C > Malaysien
+D > Russland
+Anecdote: Die Great Victoria Desert wurde erstmals 1875 vom britischen Entdecker Ernest Giles durchquert.
+
+[25 - Expert]
+Question: Welche brechende Welle kann die Mündung eines Flusses hinaufwandern ?
+A > Flutwelle *
+B > Tsunami
+C > Tourbillon
+D > Atoll
+Anecdote: Dieses Phänomen des plötzlichen Anhebens des Wassers wird durch die Welle der steigenden Flut während der Flut verursacht.
+
+[26 - Expert]
+Question: Was sind die berühmtesten Inseln der Republik Ecuador ?
+A > Galapagos *
+B > Kurilen
+C > San Juan
+D > Marianen
+Anecdote: Der Archipel der Galapagosinseln besteht aus etwa vierzig Vulkaninseln, die seit 1832 eine Provinz Ecuadors bilden.
+
+[27 - Expert]
+Question: An welcher Flussmündung liegt die portugiesische Stadt Lissabon ?
+A > Tejo *
+B > fluss ebro
+C > Guadalquivir
+D > Douro
+Anecdote: Lissabon liegt zwischen der Küste des Atlantischen Ozeans im Westen und dem Strohmeer im Osten, in das der Tejo mündet.
+
+[28 - Expert]
+Question: Was ist die nördlichste Millionenstadt der Welt ?
+A > Sankt-Petersburg *
+B > Kiew
+C > Minsk
+D > Murmansk
+Anecdote: Sankt Petersburg liegt im Nordwesten des Landes am Newa-Delta, am Grund des Finnischen Meerbusens, in der Ostsee.
+
+[29 - Expert]
+Question: In welcher Region Spaniens liegt Santiago de Compostela ?
+A > Galizien *
+B > Katalonien
+C > Asturien
+D > Andalusien
+Anecdote: Die Pilgerfahrt zum angeblichen Grab des Jakobus, Sohn des Zebedäus, war eine der wichtigsten des Christentums im Mittelalter.
+
+[30 - Expert]
+Question: Auf welcher Insel kann man sich an den Stränden von Saint-Florent sonnen ?
+A > Korsika *
+B > Mayotte
+C > Martinique
+D > Wiedersehen
+Anecdote: Die alte genuesische Stadt, Hauptstadt der ehemaligen Provinz Nebbio, wurde am Fuße des Golfs von Saint-Florent erbaut.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué puente de Florencia es también una calle peatonal y una galería comercial ?
+A > Ponte Vecchio *
+B > santa trinita
+C > San Nicolás
+D > vitoria
+Anecdote: Meca de la joyería y la orfebrería de lujo en la ciudad y en Italia, cruza el río Arno en su punto más estrecho.
+
+[2 - Débutant]
+Question: ¿Qué mar conocen los griegos como Pont Euxin ?
+A > Mar Negro *
+B > Mar Egeo
+C > Mar Adriático
+D > Mar Jónico
+Anecdote: El adjetivo correspondiente al Mar Negro es Pontic, que proviene del antiguo nombre de este mar, Pont Euxin.
+
+[3 - Débutant]
+Question: ¿Cuál es el porcentaje de ocupación de los mares en la superficie del globo ?
+A > 70% *
+B > 60%
+C > 50%
+D > 80%
+Anecdote: En la Tierra, el Océano Mundial se divide comúnmente en cinco océanos : Pacífico, Atlántico, Ártico, Sur e Índico.
+
+[4 - Débutant]
+Question: ¿Cuál es la nacionalidad de la península de Yucatán, cuya capital es Mérida ?
+A > mexicano *
+B > cubano
+C > colombiano
+D > boliviano
+Anecdote: Yucatán cubre 38,402 km2 y limita con los estados de Campeche al suroeste y Quintana Roo al este.
+
+[5 - Débutant]
+Question: ¿Cuál es, con 7.025 kilómetros, el río más largo del mundo ?
+A > Amazonas *
+B > colorado
+C > San Lorenzo
+D > danubio
+Anecdote: El río se origina en los Andes, atraviesa Perú, Colombia y Brasil, y luego desemboca en el Océano Atlántico.
+
+[6 - Débutant]
+Question: ¿Qué ciudad portuguesa a orillas del Duero dio su nombre a un vino de aperitivo ?
+A > Oporto *
+B > Madeira
+C > Dao
+D > Duero
+Anecdote: El Oporto es un vino fortificado portugués, producido únicamente en la región del Alto Duero, 100 km río arriba de la ciudad de Oporto.
+
+[7 - Débutant]
+Question: ¿Qué viaducto diseñado por Norman Foster domina el valle del Tarn ?
+A > Viaducto de Millau *
+B > Viaducto de Gien
+C > Viaducto de Ventabren
+D > Viaur Viaducto
+Anecdote: Un enlace en la autopista A75 que une Clermont-Ferrand con Béziers, este proyecto requirió 13 años de estudios técnicos y financieros.
+
+[8 - Débutant]
+Question: ¿En qué departamento francés se encuentran las ciudades de Quimper, Brest y Morlaix ?
+A > Finisterre *
+B > aveyron
+C > Morbihan
+D > charente
+Anecdote: Finistère, ubicado en el extremo occidental de Bretaña, limita con el Canal de la Mancha, el Mar Céltico y el Océano Atlántico.
+
+[9 - Débutant]
+Question: En geografía, ¿qué corriente, crecida por sus afluentes, desembocará en el mar ?
+A > río *
+B > río
+C > corriente
+D > Torrente
+Anecdote: Los tres ríos más largos del mundo son el Nilo con 6.718 km, el Amazonas con 6.500 km y el Yangtsé con 6.300 km.
+
+[10 - Débutant]
+Question: ¿En qué isla se encontraba el coloso perteneciente a la serie de las siete maravillas del mundo ?
+A > Rodas *
+B > Míkonos
+C > Kasos
+D > Lipsi
+Anecdote: El Coloso de Rodas era una estatua de bronce de Helios, el dios Sol, de treinta metros de altura, obra de Chares de Lindos.
+
+[11 - Confirmé]
+Question: Frente a las costas de qué país del Océano Índico se encuentra el archipiélago de Zanzíbar ?
+A > Tanzania *
+B > Camerún
+C > Malaui
+D > Botsuana
+Anecdote: El nombre Zanzíbar fue dado en la Edad Media por navegantes persas que designaron a Zangibar como la tierra de los negros.
+
+[12 - Confirmé]
+Question: ¿Al este de qué estado de EE. UU. se encuentran las montañas de Sierra Nevada ?
+A > California *
+B > colorado
+C > florida
+D > georgia
+Anecdote: La cadena ofrece varios parques naturales, incluido Yosemite, famoso por sus bosques, cascadas y acantilados de granito.
+
+[13 - Confirmé]
+Question: ¿A qué isla van las lanchas rápidas desde la punta de Arcouest ?
+A > Isla de Brehat *
+B > Isla de Re
+C > Ouessant
+D > Groix
+Anecdote: La isla tiene una sola playa real, la de Guerzido, en forma de arco, cubierta de arena rosa y rodeada de rocas graníticas.
+
+[14 - Confirmé]
+Question: ¿Cuál es el departamento francés más grande en términos de área ?
+A > Guayana *
+B > Martinica
+C > Guadalupe
+D > Reunión
+Anecdote: Es el único territorio continental de Francia en América del Sur y el último territorio francés en América continental.
+
+[15 - Confirmé]
+Question: ¿Cuál es el tercer país que, junto con Corea y Japón, da al Mar de Japón ?
+A > Rusia *
+B > Australia
+C > India
+D > pakistán
+Anecdote: A lo largo de los siglos, este mar ha sido llamado Mar del Este, Mar de Corea, Mar de Japón o Mar del Este.
+
+[16 - Confirmé]
+Question: ¿Qué volcán que culmina a 3.330 metros sobre el nivel del mar es el más grande de Europa ?
+A > Etna *
+B > Popocatepetl
+C > krakatoa
+D > Stromboli
+Anecdote: Es el volcán activo más alto de Europa y uno de los más activos del mundo con casi un centenar de erupciones durante el siglo XX.
+
+[17 - Confirmé]
+Question: ¿Qué región autónoma de Italia es también la isla más grande del Mediterráneo ?
+A > sicilia *
+B > Cerdeña
+C > Toscana
+D > Lombardia
+Anecdote: Sicilia es también la única región italiana que tiene dos de las diez ciudades más pobladas del país : Palermo y Catania.
+
+[18 - Confirmé]
+Question: ¿Con cuál de estos países no tiene fronteras la República Islámica de Irán ?
+A > Siria *
+B > Irak
+C > Turquía
+D > Afganistán
+Anecdote: Irán es un país muy diversificado tanto en términos de grandes áreas naturales como en su población y cultura.
+
+[19 - Confirmé]
+Question: ¿En qué continente fluye el río Amur, que desemboca en el estrecho de Tatar ?
+A > Asia *
+B > Europa
+C > África
+D > Oceanía
+Anecdote: Con 4.354 kilómetros de largo, gran parte del curso del río Amur marca la frontera entre el Lejano Oriente ruso y China.
+
+[20 - Confirmé]
+Question: ¿Qué río que nace en el Tíbet forma un inmenso delta antes de desembocar en el Mar de China ?
+A > Mekong *
+B > Ganges
+C > tigre
+D > Éufrates
+Anecdote: El río se utiliza para riego, como receptáculo para sistemas de drenaje y aguas residuales, para la pesca y la piscicultura.
+
+[21 - Expert]
+Question: ¿Qué capital de Irlanda del Norte tiene oficialmente el estatus de ciudad ?
+A > Belfast *
+B > derry
+C > larn
+D > bangor
+Anecdote: Belfast fue un centro importante en la industrialización del lino, el tabaco y los astilleros, con la construcción del Titanic.
+
+[22 - Expert]
+Question: ¿Qué río de 51 kilómetros de largo conecta el lago St. Clair con el lago Erie ?
+A > detroit *
+B > kazán
+C > gorro de plumas
+D > Matawa
+Anecdote: Ahora un sitio de patrimonio canadiense, el río Detroit proporciona agua potable a más de cinco millones de personas.
+
+[23 - Expert]
+Question: ¿En qué región de Portugal puedo aterrizar en el Aeropuerto Internacional de Faro ?
+A > Algarve *
+B > Alentejo
+C > Azores
+D > Madeira
+Anecdote: El tráfico en 2007 alcanzó los 5,5 millones de pasajeros, lo que sitúa a Faro en segundo lugar entre los aeropuertos portugueses después de Lisboa-H.
+
+[24 - Expert]
+Question: ¿En qué país se encuentran los desiertos de Victoria, Simson y Gibson ?
+A > Australia *
+B > chino
+C > Malasia
+D > Rusia
+Anecdote: El Gran Desierto de Victoria fue atravesado por primera vez en 1875 por el explorador británico Ernest Giles.
+
+[25 - Expert]
+Question: ¿Qué ola rompiente es capaz de subir por el estuario de un río ?
+A > maremoto *
+B > maremoto
+C > Tourbillon
+D > Atolón
+Anecdote: Este fenómeno de elevación repentina del agua es causado por el oleaje de la marea creciente durante las mareas altas.
+
+[26 - Expert]
+Question: ¿Cuáles son las islas más famosas pertenecientes a la República del Ecuador ?
+A > Galápagos *
+B > Kuriles
+C > San Juan
+D > marianas
+Anecdote: El archipiélago de las Islas Galápagos consta de unas cuarenta islas volcánicas que forman una provincia de Ecuador desde 1832.
+
+[27 - Expert]
+Question: ¿En la desembocadura de qué río está construida la ciudad portuguesa de Lisboa ?
+A > Tajo *
+B > rio ebro
+C > Guadalquivir
+D > Duero
+Anecdote: Lisboa se encuentra entre la costa del Océano Atlántico al oeste y el mar de paja al este, en el que desemboca el Tajo.
+
+[28 - Expert]
+Question: ¿Cuál es la ciudad más septentrional de más de un millón de personas en el mundo ?
+A > San Petersburgo *
+B > Kiev
+C > Minsk
+D > Múrmansk
+Anecdote: San Petersburgo se encuentra en el noroeste del país en el delta del Neva, en el fondo del Golfo de Finlandia, en el Mar Báltico.
+
+[29 - Expert]
+Question: ¿En qué región de España se encuentra Santiago de Compostela ?
+A > Galicia *
+B > Cataluña
+C > Asturias
+D > Andalucía
+Anecdote: La peregrinación a la supuesta tumba de Santiago, hijo de Zebedeo, fue una de las más importantes de la cristiandad en la Edad Media.
+
+[30 - Expert]
+Question: ¿En qué isla se puede tomar el sol en las playas de Saint-Florent ?
+A > Córcega *
+B > Mayotte
+C > Martinica
+D > Reunión
+Anecdote: Capital de la antigua provincia de Nebbio, la antigua ciudad genovesa está construida en el fondo del Golfo de Saint-Florent.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale ponte di Firenze è anche una via pedonale e una galleria di negozi ?
+A > Ponte Vecchio *
+B > santa trinita
+C > San Nicolò
+D > Vittoria
+Anecdote: Mecca della gioielleria e dell'oreficeria di lusso in città e in Italia, attraversa il fiume Arno nel suo punto più stretto.
+
+[2 - Débutant]
+Question: Quale mare chiamano i greci Pont Euxin ?
+A > Mar Nero *
+B > Mar Egeo
+C > Mare Adriatico
+D > Mar Ionio
+Anecdote: L'aggettivo corrispondente al Mar Nero è Pontic, che deriva dall'antico nome di questo mare, Pont Euxin.
+
+[3 - Débutant]
+Question: Qual è la percentuale di occupazione dei mari sulla superficie del globo ?
+A > 70% *
+B > 60%
+C > 50%
+D > 80%
+Anecdote: Sulla Terra, l'Oceano Mondiale è comunemente diviso in cinque oceani : Pacifico, Atlantico, Artico, Meridionale e Indiano.
+
+[4 - Débutant]
+Question: Qual è la nazionalità della penisola dello Yucatan, la cui capitale è Mérida ?
+A > messicano *
+B > cubano
+C > colombiano
+D > boliviano
+Anecdote: Lo Yucatan copre 38.
+
+[5 - Débutant]
+Question: Qual è, a 7.025 chilometri, il fiume più lungo del mondo ?
+A > Amazon *
+B > colorado
+C > San Lorenzo
+D > danubio
+Anecdote: Il fiume nasce nelle Ande, attraversa Perù, Colombia e Brasile, per poi sfociare nell'Oceano Atlantico.
+
+[6 - Débutant]
+Question: Quale città portoghese sulle rive del Douro ha dato il nome a un vino da aperitivo ?
+A > Porto *
+B > Madera
+C > dao
+D > Douro
+Anecdote: Il porto è un vino fortificato portoghese, prodotto solo nella regione dell'Alto Douro, 100 km a monte della città di Porto.
+
+[7 - Débutant]
+Question: Quale viadotto disegnato da Norman Foster si affaccia sulla valle del Tarn ?
+A > Viadotto di Millau *
+B > Viadotto Gien
+C > Viadotto Ventabre
+D > Viadotto
+Anecdote: Un collegamento nell'autostrada A75 che collega Clermont-Ferrand a Béziers, questo progetto ha richiesto 13 anni di studi tecnici e finanziari.
+
+[8 - Débutant]
+Question: In quale dipartimento francese si trovano le città di Quimper, Brest e Morlaix ?
+A > Finistere *
+B > Aveyron
+C > Morbihan
+D > Charente
+Anecdote: Finistère, situata all'estremità occidentale della Bretagna, confina con il Canale della Manica, il Mar Celtico e l'Oceano Atlantico.
+
+[9 - Débutant]
+Question: In geografia, quale corso d'acqua, gonfio dei suoi affluenti, sfocerà nel mare ?
+A > fiume *
+B > fiume
+C > Stream
+D > Torrente
+Anecdote: I tre fiumi più lunghi del mondo sono il Nilo con 6.718 km, l'Amazzonia con 6.500 km e lo Yangtze con 6.300 km.
+
+[10 - Débutant]
+Question: Su quale isola era il colosso appartenente alla serie delle sette meraviglie del mondo ?
+A > Rodi *
+B > Micono
+C > Cass
+D > Lipsi
+Anecdote: Il Colosso di Rodi era una statua in bronzo di Helios, il Dio Sole, alta trenta metri, opera di Chares di Lindos.
+
+[11 - Confirmé]
+Question: Di fronte alle coste di quale paese dell'Oceano Indiano si trova l'arcipelago di Zanzibar ?
+A > Tanzania *
+B > Camerun
+C > Malawi
+D > Botswana
+Anecdote: Il nome Zanzibar fu dato nel medioevo dai navigatori persiani che designarono Zangibar come la terra dei neri.
+
+[12 - Confirmé]
+Question: A est di quale stato degli Stati Uniti si trovano le montagne della Sierra Nevada ?
+A > California *
+B > colorado
+C > Florida
+D > Georgia
+Anecdote: La catena offre diversi parchi naturali tra cui Yosemite, rinomato per le sue foreste, cascate e scogliere di granito.
+
+[13 - Confirmé]
+Question: Su quale isola passano i motoscafi dalla punta di Arcouest ?
+A > Isola di Bréhat *
+B > Isola di Re
+C > Ushant
+D > groix
+Anecdote: L'isola ha una sola vera spiaggia, quella di Guerzido, ad arco, ricoperta di sabbia rosa e circondata da rocce granitiche.
+
+[14 - Confirmé]
+Question: Qual è il più grande dipartimento francese in termini di superficie ?
+A > Guyana *
+B > Martinica
+C > Guadalupa
+D > Riunione
+Anecdote: È l'unico territorio continentale della Francia in Sud America e l'ultimo territorio francese nell'America continentale.
+
+[15 - Confirmé]
+Question: Qual è il terzo Paese che, insieme a Corea e Giappone, si affaccia sul Mar del Giappone ?
+A > Russia *
+B > Australia
+C > India
+D > pakistan
+Anecdote: Nel corso dei secoli, questo mare è stato chiamato Mare Orientale, Mare di Corea, Mar del Giappone o Mare Orientale.
+
+[16 - Confirmé]
+Question: Quale vulcano culmina a 3.330 metri sul livello del mare è il più grande d'Europa ?
+A > Etna *
+B > Popocatepetl
+C > Cracovia
+D > Stromboli
+Anecdote: È il vulcano attivo più alto d'Europa e uno dei più attivi al mondo con quasi cento eruzioni nel corso del 20° secolo.
+
+[17 - Confirmé]
+Question: Quale regione autonoma d'Italia è anche l'isola più grande del Mediterraneo ?
+A > Sicilia *
+B > Sardegna
+C > Toscana
+D > Lombardia
+Anecdote: La Sicilia è anche l'unica regione italiana ad avere due delle dieci città più popolose del paese : Palermo e Catania.
+
+[18 - Confirmé]
+Question: Con quale di questi paesi la Repubblica islamica dell'Iran non ha confini ?
+A > Siria *
+B > Iraq
+C > Turchia
+D > Afghanistan
+Anecdote: L'Iran è un paese altamente diversificato sia in termini di vaste aree naturali che di popolazione e cultura.
+
+[19 - Confirmé]
+Question: In quale continente scorre il fiume Amur, che sfocia nello stretto tartaro ?
+A > Asia *
+B > Europa
+C > Africa
+D > Oceania
+Anecdote: Lungo 4.354 chilometri, gran parte del corso del fiume Amur segna il confine tra l'Estremo Oriente russo e la Cina.
+
+[20 - Confirmé]
+Question: Quale fiume nato in Tibet forma un immenso delta prima di sfociare nel Mar Cinese ?
+A > Mekong *
+B > Gange
+C > tigre
+D > Eufrate
+Anecdote: Il fiume è utilizzato per l'irrigazione, come ricettacolo per sistemi di drenaggio e acque reflue, per la pesca e la piscicoltura.
+
+[21 - Expert]
+Question: Quale capitale dell'Irlanda del Nord ha ufficialmente lo status di città ?
+A > Belfast *
+B > derry
+C > Larn
+D > bangor
+Anecdote: Belfast fu un centro importante nell'industrializzazione del lino, del tabacco e dei cantieri navali, con la costruzione del Titanic.
+
+[22 - Expert]
+Question: Quale fiume lungo 51 chilometri collega il lago St. Clair al lago Erie ?
+A > Detroit *
+B > kazan
+C > Berretto di piume
+D > Matawa
+Anecdote: Ora un sito del patrimonio canadese, il fiume Detroit fornisce acqua potabile a più di cinque milioni di persone.
+
+[23 - Expert]
+Question: In quale regione del Portogallo posso atterrare all'aeroporto internazionale di Faro ?
+A > Algarve *
+B > Alentejo
+C > Azzorre
+D > Madera
+Anecdote: Il traffico nel 2007 ha raggiunto i 5,5 milioni di passeggeri, classificando Faro al secondo posto tra gli aeroporti portoghesi dopo Lisbona-H.
+
+[24 - Expert]
+Question: In quale paese si trovano i deserti di Victoria, Simson e Gibson ?
+A > Australia *
+B > Cina
+C > Malesia
+D > Russia
+Anecdote: Il Great Victoria Desert fu attraversato per la prima volta nel 1875 dall'esploratore britannico Ernest Giles.
+
+[25 - Expert]
+Question: Quale onda che si infrange è in grado di risalire l'estuario di un fiume ?
+A > maremoto *
+B > tsunami
+C > Tourbillon
+D > Atollo
+Anecdote: Questo fenomeno di elevazione improvvisa dell'acqua è causato dall'onda della marea che sale durante l'alta marea.
+
+[26 - Expert]
+Question: Quali sono le isole più famose appartenenti alla Repubblica dell'Ecuador ?
+A > Galapagos *
+B > Curili
+C > San Giovanni
+D > Marianne
+Anecdote: L'arcipelago delle Isole Galapagos è costituito da una quarantina di isole vulcaniche che formano una provincia dell'Ecuador dal 1832.
+
+[27 - Expert]
+Question: Alla foce di quale fiume è costruita la città portoghese di Lisbona ?
+A > Tago *
+B > fiume ebro
+C > Guadalquivir
+D > Douro
+Anecdote: Lisbona si trova tra la costa dell'Oceano Atlantico a ovest e il mare di paglia a est, in cui scorre il Tago.
+
+[28 - Expert]
+Question: Qual è la città più settentrionale con più di un milione di persone nel mondo ?
+A > San Pietroburgo *
+B > Kiev
+C > Minsk
+D > Murmansk
+Anecdote: San Pietroburgo si trova nel nord-ovest del paese, sul delta della Neva, in fondo al Golfo di Finlandia, nel Mar Baltico.
+
+[29 - Expert]
+Question: In quale regione della Spagna si trova Santiago de Compostela ?
+A > Galizia *
+B > Catalogna
+C > Asturie
+D > Andalusa
+Anecdote: Il pellegrinaggio alla presunta tomba di Giacomo, figlio di Zebedeo, fu uno dei più importanti della cristianità del medioevo.
+
+[30 - Expert]
+Question: Su quale isola si può prendere il sole sulle spiagge di Saint-Florent ?
+A > Corsica *
+B > Mayotte
+C > Martinica
+D > Riunione
+Anecdote: Capoluogo dell'ex provincia di Nebbio, l'antica città genovese sorge ai piedi del Golfo di Saint-Florent.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke brug in Florence is ook een voetgangersstraat en een winkelgalerij ?
+A > Ponte Vecchio *
+B > kerstman trinita
+C > San Nicolo
+D > Victoria
+Anecdote: Een mekka voor luxe sieraden en goudsmeden in de stad en in Italië, het steekt de rivier de Arno op het smalste punt over.
+
+[2 - Débutant]
+Question: Welke zee kennen de Grieken als Pont Euxin ?
+A > Zwarte Zee *
+B > Egeïsche Zee
+C > Adriatische Zee
+D > Ionische Zee
+Anecdote: Het bijvoeglijk naamwoord dat overeenkomt met de Zwarte Zee is Pontisch, wat afkomstig is van de oude naam van deze zee, Pont Euxin.
+
+[3 - Débutant]
+Question: Wat is het bezettingspercentage van de zeeën op het aardoppervlak ?
+A > 70% *
+B > 60%
+C > 50%
+D > 80%
+Anecdote: Op aarde wordt de wereldoceaan gewoonlijk verdeeld in vijf oceanen : de Stille Oceaan, de Atlantische Oceaan, de Noordpool, het Zuiden en de Indische Oceaan.
+
+[4 - Débutant]
+Question: Wat is de nationaliteit van het schiereiland Yucatan, waarvan de hoofdstad Mérida is ?
+A > Mexicaans *
+B > Cubaans
+C > Colombiaans
+D > Boliviaans
+Anecdote: Yucatan beslaat 38.
+
+[5 - Débutant]
+Question: Wat is met 7.025 kilometer de langste rivier ter wereld ?
+A > Amazone *
+B > Colorado
+C > St. Laurens
+D > donau
+Anecdote: De rivier ontspringt in de Andes, doorkruist Peru, Colombia en Brazilië en mondt vervolgens uit in de Atlantische Oceaan.
+
+[6 - Débutant]
+Question: Welke Portugese stad aan de oevers van de Douro heeft zijn naam gegeven aan een aperitiefwijn ?
+A > Porto *
+B > Madeira
+C > dao
+D > Douro
+Anecdote: Port is een Portugese versterkte wijn, die alleen wordt geproduceerd in de regio Boven-Douro, 100 km stroomopwaarts van de stad Porto.
+
+[7 - Débutant]
+Question: Welk viaduct ontworpen door Norman Foster kijkt uit over de Tarn-vallei ?
+A > Viaduct van Millau *
+B > Gienviaduct
+C > Ventabrenviaduct
+D > Viaurviaduct
+Anecdote: Dit project, een verbinding in de snelweg A75 die Clermont-Ferrand met Béziers verbindt, vergde 13 jaar technische en financiële studies.
+
+[8 - Débutant]
+Question: In welk Franse departement liggen de steden Quimper, Brest en Morlaix ?
+A > Finistère *
+B > Aveyron
+C > Morbihan
+D > Charente
+Anecdote: Finistère, gelegen aan de westkant van Bretagne, wordt begrensd door het Kanaal, de Keltische Zee en de Atlantische Oceaan.
+
+[9 - Débutant]
+Question: Welke stroom, gezwollen door zijn zijrivieren, zal in de geografie in de zee stromen ?
+A > rivier *
+B > Rivier
+C > Stream
+D > Torrent
+Anecdote: De drie langste rivieren ter wereld zijn de Nijl met 6.718 km, de Amazone met 6.500 km en de Yangtze met 6.300 km.
+
+[10 - Débutant]
+Question: Op welk eiland bevond de kolos zich in de reeks van de zeven wereldwonderen ?
+A > Rhodos *
+B > Mykonos
+C > Kasos
+D > Lipsi
+Anecdote: De Kolossus van Rhodos was een bronzen beeld van Helios, de zonnegod, dertig meter hoog, het werk van Chares van Lindos.
+
+[11 - Confirmé]
+Question: Tegenover de kusten van welk land in de Indische Oceaan ligt de archipel van Zanzibar ?
+A > Tanzania *
+B > Kameroen
+C > Malawi
+D > Botswana
+Anecdote: De naam Zanzibar werd in de middeleeuwen gegeven door Perzische zeevaarders die Zanzibar bestempelden als het land van de zwarten.
+
+[12 - Confirmé]
+Question: Ten oosten van welke Amerikaanse staat ligt de Sierra Nevada Mountains ?
+A > Californië *
+B > Colorado
+C > Florida
+D > Georgië
+Anecdote: De keten biedt verschillende natuurparken, waaronder Yosemite, bekend om zijn bossen, watervallen en granieten kliffen.
+
+[13 - Confirmé]
+Question: Op welk eiland gaan de speedboten vanaf de punt van Arcouest ?
+A > Eiland Brehat *
+B > Eiland Re
+C > Oesjant
+D > grijns
+Anecdote: Het eiland heeft maar één echt strand, dat van Guerzido, in een boog, bedekt met roze zand en omgeven door granieten rotsen.
+
+[14 - Confirmé]
+Question: Wat is qua oppervlakte het grootste Franse departement ?
+A > Guyana *
+B > Martinique
+C > Guadeloupe
+D > Reünie
+Anecdote: Het is het enige continentale grondgebied van Frankrijk in Zuid-Amerika en het laatste Franse grondgebied in continentaal Amerika.
+
+[15 - Confirmé]
+Question: Wat is het derde land dat, samen met Korea en Japan, uitkijkt op de Zee van Japan ?
+A > Rusland *
+B > Australië
+C > Indië
+D > pakistan
+Anecdote: Door de eeuwen heen wordt deze zee de Oostzee, de Zee van Korea, de Zee van Japan of de Oostzee genoemd.
+
+[16 - Confirmé]
+Question: Welke vulkaan met zijn hoogtepunt op 3.330 meter boven zeeniveau is de grootste van Europa ?
+A > Etna *
+B > Popocatepetl
+C > krakatoa
+D > Stromboli
+Anecdote: Het is de hoogste actieve vulkaan van Europa en een van de meest actieve ter wereld met bijna honderd uitbarstingen in de twintigste eeuw.
+
+[17 - Confirmé]
+Question: Welke autonome regio van Italië is ook het grootste eiland in de Middellandse Zee ?
+A > Sicilië *
+B > Sardinië
+C > Toscane
+D > Lombardije
+Anecdote: Sicilië is ook de enige Italiaanse regio met twee van de tien meest bevolkte steden van het land : Palermo en Catania.
+
+[18 - Confirmé]
+Question: Met welke van deze landen heeft de Islamitische Republiek Iran geen grens ?
+A > Syrië *
+B > Irak
+C > Turkije
+D > Afghanistan
+Anecdote: Iran is een zeer gediversifieerd land, zowel qua grote natuurgebieden als qua bevolking en cultuur.
+
+[19 - Confirmé]
+Question: Op welk continent stroomt de rivier de Amoer, die uitmondt in de Tataarse Straat ?
+A > Azië *
+B > Europa
+C > Afrika
+D > Oceanië
+Anecdote: 4.354 kilometer lang, een groot deel van de loop van de rivier de Amoer markeert de grens tussen het Russische Verre Oosten en China.
+
+[20 - Confirmé]
+Question: Welke rivier, geboren in Tibet, vormt een immense delta voordat hij uitmondt in de Chinese Zee ?
+A > Mekong *
+B > Ganges
+C > tijger
+D > Eufraat
+Anecdote: De rivier wordt gebruikt voor irrigatie, als opvangbak voor drainage en afvalwatersystemen, voor visserij en viskweek.
+
+[21 - Expert]
+Question: Welke hoofdstad van Noord-Ierland heeft officieel de status van stad ?
+A > Belfast *
+B > derry
+C > Larn
+D > bangor
+Anecdote: Belfast was een belangrijk centrum in de industrialisatie van vlas, tabak en scheepswerven, met de bouw van de Titanic.
+
+[22 - Expert]
+Question: Welke 51 kilometer lange rivier verbindt Lake St. Clair met Lake Erie ?
+A > Detroit *
+B > Kazan
+C > Muts met veren
+D > Matawa
+Anecdote: De Detroit River, nu een Canadian Heritage Site, levert drinkwater voor meer dan vijf miljoen mensen.
+
+[23 - Expert]
+Question: In welke regio van Portugal kan ik landen op Faro International Airport ?
+A > Algarve *
+B > Alentejo
+C > Azoren
+D > Madeira
+Anecdote: Het verkeer bereikte in 2007 5,5 miljoen passagiers, waardoor Faro de tweede Portugese luchthaven is na Lissabon-H. Delgado.
+
+[24 - Expert]
+Question: In welk land liggen de woestijnen Victoria, Simson en Gibson ?
+A > Australië *
+B > China
+C > Maleisië
+D > Rusland
+Anecdote: De Great Victoria Desert werd voor het eerst doorkruist in 1875 door de Britse ontdekkingsreiziger Ernest Giles.
+
+[25 - Expert]
+Question: Welke brekende golf kan de monding van een rivier op ?
+A > vloedgolf *
+B > tsunami
+C > tourbillon
+D > Atol
+Anecdote: Dit fenomeen van plotselinge verhoging van het water wordt veroorzaakt door de golf van het opkomend tij tijdens vloed.
+
+[26 - Expert]
+Question: Wat zijn de bekendste eilanden van de Republiek Ecuador ?
+A > Galapagos *
+B > Koerilen
+C > San Juan
+D > Marianen
+Anecdote: De archipel van de Galapagos-eilanden bestaat uit ongeveer veertig vulkanische eilanden die sinds 1832 een provincie van Ecuador vormen.
+
+[27 - Expert]
+Question: Aan de monding van welke rivier ligt de Portugese stad Lissabon ?
+A > Taag *
+B > rivier ebro
+C > Guadalquivir
+D > Douro
+Anecdote: Lissabon ligt tussen de kust van de Atlantische Oceaan in het westen en de zee van stro in het oosten, waar de Taag in uitmondt.
+
+[28 - Expert]
+Question: Wat is de meest noordelijke stad van meer dan een miljoen mensen ter wereld ?
+A > Sint-Petersburg *
+B > Kiev
+C > Minsk
+D > Moermansk
+Anecdote: Sint-Petersburg ligt in het noordwesten van het land aan de Neva-delta, op de bodem van de Finse Golf, in de Oostzee.
+
+[29 - Expert]
+Question: In welke regio van Spanje ligt Santiago de Compostela ?
+A > Galicië *
+B > Catalonië
+C > Asturië
+D > Andalusië
+Anecdote: De bedevaart naar het vermeende graf van Jacobus, de zoon van Zebedeüs, was een van de belangrijkste van het christendom in de middeleeuwen.
+
+[30 - Expert]
+Question: Op welk eiland kun je zonnebaden op de stranden van Saint-Florent ?
+A > Corsica *
+B > Mayotte
+C > Martinique
+D > Reünie
+Anecdote: Hoofdstad van de voormalige provincie Nebbio, de oude Genuese stad is gebouwd aan de voet van de Golf van Saint-Florent.
+
+* = Bonne réponse

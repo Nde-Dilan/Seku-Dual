@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : SF au cinéma
+** [ Films de la dernière décennie ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel film de science-fiction de 2018 gravite autour d'un animal préhistorique ?
+A > « En eaux troubles » *
+B > « The Discovery »
+C > « Geostrom »
+D > « Mute »
+Anecdote: À sa sortie en Amérique du Nord, le film détrône « Mission impossible : Fallout » enregistrant 45 millions de dollars lors du premier week-end.
+
+[2 - Débutant]
+Question: Quel film fait suite au premier « Blade Runner » réalisé par Ridley Scott ?
+A > « Blade Runner 2049 » *
+B > « Equals »
+C > « Labyrinthe »
+D > « Zoe »
+Anecdote: Le titre du film fut révélé en octobre 2016 et correspond à la date de l'histoire qui se déroule donc trente ans après celle du premier film.
+
+[3 - Débutant]
+Question: Dans quel film Matt Damon est-il réduit à une taille humaine d'environ 12 cm ?
+A > « Downsizing » *
+B > « Paranoïa »
+C > « Seul sur Mars »
+D > « Interstellar »
+Anecdote: « Downsizing » (ou « Petit format ») est une comédie dramatique de science-fiction américaine réalisée par Alexander Payne, sortie en 2017.
+
+[4 - Débutant]
+Question: Quel quatrième volet de la série « Jurassic Park » est sorti en 2015 ?
+A > « Jurassic World » *
+B > « Le Monde perdu »
+C > « Pacific Rim »
+D > « Régression »
+Anecdote: L'histoire du film « Jurassic World » se déroule vingt-deux ans après les événements du film « Jurassic Park », sur la même île : Isla Nublar.
+
+[5 - Débutant]
+Question: Quel acteur s'est retrouvé seul sur Mars dans un film de Ridley Scott ?
+A > Matt Damon *
+B > Gerard Butler
+C > Bruce Willis
+D > Tom Hanks
+Anecdote: Le film est l'adaptation cinématographique de « Seul sur Mars », premier roman d'Andy Weir, publié en livre électronique en 2011.
+
+[6 - Débutant]
+Question: Dans quel film de science-fiction Brad Pitt doit-il lutter contre des zombies ?
+A > « World War Z » *
+B > « Fury »
+C > « Le Stratège »
+D > « Megamind »
+Anecdote: Le film a récolté 202 millions de dollars de recettes aux États-Unis et 337 millions de dollars de recettes internationales.
+
+[7 - Débutant]
+Question: Quel film avec George Clooney et Sandra Bullock a remporté sept Oscars ?
+A > « Gravity » *
+B > « Riddick »
+C > « Pacific Rim »
+D > « Europa Report »
+Anecdote: En juillet 2010, Scarlett Johansson a donné un accord verbal pour participer au film et donner la réplique à Robert Downey Jr.
+
+[8 - Débutant]
+Question: Quel film était à l'origine prévu comme préquelle d'« Alien, le huitième passager » ?
+A > « Prometheus » *
+B > « La résurrection »
+C > « Covenant »
+D > « Requiem »
+Anecdote: Le scénario de « Prometheus » s'est au fur et à mesure éloigné de la saga « Alien », même s'il s'inspire beaucoup de celle-ci.
+
+[9 - Débutant]
+Question: Quel film des Wachowski, sorti en 2012, retrace six histoires distinctes ?
+A > « Cloud Atlas » *
+B > « Speed Racer »
+C > « Bound »
+D > « Matrix »
+Anecdote: Les acteurs principaux du film « Cloud Atlas » jouent jusqu'à six rôles, un par époque, différant par l'âge, l'apparence ou le sexe.
+
+[10 - Débutant]
+Question: Dans quel film Josh Brolin incarne-t-il Tommy Lee Jones jeune ?
+A > « Men in Black 3 » *
+B > « Line of Fire »
+C > « Sicario »
+D > « Sin City »
+Anecdote: Nicole Scherzinger apparaît dans ce troisième film, ainsi que Lady Gaga, y faisant une petite apparition en tant qu'alien.
+
+[11 - Confirmé]
+Question: Quel film de science-fiction a réuni Emma Watson et Tom Hanks ?
+A > « The Circle » *
+B > « Colonia »
+C > « Régression »
+D > « Noé »
+Anecdote: Suite à une expérience révolutionnaire, Emma Watson sera filmée en permanence par une mini-caméra connectée SeeChange.
+
+[12 - Confirmé]
+Question: Qui a réalisé « Solo: A Star Wars Story », sorti sur les écrans en 2018 ?
+A > Ron Howard *
+B > Jon Turteltaub
+C > Ridley Scott
+D > Luc Besson
+Anecdote: Troisième film dérivé de la franchise « Star Wars », il s'agit du premier film dans lequel l'interprète de Han Solo n'est pas Harrison Ford.
+
+[13 - Confirmé]
+Question: Quel agent spatio-temporel a parcouru la Cité des mille planètes ?
+A > Valérian *
+B > Korben Dallas
+C > Paul Safranek
+D > Docteur Mann
+Anecdote: Le film de Luc Besson est une libre adaptation de l'univers de la série de bande dessinée française « Valérian et Laureline ».
+
+[14 - Confirmé]
+Question: Quel film de science-fiction catastrophique avec Gerard Butler est sorti en 2017 ?
+A > « Geostrom » *
+B > « Machine Gun »
+C > « Ultimate Game »
+D > « Le Chantage »
+Anecdote: Une utilisation détournée d'un dispositif transformé en une arme pourrait provoquer une géotempête d'envergure mondiale.
+
+[15 - Confirmé]
+Question: Quel film est une adaptation de la série littéraire de Veronica Roth ?
+A > « Divergente » *
+B > « Collatéral »
+C > « Minority Report »
+D > « Hunger Games »
+Anecdote: Cette saga parle de ceux qui constituent une menace pour l'élite dirigeante d'un pays car ne leur permettant pas de les contrôler.
+
+[16 - Confirmé]
+Question: Quel film part du postulat que l'on utilise que 10 % des capacités du cerveau ?
+A > « Lucy » *
+B > « Looper »
+C > « Le Congrès »
+D > « Riddick »
+Anecdote: Fin 2014, « Lucy » de Luc Besson est devenu le plus gros succès du cinéma français à l'étranger avec plus de 53 millions d'entrées.
+
+[17 - Confirmé]
+Question: Dans quelle station spatiale des cabines permettent-elles la guérison des maladies ?
+A > « Elysium » *
+B > « Europa »
+C > « Gravity »
+D > « Oblivion »
+Anecdote: Le film de Neill Blomkamp a réuni sur les écrans Matt Damon et Jodie Foster dans le rôle de la secrétaire à la Défense.
+
+[18 - Confirmé]
+Question: Dans quel film les organisations criminelles voyagent-elles dans le temps ?
+A > « Looper » *
+B > « Space Battleship »
+C > « Source Code »
+D > « Time Out »
+Anecdote: De nombreuses critiques voient en « Looper » un petit bijou d'anticipation réalisé par un jeune cinéaste surdoué, Rian Johnson.
+
+[19 - Confirmé]
+Question: Quel film de J. J. Abrams rend hommage au cinéma fantastique de Spielberg ?
+A > « Super 8 » *
+B > « Cloverfield »
+C > « Armageddon »
+D > « The Suburbans »
+Anecdote: Coproduit par Steven Spielberg, le film « Super 8 » a servi de film d'ouverture au Festival international du film de Locarno en 2011.
+
+[20 - Confirmé]
+Question: Dans quel film un voleur infiltre-t-il le subconscient au cours d'un rêve partagé ?
+A > « Inception » *
+B > « Monsters »
+C > « Another Earth »
+D > « Numéro Quatre »
+Anecdote: Les sociétés de production ont octroyé un budget de 160 millions de dollars, plus 100 millions dévolus à la promotion du film.
+
+[21 - Expert]
+Question: Quel film de Shane Black est le quatrième d'une franchise débutée en 1987 ?
+A > « The Predator » *
+B > « Iron Man 4 »
+C > « L'Arme fatale »
+D > « Pacific Rim »
+Anecdote: Arnold Schwarzenegger a confirmé avoir été en contact avec Shane Black à propos du retour de son personnage, le Major Dutch.
+
+[22 - Expert]
+Question: Dans quel film douze vaisseaux extraterrestres sont-ils surnommés les coques ?
+A > « Premier contact » *
+B > « Passengers »
+C > « Cloverfield »
+D > « God Particle »
+Anecdote: L'experte en linguistique comparée Louise Banks est recrutée par l'armée pour établir le contact et, surtout, connaître leurs buts.
+
+[23 - Expert]
+Question: Dans quel film avec Tom Cruise des mimics organisés envahissent-ils l'Europe ?
+A > « Edge of Tomorrow » *
+B > « La Momie »
+C > « Oblivion »
+D > « Rock Forever »
+Anecdote: Le thème du recommencement, par un personnage, d'une situation, a fait l'objet de plusieurs films, notamment « Un jour sans fin ».
+
+[24 - Expert]
+Question: Dans quel film une équipe franchit-elle un trou de ver apparu près de Saturne ?
+A > « Interstellar » *
+B > « Upside Down »
+C > « The Rover »
+D > « Time Lapse »
+Anecdote: Le film est basé sur les travaux du physicien américain Kip Thorne, qui a assuré une vraisemblance scientifique au film.
+
+[25 - Expert]
+Question: Dans quel film des étudiants sont-ils confrontés à NOMAD, génie de l'informatique ?
+A > « The Signal » *
+B > « Gantz »
+C > « Antiviral »
+D > « Iron Sky »
+Anecdote: Se retrouvant au milieu d'une zone isolée ou tout devient totalement noir, ils découvrent qu'ils font partie d'un complot.
+
+[26 - Expert]
+Question: Dans quel film l'eau des océans est-elle pompée vers les colonies de Titan ?
+A > « Oblivion » *
+B > « Under the Skin »
+C > « Upside Down »
+D > « Snowpiercer »
+Anecdote: On peut aussi voir en « Oblivion » une inspiration et un hommage marquant au roman « Le Meilleur des mondes » d'Aldous Huxley.
+
+[27 - Expert]
+Question: Quel acteur incarne John Carter dans un film de science-fiction du même nom ?
+A > Taylor Kitsch *
+B > Willem Dafoe
+C > Keanu Reeves
+D > Bruce Willis
+Anecdote: Il s'agit d'une libre adaptation du roman « Une princesse de Mars » de l'auteur américain Edgar Rice Burroughs, paru en 1917.
+
+[28 - Expert]
+Question: Dans quel film la boxe a-t-elle évolué pour devenir un sport high-tech ?
+A > « Real Steel » *
+B > « Time Out »
+C > « World Invasion »
+D > « L'Agence »
+Anecdote: Le projet a été assigné à Shawn Levy en septembre 2009 et Hugh Jackman a été embauché pour 9 000 000 de dollars.
+
+[29 - Expert]
+Question: Dans quel film Denzel Washington incarne-t-il un moine guerrier ?
+A > « Le Livre d'Eli » *
+B > « Skyline »
+C > « Repo Men »
+D > « Eva »
+Anecdote: Ce trépidant thriller futuriste, réalisé par Albert et Allen Hughes, se situe entre « Mad Max II » et « Je suis une légende ».
+
+[30 - Expert]
+Question: Quel film de science-fiction fait référence à un célèbre chewing-gum d'Afrique du Sud ?
+A > « Chappie » *
+B > « Divergente »
+C > « Sayonara »
+D > « Mute »
+Anecdote: Sur le plateau à Johannesburg, Sharlto Copley a réalisé la capture de mouvement pour le personnage de Chappie.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which 2018 sci-fi movie revolves around a prehistoric animal ?
+A > « The Meg » *
+B > « The Discovery »
+C > « Geostrom »
+D > « Mute »
+Anecdote: Upon its North American release, the film dethroned « Mission impossible : Fallout », grossing $45 million in its first weekend.
+
+[2 - Débutant]
+Question: What movie follows the first « Blade Runner » directed by Ridley Scott ?
+A > « Blade Runner 2049 » *
+B > « Equals »
+C > « Labyrinthe »
+D > « Zoe »
+Anecdote: The title of the film was revealed in October 2016 and corresponds to the date of the story which therefore takes place thirty years after that of the first film.
+
+[3 - Débutant]
+Question: In which film is Matt Damon reduced to a human size of about 12 cm ?
+A > « Downsizing » *
+B > « Paranoïa »
+C > « Seul sur Mars »
+D > « Interstellar »
+Anecdote: « Downsizing » (or « Small format ») is a 2017 American science fiction comedy-drama directed by Alexander Payne.
+
+[4 - Débutant]
+Question: What fourth installment in the « Jurassic Park » series was released in 2015 ?
+A > « Jurassic World » *
+B > « The Lost World »
+C > « Pacific Rim »
+D > « Regression »
+Anecdote: The story of « Jurassic World » takes place twenty-two years after the events of « Jurassic Park », on the same island : Isla Nublar.
+
+[5 - Débutant]
+Question: Which actor ended up alone on Mars in a Ridley Scott movie ?
+A > Matt Damon *
+B > Gerard Butler
+C > Bruce Willis
+D > Tom Hanks
+Anecdote: The film is the film adaptation of « Alone on Mars », Andy Weir's first novel, published as an e-book in 2011.
+
+[6 - Débutant]
+Question: In which sci-fi movie does Brad Pitt have to fight zombies ?
+A > « World War Z » *
+B > « Fury »
+C > « The Strategist »
+D > « Megamind »
+Anecdote: The film grossed $202 million in the United States and $337 million in international revenue.
+
+[7 - Débutant]
+Question: Which movie starring George Clooney and Sandra Bullock won seven Oscars ?
+A > « Gravity » *
+B > « Riddick »
+C > « Pacific Rim »
+D > « Europa Report »
+Anecdote: In July 2010, Scarlett Johansson gave a verbal agreement to star in the film and co-star Robert Downey Jr.
+
+[8 - Débutant]
+Question: Which movie was originally planned as a prequel to « Alien, the Eighth Passenger » ?
+A > « Prometheus » *
+B > « The Resurrection »
+C > « Covenant »
+D > « Requiem »
+Anecdote: The scenario of « Prometheus » gradually moved away from the saga « Alien », even if it is inspired a lot by this one.
+
+[9 - Débutant]
+Question: Which Wachowski film, released in 2012, tells six distinct stories ?
+A > « Cloud Atlas » *
+B > « Speed Racer »
+C > « Bound »
+D > « Matrix »
+Anecdote: The main actors of the film « Cloud Atlas » play up to six roles, one per era, differing in age, appearance or gender.
+
+[10 - Débutant]
+Question: In which film does Josh Brolin play a young Tommy Lee Jones ?
+A > « Men in Black 3 » *
+B > « Line of Fire »
+C > « Sicario »
+D > « Sin City »
+Anecdote: Nicole Scherzinger appears in this third film, as well as Lady Gaga, making a small appearance there as an alien.
+
+[11 - Confirmé]
+Question: What sci-fi movie brought Emma Watson and Tom Hanks together ?
+A > « The Circle » *
+B > « Colonia »
+C > « Regression »
+D > « Noé »
+Anecdote: Following a revolutionary experience, Emma Watson will be continuously filmed by a SeeChange connected mini-camera.
+
+[12 - Confirmé]
+Question: Who directed « Solo: A Star Wars Story », released on screens in 2018 ?
+A > Ron Howard *
+B > Jon Turteltaub
+C > Ridley Scott
+D > Luc Besson
+Anecdote: Third film derived from the franchise « Star Wars », it is the first film in which the interpreter of Han Solo is not Harrison Ford.
+
+[13 - Confirmé]
+Question: What spatio-temporal agent traveled through the City of a Thousand Planets ?
+A > Valerian *
+B > Korben Dallas
+C > Paul Safranek
+D > Doctor Mann
+Anecdote: Luc Besson's film is a free adaptation of the universe of the French comic book series « Valérian et Laureline ».
+
+[14 - Confirmé]
+Question: What disastrous sci-fi film starring Gerard Butler was released in 2017 ?
+A > « Geostrom » *
+B > « Machine Gun »
+C > « Ultimate Game »
+D > « Le Chantage »
+Anecdote: Misuse of a weaponized device could cause a global geostorm.
+
+[15 - Confirmé]
+Question: Which movie is an adaptation of Veronica Roth's literary series ?
+A > « Divergente » *
+B > « Collateral »
+C > « Minority Report »
+D > « Hunger Games »
+Anecdote: This saga is about those who pose a threat to the ruling elite of a country by not allowing them to control them.
+
+[16 - Confirmé]
+Question: What film starts from the postulate that we only use 10% of the brain's capacities ?
+A > « Lucy » *
+B > « Looper »
+C > « The Congress »
+D > « Riddick »
+Anecdote: At the end of 2014, « Lucy » by Luc Besson became the biggest success of French cinema abroad with more than 53 million admissions.
+
+[17 - Confirmé]
+Question: In which space station do cabins allow the healing of diseases ?
+A > « Elysium » *
+B > « Europa »
+C > « Gravity »
+D > « Oblivion »
+Anecdote: Neill Blomkamp's film brought together on the screens Matt Damon and Jodie Foster in the role of the Secretary of Defense.
+
+[18 - Confirmé]
+Question: In which film do the criminal organizations travel through time ?
+A > « Looper » *
+B > « Space Battleship »
+C > « Source Code »
+D > « Time Out »
+Anecdote: Many critics see in « Looper » a little gem of anticipation directed by a gifted young filmmaker, Rian Johnson.
+
+[19 - Confirmé]
+Question: Which J. J. Abrams film pays homage to Spielberg's fantastic cinema ?
+A > « Super 8 » *
+B > « Cloverfield »
+C > « Armageddon »
+D > « The Suburbans »
+Anecdote: Co-produced by Steven Spielberg, the « Super 8 » film served as the opening film at the Locarno International Film Festival in 2011.
+
+[20 - Confirmé]
+Question: In which film does a thief infiltrate the subconscious during a shared dream ?
+A > « Inception » *
+B > « Monsters »
+C > « Another Earth »
+D > « Number Four »
+Anecdote: The production companies allocated a budget of 160 million dollars, plus 100 million devoted to the promotion of the film.
+
+[21 - Expert]
+Question: Which Shane Black film is the fourth in a franchise that began in 1987 ?
+A > « The Predator » *
+B > « Iron Man 4 »
+C > « L'Arme fatale »
+D > « Pacific Rim »
+Anecdote: Arnold Schwarzenegger has confirmed that he has been in contact with Shane Black about the return of his character, Major Dutch.
+
+[22 - Expert]
+Question: In which movie are twelve alien spaceships nicknamed the hulls ?
+A > « First contact » *
+B > « Passengers »
+C > « Cloverfield »
+D > « God Particle »
+Anecdote: The comparative linguistics expert Louise Banks is recruited by the army to establish contact and, above all, to know their goals.
+
+[23 - Expert]
+Question: In which film with Tom Cruise do organized mimics invade Europe ?
+A > « Edge of Tomorrow » *
+B > « The Mummy »
+C > « Oblivion »
+D > « Rock Forever »
+Anecdote: The theme of a character starting over a situation has been the subject of several films, notably « Un jour sans fin ».
+
+[24 - Expert]
+Question: In which movie does a team get through a wormhole that appeared near Saturn ?
+A > « Interstellar » *
+B > « Upside Down »
+C > « The Rover »
+D > « Time Lapse »
+Anecdote: The film is based on the work of American physicist Kip Thorne, who ensured scientific verisimilitude to the film.
+
+[25 - Expert]
+Question: In which film do students confront NOMAD, a computer genius ?
+A > « The Signal » *
+B > « Gantz »
+C > « Antiviral »
+D > « Iron Sky »
+Anecdote: Finding themselves in the middle of an isolated area where everything becomes totally black, they discover that they are part of a conspiracy.
+
+[26 - Expert]
+Question: In which film is water from the oceans pumped to the colonies of Titan ?
+A > « Oblivion » *
+B > « Under the Skin »
+C > « Upside Down »
+D > « Snowpiercer »
+Anecdote: We can also see in « Oblivion » an inspiration and a striking homage to the novel « Brave New World » by Aldous Huxley.
+
+[27 - Expert]
+Question: Which actor plays John Carter in a sci-fi movie of the same name ?
+A > Taylor Kitsch *
+B > Willem Dafoe
+C > Keanu Reeves
+D > Bruce Willis
+Anecdote: It is a loose adaptation of the novel « A Princess of Mars » by American author Edgar Rice Burroughs, published in 1917.
+
+[28 - Expert]
+Question: In which film did boxing evolve into a high-tech sport ?
+A > « Real Steel » *
+B > « Time Out »
+C > « World Invasion »
+D > « The Agency »
+Anecdote: The project was assigned to Shawn Levy in September 2009 and Hugh Jackman was hired for $9,000,000.
+
+[29 - Expert]
+Question: In which film does Denzel Washington play a warrior monk ?
+A > « The Book of Eli » *
+B > « Skyline »
+C > « Repo Men »
+D > « Eva »
+Anecdote: This fast-paced futuristic thriller, directed by Albert and Allen Hughes, sits somewhere between « Mad Max II » and « I Am Legend ».
+
+[30 - Expert]
+Question: Which sci-fi movie refers to a famous South African chewing gum ?
+A > « Chappie » *
+B > « Divergente »
+C > « Sayonara »
+D > « Mute »
+Anecdote: On set in Johannesburg, Sharlto Copley did the motion capture for the character of Chappie.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher Science-Fiction-Film aus dem Jahr 2018 dreht sich um ein prähistorisches Tier ?
+A > « Meg » *
+B > « The Discovery »
+C > « Geostrom »
+D > « Mute »
+Anecdote: Bei seiner Veröffentlichung in Nordamerika entthronte der Film « Mission impossible : Fallout » und spielte am ersten Wochenende 45 Millionen US-Dollar ein.
+
+[2 - Débutant]
+Question: Welcher Film folgt dem ersten « Blade Runner » unter der Regie von Ridley Scott ?
+A > « Blade Runner 2049 » *
+B > « Equals »
+C > « Labyrinthe »
+D > « Zoe »
+Anecdote: Der Titel des Films wurde im Oktober 2016 bekannt gegeben und entspricht dem Datum der Geschichte, die somit dreißig Jahre nach dem des ersten Films spielt.
+
+[3 - Débutant]
+Question: In welchem Film wird Matt Damon auf eine menschliche Größe von etwa 12 cm verkleinert ?
+A > « Downsizing » *
+B > « Paranoïa »
+C > « Seul sur Mars »
+D > « Interstellar »
+Anecdote: « Downsizing » (oder « Small Format ») ist eine amerikanische Science-Fiction-Komödie aus dem Jahr 2017 unter der Regie von Alexander Payne.
+
+[4 - Débutant]
+Question: Welcher vierte Teil der « Jurassic Park »-Serie wurde 2015 veröffentlicht ?
+A > « Jurassic World » *
+B > « Die verlorene Welt »
+C > « Pacific Rim »
+D > « Regression »
+Anecdote: Die Geschichte von « Jurassic World » spielt zweiundzwanzig Jahre nach den Ereignissen von « Jurassic Park » auf derselben Insel : Isla Nublar.
+
+[5 - Débutant]
+Question: Welcher Schauspieler ist in einem Film von Ridley Scott allein auf dem Mars gelandet ?
+A > Matt Damon *
+B > Gerard Butler
+C > Bruce Willis
+D > Tom Hanks
+Anecdote: Der Film ist die Verfilmung von « Alone on Mars », Andy Weirs erstem Roman, der 2011 als E-Book veröffentlicht wurde.
+
+[6 - Débutant]
+Question: In welchem Science-Fiction-Film muss Brad Pitt gegen Zombies kämpfen ?
+A > « World War Z » *
+B > « Fury »
+C > « Der Stratege »
+D > « Megamind »
+Anecdote: Der Film verdiente 202 Millionen Dollar an US-Einnahmen und 337 Millionen Dollar an internationalen Einnahmen.
+
+[7 - Débutant]
+Question: Welcher Film mit George Clooney und Sandra Bullock in den Hauptrollen gewann sieben Oscars ?
+A > « Gravity » *
+B > « Riddick »
+C > « Pacific Rim »
+D > « Europa Report »
+Anecdote: Im Juli 2010 gab Scarlett Johansson eine mündliche Zusage, in dem Film mitzuspielen und Robert Downey Jr.
+
+[8 - Débutant]
+Question: Welcher Film war ursprünglich als Prequel zu « Alien, der achte Passagie » geplant ?
+A > « Prometheus » *
+B > « Die Auferstehung »
+C > « Covenant »
+D > « Requiem »
+Anecdote: Das Szenario von « Prometheus » hat sich allmählich von der Saga « Alien » entfernt, auch wenn es stark von dieser inspiriert ist.
+
+[9 - Débutant]
+Question: Welcher Wachowski-Film, der 2012 veröffentlicht wurde, erzählt sechs verschiedene Geschichten ?
+A > « Cloud Atlas » *
+B > « Speed Racer »
+C > « Bound »
+D > « Matrix »
+Anecdote: Die Hauptdarsteller des Films « Cloud Atlas » spielen bis zu sechs Rollen, eine pro Epoche, unterschiedlich in Alter, Aussehen oder Geschlecht.
+
+[10 - Débutant]
+Question: In welchem Film spielt Josh Brolin einen jungen Tommy Lee Jones ?
+A > « Men in Black 3 » *
+B > « Line of Fire »
+C > « Sicario »
+D > « Sin City »
+Anecdote: Nicole Scherzinger taucht in diesem dritten Film ebenso auf wie Lady Gaga, die dort als Alien einen kleinen Auftritt hat.
+
+[11 - Confirmé]
+Question: Welcher Science-Fiction-Film brachte Emma Watson und Tom Hanks zusammen ?
+A > « The Circle » *
+B > « Colonia »
+C > « Regression »
+D > « Noé »
+Anecdote: Nach einer revolutionären Erfahrung wird Emma Watson kontinuierlich von einer mit SeeChange verbundenen Minikamera gefilmt.
+
+[12 - Confirmé]
+Question: Wer führte Regie bei « Solo: A Star Wars Story », das 2018 auf der Leinwand erschien ?
+A > Ron Howard *
+B > Jon Turteltaub
+C > Ridley Scott
+D > Luc Besson
+Anecdote: Der dritte Film, der aus dem Franchise « Star Wars » stammt, ist der erste Film, in dem der Interpret von Han Solo nicht Harrison Ford ist.
+
+[13 - Confirmé]
+Question: Welcher räumlich-zeitliche Agent reiste durch die Stadt der Tausend Planeten ?
+A > Baldrian *
+B > Korben Dallas
+C > Paul Safranek
+D > Doktor Mann
+Anecdote: Luc Bessons Film ist eine freie Adaption des Universums der französischen Comicserie « Valérian et Laureline ».
+
+[14 - Confirmé]
+Question: Welcher desaströse Science-Fiction-Film mit Gerard Butler wurde 2017 veröffentlicht ?
+A > « Geostrom » *
+B > « Machine Gun »
+C > « Ultimate Game »
+D > « Le Chantage »
+Anecdote: Der Missbrauch eines bewaffneten Geräts könnte einen globalen Geosturm verursachen.
+
+[15 - Confirmé]
+Question: Welcher Film ist eine Adaption der Literaturreihe von Veronica Roth ?
+A > « Divergente » *
+B > « Collateral »
+C > « Minority Report »
+D > « Hunger Games »
+Anecdote: Diese Saga handelt von denen, die eine Bedrohung für die herrschende Elite eines Landes darstellen, indem sie ihnen nicht erlauben, sie zu kontrollieren.
+
+[16 - Confirmé]
+Question: Welcher Film geht von dem Postulat aus, dass wir nur 10 % der Kapazitäten des Gehirns nutzen ?
+A > « Lucy » *
+B > « Looper »
+C > « Der Kongress »
+D > « Riddick »
+Anecdote: Ende 2014 wurde « Lucy » von Luc Besson mit mehr als 53 Millionen Besuchern zum größten Erfolg des französischen Kinos im Ausland.
+
+[17 - Confirmé]
+Question: In welcher Raumstation ermöglichen Kabinen die Heilung von Krankheiten ?
+A > « Elysium » *
+B > « Europa »
+C > « Gravity »
+D > « Oblivion »
+Anecdote: Neill Blomkamps Film brachte Matt Damon und Jodie Foster in der Rolle des Verteidigungsministers auf die Leinwand.
+
+[18 - Confirmé]
+Question: In welchem Film reisen die kriminellen Organisationen durch die Zeit ?
+A > « Looper » *
+B > « Space Battleship »
+C > « Source Code »
+D > « Time Out »
+Anecdote: Viele Kritiker sehen in « Looper » ein kleines Juwel der Erwartung, das von einem begabten jungen Filmemacher, Rian Johnson, inszeniert wurde.
+
+[19 - Confirmé]
+Question: Welcher Film von J. J. Abrams ist eine Hommage an Spielbergs fantastisches Kino ?
+A > « Super 8 » *
+B > « Cloverfield »
+C > « Armageddon »
+D > « The Suburbans »
+Anecdote: Der von Steven Spielberg koproduzierte « Super 8 »-Film diente 2011 als Eröffnungsfilm des Internationalen Filmfestivals von Locarno.
+
+[20 - Confirmé]
+Question: In welchem Film dringt ein Dieb während eines gemeinsamen Traums ins Unterbewusstsein ein ?
+A > « Inception » *
+B > « Monsters »
+C > « Another Earth »
+D > « Nummer Vier »
+Anecdote: Die Produktionsfirmen stellten ein Budget von 160 Millionen Dollar bereit, plus 100 Millionen für die Promotion des Films.
+
+[21 - Expert]
+Question: Welcher Film von Shane Black ist der vierte in einer Franchise, die 1987 begann ?
+A > « The Predator » *
+B > « Iron Man 4 »
+C > « L'Arme fatale »
+D > « Pacific Rim »
+Anecdote: Arnold Schwarzenegger hat bestätigt, dass er wegen der Rückkehr seines Charakters Major Dutch mit Shane Black in Kontakt stand.
+
+[22 - Expert]
+Question: In welchem Film werden die Rümpfe von zwölf außerirdischen Raumschiffen genannt ?
+A > « Erster Kontakt » *
+B > « Passengers »
+C > « Cloverfield »
+D > « God Particle »
+Anecdote: Die vergleichende Sprachwissenschaftlerin Louise Banks wird von der Armee angeworben, um Kontakt herzustellen und vor allem ihre Ziele zu kennen.
+
+[23 - Expert]
+Question: In welchem Film mit Tom Cruise dringen organisierte Mimics in Europa ein ?
+A > « Edge of Tomorrow » *
+B > « Die Mumie »
+C > « Oblivion »
+D > « Rock Forever »
+Anecdote: Das Thema einer Figur, die von einer Situation ausgeht, war Gegenstand mehrerer Filme, insbesondere « Un jour sans fin ».
+
+[24 - Expert]
+Question: In welchem Film kommt ein Team durch ein Wurmloch, das in der Nähe von Saturn aufgetaucht ist ?
+A > « Interstellar » *
+B > « Upside Down »
+C > « The Rover »
+D > « Time Lapse »
+Anecdote: Der Film basiert auf der Arbeit des amerikanischen Physikers Kip Thorne, der für die wissenschaftliche Glaubwürdigkeit des Films gesorgt hat.
+
+[25 - Expert]
+Question: In welchem Film begegnen Studenten dem Computergenie NOMAD ?
+A > « The Signal » *
+B > « Gantz »
+C > « Antiviral »
+D > « Iron Sky »
+Anecdote: Als sie sich mitten in einem isolierten Gebiet wiederfinden, in dem alles völlig schwarz wird, entdecken sie, dass sie Teil einer Verschwörung sind.
+
+[26 - Expert]
+Question: In welchem Film wird Wasser aus den Ozeanen zu den Kolonien von Titan gepumpt ?
+A > « Oblivion » *
+B > « Under the Skin »
+C > « Upside Down »
+D > « Snowpiercer »
+Anecdote: Wir können in « Oblivion » auch eine Inspiration und eine beeindruckende Hommage an den Roman « Brave New World » von Aldous Huxley sehen.
+
+[27 - Expert]
+Question: Welcher Schauspieler spielt John Carter im gleichnamigen Science-Fiction-Film ?
+A > Taylor Kitsch *
+B > Willem Dafoe
+C > Keanu Reeves
+D > Bruce Willis
+Anecdote: Es ist eine lose Adaption des 1917 erschienenen Romans « Eine Prinzessin vom Mars » des amerikanischen Autors Edgar Rice Burroughs.
+
+[28 - Expert]
+Question: In welchem Film hat sich Boxen zum Hightech-Sport entwickelt ?
+A > « Real Steel » *
+B > « Time Out »
+C > « World Invasion »
+D > « Die Agentur »
+Anecdote: Das Projekt wurde im September 2009 an Shawn Levy vergeben und Hugh Jackman wurde für 9.000.000 US-Dollar eingestellt.
+
+[29 - Expert]
+Question: In welchem Film spielt Denzel Washington einen Kriegermönch ?
+A > « Das Buch Eli » *
+B > « Skyline »
+C > « Repo Men »
+D > « Eva »
+Anecdote: Dieser rasante futuristische Thriller unter der Regie von Albert und Allen Hughes ist irgendwo zwischen « Mad Max II » und «  Am Legend » angesiedelt.
+
+[30 - Expert]
+Question: Welcher Science-Fiction-Film bezieht sich auf einen berühmten südafrikanischen Kaugummi ?
+A > « Chappie » *
+B > « Divergente »
+C > « Sayonara »
+D > « Mute »
+Anecdote: Am Set in Johannesburg machte Sharlto Copley das Motion Capture für die Figur von Chappie.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué película de ciencia ficción de 2018 gira en torno a un animal prehistórico ?
+A > « Megalodón » *
+B > « The Discovery »
+C > « Geostrom »
+D > « Mute »
+Anecdote: Tras su estreno en Norteamérica, la película destronó a « Mission impossible : Fallout », recaudando 45 millones de dólares en su primer fin de semana.
+
+[2 - Débutant]
+Question: ¿Qué película sigue al primer « Blade Runner » dirigido por Ridley Scott ?
+A > « Blade Runner 2049 » *
+B > « Equals »
+C > « Labyrinthe »
+D > « Zoe »
+Anecdote: El título de la película se reveló en octubre de 2016 y corresponde a la fecha de la historia que, por lo tanto, tiene lugar treinta años después de la primera película.
+
+[3 - Débutant]
+Question: ¿En qué película se reduce a Matt Damon a un tamaño humano de unos 12 cm ?
+A > « Downsizing » *
+B > « Paranoïa »
+C > « Seul sur Mars »
+D > « Interstellar »
+Anecdote: « Downsizing » (o « Pequeño formato ») es una comedia dramática de ciencia ficción estadounidense de 2017 dirigida por Alexander Payne.
+
+[4 - Débutant]
+Question: ¿Qué cuarta entrega de la serie « Jurassic Park » se estrenó en 2015 ?
+A > « Jurassic World » *
+B > « El mundo perdido »
+C > « Pacific Rim »
+D > « Regresión »
+Anecdote: La historia de « Jurassic World » transcurre veintidós años después de los acontecimientos de « Jurassic Park », en la misma isla : Isla Nublar.
+
+[5 - Débutant]
+Question: ¿Qué actor terminó solo en Marte en una película de Ridley Scott ?
+A > mate damon *
+B > Gerard Butler
+C > bruce willis
+D > Tom Hanks
+Anecdote: La película es la adaptación cinematográfica de « Alone on Mars », la primera novela de Andy Weir, publicada como libro electrónico en 2011.
+
+[6 - Débutant]
+Question: ¿En qué película de ciencia ficción Brad Pitt tiene que luchar contra zombis ?
+A > « World War Z » *
+B > « Fury »
+C > « El estratega »
+D > « Megamind »
+Anecdote: La película ganó $ 202 millones en ingresos estadounidenses y $ 337 millones en ingresos internacionales.
+
+[7 - Débutant]
+Question: ¿Qué película protagonizada por George Clooney y Sandra Bullock ganó siete premios Oscar ?
+A > « Gravity » *
+B > « Riddick »
+C > « Pacific Rim »
+D > « Europa Report »
+Anecdote: En julio de 2010, Scarlett Johansson dio un acuerdo verbal para protagonizar la película y coprotagonizar a Robert Downey Jr.
+
+[8 - Débutant]
+Question: ¿Qué película se planeó originalmente como una precuela de « Alien, el octavo pasajero » ?
+A > « Prometheus » *
+B > « La Resurrección »
+C > « Covenant »
+D > « Requiem »
+Anecdote: El escenario de « Prometheus » se fue alejando poco a poco de la saga « Alien », aunque se inspira mucho en ésta.
+
+[9 - Débutant]
+Question: ¿Qué película de Wachowski, estrenada en 2012, cuenta seis historias distintas ?
+A > « Cloud Atlas » *
+B > « Speed Racer »
+C > « Bound »
+D > « Matrix »
+Anecdote: Los actores principales de la película « Cloud Atlas » interpretan hasta seis papeles, uno por época, que difieren en edad, apariencia o género.
+
+[10 - Débutant]
+Question: ¿En qué película Josh Brolin interpreta a un joven Tommy Lee Jones ?
+A > « Men in Black 3 » *
+B > « Line of Fire »
+C > « Sicario »
+D > « Sin City »
+Anecdote: Nicole Scherzinger aparece en esta tercera película, así como Lady Gaga, haciendo una pequeña aparición allí como un extraterrestre.
+
+[11 - Confirmé]
+Question: ¿Qué película de ciencia ficción unió a Emma Watson y Tom Hanks ?
+A > « The Circle » *
+B > « Colonia »
+C > « Regression »
+D > « Noé »
+Anecdote: Tras una experiencia revolucionaria, Emma Watson será filmada continuamente por una minicámara conectada SeeChange.
+
+[12 - Confirmé]
+Question: ¿Quién dirigió « Solo: A Star Wars Story », estrenada en las pantallas en 2018 ?
+A > Ron Howard *
+B > Jon Turteltaub
+C > Ridley Scott
+D > Luc Besson
+Anecdote: Tercera película derivada de la franquicia « Star Wars », es la primera película en la que el intérprete de Han Solo no es Harrison Ford.
+
+[13 - Confirmé]
+Question: ¿Qué agente espacio-temporal viajó por la Ciudad de los Mil Planetas ?
+A > Valeriana *
+B > Korben Dallas
+C > Pablo Safranek
+D > doctor mann
+Anecdote: La película de Luc Besson es una adaptación libre del universo de la serie de cómics francesa « Valérian et Laureline ».
+
+[14 - Confirmé]
+Question: ¿Qué desastrosa película de ciencia ficción protagonizada por Gerard Butler se estrenó en 2017 ?
+A > « Geostrom » *
+B > « Machine Gun »
+C > « Ultimate Game »
+D > « Le Chantage »
+Anecdote: El mal uso de un dispositivo armado podría causar una geotormenta global.
+
+[15 - Confirmé]
+Question: ¿Qué película es una adaptación de la serie literaria de Veronica Roth ?
+A > « Divergente » *
+B > « Collateral »
+C > « Minority Report »
+D > « Hunger Games »
+Anecdote: Esta saga trata sobre aquellos que representan una amenaza para la élite gobernante de un país al no permitirles controlarlos.
+
+[16 - Confirmé]
+Question: ¿Qué película parte del postulado de que solo usamos el 10% de las capacidades del cerebro ?
+A > « Lucy » *
+B > « Looper »
+C > « El Congreso »
+D > « Riddick »
+Anecdote: A finales de 2014, « Lucy » de Luc Besson se convirtió en el mayor éxito del cine francés en el extranjero con más de 53 millones de espectadores.
+
+[17 - Confirmé]
+Question: ¿En qué estación espacial las cabinas permiten curar enfermedades ?
+A > « Elysium » *
+B > « Europa »
+C > « Gravity »
+D > « Oblivion »
+Anecdote: La película de Neill Blomkamp reunió en las pantallas a Matt Damon y Jodie Foster en el papel del Secretario de Defensa.
+
+[18 - Confirmé]
+Question: ¿En qué película las organizaciones criminales viajan en el tiempo ?
+A > « Looper » *
+B > « Space Battleship »
+C > « Source Code »
+D > « Time Out »
+Anecdote: Muchos críticos ven en « Looper » una pequeña joya de anticipación dirigida por un joven cineasta talentoso, Rian Johnson.
+
+[19 - Confirmé]
+Question: ¿Qué película de J. J. Abrams rinde homenaje al cine fantástico de Spielberg ?
+A > « Super 8 » *
+B > « Cloverfield »
+C > « Armageddon »
+D > « The Suburbans »
+Anecdote: Coproducida por Steven Spielberg, la película « Super 8 » fue la película inaugural del Festival Internacional de Cine de Locarno en 2011.
+
+[20 - Confirmé]
+Question: ¿En qué película un ladrón se infiltra en el subconsciente durante un sueño compartido ?
+A > « Inception » *
+B > « Monsters »
+C > « Another Earth »
+D > « Número cuatro »
+Anecdote: Las productoras destinaron un presupuesto de 160 millones de dólares, más 100 millones destinados a la promoción de la película.
+
+[21 - Expert]
+Question: ¿Qué película de Shane Black es la cuarta de una franquicia que comenzó en 1987 ?
+A > « The Predator » *
+B > « Iron Man 4 »
+C > « L'Arme fatale »
+D > « Pacific Rim »
+Anecdote: Arnold Schwarzenegger ha confirmado que ha estado en contacto con Shane Black sobre el regreso de su personaje, Major Dutch.
+
+[22 - Expert]
+Question: ¿En qué película hay doce naves extraterrestres apodadas los cascos ?
+A > « Primer contacto » *
+B > « Passengers »
+C > « Cloverfield »
+D > « God Particle »
+Anecdote: La experta en lingüística comparada Louise Banks es reclutada por el ejército para establecer contacto y, sobre todo, conocer sus objetivos.
+
+[23 - Expert]
+Question: ¿En qué película con Tom Cruise los miméticos organizados invaden Europa ?
+A > « Edge of Tomorrow » *
+B > « La Momia »
+C > « Oblivion »
+D > « Rock Forever »
+Anecdote: El tema de un personaje que vuelve a empezar una situación ha sido objeto de varias películas, en particular « Un jour sans fin ».
+
+[24 - Expert]
+Question: ¿En qué película un equipo atraviesa un agujero de gusano que apareció cerca de Saturno ?
+A > « Interstellar » *
+B > « Upside Down »
+C > « The Rover »
+D > « Time Lapse »
+Anecdote: La película está basada en el trabajo del físico estadounidense Kip Thorne, quien aseguró la verosimilitud científica de la película.
+
+[25 - Expert]
+Question: ¿En qué película los estudiantes se enfrentan a NOMAD, un genio de la informática ?
+A > « The Signal » *
+B > « Gantz »
+C > « Antiviral »
+D > « Iron Sky »
+Anecdote: Al encontrarse en medio de un área aislada donde todo se vuelve totalmente negro, descubren que son parte de una conspiración.
+
+[26 - Expert]
+Question: ¿En qué película se bombea agua de los océanos a las colonias de Titán ?
+A > « Oblivion » *
+B > « Under the Skin »
+C > « Upside Down »
+D > « Snowpiercer »
+Anecdote: También podemos ver en « Oblivion » una inspiración y un impactante homenaje a la novela « Brave New World » de Aldous Huxley.
+
+[27 - Expert]
+Question: ¿Qué actor interpreta a John Carter en una película de ciencia ficción del mismo nombre ?
+A > Taylor Kitsch *
+B > Willem Dafoe
+C > Keanu Reeves
+D > Bruce Willis
+Anecdote: Es una adaptación libre de la novela « A Princess of Mars » del autor estadounidense Edgar Rice Burroughs, publicada en 1917.
+
+[28 - Expert]
+Question: ¿En qué película el boxeo se convirtió en un deporte de alta tecnología ?
+A > « Real Steel » *
+B > « Time Out »
+C > « World Invasion »
+D > « La Agencia »
+Anecdote: El proyecto fue asignado a Shawn Levy en septiembre de 2009 y Hugh Jackman fue contratado por $9,000,000.
+
+[29 - Expert]
+Question: ¿En qué película Denzel Washington interpreta a un monje guerrero ?
+A > « El Libro de Eli » *
+B > « Skyline »
+C > « Repo Men »
+D > « Eva »
+Anecdote: Este trepidante thriller futurista, dirigido por Albert y Allen Hughes, se sitúa en algún lugar entre « Mad Max II » y « I Am Legend ».
+
+[30 - Expert]
+Question: ¿Qué película de ciencia ficción hace referencia a un famoso chicle sudafricano ?
+A > « Chappie » *
+B > « Divergente »
+C > « Sayonara »
+D > « Mute »
+Anecdote: En el set en Johannesburgo, Sharlto Copley hizo la captura de movimiento del personaje de Chappie.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale film di fantascienza del 2018 ruota attorno a un animale preistorico ?
+A > « Shark : Il primo squalo » *
+B > « The Discovery »
+C > « Geostrom »
+D > « Mute »
+Anecdote: Al momento della sua uscita in Nord America, il film ha detronizzato « Mission impossible : Fallout », incassando 45 milioni di dollari nel primo fine settimana.
+
+[2 - Débutant]
+Question: Quale film segue il primo « Blade Runner » diretto da Ridley Scott ?
+A > « Blade Runner 2049 » *
+B > « Equals »
+C > « Labyrinthe »
+D > « Zoe »
+Anecdote: Il titolo del film è stato svelato nell'ottobre 2016 e corrisponde alla data della storia che quindi si colloca a trent'anni di distanza da quella del primo film.
+
+[3 - Débutant]
+Question: In quale film Matt Damon viene ridotto a una dimensione umana di circa 12 cm ?
+A > « Downsizing » *
+B > « Paranoïa »
+C > « Seul sur Mars »
+D > « Interstellar »
+Anecdote: « Downsizing » (o « Piccolo formato ») è una commedia drammatica di fantascienza americana del 2017 diretta da Alexander Payne.
+
+[4 - Débutant]
+Question: Quale quarto capitolo della serie « Jurassic Park » è stato pubblicato nel 2015 ?
+A > « Jurassic World » *
+B > « Il mondo perduto »
+C > « Pacific Rim »
+D > « Regressione »
+Anecdote: La storia di « Jurassic World » si svolge ventidue anni dopo gli eventi di « Jurassic Park », sulla stessa isola : Isla Nublar.
+
+[5 - Débutant]
+Question: Quale attore è finito da solo su Marte in un film di Ridley Scott ?
+A > Matt Damon *
+B > Gerard Butler
+C > Bruce Willis
+D > Tom Hanks
+Anecdote: Il film è l'adattamento cinematografico di « Alone on Mars », il primo romanzo di Andy Weir, pubblicato come e-book nel 2011.
+
+[6 - Débutant]
+Question: In quale film di fantascienza Brad Pitt deve combattere gli zombi ?
+A > « World War Z » *
+B > « Fury »
+C > « Lo stratega »
+D > « Megamind »
+Anecdote: Il film ha guadagnato $ 202 milioni di entrate negli Stati Uniti e $ 337 milioni di entrate internazionali.
+
+[7 - Débutant]
+Question: Quale film con George Clooney e Sandra Bullock ha vinto sette Oscar ?
+A > « Gravity » *
+B > « Riddick »
+C > « Pacific Rim »
+D > « Europa Report »
+Anecdote: Nel luglio 2010, Scarlett Johansson ha dato un accordo verbale per recitare nel film e co-protagonista Robert Downey Jr.
+
+[8 - Débutant]
+Question: Quale film era originariamente previsto come prequel di « Alien, l'ottavo passeggero » ?
+A > « Prometheus » *
+B > « La Resurrezione »
+C > « Covenant »
+D > « Requiem »
+Anecdote: Lo scenario di « Prometheus » si è via via allontanato dalla saga « Alien », anche se è molto ispirato da questa.
+
+[9 - Débutant]
+Question: Quale film di Wachowski, uscito nel 2012, racconta sei storie distinte ?
+A > « Cloud Atlas » *
+B > « Speed Racer »
+C > « Bound »
+D > « Matrix »
+Anecdote: Gli attori principali del film « Cloud Atlas » interpretano fino a sei ruoli, uno per epoca, diversi per età, aspetto o sesso.
+
+[10 - Débutant]
+Question: In quale film Josh Brolin interpreta un giovane Tommy Lee Jones ?
+A > « Men in Black 3 » *
+B > « Line of Fire »
+C > « Sicario »
+D > « Sin City »
+Anecdote: Nicole Scherzinger appare in questo terzo film, così come Lady Gaga, facendo una piccola apparizione lì come aliena.
+
+[11 - Confirmé]
+Question: Quale film di fantascienza ha unito Emma Watson e Tom Hanks ?
+A > « The Circle » *
+B > « Colonia »
+C > « Regression »
+D > « Noé »
+Anecdote: Dopo un'esperienza rivoluzionaria, Emma Watson sarà continuamente ripresa da una mini-camera collegata SeeChange.
+
+[12 - Confirmé]
+Question: Chi ha diretto « Solo: A Star Wars Story », uscito sugli schermi nel 2018 ?
+A > Ron Howard *
+B > Jon Turteltaub
+C > Ridley Scott
+D > Luc Besson
+Anecdote: Terzo film derivato dal franchise « Star Wars », è il primo film in cui l'interprete di Han Solo non è Harrison Ford.
+
+[13 - Confirmé]
+Question: Quale agente spazio-temporale ha viaggiato attraverso la Città dei Mille Pianeti ?
+A > Valeriano *
+B > Korben Dallas
+C > Paul Safranek
+D > Dottor Mann
+Anecdote: Il film di Luc Besson è un adattamento gratuito dell'universo della serie di fumetti francese « Valérian et Laureline ».
+
+[14 - Confirmé]
+Question: Quale disastroso film di fantascienza con Gerard Butler è uscito nel 2017 ?
+A > « Geostrom » *
+B > « Machine Gun »
+C > « Ultimate Game »
+D > « Le Chantage »
+Anecdote: L'uso improprio di un dispositivo armato potrebbe causare una geotempesta globale.
+
+[15 - Confirmé]
+Question: Quale film è un adattamento della serie letteraria di Veronica Roth ?
+A > « Divergente » *
+B > « Collateral »
+C > « Minority Report »
+D > « Hunger Games »
+Anecdote: Questa saga parla di coloro che rappresentano una minaccia per l'élite dominante di un paese non permettendo loro di controllarli.
+
+[16 - Confirmé]
+Question: Quale film parte dal postulato che utilizziamo solo il 10% delle capacità del cervello ?
+A > « Lucy » *
+B > « Looper »
+C > « Il Congresso »
+D > « Riddick »
+Anecdote: Alla fine del 2014, « Lucy » di Luc Besson è diventato il più grande successo del cinema francese all'estero con oltre 53 milioni di spettatori.
+
+[17 - Confirmé]
+Question: In quale stazione spaziale le cabine consentono la guarigione delle malattie ?
+A > « Elysium » *
+B > « Europa »
+C > « Gravity »
+D > « Oblivion »
+Anecdote: Il film di Neill Blomkamp ha riunito sugli schermi Matt Damon e Jodie Foster nel ruolo del Segretario alla Difesa.
+
+[18 - Confirmé]
+Question: In quale film le organizzazioni criminali viaggiano nel tempo ?
+A > « Looper » *
+B > « Space Battleship »
+C > « Source Code »
+D > « Time Out »
+Anecdote: Molti critici vedono in « Looper » un piccolo gioiello di anticipazione diretto da un giovane e dotato regista, Rian Johnson.
+
+[19 - Confirmé]
+Question: Quale film di J. J. Abrams rende omaggio al fantastico cinema di Spielberg ?
+A > « Super 8 » *
+B > « Cloverfield »
+C > « Armageddon »
+D > « The Suburbans »
+Anecdote: Coprodotto da Steven Spielberg, il film « Super 8 » è stato il film di apertura del Festival Internazionale del Film di Locarno nel 2011.
+
+[20 - Confirmé]
+Question: In quale film un ladro si infiltra nel subconscio durante un sogno condiviso ?
+A > « Inception » *
+B > « Monsters »
+C > « Another Earth »
+D > « Numero quattro »
+Anecdote: Le case di produzione hanno stanziato un budget di 160 milioni di dollari, più 100 milioni destinati alla promozione del film.
+
+[21 - Expert]
+Question: Quale film di Shane Black è il quarto di un franchise iniziato nel 1987 ?
+A > « The Predator » *
+B > « Iron Man 4 »
+C > « L'Arme fatale »
+D > « Pacific Rim »
+Anecdote: Arnold Schwarzenegger ha confermato di essere stato in contatto con Shane Black per il ritorno del suo personaggio, il maggiore Dutch.
+
+[22 - Expert]
+Question: In quale film dodici astronavi aliene sono soprannominate gli scafi ?
+A > « Primo contatto » *
+B > « Passengers »
+C > « Cloverfield »
+D > « God Particle »
+Anecdote: L'esperta di linguistica comparata Louise Banks viene reclutata dall'esercito per stabilire un contatto e, soprattutto, per conoscerne gli obiettivi.
+
+[23 - Expert]
+Question: In quale film con Tom Cruise i mimic organizzati invadono l'Europa ?
+A > « Edge of Tomorrow » *
+B > « La mummia »
+C > « Oblivion »
+D > « Rock Forever »
+Anecdote: Il tema di un personaggio che ricomincia una situazione è stato oggetto di diversi film, in particolare « Un jour sans fin ».
+
+[24 - Expert]
+Question: In quale film una squadra riesce a superare un wormhole apparso vicino a Saturno ?
+A > « Interstellar » *
+B > « Upside Down »
+C > « The Rover »
+D > « Time Lapse »
+Anecdote: Il film è basato sul lavoro del fisico americano Kip Thorne, che ha assicurato la verosimiglianza scientifica al film.
+
+[25 - Expert]
+Question: In quale film gli studenti si confrontano con NOMAD, un genio del computer ?
+A > « The Signal » *
+B > « Gantz »
+C > « Antiviral »
+D > « Iron Sky »
+Anecdote: Trovandosi nel mezzo di una zona isolata dove tutto diventa totalmente nero, scoprono di far parte di un complotto.
+
+[26 - Expert]
+Question: In quale film l'acqua degli oceani viene pompata alle colonie di Titano ?
+A > « Oblivion » *
+B > « Under the Skin »
+C > « Upside Down »
+D > « Snowpiercer »
+Anecdote: Possiamo anche vedere in « Oblivion » un'ispirazione e un sorprendente omaggio al romanzo « Brave New World » di Aldous Huxley.
+
+[27 - Expert]
+Question: Quale attore interpreta John Carter in un film di fantascienza con lo stesso nome ?
+A > Taylor Kitsch *
+B > Willem Dafoe
+C > Keanu Reeves
+D > Bruce Willis
+Anecdote: È un ampio adattamento del romanzo « A Princess of Mars » dell'autore americano Edgar Rice Burroughs, pubblicato nel 1917.
+
+[28 - Expert]
+Question: In quale film la boxe si è evoluta in uno sport high-tech ?
+A > « Real Steel » *
+B > « Time Out »
+C > « World Invasion »
+D > « L'Agenzia »
+Anecdote: The project was assigned to Shawn Levy in September 2009 and Hugh Jackman was hired for $9,000,000.
+
+[29 - Expert]
+Question: In quale film Denzel Washington interpreta un monaco guerriero ?
+A > « Il libro di Eli » *
+B > « Skyline »
+C > « Repo Men »
+D > « Eva »
+Anecdote: Questo frenetico thriller futuristico, diretto da Albert e Allen Hughes, si colloca tra « Mad Max II » e « I Am Legend ».
+
+[30 - Expert]
+Question: Quale film di fantascienza si riferisce a una famosa gomma da masticare sudafricana ?
+A > « Chappie » *
+B > « Divergente »
+C > « Sayonara »
+D > « Mute »
+Anecdote: Sul set di Johannesburg, Sharlto Copley ha realizzato il motion capture per il personaggio di Chappie.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke sciencefictionfilm uit 2018 draait om een prehistorisch dier ?
+A > « The Meg » *
+B > « The Discovery »
+C > « Geostrom »
+D > « Mute »
+Anecdote: Na de Noord-Amerikaanse release onttroonde de film « Mission impossible : Fallout », met een brutowinst van $ 45 miljoen in het eerste weekend.
+
+[2 - Débutant]
+Question: Welke film volgt op de eerste « Blade Runner » geregisseerd door Ridley Scott ?
+A > « Blade Runner 2049 » *
+B > « Equals »
+C > « Labyrinthe »
+D > « Zoe »
+Anecdote: De titel van de film werd onthuld in oktober 2016 en komt overeen met de datum van het verhaal dat zich dus dertig jaar na die van de eerste film afspeelt.
+
+[3 - Débutant]
+Question: In welke film is Matt Damon verkleind tot een mensenmaat van ongeveer 12 cm ?
+A > « Downsizing » *
+B > « Paranoïa »
+C > « Seul sur Mars »
+D > « Interstellar »
+Anecdote: « Downsizing » (of « Small format ») is een Amerikaans sciencefictionkomedie-drama uit 2017, geregisseerd door Alexander Payne.
+
+[4 - Débutant]
+Question: Welk vierde deel in de « Jurassic Park »-serie werd in 2015 uitgebracht ?
+A > « Jurassic World » *
+B > « De verloren wereld »
+C > « Pacific Rim »
+D > « Regressie »
+Anecdote: Het verhaal van « Jurassic World » speelt zich tweeëntwintig jaar na de gebeurtenissen van « Jurassic Park » af, op hetzelfde eiland : Isla Nublar.
+
+[5 - Débutant]
+Question: Welke acteur eindigde alleen op Mars in een Ridley Scott-film ?
+A > Matt Damon *
+B > Gerard Butler
+C > Bruce Willis
+D > Tom Hanks
+Anecdote: De film is de verfilming van « Alone on Mars », de eerste roman van Andy Weir, die in 2011 als e-book werd gepubliceerd.
+
+[6 - Débutant]
+Question: In welke sciencefictionfilm moet Brad Pitt het opnemen tegen zombies ?
+A > « World War Z » *
+B > « Fury »
+C > « De strateeg »
+D > « Megamind »
+Anecdote: De film verdiende $ 202 miljoen aan Amerikaanse inkomsten en $ 337 miljoen aan internationale inkomsten.
+
+[7 - Débutant]
+Question: Welke film met George Clooney en Sandra Bullock won zeven Oscars ?
+A > « Gravity » *
+B > « Riddick »
+C > « Pacific Rim »
+D > « Europa Report »
+Anecdote: In juli 2010 gaf Scarlett Johansson een mondelinge overeenkomst om te schitteren in de film en co-ster Robert Downey Jr.
+
+[8 - Débutant]
+Question: Welke film was oorspronkelijk gepland als prequel op « Alien, the Eighth Passenger » ?
+A > « Prometheus » *
+B > « De opstanding »
+C > « Covenant »
+D > « Requiem »
+Anecdote: Het scenario van « Prometheus » wijkt geleidelijk af van de sage « Alien », ook al is het hier sterk op geïnspireerd.
+
+[9 - Débutant]
+Question: Welke Wachowski-film, uitgebracht in 2012, vertelt zes verschillende verhalen ?
+A > « Cloud Atlas » *
+B > « Speed Racer »
+C > « Bound »
+D > « Matrix »
+Anecdote: De hoofdrolspelers van de film « Cloud Atlas » spelen tot zes rollen, één per tijdperk, verschillend in leeftijd, uiterlijk of geslacht.
+
+[10 - Débutant]
+Question: In welke film speelt Josh Brolin een jonge Tommy Lee Jones ?
+A > « Men in Black 3 » *
+B > « Line of Fire »
+C > « Sicario »
+D > « Sin City »
+Anecdote: Nicole Scherzinger verschijnt in deze derde film, evenals Lady Gaga, en maakt daar een kleine verschijning als buitenaards wezen.
+
+[11 - Confirmé]
+Question: Welke sciencefictionfilm bracht Emma Watson en Tom Hanks samen ?
+A > « The Circle » *
+B > « Colonia »
+C > « Regression »
+D > « Noé »
+Anecdote: Na een revolutionaire ervaring zal Emma Watson continu worden gefilmd door een SeeChange aangesloten minicamera.
+
+[12 - Confirmé]
+Question: Wie regisseerde « Solo: A Star Wars Story », dat in 2018 op schermen verscheen ?
+A > Ron Howard *
+B > Jon Turteltaub
+C > Ridley Scott
+D > Luc Besson
+Anecdote: Derde film afgeleid van de franchise « Star Wars », het is de eerste film waarin de vertolker van Han Solo niet Harrison Ford is.
+
+[13 - Confirmé]
+Question: Welke ruimte-tijdelijke agent reisde door de stad met duizend planeten ?
+A > Valeriaan *
+B > Korben Dallas
+C > Paul Safranek
+D > Dokter Mann
+Anecdote: De film van Luc Besson is een vrije bewerking van het universum van de Franse stripreeks « Valérian et Laureline ».
+
+[14 - Confirmé]
+Question: Welke rampzalige sciencefictionfilm met in de hoofdrol Gerard Butler werd uitgebracht in 2017 ?
+A > « Geostrom » *
+B > « Machine Gun »
+C > « Ultimate Game »
+D > « Le Chantage »
+Anecdote: Misbruik van een bewapend apparaat kan een wereldwijde geostorm veroorzaken.
+
+[15 - Confirmé]
+Question: Welke film is een bewerking van de literaire serie van Veronica Roth ?
+A > « Divergente » *
+B > « Collateral »
+C > « Minority Report »
+D > « Hunger Games »
+Anecdote: Deze saga gaat over degenen die een bedreiging vormen voor de heersende elite van een land door hen niet te laten controleren.
+
+[16 - Confirmé]
+Question: Welke film vertrekt vanuit de stelling dat we maar 10% van de hersencapaciteiten gebruiken ?
+A > « Lucy » *
+B > « Looper »
+C > « Het congres »
+D > « Riddick »
+Anecdote: Eind 2014 werd « Lucy » van Luc Besson het grootste succes van de Franse cinema in het buitenland met meer dan 53 miljoen opnames.
+
+[17 - Confirmé]
+Question: In welk ruimtestation laten cabines de genezing van ziekten toe ?
+A > « Elysium » *
+B > « Europa »
+C > « Gravity »
+D > « Oblivion »
+Anecdote: De film van Neill Blomkamp bracht op de schermen Matt Damon en Jodie Foster samen in de rol van minister van Defensie.
+
+[18 - Confirmé]
+Question: In welke film reizen de criminele organisaties door de tijd ?
+A > « Looper » *
+B > « Space Battleship »
+C > « Source Code »
+D > « Time Out »
+Anecdote: Veel critici zien in « Looper » een klein juweeltje van anticipatie, geregisseerd door een begaafde jonge filmmaker, Rian Johnson.
+
+[19 - Confirmé]
+Question: Welke film van J.J. Abrams is een eerbetoon aan de fantastische cinema van Spielberg ?
+A > « Super 8 » *
+B > « Cloverfield »
+C > « Armageddon »
+D > « The Suburbans »
+Anecdote: De « Super 8 »-film, gecoproduceerd door Steven Spielberg, diende als openingsfilm op het Locarno International Film Festival in 2011.
+
+[20 - Confirmé]
+Question: In welke film infiltreert een dief het onderbewustzijn tijdens een gedeelde droom ?
+A > « Inception » *
+B > « Monsters »
+C > « Another Earth »
+D > « Nummer Vier »
+Anecdote: De productiemaatschappijen kenden een budget van 160 miljoen dollar toe, plus 100 miljoen voor de promotie van de film.
+
+[21 - Expert]
+Question: Welke Shane Black-film is de vierde in een franchise die in 1987 begon ?
+A > « The Predator » *
+B > « Iron Man 4 »
+C > « L'Arme fatale »
+D > « Pacific Rim »
+Anecdote: Arnold Schwarzenegger heeft bevestigd dat hij contact heeft gehad met Shane Black over de terugkeer van zijn personage, Major Dutch.
+
+[22 - Expert]
+Question: In welke film worden twaalf buitenaardse ruimteschepen de rompen genoemd ?
+A > « Eerste contact » *
+B > « Passengers »
+C > « Cloverfield »
+D > « God Particle »
+Anecdote: De vergelijkende taalkundige Louise Banks wordt door het leger gerekruteerd om contact te leggen en vooral om hun doelen te kennen.
+
+[23 - Expert]
+Question: In welke film met Tom Cruise vallen georganiseerde mimics Europa binnen ?
+A > « Edge of Tomorrow » *
+B > « De Mummie »
+C > « Oblivion »
+D > « Rock Forever »
+Anecdote: Het thema van een personage dat opnieuw begint in een situatie is het onderwerp geweest van verschillende films, met name « Un jour sans fin ».
+
+[24 - Expert]
+Question: In welke film komt een team door een wormgat dat in de buurt van Saturnus verscheen ?
+A > « Interstellar » *
+B > « Upside Down »
+C > « The Rover »
+D > « Time Lapse »
+Anecdote: De film is gebaseerd op het werk van de Amerikaanse natuurkundige Kip Thorne, die voor de wetenschappelijke waarheidsgetrouwheid van de film zorgde.
+
+[25 - Expert]
+Question: In welke film gaan studenten de confrontatie aan met NOMAD, een computergenie ?
+A > « The Signal » *
+B > « Gantz »
+C > « Antiviral »
+D > « Iron Sky »
+Anecdote: Ze bevinden zich midden in een afgelegen gebied waar alles totaal zwart wordt en ontdekken dat ze deel uitmaken van een samenzwering.
+
+[26 - Expert]
+Question: In welke film wordt water uit de oceanen naar de kolonies van Titan gepompt ?
+A > « Oblivion » *
+B > « Under the Skin »
+C > « Upside Down »
+D > « Snowpiercer »
+Anecdote: Ook zien we in « Oblivion » een inspiratie en een treffend eerbetoon aan de roman « Brave New World » van Aldous Huxley.
+
+[27 - Expert]
+Question: Welke acteur speelt John Carter in een sciencefictionfilm met dezelfde naam ?
+A > Taylor Kitsch *
+B > Willem Dafoe
+C > Keanu Reeves
+D > Bruce Willis
+Anecdote: Het is een losse bewerking van de roman « A Princess of Mars » van de Amerikaanse auteur Edgar Rice Burroughs, gepubliceerd in 1917.
+
+[28 - Expert]
+Question: In welke film evolueerde boksen naar een hightech sport ?
+A > « Real Steel » *
+B > « Time Out »
+C > « World Invasion »
+D > « Het Agentschap »
+Anecdote: Het project werd toegewezen aan Shawn Levy in september 2009 en Hugh Jackman werd ingehuurd voor $ 9.000.000.
+
+[29 - Expert]
+Question: In welke film speelt Denzel Washington een krijgermonnik ?
+A > « Het boek van Eli » *
+B > « Skyline »
+C > « Repo Men »
+D > « Eva »
+Anecdote: Deze snelle, futuristische thriller, geregisseerd door Albert en Allen Hughes, bevindt zich ergens tussen« Mad Max II » en « I Am Legend ».
+
+[30 - Expert]
+Question: Welke sciencefictionfilm verwijst naar een beroemde Zuid-Afrikaanse kauwgom ?
+A > « Chappie » *
+B > « Divergente »
+C > « Sayonara »
+D > « Mute »
+Anecdote: Op de set in Johannesburg deed Sharlto Copley de motion capture voor het personage van Chappie.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Paris de nos jours
+** [ Ville Lumière ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Lequel de ces surnoms est parfois donné à la ville de Paris ?
+A > Ville Lumière *
+B > Ville des Vents
+C > Cité des Anges
+D > Troisième Rome
+Anecdote: La ville de Paris a attiré en 2017 près de 34 millions de visiteurs, ce qui en fait une des capitales les plus visitées au monde.
+
+[2 - Débutant]
+Question: En 2024, combien de fois Paris aura-t-elle accueilli les Jeux olympiques ?
+A > Trois fois *
+B > Deux fois
+C > Une fois
+D > Quatre fois
+Anecdote: En 2024, Paris sera la deuxième ville avec Londres à avoir accueilli trois fois les Jeux olympiques après ceux de 1900 et ceux de 1924.
+
+[3 - Débutant]
+Question: De part et d'autre de quel fleuve s'étend la ville de Paris ?
+A > Seine *
+B > Rhône
+C > Meuse
+D > Garonne
+Anecdote: La ville de Paris s'étend sur une superficie environ deux fois supérieure au nord (rive droite) à celle au sud (rive gauche).
+
+[4 - Débutant]
+Question: Quelle étendue boisée est située dans le 16e arrondissement de Paris ?
+A > Bois de Boulogne *
+B > Bois de Vincennes
+C > Buttes-Chaumont
+D > Parc Monceau
+Anecdote: Couvrant une superficie de 846 ha dans l'ouest de la ville, le bois de Boulogne est l'un des poumons de la capitale française.
+
+[5 - Débutant]
+Question: Dans quel quartier est situé le point culminant de la capitale française ?
+A > Montmartre *
+B > Opéra
+C > Popincourt
+D > Vaugirard
+Anecdote: Les deux accès au sommet de la colline les plus connus sont le funiculaire et l'escalier de la rue Foyatier, avec ses 222 marches.
+
+[6 - Débutant]
+Question: Quel transport en commun assure jusqu'à 20 % des déplacements parisiens ?
+A > Métro *
+B > RER
+C > Bus
+D > Taxi
+Anecdote: Exploité par la RATP, il comporte seize lignes en site propre, essentiellement souterraines, totalisant près de 220 kilomètres.
+
+[7 - Débutant]
+Question: Quel aéroport francilien est situé à 10 km au sud de Paris ?
+A > Orly *
+B > Beauvais
+C > Charles-de-Gaulle
+D > Mérignac
+Anecdote: L'aéroport compte 270 entreprises représentant 25 000 salariés, des bureaux et 15 000 places de parking réparties en 14 parcs.
+
+[8 - Débutant]
+Question: Quelle colonne est un élément du mobilier urbain initialement parisien ?
+A > Colonne Morris *
+B > Colonne Davioud
+C > Colonne Guimard
+D > Colonne Wallace
+Anecdote: De forme cylindrique, la colonne Morris sert principalement de support à la promotion des spectacles et des films.
+
+[9 - Débutant]
+Question: Qui est devenue en 2014 la première femme maire de Paris ?
+A > Anne Hidalgo *
+B > Christine Herzog
+C > Hélène Hardy
+D > Gisèle Halimi
+Anecdote: Membre du PS, Anne Hidalgo possède la double nationalité franco-espagnole mais n'a pas d'activité politique en Espagne.
+
+[10 - Débutant]
+Question: Quel stade de football a pour résident actuel le Paris Saint-Germain ?
+A > Parc des princes *
+B > Stade de France
+C > Vélodrome
+D > Groupama Stadium
+Anecdote: C'est le cinquième plus grand stade français mais aussi l'un des plus anciens et des plus connus de la région parisienne.
+
+[11 - Confirmé]
+Question: Quelle est la plus large des avenues de la voirie parisienne ?
+A > Avenue Foch *
+B > Avenue de Neuilly
+C > Avenue Mozart
+D > Avenue Matignon
+Anecdote: L'avenue Foch est longue de 1 300 mètres et large de 120 mètres grâce aux jardins qui la bordent.
+
+[12 - Confirmé]
+Question: Quelle chapelle est devenue le symbole de l'Université de Paris ?
+A > Sorbonne *
+B > Père-Lachaise
+C > Sainte-Rita
+D > Épiphanie
+Anecdote: La chapelle actuelle a été reconstruite au XVIIe siècle par le cardinal de Richelieu, dont elle fut également le mausolée.
+
+[13 - Confirmé]
+Question: Quel est le plus grand cimetière parisien de Paris intra muros ?
+A > Père-Lachaise *
+B > Montparnasse
+C > Montmartre
+D > Belleville
+Anecdote: Il accueille chaque année plus de trois millions et demi de visiteurs, ce qui en fait le cimetière le plus visité au monde.
+
+[14 - Confirmé]
+Question: En 2019, quel musée comptait 2 091 employés dont 1 232 agents de surveillance ?
+A > Musée du Louvre *
+B > Musée d'Orsay
+C > Musée Rodin
+D > Musée Carnavalet
+Anecdote: Avec 8 millions de visiteurs annuels, le Louvre est le musée le plus visité au monde et le site culturel payant le plus visité de France.
+
+[15 - Confirmé]
+Question: Combien de visiteurs environ se sont rendus à Paris en 2017 ?
+A > 34 millions *
+B > 26 millions
+C > 19 millions
+D > 44 millions
+Anecdote: Paris occupe également une place prépondérante mondiale dans le milieu de la mode, du luxe et de la haute gastronomie.
+
+[16 - Confirmé]
+Question: Quelle est la longueur approximative totale des égouts de Paris ?
+A > 2 600 km *
+B > 2 200 km
+C > 3 000 km
+D > 1 800 km
+Anecdote: Les égouts de Paris ont fortement évolué depuis les travaux entrepris par le préfet Haussmann et l'ingénieur Eugène Belgrand.
+
+[17 - Confirmé]
+Question: Avec quelle unique autre ville d'Europe Paris est-elle jumelée ?
+A > Rome *
+B > Madrid
+C > Berlin
+D > Athènes
+Anecdote: Ce jumelage est valable dans l'autre sens, avec ce slogan : « Seul Paris est digne de Rome, seule Rome est digne de Paris ».
+
+[18 - Confirmé]
+Question: Devant quel bâtiment se situe le point zéro des routes de France ?
+A > Notre-Dame *
+B > Lycée Henri-IV
+C > Tour Saint-Jacques
+D > Sainte-Chapelle
+Anecdote: Le point zéro des routes de France est le point zéro de Paris, c'est-à-dire le point kilométrique 0 des routes quittant la capitale.
+
+[19 - Confirmé]
+Question: À Paris, quel jardin à l'anglaise imite un paysage de montagne ?
+A > Buttes-Chaumont *
+B > Invalides
+C > Trocadéro
+D > Palais-Royal
+Anecdote: Il s'agit d'un des espaces verts parisiens présentant le plus grand dénivelé (plus de 40 m), héritage des carrières de ses fondations.
+
+[20 - Confirmé]
+Question: Quelle est la plus longue rue de Paris intra-muros, avec quatre kilomètres de longueur ?
+A > Rue de Vaugirard *
+B > Rue Lecourbe
+C > Rue La Fayette
+D > Rue de Paradis
+Anecdote: Avec ses 4 360 mètres de longueur, la rue de Vaugirard qui traverse les 6e et 15e arr., correspond à 407 numéros d'immeubles.
+
+[21 - Expert]
+Question: En combien d'arrondissements municipaux la ville de Paris est-elle divisée ?
+A > Vingt *
+B > Douze
+C > Seize
+D > Huit
+Anecdote: Les arrondissements, dans leur état actuel, ont été délimités par la loi du 16 juin 1859, qui a porté leur nombre de douze à vingt.
+
+[22 - Expert]
+Question: Quelle business school parisienne est l'une des plus reconnues au monde ?
+A > HEC *
+B > ICAM
+C > UTC
+D > PSB
+Anecdote: L'École se situe dans la partie nord du futur cluster technologique Paris-Saclay, qui doit rassembler 25 % de la recherche publique.
+
+[23 - Expert]
+Question: Quelle manifestation commerciale a lieu chaque année fin avril à Paris ?
+A > Foire de Paris *
+B > Paris Plages
+C > Foire du Trône
+D > Mille-Colonnes
+Anecdote: La Foire de Paris, organisée à Paris depuis 1904, se déroule depuis 1923 au parc des expositions de la porte de Versailles.
+
+[24 - Expert]
+Question: Quel est le plus ancien hôpital de la capitale française ?
+A > Hôtel-Dieu *
+B > Hôpital de la Pitié
+C > Alphonse Gardie
+D > Raymond Sans
+Anecdote: Depuis 50 ans, il se consacre presque exclusivement au dépistage, au traitement et à la prévention des complications du diabète sucré.
+
+[25 - Expert]
+Question: Quelle rivière, aujourd'hui entièrement souterraine, traverse Paris ?
+A > Bièvre *
+B > Sarce
+C > Essonne
+D > Lézarde
+Anecdote: La Bièvre est une rivière qui prend source à Guyancourt et qui se jette dans le collecteur principal des égouts de Paris.
+
+[26 - Expert]
+Question: Quel organisme français surveille la pollution atmosphérique de Paris ?
+A > Airparif *
+B > Globice
+C > Bloom
+D > Enercoop
+Anecdote: Des mesures faisant l'objet d'analyses en laboratoires sur une soixantaine de polluants complètent le dispositif de stations.
+
+[27 - Expert]
+Question: Quelles célèbres fontaines furent implantées en premier à Paris ?
+A > Wallace *
+B > Morris
+C > Miller
+D > Barnett
+Anecdote: Dessinées par Charles-Auguste Lebourg, elles tiennent leur nom de Richard Wallace, philanthrope anglais qui finança leur édification.
+
+[28 - Expert]
+Question: Quel pourcentage du parc immobilier urbain le logement social de Paris représente-t-il ?
+A > 17 % *
+B > 27 %
+C > 37 %
+D > 47 %
+Anecdote: Les dix premiers arrondissements du centre historique ne totalisent que 6 % des logements sociaux de la ville, pour 23 % du parc total.
+
+[29 - Expert]
+Question: Quel passage est un haut lieu de l'immigration indo-pakistanaise à Paris ?
+A > Passage Brady *
+B > Passage du Prado
+C > Passage Puteaux
+D > Passage Vendôme
+Anecdote: Le nom de la rue fait référence à un propriétaire des terrains, M. Brady, commerçant établi au 46 du faubourg Saint-Denis.
+
+[30 - Expert]
+Question: Quelle est la place la plus ancienne de Paris, juste avant la place Dauphine ?
+A > Place des Vosges *
+B > Place d'Armes
+C > Place Stanislas
+D > Place des Victoires
+Anecdote: La place des Vosges est connue pour être le lieu de résidence de plusieurs personnalités issues du monde politique et artistique.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which of these nicknames is sometimes given to the city of Paris ?
+A > City of Lights *
+B > City of the Winds
+C > City of Angels
+D > Third Rome
+Anecdote: The city of Paris attracted nearly 34 million visitors in 2017, making it one of the most visited capitals in the world.
+
+[2 - Débutant]
+Question: In 2024, how many times will Paris have hosted the Olympic Games ?
+A > Three times *
+B > Twice
+C > Once
+D > Four times
+Anecdote: In 2024, Paris will be the second city with London to have hosted the Olympic Games three times after those of 1900 and those of 1924.
+
+[3 - Débutant]
+Question: On which side of which river does the city of Paris extend ?
+A > Seine *
+B > Rhône
+C > Meuse
+D > Garonne
+Anecdote: The city of Paris covers an area approximately twice as large in the north, on the right bank, as that in the south, on the left bank.
+
+[4 - Débutant]
+Question: What wooded area is located in the 16th arrondissement of Paris ?
+A > Bois de Boulogne *
+B > Bois de Vincennes
+C > Buttes-Chaumont
+D > Parc Monceau
+Anecdote: Covering an area of 846 ha in the west of the city, the Bois de Boulogne is one of the lungs of the French capital.
+
+[5 - Débutant]
+Question: In which district is the highest point of the French capital located ?
+A > Montmartre *
+B > Opera
+C > Popincourt
+D > Vaugirard
+Anecdote: The two most famous accesses to the top of the hill are the funicular and the staircase of rue Foyatier, with its 222 steps.
+
+[6 - Débutant]
+Question: What public transport provides up to 20 % of Paris trips ?
+A > Metro *
+B > RER
+C > Bus
+D > Taxi
+Anecdote: Operated by the RATP, it has sixteen dedicated lines, mainly underground, totaling nearly 220 kilometers.
+
+[7 - Débutant]
+Question: Which Ile-de-France airport is located 10 km south of Paris ?
+A > Orly *
+B > Beauvais
+C > Charles-de-Gaulle
+D > Merignac
+Anecdote: The airport has 270 companies representing 25,000 employees, offices and 15,000 parking spaces in 14 parks.
+
+[8 - Débutant]
+Question: Which column is an element of urban furniture initially Parisian ?
+A > Morris column *
+B > Davioud column
+C > Guimard column
+D > Wallace column
+Anecdote: The Morris column is mainly cylindrical in shape and is used to promote shows and films.
+
+[9 - Débutant]
+Question: Who became the first female mayor of Paris in 2014 ?
+A > Anne Hidalgo *
+B > Christine Herzog
+C > Hélène Hardy
+D > Gisèle Halimi
+Anecdote: Member of the PS, Anne Hidalgo has dual Franco-Spanish nationality but has no political activity in Spain.
+
+[10 - Débutant]
+Question: Which football stadium has Paris Saint-Germain as its current resident ?
+A > Parc des princes *
+B > Stade de France
+C > Velodrome
+D > Groupama Stadium
+Anecdote: It is the fifth largest French stadium but also one of the oldest and best known in the Paris region.
+
+[11 - Confirmé]
+Question: What is the widest avenue of Parisian roads ?
+A > Avenue Foch *
+B > Avenue de Neuilly
+C > Avenue Mozart
+D > Avenue Matignon
+Anecdote: Avenue Foch is 1,300 meters long and 120 meters wide thanks to the gardens that border it.
+
+[12 - Confirmé]
+Question: Which chapel has become the symbol of the University of Paris ?
+A > Sorbonne *
+B > Père-Lachaise
+C > Sainte-Rita
+D > Epiphany
+Anecdote: The current chapel was rebuilt in the 17th century by Cardinal Richelieu, of which it was also the mausoleum.
+
+[13 - Confirmé]
+Question: What is the largest Parisian cemetery in Paris intra muros ?
+A > Père-Lachaise *
+B > Montparnasse
+C > Montmartre
+D > Belleville
+Anecdote: It welcomes more than three and a half million visitors each year, making it the most visited cemetery in the world.
+
+[14 - Confirmé]
+Question: Which museum had 2,091 employees in 2019, including 1,232 surveillance officers ?
+A > Louvre Museum *
+B > Musée d'Orsay
+C > Rodin Museum
+D > Carnavalet Museum
+Anecdote: With 8 million annual visitors, the Louvre is the most visited museum in the world and the most visited paying cultural site in France.
+
+[15 - Confirmé]
+Question: About how many visitors visited Paris in 2017 ?
+A > 34 million *
+B > 26 million
+C > 19 million
+D > 44 million
+Anecdote: Paris also occupies a preponderant place in the world of fashion, luxury and haute cuisine.
+
+[16 - Confirmé]
+Question: What is the approximate total length of the Paris sewers ?
+A > 2,600 km *
+B > 2,200 km
+C > 3000 km
+D > 1,800 km
+Anecdote: The sewers of Paris have greatly evolved since the works undertaken by the prefect Haussmann and the engineer Eugène Belgrand.
+
+[17 - Confirmé]
+Question: With what other unique city in Europe is Paris twinned ?
+A > Rome *
+B > Madrid
+C > Berlin
+D > Athens
+Anecdote: This twinning is valid in the other direction, with this slogan : « Only Paris is worthy of Rome, only Rome is worthy of Paris ».
+
+[18 - Confirmé]
+Question: In front of which building is the zero point of the roads of France ?
+A > Our Lady *
+B > Henri-IV High School
+C > Tour Saint-Jacques
+D > Sainte-Chapelle
+Anecdote: The zero point of the roads in France is the zero point of Paris, that is to say the kilometric point 0 of the roads leaving the capital.
+
+[19 - Confirmé]
+Question: In Paris, which English garden imitates a mountain landscape ?
+A > Buttes-Chaumont *
+B > Invalides
+C > Trocadero
+D > Palais-Royal
+Anecdote: It is one of the green spaces in Paris with the biggest drop (more than 40 m), a heritage of the quarries of its foundations.
+
+[20 - Confirmé]
+Question: What is the longest street in intramural Paris with more than four kilometers in length ?
+A > Rue de Vaugirard *
+B > Rue Lecourbe
+C > Rue La Fayette
+D > Rue de Paradis
+Anecdote: With its 4,360 meters in length, rue de Vaugirard, which crosses the 6th and 15th arr., Corresponds to 407 building numbers.
+
+[21 - Expert]
+Question: In how many municipal districts is the city of Paris divided ?
+A > Twenty *
+B > Twelve
+C > Sixteen
+D > Eight
+Anecdote: The districts, in their current state, were delimited by the law of June 16, 1859, which increased their number from twelve to twenty.
+
+[22 - Expert]
+Question: Which Parisian business school is one of the most recognized in the world ?
+A > HEC *
+B > ICAM
+C > UTC
+D > PSB
+Anecdote: The School is located in the northern part of the future Paris-Saclay technological cluster, which must gather 25% of public research.
+
+[23 - Expert]
+Question: What commercial event takes place each year at the end of April in Paris ?
+A > Paris Fair *
+B > Paris Beaches
+C > Throne Fair
+D > Thousand Columns
+Anecdote: The Paris Fair, organized in Paris since 1904, has been held since 1923 at the Porte de Versailles exhibition center.
+
+[24 - Expert]
+Question: What is the oldest hospital in the French capital ?
+A > Hôtel-Dieu *
+B > Pity Hospital
+C > Alphonse Gardie
+D > Raymond Sans
+Anecdote: For 50 years, he has devoted himself almost exclusively to the detection, treatment and prevention of complications from diabetes mellitus.
+
+[25 - Expert]
+Question: What river, now entirely underground, crosses Paris ?
+A > Bievre *
+B > Sarce
+C > Essonne
+D > Lizard
+Anecdote: The Bièvre is a river that originates in Guyancourt and flows into the main collector of the Paris sewers.
+
+[26 - Expert]
+Question: Which French organization monitors air pollution in Paris ?
+A > Airparif *
+B > Globice
+C > Bloom
+D > Enercoop
+Anecdote: Measurements subject to laboratory analysis on around sixty pollutants complete the system of stations.
+
+[27 - Expert]
+Question: Which famous fountains were first established in Paris ?
+A > Wallace *
+B > Morris
+C > Miller
+D > Barnett
+Anecdote: Designed by Charles-Auguste Lebourg, they take their name from Richard Wallace, English philanthropist who financed their construction.
+
+[28 - Expert]
+Question: What percentage of the urban housing stock does social housing in Paris represent ?
+A > 17 % *
+B > 27 %
+C > 37 %
+D > 47 %
+Anecdote: The first ten districts of the historic center total only 6 % of the city's social housing, for 23 % of the total park.
+
+[29 - Expert]
+Question: What passage is a high place of Indo-Pakistani immigration in Paris ?
+A > Brady Passage *
+B > Prado Passage
+C > Passage Puteaux
+D > Passage Vendôme
+Anecdote: The name of the street refers to an owner of the land, Mr. Brady, a merchant established at 46 Faubourg Saint-Denis.
+
+[30 - Expert]
+Question: What is the oldest square in Paris, just before Place Dauphine ?
+A > Place des Vosges *
+B > Place d'Armes
+C > Place Stanislas
+D > Place des Victoires
+Anecdote: Place des Vosges is known for being the place of residence of several personalities from the political and artistic world.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher dieser Spitznamen wird manchmal der Stadt Paris gegeben ?
+A > Stadt der Lichter *
+B > Stadt der Winde
+C > Stadt der Engel
+D > Drittes Rom
+Anecdote: Die Stadt Paris zog 2017 fast 34 Millionen Besucher an und ist damit eine der meistbesuchten Hauptstädte der Welt.
+
+[2 - Débutant]
+Question: Wie oft hat Paris im Jahr 2024 die Olympischen Spiele ausgerichtet ?
+A > Dreimal *
+B > Zweimal
+C > Einmal
+D > Viermal
+Anecdote: Im Jahr 2024 wird Paris nach London die zweite Stadt sein, in der die Olympischen Spiele dreimal nach 1900 und 1924 ausgetragen wurden.
+
+[3 - Débutant]
+Question: Auf welcher Seite des Flusses erstreckt sich die Stadt Paris ?
+A > Seine *
+B > Rhône
+C > Maas
+D > Garonne
+Anecdote: Die Stadt Paris erstreckt sich über eine Fläche, die im Norden am rechten Ufer etwa doppelt so groß ist wie im Süden am linken Ufer.
+
+[4 - Débutant]
+Question: Welches Waldgebiet befindet sich im 16. Arrondissement von Paris ?
+A > Bois de Boulogne *
+B > Bois de Vincennes
+C > Buttes-Chaumont
+D > Parc Monceau
+Anecdote: Mit einer Fläche von 846 ha im Westen der Stadt ist der Bois de Boulogne eine der Lungen der französischen Hauptstadt.
+
+[5 - Débutant]
+Question: In welchem Bezirk befindet sich der höchste Punkt der französischen Hauptstadt ?
+A > Montmartre *
+B > Oper
+C > Popincourt
+D > Vaugirard
+Anecdote: Die beiden bekanntesten Zugänge zur Spitze des Hügels sind die Standseilbahn und die Treppe der Rue Foyatier mit ihren 222 Stufen.
+
+[6 - Débutant]
+Question: Welche öffentlichen Verkehrsmittel bieten bis zu 20 % der Pariser Reisen an ?
+A > Metro *
+B > RER
+C > Bus
+D > Taxi
+Anecdote: Es wird von der RATP betrieben und verfügt über 16 Linien, hauptsächlich unterirdische Strecken mit einer Gesamtlänge von fast 220 Kilometern.
+
+[7 - Débutant]
+Question: Welcher Flughafen von Ile-de-France liegt 10 km südlich von Paris ?
+A > Orly *
+B > Beauvais
+C > Charles-de-Gaulle
+D > Merignac
+Anecdote: Der Flughafen verfügt über 270 Unternehmen mit 25.000 Mitarbeitern, Büros und 15.000 Parkplätzen in 14 Parks.
+
+[8 - Débutant]
+Question: Welche Säule ist ursprünglich ein Element von Stadtmöbeln in Paris ?
+A > Morris Spalte *
+B > Davioud Spalte
+C > Guimard Spalte
+D > Wallace-Säule
+Anecdote: Die Morris-Säule hat hauptsächlich eine zylindrische Form und wird zur Förderung von Shows und Filmen verwendet.
+
+[9 - Débutant]
+Question: Wer wurde 2014 die erste Bürgermeisterin von Paris ?
+A > Anne Hidalgo *
+B > Christine Herzog
+C > Hélène Hardy
+D > Gisèle Halimi
+Anecdote: Anne Hidalgo, Mitglied der PS, hat die doppelte französisch-spanische Staatsangehörigkeit, ist jedoch in Spanien nicht politisch tätig.
+
+[10 - Débutant]
+Question: In welchem Fußballstadion lebt Paris Saint-Germain derzeit ?
+A > Parc des princes *
+B > Stade de France
+C > Velodrom
+D > Groupama-Stadion
+Anecdote: Es ist das fünftgrößte französische Stadion, aber auch eines der ältesten und bekanntesten in der Region Paris.
+
+[11 - Confirmé]
+Question: Was ist die breiteste Straße der Pariser Straßen ?
+A > Avenue Foch *
+B > Avenue de Neuilly
+C > Allee Mozart
+D > Avenue Matignon
+Anecdote: Die Avenue Foch ist 1.300 Meter lang und 120 Meter breit, dank der Gärten, die sie umgeben.
+
+[12 - Confirmé]
+Question: Welche Kapelle ist zum Symbol der Universität Paris geworden ?
+A > Sorbonne *
+B > Père-Lachaise
+C > Sainte-Rita
+D > Offenbarung
+Anecdote: Die heutige Kapelle wurde im 17. Jahrhundert von Kardinal Richelieu wieder aufgebaut, von dem es auch das Mausoleum war.
+
+[13 - Confirmé]
+Question: Was ist der größte Pariser Friedhof in Paris Intra Muros ?
+A > Père-Lachaise *
+B > Montparnasse
+C > Montmartre
+D > Belleville
+Anecdote: Es begrüßt jedes Jahr mehr als dreieinhalb Millionen Besucher und ist damit der meistbesuchte Friedhof der Welt.
+
+[14 - Confirmé]
+Question: In welchem Museum waren 2019 2.091 Mitarbeiter beschäftigt, darunter 1.232 Überwachungsbeamte ?
+A > Louvre Museum *
+B > Musée d'Orsay
+C > Rodin Museum
+D > Carnavalet Museum
+Anecdote: Mit 8 Millionen jährlichen Besuchern ist der Louvre das meistbesuchte Museum der Welt und die meistbesuchte zahlende Kulturstätte in Frankreich.
+
+[15 - Confirmé]
+Question: Wie viele Besucher haben Paris 2017 besucht ?
+A > 34 Millionen *
+B > 26 Millionen
+C > 19 Millionen
+D > 44 Millionen
+Anecdote: Paris nimmt auch in der Welt der Mode, des Luxus und der Haute Cuisine einen überwiegenden Platz ein.
+
+[16 - Confirmé]
+Question: Was ist die ungefähre Gesamtlänge der Pariser Kanalisation ?
+A > 2.600 km *
+B > 2.200 km
+C > 3000 km
+D > 1.800 km
+Anecdote: Die Abwasserkanäle von Paris haben sich seit den Arbeiten des Präfekten Haussmann und des Ingenieurs Eugène Belgrand erheblich weiterentwickelt.
+
+[17 - Confirmé]
+Question: Mit welcher anderen einzigartigen Stadt in Europa ist Paris eine Partnerschaft ?
+A > Rom *
+B > Madrid
+C > Berlin
+D > Athen
+Anecdote: Diese Partnerschaft gilt in die andere Richtung mit dem Slogan : « Nur Paris ist Rom würdig, nur Rom ist Paris wert ».
+
+[18 - Confirmé]
+Question: Vor welchem Gebäude befindet sich der Nullpunkt der Straßen Frankreichs ?
+A > Unsere Liebe Frau *
+B > Henri-IV Gymnasium
+C > Tour Saint-Jacques
+D > Sainte-Chapelle
+Anecdote: Der Nullpunkt der Straßen Frankreichs ist der Nullpunkt von Paris, dh der Nullpunkt der Straßen, die die Hauptstadt verlassen.
+
+[19 - Confirmé]
+Question: Welcher englische Garten imitiert in Paris eine Berglandschaft ?
+A > Buttes-Chaumont *
+B > Invalides
+C > Trocadero
+D > Palais-Royal
+Anecdote: Es ist eine der Grünflächen in Paris mit dem größten Gefälle (mehr als 40 m), ein Erbe der Steinbrüche seiner Fundamente.
+
+[20 - Confirmé]
+Question: Was ist die längste Straße im intramuralen Paris mit mehr als vier Kilometern Länge ?
+A > Rue de Vaugirard *
+B > Rue Lecourbe
+C > Rue La Fayette
+D > Rue de Paradis
+Anecdote: Mit einer Länge von 4.360 Metern entspricht die Rue de Vaugirard, die den 6. und 15. Arr. Überquert, 407 Gebäudenummern.
+
+[21 - Expert]
+Question: In wie viele Stadtteile ist die Stadt Paris unterteilt ?
+A > Zwanzig *
+B > Zwölf
+C > Sechzehn
+D > Acht
+Anecdote: Die Bezirke in ihrem jetzigen Zustand wurden durch das Gesetz vom 16.
+
+[22 - Expert]
+Question: Welche Pariser Business School ist eine der bekanntesten der Welt ?
+A > HEC *
+B > ICAM
+C > UTC
+D > PSB
+Anecdote: Die Schule befindet sich im nördlichen Teil des zukünftigen Technologieclusters Paris-Saclay, in dem 25% der öffentlichen Forschung gesammelt werden müssen.
+
+[23 - Expert]
+Question: Welche kommerzielle Veranstaltung findet jedes Jahr Ende April in Paris statt ?
+A > Pariser Messe *
+B > Pariser Strände
+C > Thronmesse
+D > Tausend Spalten
+Anecdote: Die seit 1904 in Paris organisierte Pariser Messe findet seit 1923 auf dem Messegelände Porte de Versailles statt.
+
+[24 - Expert]
+Question: Was ist das älteste Krankenhaus in der französischen Hauptstadt ?
+A > Hôtel-Dieu *
+B > Schade Krankenhaus
+C > Alphonse Gardie
+D > Raymond Sans
+Anecdote: Seit 50 Jahren widmet er sich fast ausschließlich der Erkennung, Behandlung und Vorbeugung von Komplikationen durch Diabetes mellitus.
+
+[25 - Expert]
+Question: Welcher Fluss, der jetzt völlig unterirdisch ist, durchquert Paris ?
+A > Bievre *
+B > Sarce
+C > Essonne
+D > Eidechse
+Anecdote: Das Bièvre ist ein Fluss, der aus Guyancourt entspringt und in den Hauptsammler der Pariser Kanalisation mündet.
+
+[26 - Expert]
+Question: Welche französische Organisation überwacht die Luftverschmutzung in Paris ?
+A > Airparif *
+B > Globice
+C > Blüte
+D > Enercoop
+Anecdote: Messungen, die Laboranalysen an rund sechzig Schadstoffen unterzogen wurden, vervollständigen das Stationssystem.
+
+[27 - Expert]
+Question: Welche berühmten Brunnen wurden zuerst in Paris errichtet ?
+A > Wallace *
+B > Morris
+C > Miller
+D > Barnett
+Anecdote: Entworfen von Charles-Auguste Lebourg, haben sie ihren Namen von Richard Wallace, dem englischen Philanthrop, der ihren Bau finanziert hat.
+
+[28 - Expert]
+Question: Wie viel Prozent des städtischen Wohnungsbestandes repräsentiert der soziale Wohnungsbau in Paris ?
+A > 17 % *
+B > 27 %
+C > 37 %
+D > 47 %
+Anecdote: Die ersten zehn Bezirke des historischen Zentrums machen nur 6 % des sozialen Wohnungsbaus der Stadt aus, 23 % des gesamten Parks.
+
+[29 - Expert]
+Question: Welche Passage ist ein hoher Ort der indopakistanischen Einwanderung in Paris ?
+A > Brady Passage *
+B > Prado Passage
+C > Passage Puteaux
+D > Passage Vendôme
+Anecdote: Der Name der Straße bezieht sich auf einen Eigentümer des Landes, Herrn Brady, einen Händler, der in 46 du faubourg Saint-Denis ansässig ist.
+
+[30 - Expert]
+Question: Was ist der älteste Platz in Paris, kurz vor dem Place Dauphine ?
+A > Place des Vosges *
+B > Place d'Armes
+C > Platziere Stanislas
+D > Place des Victoires
+Anecdote: Der Place des Vosges ist bekannt als Wohnort mehrerer Persönlichkeiten aus der politischen und künstlerischen Welt.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Cuál de estos apodos a veces se le da a la ciudad de París ?
+A > Ciudad de las luces *
+B > Ciudad de los vientos
+C > Ciudad de los ángeles
+D > Tercera Roma
+Anecdote: La ciudad de París atrajo a casi 34 millones de visitantes en 2017, convirtiéndola en una de las capitales más visitadas del mundo.
+
+[2 - Débutant]
+Question: En 2024, ¿cuántas veces París habrá acogido los Juegos Olímpicos ?
+A > Tres veces *
+B > Dos veces
+C > Una vez
+D > Cuatro veces
+Anecdote: En 2024, París será la segunda ciudad con Londres en haber acogido los Juegos Olímpicos tres veces después de los de 1900 y los de 1924.
+
+[3 - Débutant]
+Question: ¿De qué lado de qué río se extiende la ciudad de París ?
+A > Sena *
+B > Ródano
+C > Mosa
+D > Garona
+Anecdote: La ciudad de París cubre un área aproximadamente dos veces más grande en el norte, en la margen derecha, que en el sur, en la margen izquierda.
+
+[4 - Débutant]
+Question: ¿Qué área boscosa se encuentra en el distrito 16 de París ?
+A > Bois de Boulogne *
+B > Bois de Vincennes
+C > Buttes-Chaumont
+D > Parc Monceau
+Anecdote: Con una superficie de 846 ha en el oeste de la ciudad, el Bois de Boulogne es uno de los pulmones de la capital francesa.
+
+[5 - Débutant]
+Question: ¿En qué distrito se encuentra el punto más alto de la capital francesa ?
+A > Montmartre *
+B > Opera
+C > Popincourt
+D > Vaugirard
+Anecdote: Los dos accesos más famosos a la cima de la colina son el funicular y la escalera de la rue Foyatier, con sus 222 escalones.
+
+[6 - Débutant]
+Question: ¿Qué transporte público proporciona hasta el 20 % de los viajes a París ?
+A > Metro *
+B > RER
+C > Autobús
+D > Taxi
+Anecdote: Operado por el RATP, tiene dieciséis líneas dedicadas, principalmente subterráneas, que suman casi 220 kilómetros.
+
+[7 - Débutant]
+Question: ¿Qué aeropuerto de Ile-de-France se encuentra a 10 km al sur de París ?
+A > Orly *
+B > Beauvais
+C > Charles-de-Gaulle
+D > Merignac
+Anecdote: El aeropuerto tiene 270 compañías que representan a 25,000 empleados, oficinas y 15,000 espacios de estacionamiento en 14 parques.
+
+[8 - Débutant]
+Question: ¿Qué columna es un elemento del mobiliario urbano inicialmente parisino ?
+A > Columna de Morris *
+B > Columna Davioud
+C > Columna de Guimard
+D > Columna de Wallace
+Anecdote: La columna de Morris es principalmente de forma cilíndrica y se utiliza para promover espectáculos y películas.
+
+[9 - Débutant]
+Question: ¿Quién se convirtió en la primera alcaldesa de París en 2014 ?
+A > Anne Hidalgo *
+B > Christine Herzog
+C > Hélène Hardy
+D > Gisèle Halimi
+Anecdote: Miembro del PS, Anne Hidalgo tiene doble nacionalidad franco-española pero no tiene actividad política en España.
+
+[10 - Débutant]
+Question: ¿Qué estadio de fútbol tiene a Paris Saint-Germain como su residente actual ?
+A > Parc des princes *
+B > Stade de France
+C > Velódromo
+D > Estadio Groupama
+Anecdote: Es el quinto estadio francés más grande, pero también uno de los más antiguos y conocidos de la región de París.
+
+[11 - Confirmé]
+Question: ¿Cuál es la avenida más ancha de caminos parisinos ?
+A > Avenue Foch *
+B > Avenue de Neuilly
+C > Avenue Mozart
+D > Avenue Matignon
+Anecdote: Avenue Foch tiene 1.300 metros de largo y 120 metros de ancho gracias a los jardines que la bordean.
+
+[12 - Confirmé]
+Question: ¿Qué capilla se ha convertido en el símbolo de la Universidad de París ?
+A > Sorbona *
+B > Père-Lachaise
+C > Sainte-Rita
+D > Epifanía
+Anecdote: La capilla actual fue reconstruida en el siglo XVII por el cardenal Richelieu, del cual también fue el mausoleo.
+
+[13 - Confirmé]
+Question: ¿Cuál es el cementerio parisino más grande de París intra muros ?
+A > Père-Lachaise *
+B > Montparnasse
+C > Montmartre
+D > Belleville
+Anecdote: Recibe a más de tres millones y medio de visitantes cada año, lo que lo convierte en el cementerio más visitado del mundo.
+
+[14 - Confirmé]
+Question: ¿Qué museo tenía 2,091 empleados en 2019, incluidos 1,232 oficiales de vigilancia ?
+A > Museo del Louvre *
+B > Musée d'Orsay
+C > Museo Rodin
+D > Museo Carnavalet
+Anecdote: Con 8 millones de visitantes anuales, el Louvre es el museo más visitado del mundo y el sitio cultural de pago más visitado de Francia.
+
+[15 - Confirmé]
+Question: ¿Aproximadamente cuántos visitantes visitaron París en 2017 ?
+A > 34 millones *
+B > 26 millones
+C > 19 millones
+D > 44 millones
+Anecdote: París también ocupa un lugar preponderante en el mundo de la moda, el lujo y la alta cocina.
+
+[16 - Confirmé]
+Question: ¿Cuál es la longitud total aproximada de las alcantarillas de París ?
+A > 2,600 km *
+B > 2,200 km
+C > 3000 km
+D > 1,800 km
+Anecdote: Las alcantarillas de París han evolucionado considerablemente desde los trabajos realizados por el prefecto Haussmann y el ingeniero Eugène Belgrand.
+
+[17 - Confirmé]
+Question: ¿Con qué otra ciudad única en Europa está hermanada París ?
+A > Roma *
+B > Madrid
+C > Berlín
+D > Atenas
+Anecdote: Este hermanamiento es válido en la otra dirección, con este eslogan : « Solo París es digno de Roma, solo Roma es digno de París ».
+
+[18 - Confirmé]
+Question: ¿Frente a qué edificio está el punto cero de las carreteras de Francia ?
+A > Nuestra señora *
+B > Escuela secundaria Henri-IV
+C > Tour Saint-Jacques
+D > Sainte-Chapelle
+Anecdote: El punto cero de las carreteras en Francia es el punto cero de París, es decir, el punto kilométrico 0 de las carreteras que salen de la capital.
+
+[19 - Confirmé]
+Question: En París, ¿qué jardín inglés imita un paisaje de montaña ?
+A > Buttes-Chaumont *
+B > Inválidos
+C > Trocadero
+D > Palais-Royal
+Anecdote: Es uno de los espacios verdes de París con mayor caída (más de 40 m), patrimonio de las canteras de sus cimientos.
+
+[20 - Confirmé]
+Question: ¿Cuál es la calle más larga del París intramuros con más de cuatro kilómetros de longitud ?
+A > Rue de Vaugirard *
+B > Rue Lecourbe
+C > Rue La Fayette
+D > Rue de Paradis
+Anecdote: Con sus 4.360 metros de longitud, la rue de Vaugirard, que atraviesa el distrito 6 y 15, corresponde a 407 números de edificio.
+
+[21 - Expert]
+Question: ¿En cuántos distritos municipales está dividida la ciudad de París ?
+A > Veinte *
+B > Doce
+C > Dieciséis
+D > Ocho
+Anecdote: Los distritos, en su estado actual, fueron delimitados por la ley del 16 de junio de 1859, que aumentó su número de doce a veinte.
+
+[22 - Expert]
+Question: ¿Qué escuela de negocios parisina es una de las más reconocidas del mundo ?
+A > HEC *
+B > ICAM
+C > UTC
+D > PSB
+Anecdote: La escuela está ubicada en la parte norte del futuro grupo tecnológico París-Saclay, que debe reunir el 25% de la investigación pública.
+
+[23 - Expert]
+Question: ¿Qué evento comercial tiene lugar cada año a finales de abril en París ?
+A > Feria de Paris *
+B > Playas de Paris
+C > Trono justo
+D > Mil columnas
+Anecdote: La Feria de París, organizada en París desde 1904, se celebra desde 1923 en el centro de exposiciones Porte de Versailles.
+
+[24 - Expert]
+Question: ¿Cuál es el hospital más antiguo de la capital francesa ?
+A > Hôtel-Dieu *
+B > Pity Hospital
+C > Alphonse Gardie
+D > Raymond Sans
+Anecdote: Durante 50 años, se ha dedicado casi exclusivamente a la detección, tratamiento y prevención de complicaciones de la diabetes mellitus.
+
+[25 - Expert]
+Question: ¿Qué río, ahora completamente subterráneo, cruza París ?
+A > Bievre *
+B > Sarce
+C > Essonne
+D > Lagarto
+Anecdote: El Bièvre es un río que se origina en Guyancourt y desemboca en el principal colector de las alcantarillas de París.
+
+[26 - Expert]
+Question: ¿Qué organización francesa monitorea la contaminación del aire en París ?
+A > Airparif *
+B > Globice
+C > Bloom
+D > Enercoop
+Anecdote: Las mediciones sujetas a análisis de laboratorio en alrededor de sesenta contaminantes completan el sistema de estaciones.
+
+[27 - Expert]
+Question: ¿Qué fuentes famosas se establecieron por primera vez en París ?
+A > Wallace *
+B > Morris
+C > Miller
+D > Barnett
+Anecdote: Diseñados por Charles-Auguste Lebourg, toman su nombre de Richard Wallace, filántropo inglés que financió su construcción.
+
+[28 - Expert]
+Question: ¿Qué porcentaje del stock de viviendas urbanas representa la vivienda social en París ?
+A > 17 % *
+B > 27 %
+C > 37 %
+D > 47 %
+Anecdote: Los primeros diez distritos del centro histórico totalizan solo el 6 % de las viviendas sociales de la ciudad, el 23 % del parque total.
+
+[29 - Expert]
+Question: ¿Qué pasaje es un lugar alto de inmigración indo-paquistaní en París ?
+A > Pasaje Brady *
+B > Pasaje del Prado
+C > Pasaje Puteaux
+D > Pasaje Vendôme
+Anecdote: El nombre de la calle se refiere a un propietario de la tierra, el Sr. Brady, un comerciante establecido en 46 Faubourg Saint-Denis.
+
+[30 - Expert]
+Question: ¿Cuál es la plaza más antigua de París, justo antes de Place Dauphine ?
+A > Place des Vosges *
+B > Place d'Armes
+C > Place Stanislas
+D > Place des Victoires
+Anecdote: Place des Vosges es conocida por ser el lugar de residencia de varias personalidades del mundo político y artístico.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale di questi soprannomi viene talvolta dato alla città di Parigi ?
+A > Città delle luci *
+B > Città dei venti
+C > Città degli angeli
+D > Terza Roma
+Anecdote: La città di Parigi ha attratto quasi 34 milioni di visitatori nel 2017, rendendola una delle capitali più visitate al mondo.
+
+[2 - Débutant]
+Question: Nel 2024, quante volte Parigi ospiterà i Giochi olimpici ?
+A > Tre volte *
+B > Due volte
+C > Una volta
+D > Quattro volte
+Anecdote: Nel 2024, Parigi sarà la seconda città con Londra ad aver ospitato le Olimpiadi tre volte dopo quelle del 1900 e quelle del 1924.
+
+[3 - Débutant]
+Question: Da quale parte del fiume si estende la città di Parigi ?
+A > Senna *
+B > Rodano
+C > Meuse
+D > Garonne
+Anecdote: La città di Parigi copre un'area circa due volte più grande a nord, sulla riva destra, come quella a sud, sulla riva sinistra.
+
+[4 - Débutant]
+Question: Quale area boschiva si trova nel 16 ° arrondissement di Parigi ?
+A > Bois de Boulogne *
+B > Bois de Vincennes
+C > Buttes-Chaumont
+D > Parc Monceau
+Anecdote: Coprendo un'area di 846 ettari nella parte occidentale della città, il Bois de Boulogne è uno dei polmoni della capitale francese.
+
+[5 - Débutant]
+Question: In quale distretto si trova il punto più alto della capitale francese ?
+A > Montmartre *
+B > Opera
+C > Popincourt
+D > Vaugirard
+Anecdote: I due accessi più famosi in cima alla collina sono la funicolare e la scala di rue Foyatier, con i suoi 222 gradini.
+
+[6 - Débutant]
+Question: Quali trasporti pubblici offrono fino al 20 % dei viaggi a Parigi ?
+A > Metro *
+B > RER
+C > Autobus
+D > Taxi
+Anecdote: Gestito dal RATP, ha sedici linee dedicate, principalmente sotterranee, per un totale di quasi 220 chilometri.
+
+[7 - Débutant]
+Question: Quale aeroporto dell'Ile-de-France si trova 10 km a sud di Parigi ?
+A > Orly *
+B > Beauvais
+C > Charles de Gaulle
+D > Merignac
+Anecdote: L'aeroporto ha 270 aziende che rappresentano 25.000 dipendenti, uffici e 15.000 posti auto in 14 parchi.
+
+[8 - Débutant]
+Question: Quale colonna è un elemento di arredo urbano inizialmente parigino ?
+A > Colonna Morris *
+B > Colonna Davioud
+C > Colonna Guimard
+D > Colonna Wallace
+Anecdote: La colonna Morris è principalmente di forma cilindrica e viene utilizzata per promuovere spettacoli e film.
+
+[9 - Débutant]
+Question: Chi è diventato il primo sindaco di Parigi nel 2014 ?
+A > Anne Hidalgo *
+B > Christine Herzog
+C > Hélène Hardy
+D > Gisèle Halimi
+Anecdote: Membro del PS, Anne Hidalgo ha una doppia nazionalità franco-spagnola ma non ha attività politica in Spagna.
+
+[10 - Débutant]
+Question: Quale stadio di calcio ha Paris Saint-Germain come attuale residente ?
+A > Parc des princes *
+B > Stade de France
+C > Velodromo
+D > Stadio Groupama
+Anecdote: È il quinto stadio francese più grande ma anche uno dei più antichi e conosciuti nella regione di Parigi.
+
+[11 - Confirmé]
+Question: Qual è il viale più largo delle strade parigine ?
+A > Avenue Foch *
+B > Avenue de Neuilly
+C > Avenue Mozart
+D > Avenue Matignon
+Anecdote: Avenue Foch è lunga 1.300 metri e larga 120 metri grazie ai giardini che la delimitano.
+
+[12 - Confirmé]
+Question: Quale cappella è diventata il simbolo dell'Università di Parigi ?
+A > Sorbona *
+B > Père-Lachaise
+C > Sainte-Rita
+D > Epifania
+Anecdote: L'attuale cappella fu ricostruita nel 17 ° secolo dal cardinale Richelieu, di cui era anche il mausoleo.
+
+[13 - Confirmé]
+Question: Qual è il più grande cimitero parigino di Parigi intra muros ?
+A > Père-Lachaise *
+B > Montparnasse
+C > Montmartre
+D > Belleville
+Anecdote: Accoglie più di tre milioni e mezzo di visitatori ogni anno, rendendolo il cimitero più visitato al mondo.
+
+[14 - Confirmé]
+Question: Quale museo contava 2.091 dipendenti nel 2019, inclusi 1.232 agenti di sorveglianza ?
+A > Museo del Louvre *
+B > Musée d'Orsay
+C > Museo Rodin
+D > Museo Carnavalet
+Anecdote: Con 8 milioni di visitatori all'anno, il Louvre è il museo più visitato al mondo e il sito culturale a pagamento più visitato in Francia.
+
+[15 - Confirmé]
+Question: Su quanti visitatori hanno visitato Parigi nel 2017 ?
+A > 34 milioni *
+B > 26 milioni
+C > 19 milioni
+D > 44 milioni
+Anecdote: Parigi occupa anche un posto preponderante nel mondo della moda, del lusso e dell'alta cucina.
+
+[16 - Confirmé]
+Question: Qual è la lunghezza totale approssimativa delle fogne di Parigi ?
+A > 2.600 km *
+B > 2.200 km
+C > 3000 km
+D > 1.800 km
+Anecdote: Le fogne di Parigi si sono evolute considerevolmente dai lavori intrapresi dal prefetto Haussmann e dall'ingegnere Eugène Belgrand.
+
+[17 - Confirmé]
+Question: Con quale altra città unica in Europa è gemellata Parigi ?
+A > Roma *
+B > Madrid
+C > Berlino
+D > Atene
+Anecdote: Questo gemellaggio è valido nell'altra direzione, con questo slogan : « Solo Parigi è degna di Roma, solo Roma è degna di Parigi ».
+
+[18 - Confirmé]
+Question: Di fronte a quale edificio si trova il punto zero delle strade della Francia ?
+A > Madonna *
+B > Liceo Henri-IV
+C > Tour Saint-Jacques
+D > Sainte-Chapelle
+Anecdote: Il punto zero delle strade in Francia è il punto zero di Parigi, vale a dire il punto chilometrico 0 delle strade che escono dalla capitale.
+
+[19 - Confirmé]
+Question: A Parigi, quale giardino inglese imita un paesaggio montano ?
+A > Buttes-Chaumont *
+B > Invalides
+C > Trocadero
+D > Palais-Royal
+Anecdote: È uno degli spazi verdi di Parigi con il maggiore calo (oltre 40 m), patrimonio delle cave delle sue fondamenta.
+
+[20 - Confirmé]
+Question: Qual è la strada più lunga della Parigi intramurale con più di quattro chilometri di lunghezza ?
+A > Rue de Vaugirard *
+B > Rue Lecourbe
+C > Rue La Fayette
+D > Rue de Paradis
+Anecdote: Con i suoi 4.360 metri di lunghezza, rue de Vaugirard, che attraversa il 6 ° e il 15 ° arrondissement, corrisponde a 407 numeri di palazzina.
+
+[21 - Expert]
+Question: In quanti distretti municipali è divisa la città di Parigi ?
+A > Venti *
+B > Dodici
+C > Sedici
+D > Otto
+Anecdote: I distretti, nel loro stato attuale, furono delimitati dalla legge del 16 giugno 1859, che aumentò il loro numero da dodici a venti.
+
+[22 - Expert]
+Question: Quale business school parigina è una delle più riconosciute al mondo ?
+A > HEC *
+B > ICAM
+C > UTC
+D > PSB
+Anecdote: La scuola si trova nella parte settentrionale del futuro cluster tecnologico Paris-Saclay, che deve raccogliere il 25% della ricerca pubblica.
+
+[23 - Expert]
+Question: Quale evento commerciale si svolge ogni anno alla fine di aprile a Parigi ?
+A > Fiera di Parigi *
+B > Spiagge di Parigi
+C > Fiera del trono
+D > Mille colonne
+Anecdote: La Fiera di Parigi, organizzata a Parigi dal 1904, si tiene dal 1923 nel centro espositivo Porte de Versailles.
+
+[24 - Expert]
+Question: Qual è l'ospedale più antico della capitale francese ?
+A > Hôtel-Dieu *
+B > Pity Hospital
+C > Alphonse Gardie
+D > Raymond Sans
+Anecdote: Per 50 anni si è dedicato quasi esclusivamente alla rilevazione, al trattamento e alla prevenzione delle complicanze del diabete mellito.
+
+[25 - Expert]
+Question: Quale fiume, ora interamente sotterraneo, attraversa Parigi ?
+A > Bievre *
+B > Sarce
+C > Essonne
+D > Lucertola
+Anecdote: Il Bièvre è un fiume che ha origine in Guyancourt e sfocia nel principale collezionista delle fogne di Parigi.
+
+[26 - Expert]
+Question: Quale organizzazione francese controlla l'inquinamento atmosferico a Parigi ?
+A > Airparif *
+B > Globice
+C > Fioritura
+D > Enercoop
+Anecdote: Le misurazioni soggette ad analisi di laboratorio su una sessantina di inquinanti completano il sistema di stazioni.
+
+[27 - Expert]
+Question: Quali famose fontane furono stabilite per la prima volta a Parigi ?
+A > Wallace *
+B > Morris
+C > Miller
+D > Barnett
+Anecdote: Progettati da Charles-Auguste Lebourg, prendono il nome da Richard Wallace, filantropo inglese che ha finanziato la loro costruzione.
+
+[28 - Expert]
+Question: Quale percentuale del patrimonio abitativo urbano rappresenta l'edilizia popolare a Parigi ?
+A > 17 % *
+B > 27 %
+C > 37 %
+D > 47 %
+Anecdote: I primi dieci distretti del centro storico rappresentano solo il 6 % degli alloggi sociali della città, per il 23 % del parco totale.
+
+[29 - Expert]
+Question: Quale passaggio è un luogo privilegiato dell'immigrazione indo-pakistana a Parigi ?
+A > Brady Passage *
+B > Passaggio del Prado
+C > Passaggio Puteaux
+D > Passage Vendôme
+Anecdote: Il nome della strada si riferisce a un proprietario della terra, il signor Brady, un commerciante stabilito a 46 du faubourg Saint-Denis.
+
+[30 - Expert]
+Question: Qual è la piazza più antica di Parigi, poco prima di Place Dauphine ?
+A > Place des Vosges *
+B > Place d'Armes
+C > Luogo Stanislas
+D > Place des Victoires
+Anecdote: Place des Vosges è nota per essere il luogo di residenza di diverse personalità del mondo politico e artistico.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke van deze bijnamen wordt soms aan de stad Parijs gegeven ?
+A > Lichtstad *
+B > Stad van de winden
+C > Stad der Engelen
+D > Derde Rome
+Anecdote: De stad Parijs trok in 2017 bijna 34 miljoen bezoekers en is daarmee een van de meest bezochte hoofdsteden ter wereld.
+
+[2 - Débutant]
+Question: Hoe vaak heeft Parijs in 2024 de Olympische Spelen georganiseerd ?
+A > Drie keer *
+B > Tweemaal
+C > Een keer
+D > Vier keer
+Anecdote: In 2024 is Parijs de tweede stad met Londen waar de Olympische Spelen drie keer worden gehouden na die van 1900 en die van 1924.
+
+[3 - Débutant]
+Question: Aan welke kant van welke rivier strekt de stad Parijs zich uit ?
+A > Seine *
+B > Rhône
+C > Maas
+D > Garonne
+Anecdote: De stad Parijs beslaat een gebied dat ongeveer tweemaal zo groot is in het noorden, op de rechteroever, als in het zuiden, op de linkeroever.
+
+[4 - Débutant]
+Question: Welk bosrijk gebied bevindt zich in het 16e arrondissement van Parijs ?
+A > Bois de Boulogne *
+B > Bois de Vincennes
+C > Buttes-Chaumont
+D > Parc Monceau
+Anecdote: Met een oppervlakte van 846 ha in het westen van de stad is het Bois de Boulogne een van de longen van de Franse hoofdstad.
+
+[5 - Débutant]
+Question: In welke wijk ligt het hoogste punt van de Franse hoofdstad ?
+A > Montmartre *
+B > Opera
+C > Popincourt
+D > Vaugirard
+Anecdote: De twee meest bekende toegangen tot de top van de heuvel zijn de kabelbaan en de trap van de rue Foyatier, met 222 treden.
+
+[6 - Débutant]
+Question: Welk openbaar vervoer biedt tot 20 % van de reizen naar Parijs ?
+A > Metro *
+B > RER
+C > Bus
+D > Taxi
+Anecdote: Het wordt beheerd door de RATP en heeft zestien speciale lijnen, voornamelijk ondergronds, met een totale lengte van bijna 220 kilometer.
+
+[7 - Débutant]
+Question: Welke luchthaven van Ile-de-France ligt 10 km ten zuiden van Parijs ?
+A > Orly *
+B > Beauvais
+C > Charles-de-Gaulle
+D > Merignac
+Anecdote: De luchthaven heeft 270 bedrijven die 25.000 medewerkers vertegenwoordigen, kantoren en 15.000 parkeerplaatsen in 14 parken.
+
+[8 - Débutant]
+Question: Welke kolom is een element van stadsmeubilair dat aanvankelijk Parijse was ?
+A > Morris column *
+B > Davioud column
+C > Kolom van Guimard
+D > Wallace kolom
+Anecdote: De Morris-kolom is voornamelijk cilindrisch van vorm en wordt gebruikt om shows en films te promoten.
+
+[9 - Débutant]
+Question: Wie werd in 2014 de eerste vrouwelijke burgemeester van Parijs ?
+A > Anne Hidalgo *
+B > Christine Herzog
+C > Hélène Hardy
+D > Gisèle Halimi
+Anecdote: Anne Hidalgo, lid van de PS, heeft de dubbele Frans-Spaanse nationaliteit, maar heeft geen politieke activiteit in Spanje.
+
+[10 - Débutant]
+Question: Welk voetbalstadion heeft Paris Saint-Germain als huidige bewoner ?
+A > Parc des princes *
+B > Stade de France
+C > Wielerbaan
+D > Groupama Stadium
+Anecdote: Het is het op vier na grootste Franse stadion, maar ook een van de oudste en bekendste in de regio Parijs.
+
+[11 - Confirmé]
+Question: Wat is de breedste laan van Parijse wegen ?
+A > Avenue Foch *
+B > Avenue de Neuilly
+C > Avenue Mozart
+D > Avenue Matignon
+Anecdote: Avenue Foch is 1.300 meter lang en 120 meter breed dankzij de tuinen die eraan grenzen.
+
+[12 - Confirmé]
+Question: Welke kapel is het symbool van de universiteit van Parijs geworden ?
+A > Sorbonne *
+B > Père-Lachaise
+C > Sainte-Rita
+D > Driekoningen
+Anecdote: De huidige kapel werd in de 17e eeuw herbouwd door kardinaal Richelieu, waarvan het ook het mausoleum was.
+
+[13 - Confirmé]
+Question: Wat is de grootste Parijse begraafplaats in Parijs intra muros ?
+A > Père-Lachaise *
+B > Montparnasse
+C > Montmartre
+D > Belleville
+Anecdote: Het verwelkomt elk jaar meer dan 3,5 miljoen bezoekers en is daarmee de meest bezochte begraafplaats ter wereld.
+
+[14 - Confirmé]
+Question: Welk museum had in 2019 2.091 medewerkers, waaronder 1.232 toezichthouders ?
+A > Louvremuseum *
+B > Musée d'Orsay
+C > Rodin Museum
+D > Carnavalet Museum
+Anecdote: Met 8 miljoen jaarlijkse bezoekers is het Louvre het meest bezochte museum ter wereld en de meest bezochte betalende culturele site in Frankrijk.
+
+[15 - Confirmé]
+Question: Hoeveel bezoekers hebben Parijs in 2017 bezocht ?
+A > 34 miljoen *
+B > 26 miljoen
+C > 19 miljoen
+D > 44 miljoen
+Anecdote: Parijs neemt ook een overheersende plaats in in de wereld van mode, luxe en haute cuisine.
+
+[16 - Confirmé]
+Question: Wat is de geschatte totale lengte van de Parijse rioleringen ?
+A > 2.600 km *
+B > 2.200 km
+C > 3000 km
+D > 1.800 km
+Anecdote: De riolen van Parijs zijn sterk geëvolueerd sinds de werken van de prefect Haussmann en de ingenieur Eugène Belgrand.
+
+[17 - Confirmé]
+Question: Met welke andere unieke stad in Europa is Parijs verbonden ?
+A > Rome *
+B > Madrid
+C > Berlijn
+D > Athene
+Anecdote: Deze jumelage is geldig in de andere richting, met deze slogan : « Alleen Parijs is Rome waardig, alleen Rome is Parijs waardig ».
+
+[18 - Confirmé]
+Question: Voor welk gebouw ligt het nulpunt van de wegen van Frankrijk ?
+A > Onze-Lieve-Vrouw *
+B > Middelbare school Henri-IV
+C > Tour Saint-Jacques
+D > Sainte-Chapelle
+Anecdote: Het nulpunt van de wegen in Frankrijk is het nulpunt van Parijs, dat wil zeggen het kilometrische punt 0 van de wegen die de hoofdstad verlaten.
+
+[19 - Confirmé]
+Question: Welke Engelse tuin imiteert in Parijs een berglandschap ?
+A > Buttes-Chaumont *
+B > Invalides
+C > Trocadero
+D > Palais-Royal
+Anecdote: Het is een van de groene ruimtes in Parijs met de grootste val (meer dan 40 m), een erfgoed van de steengroeven van de fundamenten.
+
+[20 - Confirmé]
+Question: Wat is de langste straat in het intramurale Parijs met een lengte van meer dan vier kilometer ?
+A > Rue de Vaugirard *
+B > Rue Lecourbe
+C > Rue La Fayette
+D > Rue de Paradis
+Anecdote: Met een lengte van 4.360 meter komt de rue de Vaugirard, die het 6e en 15e arrondissement doorkruist, overeen met 407 gebouwnummers.
+
+[21 - Expert]
+Question: In hoeveel gemeentelijke wijken is de stad Parijs verdeeld ?
+A > Twintig *
+B > Twaalf
+C > Zestien
+D > Acht
+Anecdote: De districten, in hun huidige staat, werden afgebakend door de wet van 16 juni 1859, waardoor hun aantal steeg van twaalf naar twintig.
+
+[22 - Expert]
+Question: Welke Parijse business school is een van de meest erkende ter wereld ?
+A > HEC *
+B > ICAM
+C > UTC
+D > PSB
+Anecdote: De school bevindt zich in het noordelijke deel van de toekomstige technologische cluster Parijs-Saclay, die 25% van het openbare onderzoek moet verzamelen.
+
+[23 - Expert]
+Question: Welk commercieel evenement vindt elk jaar eind april plaats in Parijs ?
+A > Beurs van Parijs *
+B > Stranden van Parijs
+C > Troonbeurs
+D > Duizend kolommen
+Anecdote: De Parijse beurs, die sinds 1904 in Parijs wordt georganiseerd, wordt sinds 1923 gehouden in het expositiecentrum Porte de Versailles.
+
+[24 - Expert]
+Question: Wat is het oudste ziekenhuis van de Franse hoofdstad ?
+A > Hôtel-Dieu *
+B > Jammer Ziekenhuis
+C > Alphonse Gardie
+D > Raymond Sans
+Anecdote: Al 50 jaar zet hij zich bijna uitsluitend in voor het opsporen, behandelen en voorkomen van complicaties door diabetes mellitus.
+
+[25 - Expert]
+Question: Welke rivier, nu volledig ondergronds, doorkruist Parijs ?
+A > Bièvre *
+B > Sarce
+C > Essonne
+D > Hagedis
+Anecdote: De Bièvre is een rivier die zijn oorsprong vindt in Guyancourt en uitmondt in de belangrijkste verzamelaar van de Parijse riolering.
+
+[26 - Expert]
+Question: Welke Franse organisatie controleert luchtverontreiniging in Parijs ?
+A > Airparif *
+B > Globice
+C > Bloom
+D > Enercoop
+Anecdote: Metingen die onderworpen zijn aan laboratoriumanalyses van ongeveer zestig verontreinigende stoffen maken het stationsysteem compleet.
+
+[27 - Expert]
+Question: Welke beroemde fonteinen werden voor het eerst in Parijs opgericht ?
+A > Wallace *
+B > Morris
+C > Miller
+D > Barnett
+Anecdote: Ze zijn ontworpen door Charles-Auguste Lebourg en ontlenen hun naam aan Richard Wallace, een Engelse filantroop die hun constructie financierde.
+
+[28 - Expert]
+Question: Welk percentage van de stedelijke woningvoorraad vertegenwoordigt de sociale woningbouw in Parijs ?
+A > 17 % *
+B > 27 %
+C > 37 %
+D > 47 %
+Anecdote: De eerste tien wijken van het historische centrum beslaan slechts 6 % van de sociale woningen van de stad, 23 % van het totale park.
+
+[29 - Expert]
+Question: Welke passage is een hoge plaats van de Indo-Pakistaanse immigratie in Parijs ?
+A > Brady Passage *
+B > Prado Passage
+C > Passage Puteaux
+D > Passage Vendôme
+Anecdote: De naam van de straat verwijst naar een eigenaar van het land, de heer Brady, een handelaar gevestigd op 46 du faubourg Saint-Denis.
+
+[30 - Expert]
+Question: Wat is het oudste plein van Parijs, net voor Place Dauphine ?
+A > Place des Vosges *
+B > Place d'Armes
+C > Plaats Stanislas
+D > Place des Victoires
+Anecdote: Place des Vosges staat bekend als de woonplaats van verschillende persoonlijkheden uit de politieke en artistieke wereld.
+
+* = Bonne réponse

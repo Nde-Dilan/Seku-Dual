@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Voici la France
+** [ Division territoriale de la France ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: À quel département Bernadette et Jacques Chirac étaient-ils fortement liés ?
+A > Corrèze *
+B > Vosges
+C > Pas-de-Calais
+D > Landes
+Anecdote: Située à l'ouest du Massif central, la Corrèze se compose de la Montagne, des plateaux et du bassin de Brive.
+
+[2 - Débutant]
+Question: Dans quel département Versailles s'est-elle développée autour de son château ?
+A > Yvelines *
+B > Charente
+C > Gard
+D > Aisne
+Anecdote: Le château de Versailles accueille le Parlement lorsqu'il se réunit en Congrès pour adopter une révision de la Constitution.
+
+[3 - Débutant]
+Question: Comment sont nommés les habitants du département de l'Hérault ?
+A > Héraultais *
+B > Gard
+C > Morbihan
+D > Savoie
+Anecdote: Georges Brassens (Sète), Boby Lapointe (Pézenas), Émilie Simon (Montpellier), Juliette Gréco (Montpellier) étaient héraultais.
+
+[4 - Débutant]
+Question: Quel département français regroupe l'Artois et une partie de l'ancienne Picardie ?
+A > Pas-de-Calais *
+B > Calvados
+C > Aisne
+D > Nord
+Anecdote: Bien que réunis, ces deux territoires restent encore aujourd'hui assez différents culturellement et économiquement.
+
+[5 - Débutant]
+Question: Quel deuxième aéroport de France se situe dans le département de l'Essone ?
+A > Paris-Orly *
+B > Jura
+C > Gironde
+D > Creuse
+Anecdote: Plaque tournante importante du transport aérien, l'aéroport brasse un trafic d'environ 30 millions de passagers chaque année.
+
+[6 - Débutant]
+Question: Quel département tient son nom de la rivière localement appelée le Gardon ?
+A > Gard *
+B > Morbihan
+C > Charente
+D > Vaucluse
+Anecdote: La rivière, navigable en canoë-kayak sur environ 70 km, est franchie par le pont du Gard, pont-aqueduc romain du Ier siècle.
+
+[7 - Débutant]
+Question: Quel département de Bretagne a pour préfecture la ville de Vannes ?
+A > Morbihan *
+B > Ille-et-Vilaine
+C > Finistère
+D > Côtes-d'Armor
+Anecdote: Il correspond pour l'essentiel au royaume, devenu comté puis baillie de Broërec et plus anciennement à la cité des Vénètes.
+
+[8 - Débutant]
+Question: Lequel de ces départements a un nom provenant des deux rivières le traversant ?
+A > Loir-et-Cher *
+B > Puy-de-Dôme
+C > Pas-de-Calais
+D > Charente-Maritime
+Anecdote: Le département de Loir-et-Cher est connu en France notamment grâce à la chanson de Michel Delpech écrite en 1977.
+
+[9 - Débutant]
+Question: Quel département est géographiquement situé le plus à l'ouest de la France ?
+A > Finistère *
+B > Lozère
+C > Pas-de-Calais
+D > Dordogne
+Anecdote: Premier département côtier de France, le Finistère compte 117 communes littorales sur 282 et près d'un quart du littoral français.
+
+[10 - Débutant]
+Question: Dans quel département mange-t-on le potjevleesch, le waterzooi et le welsh ?
+A > Nord *
+B > Deux-Sèvres
+C > Lozère
+D > Finistère
+Anecdote: Plusieurs chansons parlent du Nord, l'une des plus connues est probablement « Les Corons » de Pierre Bachelet.
+
+[11 - Confirmé]
+Question: Dans quel département êtes-vous en vous promenant sur le vieux bassin d'Honfleur ?
+A > Calvados *
+B > Deux-Sèvres
+C > Yvelines
+D > Finistère
+Anecdote: Ses étroites maisons en ardoises se reflétant dans le bassin en font la principale attraction touristique d'Honfleur.
+
+[12 - Confirmé]
+Question: Dans quel département l'agglomération d'Épinal dépasse-t-elle les 40 000 habitants ?
+A > Vosges *
+B > Gironde
+C > Aude
+D > Jura
+Anecdote: Connue d'abord pour son imagerie, fondée en 1796 par Pellerin, la ville l'est également pour son château et sa basilique.
+
+[13 - Confirmé]
+Question: Quel est le troisième département forestier de France avec 418 000 hectares ?
+A > Dordogne *
+B > Creuse
+C > Vosges
+D > Sarthe
+Anecdote: On y trouve Feuillus, conifères, prairies, collines, vallons, vallées, vignes, truffières, falaises, cours d'eau, gorges et grottes.
+
+[14 - Confirmé]
+Question: Quel est le plus vaste département de France métropolitaine ?
+A > Gironde *
+B > Aude
+C > Savoie
+D > Yvelines
+Anecdote: Long de 75 kilomètres et large de 12 kilomètres à son embouchure, l'estuaire de la Gironde est le plus grand estuaire d'Europe.
+
+[15 - Confirmé]
+Question: De quel département François Fillon a-t-il été député et sénateur ?
+A > Sarthe *
+B > Manche
+C > Finistère
+D > Lozère
+Anecdote: Sa campagne fut mise en question par des révélations de la presse, puis des poursuites l'impliquant avec son épouse, Penelope.
+
+[16 - Confirmé]
+Question: Dans quel département pouvez-vous assister aux 24 Heures du Mans ?
+A > Sarthe *
+B > Moselle
+C > Corrèze
+D > Charente
+Anecdote: La compétition, initiée en 1923 et se déroulant chaque année au mois de juin, attire un peu plus de 240 000 spectateurs.
+
+[17 - Confirmé]
+Question: Quel département est réputé pour ses vins blancs dont son cépage Savagnin ?
+A > Jura *
+B > Yvelines
+C > Nord
+D > Corrèze
+Anecdote: On trouve également dans le Jura des vins singuliers comme les vins liquoreux que sont le macvin ou le vin de paille.
+
+[18 - Confirmé]
+Question: Quel département français est frontalier avec le Luxembourg et l'Allemagne ?
+A > Moselle *
+B > Savoie
+C > Manche
+D > Gironde
+Anecdote: Au niveau européen, la Moselle fait partie de la Grande Région et de l'Eurodistrict SaarMoselle (pour une partie du département).
+
+[19 - Confirmé]
+Question: Quel département ayant pour code 73 est le plus montagneux de France ?
+A > Savoie *
+B > Loir-et-Cher
+C > Creuse
+D > Calvados
+Anecdote: La grande majorité des massifs de la Savoie sont des massifs alpins, auxquels s'ajoute la partie la plus méridionale du Jura.
+
+[20 - Confirmé]
+Question: Dans quel département français est situé le mont Ventoux ?
+A > Vaucluse *
+B > Gard
+C > Lozère
+D > Aude
+Anecdote: Surnommé le mont Chauve, le mont Ventoux est le point culminant des monts de Vaucluse et le plus haut sommet de Vaucluse.
+
+[21 - Expert]
+Question: Quel département français a pour emblème un escargot avec des ailes ?
+A > Charente *
+B > Dordogne
+C > Vaucluse
+D > Manche
+Anecdote: Le département tire son nom du fleuve qui, à l'époque gallo-romaine, était connu sous le nom grec de Kanentelos.
+
+[22 - Expert]
+Question: De quel département Cherbourg-en-Cotentin est-elle le principal pôle culturel ?
+A > Manche *
+B > Sarthe
+C > Calvados
+D > Loir-et-Cher
+Anecdote: Le chanteur Allain Leprest, originaire de Lestre, est resté fidèle à son département et à sa mer d'origine qu'il a chantés.
+
+[23 - Expert]
+Question: Dans quel département fête-t-on le carnaval de Limoux durant plus de dix semaines ?
+A > Aude *
+B > Corrèze
+C > Moselle
+D > Deux-Sèvres
+Anecdote: Se déroulant dans la ville de Limoux, sur la place de la République, c'est l'un des plus longs carnavals du monde.
+
+[24 - Expert]
+Question: Dans quelle ville de la Somme trouve-t-on la Tour Perret et la maison de Jules Verne ?
+A > Amiens *
+B > Vaucluse
+C > Jura
+D > Gard
+Anecdote: On distingue deux grandes zones riches en sites touristiques : la côte picarde et Abbeville, l'Amiénois et la Haute Somme.
+
+[25 - Expert]
+Question: Quel est le deuxième département le moins peuplé de France après la Lozère ?
+A > Creuse *
+B > Pas-de-Calais
+C > Dordogne
+D > Vosges
+Anecdote: La Creuse est limitrophe des départements de la Corrèze, de la Haute-Vienne, de l'Allier, du Puy-de-Dôme, du Cher et de l'Indre.
+
+[26 - Expert]
+Question: Quel département français est surnommé le département des sources ?
+A > Lozère *
+B > Vosges
+C > Sarthe
+D > Morbihan
+Anecdote: C'est le seul département français métropolitain dans lequel toutes les rivières qui s'écoulent prennent également leur source.
+
+[27 - Expert]
+Question: Quel barrage est situé sur la Truyère, dans le département du Cantal ?
+A > Grandval *
+B > Pareloup
+C > Maury
+D > Tignes
+Anecdote: La scène du contrôle de la Feldgendarmerie sur le barrage du film « La Grande Vadrouille » y a été tournée en 1966.
+
+[28 - Expert]
+Question: Dans quel département la ville de Niort compte-t-elle plus de 50 000 habitants ?
+A > Deux-Sèvres *
+B > Nord
+C > Landes
+D > Moselle
+Anecdote: Comparé à la densité de la France métropolitaine, le département des Deux-Sèvres apparaît comme moyennement peuplé.
+
+[29 - Expert]
+Question: Dans quel département les habitants sont-ils appelés les Axonais ?
+A > Aisne *
+B > Ain
+C > Allier
+D > Ariège
+Anecdote: L'Aisne a perdu un peu de sa population dans la seconde moitié du XIXe siècle, en raison de l'exode rural, pourtant limité.
+
+[30 - Expert]
+Question: Dans quel département la renommée des conditions de surf est-elle mondiale ?
+A > Landes *
+B > Manche
+C > Moselle
+D > Gironde
+Anecdote: Les Landes sont également réputées culinairement au travers du foie gras, des magrets, des poulets et des vins AOC Tursan.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: To which department are Bernadette and Jacques Chirac strongly linked ?
+A > Correze *
+B > Vosges
+C > Pas-de-Calais
+D > Landes
+Anecdote: Located to the west of the Massif Central, Corrèze is made up of the Mountain, the plateaus and the Brive basin.
+
+[2 - Débutant]
+Question: In which department did Versailles develop around its castle ?
+A > Yvelines *
+B > Charente
+C > Gard
+D > aisne
+Anecdote: The Palace of Versailles welcomes the Parliament when it meets in Congress to adopt a revision of the Constitution.
+
+[3 - Débutant]
+Question: What are the inhabitants of the department of Hérault called ?
+A > Hérault people *
+B > Gard
+C > Morbihan
+D > Savoy
+Anecdote: Georges Brassens (Sète), Boby Lapointe (Pézenas), Émilie Simon (Montpellier), Juliette Gréco (Montpellier) were from Hérault.
+
+[4 - Débutant]
+Question: Which French department brings together Artois and part of the former Picardy ?
+A > Pas-de-Calais *
+B > calvados
+C > aisne
+D > North
+Anecdote: Although united, these two territories are still today quite different culturally and economically.
+
+[5 - Débutant]
+Question: Which second airport in France is located in the Essone department ?
+A > Paris-Orly *
+B > Jura
+C > Gironde
+D > Hollow
+Anecdote: A major air transport hub, the airport handles approximately 30 million passengers each year.
+
+[6 - Débutant]
+Question: Which department takes its name from the river locally called the Gardon ?
+A > Gard *
+B > Morbihan
+C > Charente
+D > Vaucluse
+Anecdote: The river, navigable by canoe-kayak for about 70 km, is crossed by the Pont du Gard, a Roman aqueduct from the 1st century.
+
+[7 - Débutant]
+Question: Which department of Brittany has the city of Vannes as its prefecture ?
+A > Morbihan *
+B > Ille-et-Vilaine
+C > Finistere
+D > Côtes-d'Armor
+Anecdote: It essentially corresponds to the kingdom, which became county then bailiff of Broërec and more formerly to the city of Vénètes.
+
+[8 - Débutant]
+Question: Which of these departments has a name coming from the two rivers crossing it ?
+A > Loire-et-Cher *
+B > Puy-de-Dome
+C > Pas-de-Calais
+D > Charente Maritime
+Anecdote: The department of Loir-et-Cher is known in France in particular thanks to the song by Michel Delpech written in 1977.
+
+[9 - Débutant]
+Question: Which department is geographically the most westerly in France ?
+A > Finistere *
+B > Lozere
+C > Pas-de-Calais
+D > Dordogne
+Anecdote: First coastal department of France, Finistère has 117 coastal municipalities out of 282 and nearly a quarter of the French coast.
+
+[10 - Débutant]
+Question: In which department do we eat potjevleesch, waterzooi and welsh ?
+A > North *
+B > Two-Sevres
+C > Lozere
+D > Finistere
+Anecdote: Several songs are about the North, one of the best known is probably « Les Corons » by Pierre Bachelet.
+
+[11 - Confirmé]
+Question: In which department are you walking on the old basin of Honfleur ?
+A > calvados *
+B > Two-Sevres
+C > Yvelines
+D > Finistere
+Anecdote: Its narrow slate houses reflected in the basin make it the main tourist attraction of Honfleur.
+
+[12 - Confirmé]
+Question: In which department does the agglomeration of Épinal exceed 40,000 inhabitants ?
+A > Vosges *
+B > Gironde
+C > aude
+D > Jura
+Anecdote: First known for its imagery, founded in 1796 by Pellerin, the city is also known for its castle and its basilica.
+
+[13 - Confirmé]
+Question: What is the third largest forest department in France with 418,000 hectares ?
+A > Dordogne *
+B > Hollow
+C > Vosges
+D > Sarthe
+Anecdote: There are leafy trees, conifers, meadows, hills, valleys, vineyards, truffle fields, cliffs, streams, gorges and caves.
+
+[14 - Confirmé]
+Question: What is the largest department in metropolitan France ?
+A > Gironde *
+B > aude
+C > Savoy
+D > Yvelines
+Anecdote: 75 kilometers long and 12 kilometers wide at its mouth, the Gironde estuary is the largest estuary in Europe.
+
+[15 - Confirmé]
+Question: From which department was François Fillon a deputy and senator ?
+A > Sarthe *
+B > Channel
+C > Finistere
+D > Lozere
+Anecdote: His campaign was challenged by press revelations and later lawsuits implicating him and his wife, Penelope.
+
+[16 - Confirmé]
+Question: In which department can you attend the 24 Hours of Le Mans ?
+A > Sarthe *
+B > Mosel
+C > Correze
+D > Charente
+Anecdote: The competition, initiated in 1923 and taking place every year in June, attracts just over 240,000 spectators.
+
+[17 - Confirmé]
+Question: What department is famous for its white wines including its Savagnin grape variety ?
+A > Jura *
+B > Yvelines
+C > North
+D > Correze
+Anecdote: There are also unique wines in the Jura such as sweet wines such as macvin or straw wine.
+
+[18 - Confirmé]
+Question: Which French department borders Luxembourg and Germany ?
+A > Mosel *
+B > Savoy
+C > Channel
+D > Gironde
+Anecdote: At European level, the Moselle is part of the Greater Region and the Eurodistrict SaarMoselle (for part of the department).
+
+[19 - Confirmé]
+Question: Which department with code 73 is the most mountainous in France ?
+A > Savoy *
+B > Loire-et-Cher
+C > Hollow
+D > calvados
+Anecdote: The vast majority of the massifs of Savoie are alpine massifs, to which is added the southernmost part of the Jura.
+
+[20 - Confirmé]
+Question: In which French department is Mont Ventoux located ?
+A > Vaucluse *
+B > Gard
+C > Lozere
+D > aude
+Anecdote: Nicknamed Mont Chauve, Mont Ventoux is the highest point of the Monts de Vaucluse and the highest peak in Vaucluse.
+
+[21 - Expert]
+Question: Which French department has a snail with wings as its emblem ?
+A > Charente *
+B > Dordogne
+C > Vaucluse
+D > Channel
+Anecdote: The department takes its name from the river which, in Gallo-Roman times, was known by the Greek name of Kanentelos.
+
+[22 - Expert]
+Question: Which department is Cherbourg-en-Cotentin the main cultural center of ?
+A > Channel *
+B > Sarthe
+C > calvados
+D > Loire-et-Cher
+Anecdote: The singer Allain Leprest, originally from Lestre, remained faithful to his department and his sea of origin which he sang.
+
+[23 - Expert]
+Question: In which department is the carnival of Limoux celebrated for more than ten weeks ?
+A > aude *
+B > Correze
+C > Mosel
+D > Two-Sevres
+Anecdote: Taking place in the city of Limoux, on the Place de la République, it is one of the longest carnivals in the world.
+
+[24 - Expert]
+Question: In which city of the Somme do we find the Perret Tower and the house of Jules Verne ?
+A > amiens *
+B > Vaucluse
+C > Jura
+D > Gard
+Anecdote: There are two major areas rich in tourist sites : the Picardy coast and Abbeville, the Amiens and the Haute Somme.
+
+[25 - Expert]
+Question: What is the second least populated department in France after Lozère ?
+A > Hollow *
+B > Pas-de-Calais
+C > Dordogne
+D > Vosges
+Anecdote: La Creuse borders the departments of Corrèze, Haute-Vienne, Allier, Puy-de-Dôme, Cher and Indre.
+
+[26 - Expert]
+Question: Which French department is nicknamed the department of sources ?
+A > Lozere *
+B > Vosges
+C > Sarthe
+D > Morbihan
+Anecdote: It is the only metropolitan French department in which all the rivers that flow also have their source.
+
+[27 - Expert]
+Question: Which dam is located on the Truyère, in the Cantal department ?
+A > grandval *
+B > Pareloup
+C > Maury
+D > Tignes
+Anecdote: The scene of the Feldgendarmerie checking the dam from the film « La Grande Vadrouille » was filmed there in 1966.
+
+[28 - Expert]
+Question: In which department does the city of Niort have more than 50,000 inhabitants ?
+A > Two-Sevres *
+B > North
+C > Landes
+D > Mosel
+Anecdote: Compared to the density of metropolitan France, the department of Deux-Sèvres appears to be moderately populated.
+
+[29 - Expert]
+Question: In which department are the inhabitants called the Axonais ?
+A > aisne *
+B > Ain
+C > ally
+D > Ariège
+Anecdote: The Aisne lost some of its population in the second half of the 19th century, due to the rural exodus, however limited.
+
+[30 - Expert]
+Question: In which department is the world famous surfing conditions ?
+A > Landes *
+B > Channel
+C > Mosel
+D > Gironde
+Anecdote: The Landes are also famous culinary through foie gras, duck breast, chicken and AOC Tursan wines.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Mit welcher Abteilung sind Bernadette und Jacques Chirac eng verbunden ?
+A > Korrize *
+B > Vogesen
+C > Pas-de-Calais
+D > Landes
+Anecdote: Corrèze liegt im Westen des Zentralmassivs und besteht aus dem Berg, den Hochebenen und dem Brive-Becken.
+
+[2 - Débutant]
+Question: In welchem Departement hat sich Versailles um sein Schloss herum entwickelt ?
+A > Yvelines *
+B > Charente
+C > Gard
+D > aise
+Anecdote: Das Schloss von Versailles begrüßt das Parlament, wenn es im Kongress zusammentritt, um eine Revision der Verfassung anzunehmen.
+
+[3 - Débutant]
+Question: Wie heißen die Einwohner des Departements Hérault ?
+A > Hérault-Leute *
+B > Gard
+C > Morbihan
+D > Wirsing
+Anecdote: Georges Brassens (Sète), Boby Lapointe (Pézenas), Émilie Simon (Montpellier), Juliette Gréco (Montpellier) stammten aus Hérault.
+
+[4 - Débutant]
+Question: Welches französische Departement vereint Artois und einen Teil der ehemaligen Picardie ?
+A > Pas-de-Calais *
+B > Calvados
+C > aise
+D > Norden
+Anecdote: Obwohl vereint, sind diese beiden Gebiete noch heute kulturell und wirtschaftlich sehr unterschiedlich.
+
+[5 - Débutant]
+Question: Welcher zweite Flughafen in Frankreich befindet sich im Departement Essone ?
+A > Paris-Orly *
+B > Jura
+C > Gironde
+D > Hohl
+Anecdote: Der Flughafen ist ein wichtiger Luftverkehrsknotenpunkt und fertigt jedes Jahr etwa 30 Millionen Passagiere ab.
+
+[6 - Débutant]
+Question: Welches Departement hat seinen Namen von dem Fluss namens Gardon ?
+A > Gard *
+B > Morbihan
+C > Charente
+D > Vaucluse
+Anecdote: Der Fluss, der etwa 70 km mit Kanus und Kajaks befahrbar ist, wird vom Pont du Gard, einem römischen Aquädukt aus dem 1. Jahrhundert, überquert.
+
+[7 - Débutant]
+Question: Welches Departement der Bretagne hat die Stadt Vannes als Präfektur ?
+A > Morbihan *
+B > Ille-et-Vilaine
+C > Finistère
+D > Côtes-d'Armor
+Anecdote: Es entspricht im Wesentlichen dem Königreich, das zur Grafschaft, dann zum Gerichtsvollzieher von Broërec und früher zur Stadt Vénètes wurde.
+
+[8 - Débutant]
+Question: Welches dieser Departements hat einen Namen, der von den beiden Flüssen stammt, die es durchqueren ?
+A > Loire-et-Cher *
+B > Puy-de-Dome
+C > Pas-de-Calais
+D > Charente-Maritime
+Anecdote: Das Departement Loir-et-Cher ist in Frankreich vor allem durch das Lied von Michel Delpech aus dem Jahr 1977 bekannt.
+
+[9 - Débutant]
+Question: Welches Departement liegt geografisch am westlichsten in Frankreich ?
+A > Finistère *
+B > Lozère
+C > Pas-de-Calais
+D > Dordogne
+Anecdote: Als erstes Küstendepartement Frankreichs hat Finistère 117 von 282 Küstengemeinden und fast ein Viertel der französischen Küste.
+
+[10 - Débutant]
+Question: In welcher Abteilung essen wir Potjevleesch, Waterzooi und Welsh ?
+A > Norden *
+B > Zwei-Sèvres
+C > Lozère
+D > Finistère
+Anecdote: Mehrere Lieder handeln vom Norden, eines der bekanntesten ist wahrscheinlich « Les Corons » von Pierre Bachelet.
+
+[11 - Confirmé]
+Question: In welcher Abteilung gehen Sie auf dem alten Becken von Honfleur ?
+A > Calvados *
+B > Zwei-Sèvres
+C > Yvelines
+D > Finistère
+Anecdote: Seine schmalen Schieferhäuser, die sich im Becken spiegeln, machen ihn zur Haupttouristenattraktion von Honfleur.
+
+[12 - Confirmé]
+Question: In welchem Departement hat die Agglomeration von Épinal mehr als 40.000 Einwohner ?
+A > Vogesen *
+B > Gironde
+C > Aude
+D > Jura
+Anecdote: Die 1796 von Pellerin gegründete Stadt wurde zunächst für ihre Bilderwelt bekannt, ist aber auch für ihr Schloss und ihre Basilika bekannt.
+
+[13 - Confirmé]
+Question: Welches ist mit 418.000 Hektar das drittgrößte Forstdepartement Frankreichs ?
+A > Dordogne *
+B > Hohl
+C > Vogesen
+D > Sarthe
+Anecdote: Es gibt Laubbäume, Koniferen, Wiesen, Hügel, Täler, Weinberge, Trüffelfelder, Klippen, Bäche, Schluchten und Höhlen.
+
+[14 - Confirmé]
+Question: Was ist das größte Departement im französischen Mutterland ?
+A > Gironde *
+B > Aude
+C > Wirsing
+D > Yvelines
+Anecdote: Mit einer Länge von 75 Kilometern und einer Breite von 12 Kilometern an der Mündung ist die Gironde-Mündung die größte Mündung Europas.
+
+[15 - Confirmé]
+Question: Aus welchem Departement war François Fillon Abgeordneter und Senator ?
+A > Sarthe *
+B > Ärmel
+C > Finistère
+D > Lozère
+Anecdote: Seine Kampagne wurde durch Presseenthüllungen und spätere Klagen in Frage gestellt, in die er und seine Frau Penelope verwickelt waren.
+
+[16 - Confirmé]
+Question: In welcher Abteilung kann man an den 24 Stunden von Le Mans teilnehmen ?
+A > Sarthe *
+B > Mosel
+C > Korrize
+D > Charente
+Anecdote: Der 1923 ins Leben gerufene Wettbewerb, der jedes Jahr im Juni stattfindet, zieht knapp über 240.000 Zuschauer an.
+
+[17 - Confirmé]
+Question: Welches Departement ist berühmt für seine Weißweine, einschließlich der Rebsorte Savagnin ?
+A > Jura *
+B > Yvelines
+C > Norden
+D > Korrize
+Anecdote: Es gibt auch einzigartige Weine im Jura wie Süßweine wie Macvin oder Strohwein.
+
+[18 - Confirmé]
+Question: Welches französische Departement grenzt an Luxemburg und Deutschland ?
+A > Mosel *
+B > Wirsing
+C > Ärmel
+D > Gironde
+Anecdote: Auf europäischer Ebene ist die Mosel Teil der Großregion und des Eurodistrikts SaarMosel (für einen Teil des Departements).
+
+[19 - Confirmé]
+Question: Welches Departement mit Code 73 ist das gebirgigste in Frankreich ?
+A > Wirsing *
+B > Loire-et-Cher
+C > Hohl
+D > Calvados
+Anecdote: Die überwiegende Mehrheit der Massive von Savoyen sind Alpenmassive, zu denen der südlichste Teil des Jura hinzukommt.
+
+[20 - Confirmé]
+Question: In welchem französischen Departement liegt Mont Ventoux ?
+A > Vaucluse *
+B > Gard
+C > Lozère
+D > Aude
+Anecdote: Der Mont Ventoux mit dem Spitznamen Mont Chauve ist der höchste Punkt der Monts de Vaucluse und der höchste Gipfel im Vaucluse.
+
+[21 - Expert]
+Question: Welches französische Departement hat eine Schnecke mit Flügeln als Emblem ?
+A > Charente *
+B > Dordogne
+C > Vaucluse
+D > Ärmel
+Anecdote: Das Departement hat seinen Namen von dem Fluss, der in gallo-römischer Zeit unter dem griechischen Namen Kanentelos bekannt war.
+
+[22 - Expert]
+Question: In welchem Departement ist Cherbourg-en-Cotentin das wichtigste kulturelle Zentrum ?
+A > Ärmel *
+B > Sarthe
+C > Calvados
+D > Loire-et-Cher
+Anecdote: Der aus Lestre stammende Sänger Allain Leprest blieb seiner Abteilung und seinem Ursprungsmeer treu, das er sang.
+
+[23 - Expert]
+Question: In welchem Departement wird der Karneval von Limoux länger als zehn Wochen gefeiert ?
+A > Aude *
+B > Korrize
+C > Mosel
+D > Zwei-Sèvres
+Anecdote: Er findet in der Stadt Limoux am Place de la République statt und ist einer der längsten Karnevale der Welt.
+
+[24 - Expert]
+Question: In welcher Stadt an der Somme finden wir den Perret-Turm und das Haus von Jules Verne ?
+A > Amiens *
+B > Vaucluse
+C > Jura
+D > Gard
+Anecdote: Es gibt zwei große Gebiete, die reich an Touristenattraktionen sind : die Picardie-Küste und Abbeville, die Amiénois und die Haute Somme.
+
+[25 - Expert]
+Question: Was ist nach Lozère das am zweitdünnsten besiedelte Departement Frankreichs ?
+A > Hohl *
+B > Pas-de-Calais
+C > Dordogne
+D > Vogesen
+Anecdote: La Creuse grenzt an die Departements Corrèze, Haute-Vienne, Allier, Puy-de-Dôme, Cher und Indre.
+
+[26 - Expert]
+Question: Welche französische Abteilung trägt den Spitznamen Quellenabteilung ?
+A > Lozère *
+B > Vogesen
+C > Sarthe
+D > Morbihan
+Anecdote: Es ist das einzige städtische französische Departement, in dem alle Flüsse, die fließen, auch ihre Quelle haben.
+
+[27 - Expert]
+Question: Welcher Staudamm befindet sich auf der Truyère im Departement Cantal ?
+A > grandval *
+B > Pareloup
+C > Maury
+D > Tignes
+Anecdote: Dort wurde 1966 die Szene der Feldgendarmerie bei der Kontrolle des Staudamms aus dem Film « La Grande Vadrouille » gedreht.
+
+[28 - Expert]
+Question: In welchem Departement hat die Stadt Niort mehr als 50.000 Einwohner ?
+A > Zwei-Sèvres *
+B > Norden
+C > Landes
+D > Mosel
+Anecdote: Im Vergleich zur Dichte des französischen Mutterlandes scheint das Departement Deux-Sèvres mäßig besiedelt zu sein.
+
+[29 - Expert]
+Question: In welchem Departement heißen die Einwohner Axonais ?
+A > aise *
+B > Ain
+C > Verbündeter
+D > Ariège
+Anecdote: Die Aisne verlor in der zweiten Hälfte des 19. Jahrhunderts durch die dennoch begrenzte Landflucht einen Teil ihrer Bevölkerung.
+
+[30 - Expert]
+Question: In welcher Abteilung sind die weltberühmten Surfbedingungen ?
+A > Landes *
+B > Ärmel
+C > Mosel
+D > Gironde
+Anecdote: Die Landes sind auch kulinarisch für Foie Gras, Entenbrust, Hähnchen und AOC-Tursan-Weine bekannt.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿A qué departamento están fuertemente vinculados Bernadette y Jacques Chirac ?
+A > Corrección *
+B > Vosgos
+C > Paso de Calais
+D > Landas
+Anecdote: Situada al oeste del Macizo Central, Corrèze está formada por la Montaña, las mesetas y la cuenca de Brive.
+
+[2 - Débutant]
+Question: ¿En qué departamento se desarrolló Versalles alrededor de su castillo ?
+A > Yvelines *
+B > charente
+C > jardín
+D > aisne
+Anecdote: El Palacio de Versalles da la bienvenida al Parlamento cuando se reúne en el Congreso para aprobar una revisión de la Constitución.
+
+[3 - Débutant]
+Question: ¿Cómo se llaman los habitantes del departamento de Hérault ?
+A > Gente de Hérault *
+B > jardín
+C > Morbihan
+D > Saboya
+Anecdote: Georges Brassens (Sète), Boby Lapointe (Pézenas), Émilie Simon (Montpellier), Juliette Gréco (Montpellier) eran de Hérault.
+
+[4 - Débutant]
+Question: ¿Qué departamento francés reúne a Artois y parte de la antigua Picardía ?
+A > Paso de Calais *
+B > calvados
+C > aisne
+D > Norte
+Anecdote: Aunque unidos, estos dos territorios siguen siendo hoy bastante diferentes cultural y económicamente.
+
+[5 - Débutant]
+Question: ¿Qué segundo aeropuerto de Francia se encuentra en el departamento de Essone ?
+A > París-Orly *
+B > Jura
+C > Gironda
+D > Hueco
+Anecdote: Un importante centro de transporte aéreo, el aeropuerto maneja aproximadamente 30 millones de pasajeros cada año.
+
+[6 - Débutant]
+Question: ¿Qué departamento toma su nombre del río localmente llamado Gardon ?
+A > jardín *
+B > Morbihan
+C > charente
+D > Vaucluse
+Anecdote: El río, navegable en canoa-kayak durante unos 70 km, está atravesado por el Pont du Gard, un acueducto romano del siglo I.
+
+[7 - Débutant]
+Question: ¿Qué departamento de Bretaña tiene como prefectura la ciudad de Vannes ?
+A > Morbihan *
+B > Ille-et-Vilaine
+C > Finisterre
+D > Costas de Armor
+Anecdote: Corresponde esencialmente al reino, que se convirtió en condado y luego en alguacil de Broërec y más antiguamente en la ciudad de Vénètes.
+
+[8 - Débutant]
+Question: ¿Cuál de estos departamentos tiene un nombre que proviene de los dos ríos que lo cruzan ?
+A > Loira y Cher *
+B > Puy-de-Dome
+C > Paso de Calais
+D > Charente Marítimo
+Anecdote: El departamento de Loir-et-Cher es conocido en Francia en particular gracias a la canción de Michel Delpech escrita en 1977.
+
+[9 - Débutant]
+Question: ¿Qué departamento es geográficamente el más occidental de Francia ?
+A > Finisterre *
+B > Lozère
+C > Paso de Calais
+D > Dordoña
+Anecdote: Primer departamento costero de Francia, Finisterre tiene 117 municipios costeros de 282 y casi una cuarta parte de la costa francesa.
+
+[10 - Débutant]
+Question: ¿En qué departamento comemos potjevleesch, waterzooi y welsh ?
+A > Norte *
+B > Dos Sevres
+C > Lozère
+D > Finisterre
+Anecdote: Varias canciones tratan sobre el Norte, una de las más conocidas es probablemente « Les Corons » de Pierre Bachelet.
+
+[11 - Confirmé]
+Question: ¿En qué departamento estás caminando sobre la antigua cuenca de Honfleur ?
+A > calvados *
+B > Dos Sevres
+C > Yvelines
+D > Finisterre
+Anecdote: Sus estrechas casas de pizarra reflejadas en la cuenca la convierten en la principal atracción turística de Honfleur.
+
+[12 - Confirmé]
+Question: ¿En qué departamento la aglomeración de Épinal supera los 40.000 habitantes ?
+A > Vosgos *
+B > Gironda
+C > aude
+D > Jura
+Anecdote: Conocida primero por su imaginería, fundada en 1796 por Pellerin, la ciudad también es conocida por su castillo y su basílica.
+
+[13 - Confirmé]
+Question: ¿Cuál es el tercer departamento forestal más grande de Francia con 418.000 hectáreas ?
+A > Dordoña *
+B > Hueco
+C > Vosgos
+D > Sarthe
+Anecdote: Hay árboles frondosos, coníferas, prados, colinas, valles, viñedos, campos de trufas, acantilados, arroyos, desfiladeros y cuevas.
+
+[14 - Confirmé]
+Question: ¿Cuál es el departamento más grande de la Francia metropolitana ?
+A > Gironda *
+B > aude
+C > Saboya
+D > Yvelines
+Anecdote: Con 75 kilómetros de largo y 12 kilómetros de ancho en su desembocadura, el estuario de la Gironda es el estuario más grande de Europa.
+
+[15 - Confirmé]
+Question: ¿De qué departamento era diputado y senador François Fillon ?
+A > Sarthe *
+B > Manga
+C > Finisterre
+D > Lozère
+Anecdote: Su campaña fue desafiada por revelaciones de prensa y juicios posteriores que lo implicaban a él y a su esposa, Penélope.
+
+[16 - Confirmé]
+Question: ¿En qué departamento puedes asistir a las 24 Horas de Le Mans ?
+A > Sarthe *
+B > Mosela
+C > Corrección
+D > charente
+Anecdote: La competición, iniciada en 1923 y que tiene lugar todos los años en junio, atrae a poco más de 240.000 espectadores.
+
+[17 - Confirmé]
+Question: ¿Qué departamento es famoso por sus vinos blancos, incluida su variedad de uva Savagnin ?
+A > Jura *
+B > Yvelines
+C > Norte
+D > Corrección
+Anecdote: También hay vinos únicos en el Jura como los vinos dulces como el macvin o el vino de paja.
+
+[18 - Confirmé]
+Question: ¿Qué departamento francés limita con Luxemburgo y Alemania ?
+A > Mosela *
+B > Saboya
+C > Manga
+D > Gironda
+Anecdote: A nivel europeo, el Mosela forma parte de la Gran Región y del Eurodistrito SaarMoselle (para una parte del departamento).
+
+[19 - Confirmé]
+Question: ¿Qué departamento con el código 73 es el más montañoso de Francia ?
+A > Saboya *
+B > Loira y Cher
+C > Hueco
+D > calvados
+Anecdote: La gran mayoría de los macizos de Saboya son macizos alpinos, a los que se suma la parte más meridional del Jura.
+
+[20 - Confirmé]
+Question: ¿En qué departamento francés se encuentra Mont Ventoux ?
+A > Vaucluse *
+B > jardín
+C > Lozère
+D > aude
+Anecdote: Apodado Mont Chauve, Mont Ventoux es el punto más alto de los Monts de Vaucluse y el pico más alto de Vaucluse.
+
+[21 - Expert]
+Question: ¿Qué departamento francés tiene un caracol con alas como emblema ?
+A > charente *
+B > Dordoña
+C > Vaucluse
+D > Manga
+Anecdote: El departamento toma su nombre del río que, en la época galo-romana, era conocido con el nombre griego de Kanentelos.
+
+[22 - Expert]
+Question: ¿De qué departamento Cherbourg-en-Cotentin es el principal centro cultural ?
+A > Manga *
+B > Sarthe
+C > calvados
+D > Loira y Cher
+Anecdote: El cantante Allain Leprest, originario de Lestre, se mantuvo fiel a su departamento y a su mar de origen que cantaba.
+
+[23 - Expert]
+Question: ¿En qué departamento se celebra el carnaval de Limoux desde hace más de diez semanas ?
+A > aude *
+B > Corrección
+C > Mosela
+D > Dos Sevres
+Anecdote: Teniendo lugar en la ciudad de Limoux, en la Place de la République, es uno de los carnavales más largos del mundo.
+
+[24 - Expert]
+Question: ¿En qué ciudad del Somme encontramos la Torre Perret y la casa de Julio Verne ?
+A > amiens *
+B > Vaucluse
+C > Jura
+D > jardín
+Anecdote: Hay dos grandes áreas ricas en sitios turísticos : la costa de Picardía y Abbeville, Amiénois y Haute Somme.
+
+[25 - Expert]
+Question: ¿Cuál es el segundo departamento menos poblado de Francia después de Lozère ?
+A > Hueco *
+B > Paso de Calais
+C > Dordoña
+D > Vosgos
+Anecdote: La Creuse limita con los departamentos de Corrèze, Haute-Vienne, Allier, Puy-de-Dôme, Cher e Indre.
+
+[26 - Expert]
+Question: ¿Qué departamento francés recibe el sobrenombre de departamento de las fuentes ?
+A > Lozère *
+B > Vosgos
+C > Sarthe
+D > Morbihan
+Anecdote: Es el único departamento francés metropolitano en el que todos los ríos que corren también tienen su nacimiento.
+
+[27 - Expert]
+Question: ¿Qué presa se encuentra en el Truyère, en el departamento de Cantal ?
+A > grandval *
+B > Pareloup
+C > mauri
+D > Tignes
+Anecdote: La escena de la Feldgendarmerie revisando la presa de la película « La Grande Vadrouille » fue filmada allí en 1966.
+
+[28 - Expert]
+Question: ¿En qué departamento la ciudad de Niort tiene más de 50.000 habitantes ?
+A > Dos Sevres *
+B > Norte
+C > Landas
+D > Mosela
+Anecdote: En comparación con la densidad de la Francia metropolitana, el departamento de Deux-Sèvres parece estar moderadamente poblado.
+
+[29 - Expert]
+Question: ¿En qué departamento los habitantes se llaman Axonais ?
+A > aisne *
+B > Aín
+C > aliado
+D > Arieja
+Anecdote: El Aisne perdió parte de su población en la segunda mitad del siglo XIX, debido al éxodo rural, aunque limitado.
+
+[30 - Expert]
+Question: ¿En qué departamento se encuentran las mundialmente famosas condiciones para surfear ?
+A > Landas *
+B > manga
+C > Mosela
+D > Gironda
+Anecdote: Las Landas también son reconocidas culinariamente a través del foie gras, la pechuga de pato, el pollo y los vinos AOC Tursan.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: A quale dipartimento sono fortemente legati Bernadette e Jacques Chirac ?
+A > Correggere *
+B > Vosgi
+C > Passo di Calais
+D > Lande
+Anecdote: Situata ad ovest del Massiccio Centrale, la Corrèze è formata dalla Montagna, dagli altipiani e dalla conca del Brive.
+
+[2 - Débutant]
+Question: In quale dipartimento si sviluppò Versailles attorno al suo castello ?
+A > Yveline *
+B > Charente
+C > Gard
+D > aisne
+Anecdote: La Reggia di Versailles accoglie il Parlamento quando si riunisce al Congresso per adottare una revisione della Costituzione.
+
+[3 - Débutant]
+Question: Come si chiamano gli abitanti del dipartimento dell'Hérault ?
+A > Persone dell'Hérault *
+B > Gard
+C > Morbihan
+D > Savoia
+Anecdote: Georges Brassens (Sète), Boby Lapointe (Pézenas), Émilie Simon (Montpellier), Juliette Gréco (Montpellier) provenivano dall'Hérault.
+
+[4 - Débutant]
+Question: Quale dipartimento francese riunisce Artois e parte dell'ex Piccardia ?
+A > Passo di Calais *
+B > calvados
+C > aisne
+D > nord
+Anecdote: Sebbene uniti, questi due territori sono ancora oggi culturalmente ed economicamente molto diversi.
+
+[5 - Débutant]
+Question: Quale secondo aeroporto in Francia si trova nel dipartimento dell'Essone ?
+A > Parigi-Orly *
+B > Giura
+C > Gironda
+D > Cavo
+Anecdote: Un importante snodo del trasporto aereo, l'aeroporto gestisce circa 30 milioni di passeggeri ogni anno.
+
+[6 - Débutant]
+Question: Quale dipartimento prende il nome dal fiume chiamato localmente Gardon ?
+A > Gard *
+B > Morbihan
+C > Charente
+D > Vaucluse
+Anecdote: Il fiume, navigabile in canoa-kayak per circa 70 km, è attraversato dal Pont du Gard, acquedotto romano del I secolo.
+
+[7 - Débutant]
+Question: Quale dipartimento della Bretagna ha come prefettura la città di Vannes ?
+A > Morbihan *
+B > Ille-et-Vilaine
+C > Finistere
+D > Côtes-d'Armor
+Anecdote: Corrisponde essenzialmente al regno, che divenne contea poi ufficiale giudiziario di Broërec e più anticamente città di Vénètes.
+
+[8 - Débutant]
+Question: Quale di questi dipartimenti ha un nome derivante dai due fiumi che lo attraversano ?
+A > Loire-et-Cher *
+B > Puy-de-Dome
+C > Passo di Calais
+D > Charente Marittima
+Anecdote: Il dipartimento di Loir-et-Cher è conosciuto in Francia in particolare grazie alla canzone di Michel Delpech scritta nel 1977.
+
+[9 - Débutant]
+Question: Qual è il dipartimento geograficamente più occidentale della Francia ?
+A > Finistere *
+B > Lozera
+C > Passo di Calais
+D > Dordogna
+Anecdote: Primo dipartimento costiero della Francia, Finistère ha 117 comuni costieri su 282 e quasi un quarto della costa francese.
+
+[10 - Débutant]
+Question: In quale dipartimento si mangia potjevleesch, waterzooi e welsh ?
+A > nord *
+B > Due Sevres
+C > Lozera
+D > Finistere
+Anecdote: Diverse canzoni parlano del Nord, una delle più conosciute è probabilmente « Les Corons » di Pierre Bachelet.
+
+[11 - Confirmé]
+Question: In quale dipartimento stai camminando sull'antica conca di Honfleur ?
+A > calvados *
+B > Due Sevres
+C > Yveline
+D > Finistere
+Anecdote: Le sue strette case di ardesia riflesse nella conca ne fanno la principale attrazione turistica di Honfleur.
+
+[12 - Confirmé]
+Question: In quale dipartimento l'agglomerato di Épinal supera i 40.000 abitanti ?
+A > Vosgi *
+B > Gironda
+C > aude
+D > Giura
+Anecdote: Conosciuta prima per il suo immaginario, fondata nel 1796 da Pellerin, la città è nota anche per il suo castello e la sua basilica.
+
+[13 - Confirmé]
+Question: Qual è il terzo dipartimento forestale più grande della Francia con 418.000 ettari ?
+A > Dordogna *
+B > Cavo
+C > Vosgi
+D > Sarthe
+Anecdote: Ci sono alberi frondosi, conifere, prati, colline, valli, vigneti, tartufaie, scogliere, ruscelli, gole e grotte.
+
+[14 - Confirmé]
+Question: Qual è il dipartimento più grande della Francia metropolitana ?
+A > Gironda *
+B > aude
+C > Savoia
+D > Yveline
+Anecdote: Lungo 75 chilometri e largo 12 alla foce, l'estuario della Gironda è il più grande estuario d'Europa.
+
+[15 - Confirmé]
+Question: Di quale dipartimento era deputato e senatore François Fillon ?
+A > Sarthe *
+B > manica
+C > Finistere
+D > Lozera
+Anecdote: La sua campagna è stata contestata da rivelazioni alla stampa e successive cause legali che hanno coinvolto lui e sua moglie, Penelope.
+
+[16 - Confirmé]
+Question: In quale reparto puoi assistere alla 24 Ore di Le Mans ?
+A > Sarthe *
+B > Mosella
+C > Correggere
+D > Charente
+Anecdote: La competizione, iniziata nel 1923 e che si svolge ogni anno a giugno, attira poco più di 240.000 spettatori.
+
+[17 - Confirmé]
+Question: Quale dipartimento è famoso per i suoi vini bianchi compreso il vitigno Savagnin ?
+A > Giura *
+B > Yveline
+C > nord
+D > Correggere
+Anecdote: Ci sono anche vini unici nel Giura come vini dolci come il macvin o il vino passito.
+
+[18 - Confirmé]
+Question: Quale dipartimento francese confina con il Lussemburgo e la Germania ?
+A > Mosella *
+B > Savoia
+C > manica
+D > Gironda
+Anecdote: A livello europeo, la Mosella fa parte della Greater Region e dell'Eurodistrict SaarMoselle (per parte del dipartimento).
+
+[19 - Confirmé]
+Question: Quale dipartimento con codice 73 è il più montuoso della Francia ?
+A > Savoia *
+B > Loire-et-Cher
+C > Cavo
+D > calvados
+Anecdote: La stragrande maggioranza dei massicci della Savoia sono massicci alpini, ai quali si aggiunge la parte più meridionale del Giura.
+
+[20 - Confirmé]
+Question: In quale dipartimento francese si trova il Mont Ventoux ?
+A > Vaucluse *
+B > Gard
+C > Lozera
+D > aude
+Anecdote: Soprannominato Mont Chauve, Mont Ventoux è il punto più alto dei Monts de Vaucluse e la vetta più alta del Vaucluse.
+
+[21 - Expert]
+Question: Quale dipartimento francese ha come emblema una lumaca con le ali ?
+A > Charente *
+B > Dordogna
+C > Vaucluse
+D > manica
+Anecdote: Il dipartimento prende il nome dal fiume che, in epoca gallo-romana, era conosciuto con il nome greco di Kanentelos.
+
+[22 - Expert]
+Question: Di quale dipartimento Cherbourg-en-Cotentin è il principale centro culturale ?
+A > manica *
+B > Sarthe
+C > calvados
+D > Loire-et-Cher
+Anecdote: Il cantante Allain Leprest, originario di Lestre, è rimasto fedele al suo reparto e al suo mare d'origine che cantava.
+
+[23 - Expert]
+Question: In quale dipartimento si festeggia da più di dieci settimane il carnevale di Limoux ?
+A > aude *
+B > Correggere
+C > Mosella
+D > Due Sevres
+Anecdote: Si svolge nella città di Limoux, in Place de la République, è uno dei carnevali più lunghi del mondo.
+
+[24 - Expert]
+Question: In quale città della Somme troviamo la Torre Perret e la casa di Jules Verne ?
+A > amiens *
+B > Vaucluse
+C > Giura
+D > Gard
+Anecdote: Ci sono due grandi aree ricche di siti turistici : la costa della Piccardia e Abbeville, l'Amiénois e l'Haute Somme.
+
+[25 - Expert]
+Question: Qual è il secondo dipartimento meno popolato della Francia dopo la Lozère ?
+A > Cavo *
+B > Passo di Calais
+C > Dordogna
+D > Vosgi
+Anecdote: La Creuse confina con i dipartimenti di Corrèze, Haute-Vienne, Allier, Puy-de-Dôme, Cher e Indre.
+
+[26 - Expert]
+Question: Quale dipartimento francese è soprannominato dipartimento delle fonti ?
+A > Lozera *
+B > Vosgi
+C > Sarthe
+D > Morbihan
+Anecdote: È l'unico dipartimento metropolitano francese in cui hanno la loro sorgente anche tutti i fiumi che scorrono.
+
+[27 - Expert]
+Question: Quale diga si trova sulla Truyère, nel dipartimento del Cantal ?
+A > grandvale *
+B > Pareloup
+C > Maurizio
+D > Tignes
+Anecdote: La scena della Feldgendarmerie che controlla la diga del film « La Grande Vadrouille » è stata girata lì nel 1966.
+
+[28 - Expert]
+Question: In quale dipartimento la città di Niort conta più di 50.000 abitanti ?
+A > Due Sevres *
+B > nord
+C > Lande
+D > Mosella
+Anecdote: Rispetto alla densità della Francia metropolitana, il dipartimento di Deux-Sèvres appare moderatamente popolato.
+
+[29 - Expert]
+Question: In quale dipartimento sono gli abitanti chiamati Axonais ?
+A > aisne *
+B > Ain
+C > alleato
+D > Ariege
+Anecdote: L'Aisne perse parte della sua popolazione nella seconda metà del XIX secolo, a causa dell'esodo rurale, per quanto limitato.
+
+[30 - Expert]
+Question: In quale dipartimento si trovano le condizioni di surf famose in tutto il mondo ?
+A > Lande *
+B > manica
+C > Mosella
+D > Gironda
+Anecdote: Le Landes sono anche rinomate culinarie grazie al foie gras, al petto d'anatra, al pollo e ai vini Tursan AOC.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Met welke afdeling zijn Bernadette en Jacques Chirac sterk verbonden ?
+A > Corrèze *
+B > Vogezen
+C > Pas-de-Calais
+D > Landes
+Anecdote: Corrèze, gelegen ten westen van het Centraal Massief, bestaat uit de berg, de plateaus en het bekken van Brive.
+
+[2 - Débutant]
+Question: In welk departement ontwikkelde Versailles zich rond zijn kasteel ?
+A > Yvelines *
+B > Charente
+C > Gard
+D > aisne
+Anecdote: Het paleis van Versailles verwelkomt het parlement wanneer het in het congres bijeenkomt om een herziening van de grondwet aan te nemen.
+
+[3 - Débutant]
+Question: Hoe heten de inwoners van het departement Hérault ?
+A > Hérault mensen *
+B > Gard
+C > Morbihan
+D > Savoye
+Anecdote: Georges Brassens (Sète), Boby Lapointe (Pézenas), Émilie Simon (Montpellier), Juliette Gréco (Montpellier) kwamen uit de Hérault.
+
+[4 - Débutant]
+Question: Welk Franse departement brengt Artois en een deel van het voormalige Picardië samen ?
+A > Pas-de-Calais *
+B > calvados
+C > aisne
+D > Noord
+Anecdote: Hoewel ze verenigd zijn, zijn deze twee gebieden vandaag de dag nog steeds heel verschillend cultureel en economisch.
+
+[5 - Débutant]
+Question: Welke tweede luchthaven in Frankrijk ligt in het departement Essone ?
+A > Parijs-Orly *
+B > Jura
+C > Gironde
+D > Hol
+Anecdote: De luchthaven is een belangrijk luchtvervoersknooppunt en verwerkt jaarlijks ongeveer 30 miljoen passagiers.
+
+[6 - Débutant]
+Question: Welk departement dankt zijn naam aan de rivier die plaatselijk de Gardon wordt genoemd ?
+A > Gard *
+B > Morbihan
+C > Charente
+D > Vaucluse
+Anecdote: De rivier, bevaarbaar per kano-kajak voor ongeveer 70 km, wordt doorkruist door de Pont du Gard, een Romeins aquaduct uit de 1e eeuw.
+
+[7 - Débutant]
+Question: Welk departement van Bretagne heeft de stad Vannes als prefectuur ?
+A > Morbihan *
+B > Ille-et-Vilaine
+C > Finistère
+D > Côtes-d'Armor
+Anecdote: Het komt in wezen overeen met het koninkrijk, dat graafschap werd, dan baljuw van Broërec en vroeger de stad Vénètes.
+
+[8 - Débutant]
+Question: Welke van deze departementen heeft een naam die afkomstig is van de twee rivieren die het doorkruisen ?
+A > Loire-et-Cher *
+B > Puy-de-Dome
+C > Pas-de-Calais
+D > Charente Maritiem
+Anecdote: Het departement Loir-et-Cher is in Frankrijk vooral bekend dankzij het lied van Michel Delpech uit 1977.
+
+[9 - Débutant]
+Question: Welk departement ligt geografisch gezien het meest westelijk van Frankrijk ?
+A > Finistère *
+B > Lozère
+C > Pas-de-Calais
+D > Dordogne
+Anecdote: Finistère, het eerste kustdepartement van Frankrijk, heeft 117 kustgemeenten van de 282 en bijna een kwart van de Franse kust.
+
+[10 - Débutant]
+Question: Op welke afdeling eten we potjevleesch, waterzooi en welsh ?
+A > Noord *
+B > Twee-Sèvres
+C > Lozère
+D > Finistère
+Anecdote: Verschillende nummers gaan over het noorden, een van de bekendste is waarschijnlijk « Les Corons » van Pierre Bachelet.
+
+[11 - Confirmé]
+Question: In welk departement loop je op het oude bassin van Honfleur ?
+A > calvados *
+B > Twee-Sèvres
+C > Yvelines
+D > Finistère
+Anecdote: De smalle leistenen huizen weerspiegeld in het bassin maken het de belangrijkste toeristische attractie van Honfleur.
+
+[12 - Confirmé]
+Question: In welk departement heeft de agglomeratie van Épinal meer dan 40.000 inwoners ?
+A > Vogezen *
+B > Gironde
+C > aude
+D > Jura
+Anecdote: De stad stond eerst bekend om zijn beeldspraak, gesticht in 1796 door Pellerin, en staat ook bekend om zijn kasteel en zijn basiliek.
+
+[13 - Confirmé]
+Question: Wat is het op twee na grootste bosdepartement van Frankrijk met 418.000 hectare ?
+A > Dordogne *
+B > Hol
+C > Vogezen
+D > Sarthe
+Anecdote: Er zijn lommerrijke bomen, naaldbomen, weiden, heuvels, valleien, wijngaarden, truffelvelden, kliffen, beekjes, kloven en grotten.
+
+[14 - Confirmé]
+Question: Wat is het grootste departement in Europees Frankrijk ?
+A > Gironde *
+B > aude
+C > Savoye
+D > Yvelines
+Anecdote: De monding van de Gironde, 75 kilometer lang en 12 kilometer breed aan de monding, is de grootste riviermonding van Europa.
+
+[15 - Confirmé]
+Question: Van welk departement was François Fillon een plaatsvervanger en senator ?
+A > Sarthe *
+B > Mouw
+C > Finistère
+D > Lozère
+Anecdote: Zijn campagne werd uitgedaagd door onthullingen in de pers en latere rechtszaken waarbij hij en zijn vrouw Penelope betrokken waren.
+
+[16 - Confirmé]
+Question: In welke afdeling kun je de 24 uur van Le Mans bijwonen ?
+A > Sarthe *
+B > Moezel
+C > Corrèze
+D > Charente
+Anecdote: De wedstrijd, die in 1923 van start ging en elk jaar in juni plaatsvindt, trekt iets meer dan 240.000 toeschouwers.
+
+[17 - Confirmé]
+Question: Welk departement staat bekend om zijn witte wijnen, waaronder de Savagnin-druivensoort ?
+A > Jura *
+B > Yvelines
+C > Noord
+D > Corrèze
+Anecdote: Er zijn ook unieke wijnen in de Jura zoals zoete wijnen zoals macvin of strowijn.
+
+[18 - Confirmé]
+Question: Welk Franse departement grenst aan Luxemburg en Duitsland ?
+A > Moezel *
+B > Savoye
+C > Mouw
+D > Gironde
+Anecdote: Op Europees niveau maakt de Moezel deel uit van de Grote Regio en het Eurodistrict SaarMoezel (voor een deel van het departement).
+
+[19 - Confirmé]
+Question: Welk departement met code 73 is het meest bergachtig van Frankrijk ?
+A > Savoye *
+B > Loire-et-Cher
+C > Hol
+D > calvados
+Anecdote: De overgrote meerderheid van de massieven van de Savoie zijn alpenmassieven, waaraan het zuidelijkste deel van de Jura wordt toegevoegd.
+
+[20 - Confirmé]
+Question: In welk Franse departement ligt de Mont Ventoux ?
+A > Vaucluse *
+B > Gard
+C > Lozère
+D > aude
+Anecdote: Bijgenaamd Mont Chauve, Mont Ventoux is het hoogste punt van de Monts de Vaucluse en de hoogste piek in de Vaucluse.
+
+[21 - Expert]
+Question: Welk Franse departement heeft een slak met vleugels als embleem ?
+A > Charente *
+B > Dordogne
+C > Vaucluse
+D > Mouw
+Anecdote: Het departement dankt zijn naam aan de rivier die in de Gallo-Romeinse tijd bekend stond onder de Griekse naam Kanentelos.
+
+[22 - Expert]
+Question: Van welk departement is Cherbourg-en-Cotentin het belangrijkste culturele centrum ?
+A > Mouw *
+B > Sarthe
+C > calvados
+D > Loire-et-Cher
+Anecdote: De zanger Allain Leprest, oorspronkelijk uit Lestre, bleef trouw aan zijn afdeling en zijn zee van oorsprong die hij zong.
+
+[23 - Expert]
+Question: In welk departement wordt het carnaval van Limoux al meer dan tien weken gevierd ?
+A > aude *
+B > Corrèze
+C > Moezel
+D > Twee-Sèvres
+Anecdote: Het vindt plaats in de stad Limoux, op de Place de la République, en is een van de langste carnavals ter wereld.
+
+[24 - Expert]
+Question: In welke stad van de Somme vinden we de Perret-toren en het huis van Jules Verne ?
+A > amiens *
+B > Vaucluse
+C > Jura
+D > Gard
+Anecdote: Er zijn twee grote gebieden die rijk zijn aan toeristische trekpleisters : de Picardische kust en Abbeville, de Amiénois en de Haute Somme.
+
+[25 - Expert]
+Question: Wat is het op één na dunst bevolkte departement van Frankrijk na Lozère ?
+A > Hol *
+B > Pas-de-Calais
+C > Dordogne
+D > Vogezen
+Anecdote: La Creuse grenst aan de departementen Corrèze, Haute-Vienne, Allier, Puy-de-Dôme, Cher en Indre.
+
+[26 - Expert]
+Question: Welke Franse afdeling heet de afdeling bronnen ?
+A > Lozère *
+B > Vogezen
+C > Sarthe
+D > Morbihan
+Anecdote: Het is het enige grootstedelijke Franse departement waar alle rivieren die stromen ook hun oorsprong hebben.
+
+[27 - Expert]
+Question: Welke dam ligt op de Truyère, in het departement Cantal ?
+A > grandval *
+B > Pareloup
+C > Maury
+D > Tignes
+Anecdote: De scène van de Feldgendarmerie die de dam controleert uit de film « La Grande Vadrouille » werd daar in 1966 opgenomen.
+
+[28 - Expert]
+Question: In welk departement heeft de stad Niort meer dan 50.000 inwoners ?
+A > Twee-Sèvres *
+B > Noord
+C > Landes
+D > Moezel
+Anecdote: Vergeleken met de dichtheid van het grootstedelijke Frankrijk, lijkt het departement Deux-Sèvres matig bevolkt.
+
+[29 - Expert]
+Question: In welk departement heten de inwoners de Axonais ?
+A > aisne *
+B > Ain
+C > bondgenoot
+D > Ariège
+Anecdote: De Aisne verloor een deel van haar bevolking in de tweede helft van de 19e eeuw, als gevolg van de plattelandsvlucht, hoe beperkt ook.
+
+[30 - Expert]
+Question: In welke afdeling zijn de wereldberoemde surfcondities ?
+A > Landes *
+B > Mouw
+C > Moezel
+D > Gironde
+Anecdote: De Landes zijn ook culinair bekend door foie gras, eendenborst, kip en AOC Tursan-wijnen.
+
+* = Bonne réponse

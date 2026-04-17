@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Andalousie
+** [ Communauté autonome d'Espagne ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: L'Andalousie est une région située dans le Sud de quel pays ?
+A > Espagne *
+B > Grèce
+C > Italie
+D > Portugal
+Anecdote: Elle est située dans le Sud de la péninsule Ibérique, faisant face au Maroc (région du Rif), et au nord-ouest de l'Algérie (Oranie).
+
+[2 - Débutant]
+Question: En combien de capitales provinciales l'Andalousie est-elle divisée ?
+A > Huit *
+B > Six
+C > Quatre
+D > Dix
+Anecdote: Les huit provinces sont les uivantes : Almeria, Cadix, Crdoue, Grenade, Huelva, Jaen, Malaga et Séville.
+
+[3 - Débutant]
+Question: Quelle ville du Sud de l'Espagne est la capitale de l'Andalousie ?
+A > Séville *
+B > Grenade
+C > Malaga
+D > Cordoue
+Anecdote: Située au centre d'une riche région agricole, la cité est le coeur économique, politique et culturel de l'Andalousie.
+
+[4 - Débutant]
+Question: Qui fut élu à six reprises président du gouvernement andalou ?
+A > Manuel Chaves *
+B > Joaquin Almunia
+C > Jesus Caldera
+D > Eduardo Zaplana
+Anecdote: Parfois surnommé Manolo, né le 7 juillet 1945 à Ceuta, Manuel Chaves a appartenu au Parti socialiste ouvrier espagnol (PSOE).
+
+[5 - Débutant]
+Question: Pour quelle forme de musique et de danse l'Andalousie est-elle connue ?
+A > Flamenco *
+B > Jerk
+C > Valse
+D > Rumba
+Anecdote: Une influence arabe, plus présente que dans le reste de la musique espagnole, semble être commune à la musique andalouse.
+
+[6 - Débutant]
+Question: Quel ensemble palatial constitue l'un des monuments majeurs de Grenade ?
+A > Alhambra *
+B > Escurial
+C > Altamira
+D > Bustillo
+Anecdote: C'est avec la Grande mosquée de Cordoue le plus prestigieux témoin de la présence musulmane en Espagne.
+
+[7 - Débutant]
+Question: Quel sévillan est l'un des principaux représentants de la peinture espagnole ?
+A > Diego Vélasquez *
+B > Diego Polo
+C > Alonso Cano
+D > Francisco Barrera
+Anecdote: Pendant les dix dernières années de sa vie, son style se fit plus schématique, arrivant à une domination notable de la lumière.
+
+[8 - Débutant]
+Question: Pour quelle activité l'Andalousie est-elle un haut lieu au travers de ses arènes ?
+A > Tauromachie *
+B > Fauconnerie
+C > Arrochage de coq
+D > Lancer de renard
+Anecdote: Les arènes de la Real Maestranza de Séville et les Arènes des Califes de Cordoue sont deux places de première catégorie.
+
+[9 - Débutant]
+Question: Quelle fête taurine est caractérisée, en Espagne, par une suite de corridas ?
+A > Feria *
+B > Atanda
+C > Borroka
+D > Maloya
+Anecdote: Selon les régions ou les pays, des lâchers de taureaux ont lieu dans les rues comme à Pampelune.
+
+[10 - Débutant]
+Question: Quel potage à base de légumes crus mixés servi froid est très répandu en Andalousie ?
+A > Gaspacho *
+B > Clamato
+C > Salmorejo
+D > Bruschetta
+Anecdote: Comme il est composé de légumes crus, le gaspacho contient plus de vitamines qu'un potage de légumes cuits.
+
+[11 - Confirmé]
+Question: Quel grand fleuve coule entre la sierra Morena et le système Bétique ?
+A > Guadalquivir *
+B > Valdavia
+C > Douro
+D > Zadorra
+Anecdote: Avec ses 657 km de long, il est le cinquième fleuve de la péninsule Ibérique, drainant un bassin de près de 58 000 km².
+
+[12 - Confirmé]
+Question: Quelle barrière naturelle s'étend depuis le golfe de Cadix jusqu'à Alicante ?
+A > Système Bétique *
+B > Piémont pyrénéen
+C > Sierra Elvira
+D > Monts de Tolède
+Anecdote: Les points de passage principaux du système Bétique sont le col du Soupir du Maure et la ville d'Antequera.
+
+[13 - Confirmé]
+Question: Quelle fête populaire est de grande envergure pour les gaditans ?
+A > Carnaval de Cadix *
+B > Feria de Abril
+C > Fêtes des patios
+D > Tomatina
+Anecdote: Ce carnaval jouit d'une très importante fréquentation extérieure à la suite des efforts pour sa promotion touristique.
+
+[14 - Confirmé]
+Question: Quelle bataille eut lieu près de Cadix en 1805 durant l'époque contemporaine ?
+A > Trafalgar *
+B > Marbella
+C > Gibraltar
+D > Sorondo
+Anecdote: Nelson y trouvera la mort, mais la tactique qu'il a mise en oeuvre vaudra aux Britanniques une victoire totale.
+
+[15 - Confirmé]
+Question: Combien de millions de touristes l'Andalousie accueille-t-elle chaque année ?
+A > 7 millions *
+B > 5 millions
+C > 3 millions
+D > 9 millions
+Anecdote: Même après un spectaculaire développement économique, l'Andalousie reste la seconde région la moins riche d'Espagne.
+
+[16 - Confirmé]
+Question: Quel pourcentage des andalous vivent dans la pauvreté ou la précarité ?
+A > 31 % *
+B > 21 %
+C > 11 %
+D > 41 %
+Anecdote: Avec la crise économique de 2008, l'Andalousie, région pauvre d'Espagne, a marqué en septembre 2013 près de 37 % de chômage.
+
+[17 - Confirmé]
+Question: Quelle chorégraphe est connue pour ses interprétations du tango flamenco ?
+A > La Argentinita *
+B > Clara Alonso
+C > Olga Ferri
+D > Luisana Lopilato
+Anecdote: La Argentinita a commencé à danser à l'âge de quatre ans, alors que son père Felix Lopez l'accompagne à la guitare.
+
+[18 - Confirmé]
+Question: Dans quelle ville andalouse un temple devint église, mosquée puis cathédrale ?
+A > Cordoue *
+B > Séville
+C > Grenade
+D > Cadix
+Anecdote: La mosquée-cathédrale de Cordoue est le monument le plus accompli de l'art des Omeyyades de Cordoue.
+
+[19 - Confirmé]
+Question: Quelle fête religieuse est particulièrement fastueuse à Séville et à Malaga ?
+A > Semaine sainte *
+B > Jeudi saint
+C > Vendredi saint
+D > Samedi saint
+Anecdote: Pour les chrétiens, cette semaine précédant la fête de Pâques est destinée à commémorer la Passion du Christ.
+
+[20 - Confirmé]
+Question: En quelle année entra en vigueur le premier statut d'autonomie de l'Andalousie ?
+A > 1981 *
+B > 1971
+C > 1961
+D > 1951
+Anecdote: Le premier statut est adopté par référendum le 20 octobre 1981 et promulgué par le roi Juan Carlos Ier le 30 décembre suivant.
+
+[21 - Expert]
+Question: Dans quel palais est installée la présidence du gouvernement andalou ?
+A > San Telmo *
+B > Calatrava
+C > Coria
+D > San Félix
+Anecdote: Il porte le nom de Saint Elme, patron des marins, et est considéré comme l'un des exemples les plus achevés du baroque sévillan.
+
+[22 - Expert]
+Question: Quelle ville d'Andalousie est réputée pour sa production de fraises ?
+A > Huelva *
+B > Campillos
+C > Cordoue
+D > Malaga
+Anecdote: C'est depuis un village très proche, Palos de la Frontera, que Christophe Colomb s'embarqua lors de son premier voyage.
+
+[23 - Expert]
+Question: Quelle brasserie fut fondée en 1904 par Roberto et Tomas Osborne à Séville ?
+A > Cruzcampo *
+B > Estrella Damm
+C > Moritz
+D > San Miguel
+Anecdote: Même si elle est particulièrement bue en Andalousie (la plus bue de Séville), la Cruzcampo est vendue dans tout le pays.
+
+[24 - Expert]
+Question: Quelle guitare utilisée pour le flamenco diffère de la guitare classique ?
+A > Flamenca *
+B > Bordonua
+C > Charango
+D > Jarana
+Anecdote: Les chants qui constituent le répertoire du flamenco content souvent les malheurs, les persécutions et l'espoir d'un monde meilleur.
+
+[25 - Expert]
+Question: Grâce à quel poète le Café de Chinitas à Malaga est-il devenu connu ?
+A > Garcia Lorca *
+B > Emilio Prados
+C > Gabriel Celaya
+D > Pedro Salinas
+Anecdote: Sur la rive du fleuve Uruguay, un mur porte le poème d'Antonio Machado qui regrette la mort de Garcia Lorca à Grenade.
+
+[26 - Expert]
+Question: Quel palais aristocratique est le prototype même du palais sévillan ?
+A > Casa de Pilatos *
+B > Casa del Cordon
+C > Casa de Conchas
+D > Llotja de Palma
+Anecdote: Bâtie aux XVe et XVIe siècles, elle marie autour de plusieurs patios et jardins les styles mudéjar, gothique et renaissance.
+
+[27 - Expert]
+Question: Quelle ville d'Andalousie est réputée pour l'industrie du cuir ?
+A > Campillos *
+B > Malaga
+C > Huelva
+D > Cordoue
+Anecdote: La première trace de la ville de Campillos remonte à 1492, lorsqu'elle fut créée sous l'autorité des Rois Catholiques.
+
+[28 - Expert]
+Question: Quel hôpital fut édifié à Séville afin d'héberger une institution de charité ?
+A > Cinq-Plaies *
+B > Incarnation
+C > Charles Quint
+D > San Telmo
+Anecdote: Ce gigantesque bâtiment, typique de l'architecture hospitalière de l'époque, fut classé Bien d'intérêt culturel en 1931.
+
+[29 - Expert]
+Question: Comment se prénomme le père de la sculptrice Luisa Roldan, artiste de renom ?
+A > Pedro *
+B > Paulo
+C > Rodrigo
+D > Octavio
+Anecdote: Pedro Roldán est un sculpteur baroque espagnol qui intégra en 1638 l'atelier de Alonso de Mena à Grenade.
+
+[30 - Expert]
+Question: Quelle ville andalouse possède un musée consacré à l'artiste Pablo Picasso ?
+A > Malaga *
+B > Cordoue
+C > Séville
+D > Grenade
+Anecdote: Ouvert en 2003 et rénové par la suite, le musée Picasso occupe le Palais de Buenavista à Malaga en Espagne.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Andalusia is a region located in the south of which country ?
+A > Spain *
+B > Greece
+C > Italy
+D > Portugal
+Anecdote: It is located in the south of the Iberian Peninsula, facing Morocco (Rif region), and north-west of Algeria (Oranie).
+
+[2 - Débutant]
+Question: How many provincial capitals is Andalusia divided into ?
+A > Eight *
+B > Six
+C > Four
+D > Ten
+Anecdote: The eight provinces are the following : Almeria, Cadiz, Crdoue, Granada, Huelva, Jaen, Malaga and Seville.
+
+[3 - Débutant]
+Question: Which city in southern Spain is the capital of Andalusia ?
+A > Seville *
+B > Granada
+C > Malaga
+D > Cordoba
+Anecdote: Located in the center of a rich agricultural region, the city is the economic, political and cultural heart of Andalusia.
+
+[4 - Débutant]
+Question: Who was elected president of the Andalusian government six times ?
+A > Manuel Chaves *
+B > Joaquin Almunia
+C > Jesus Caldera
+D > Eduardo Zaplana
+Anecdote: Sometimes nicknamed Manolo, born July 7, 1945 in Ceuta, Manuel Chaves belonged to the Spanish Socialist Workers Party (PSOE).
+
+[5 - Débutant]
+Question: What form of music and dance is Andalusia known for ?
+A > Flamenco *
+B > Jerk
+C > Waltz
+D > Rumba
+Anecdote: An Arab influence, more present than in the rest of Spanish music, seems to be common to Andalusian music.
+
+[6 - Débutant]
+Question: Which palace complex constitutes one of the major monuments of Granada ?
+A > Alhambra *
+B > Escurial
+C > Altamira
+D > Bustillo
+Anecdote: It is with the Great Mosque of Cordoba the most prestigious witness of the Muslim presence in Spain.
+
+[7 - Débutant]
+Question: Which Sevillian is one of the main representatives of Spanish painting ?
+A > Diego Vélasquez *
+B > Diego Polo
+C > Alonso Cano
+D > Francisco Barrera
+Anecdote: During the last ten years of his life, his style became more schematic, reaching a notable domination of the light.
+
+[8 - Débutant]
+Question: For what activity is Andalusia a high place through its arenas ?
+A > Bullfighting *
+B > Falconry
+C > Cock stripping
+D > Fox throw
+Anecdote: The bullring of the Real Maestranza in Seville and the Bullring of the Caliphs in Cordoba are two first-class seats.
+
+[9 - Débutant]
+Question: What bullfighting festival in Spain is characterized by a series of bullfights ?
+A > Feria *
+B > Atanda
+C > Borroka
+D > Maloya
+Anecdote: Depending on the region or country, bulls are released in the streets like in Pamplona.
+
+[10 - Débutant]
+Question: Which soup made from mixed raw vegetables served cold is very popular in Andalusia ?
+A > Gazpacho *
+B > Clamato
+C > Salmorejo
+D > Bruschetta
+Anecdote: Since it is made from raw vegetables, gazpacho contains more vitamins than a soup of cooked vegetables.
+
+[11 - Confirmé]
+Question: What great river flows between the Sierra Morena and the Betic system ?
+A > Guadalquivir *
+B > Valdavia
+C > Douro
+D > Zadorra
+Anecdote: With its 657 km long, it is the fifth river in the Iberian Peninsula, draining a basin of nearly 58,000 km².
+
+[12 - Confirmé]
+Question: What natural barrier stretches from the Gulf of Cadiz to Alicante ?
+A > Betic System *
+B > Pyrenean Piedmont
+C > Sierra Elvira
+D > Toledo Mountains
+Anecdote: The main crossing points of the Betic system are the Pass of the Moor's Sigh and the town of Antequera.
+
+[13 - Confirmé]
+Question: Which popular festival is big for the gaditans ?
+A > Cadiz Carnival *
+B > Abril Feria
+C > Patios parties
+D > Tomatina
+Anecdote: This carnival enjoys a very important exterior attendance following efforts to promote tourism.
+
+[14 - Confirmé]
+Question: What battle took place near Cadiz in 1805 during modern times ?
+A > Trafalgar *
+B > Marbella
+C > Gibraltar
+D > Sorondo
+Anecdote: Nelson will be killed there, but the tactics he implemented will earn the British a total victory.
+
+[15 - Confirmé]
+Question: How many millions of tourists does Andalusia welcome each year ?
+A > 7 million *
+B > 5 million
+C > 3 million
+D > 9 million
+Anecdote: Even after spectacular economic development, Andalusia remains the second least wealthy region in Spain.
+
+[16 - Confirmé]
+Question: What percentage of Andalusians live in poverty or precariousness ?
+A > 31% *
+B > 21%
+C > 11%
+D > 41%
+Anecdote: With the economic crisis of 2008, Andalusia, a poor region of Spain, recorded in September 2013 nearly 37% unemployment.
+
+[17 - Confirmé]
+Question: Which choreographer is known for her interpretations of flamenco tango ?
+A > La Argentinita *
+B > Clara Alonso
+C > Olga Ferri
+D > Luisana Lopilato
+Anecdote: La Argentinita started dancing at the age of four, with her father Felix Lopez accompanying her on the guitar.
+
+[18 - Confirmé]
+Question: In which Andalusian city a temple became a church, a mosque and then a cathedral ?
+A > Cordoba *
+B > Seville
+C > Granada
+D > Cadiz
+Anecdote: The Mosque-Cathedral of Cordoba is the most accomplished monument of Umayyad art in Cordoba.
+
+[19 - Confirmé]
+Question: Which religious festival is particularly lavish in Seville and Malaga ?
+A > Holy week *
+B > Maundy Thursday
+C > Good Friday
+D > Holy Saturday
+Anecdote: For Christians, this week before Easter is meant to commemorate the Passion of Christ.
+
+[20 - Confirmé]
+Question: In which year did Andalusia's first statute of autonomy come into force ?
+A > 1981 *
+B > 1971
+C > 1961
+D > 1951
+Anecdote: The first statute was adopted by referendum on October 20, 1981 and promulgated by King Juan Carlos I on December 30 following.
+
+[21 - Expert]
+Question: In which palace is the presidency of the Andalusian government installed ?
+A > San Telmo *
+B > Calatrava
+C > Coria
+D > San Félix
+Anecdote: It bears the name of Saint Elmo, patron saint of sailors, and is considered one of the most complete examples of Sevillian Baroque.
+
+[22 - Expert]
+Question: Which city in Andalusia is famous for its strawberry production ?
+A > Huelva *
+B > Campillos
+C > Cordoba
+D > Malaga
+Anecdote: It was from a very nearby village, Palos de la Frontera, that Christopher Columbus embarked on his first voyage.
+
+[23 - Expert]
+Question: Which brewery was founded in 1904 by Roberto and Tomas Osborne in Seville ?
+A > Cruzcampo *
+B > Estrella Damm
+C > Moritz
+D > San Miguel
+Anecdote: Although it is particularly drunk in Andalusia (the most drunk in Seville), Cruzcampo is sold throughout the country.
+
+[24 - Expert]
+Question: Which guitar used for flamenco differs from classical guitar ?
+A > Flamenca *
+B > Bordonua
+C > Charango
+D > Jarana
+Anecdote: The songs that constitute the flamenco repertoire often content the misfortunes, the persecutions and the hope for a better world.
+
+[25 - Expert]
+Question: Thanks to which poet did Café de Chinitas in Malaga become known ?
+A > Garcia Lorca *
+B > Emilio Prados
+C > Gabriel Celaya
+D > Pedro Salinas
+Anecdote: On the bank of the Uruguay River, a wall bears the poem by Antonio Machado which regrets the death of Garcia Lorca in Granada.
+
+[26 - Expert]
+Question: Which aristocratic palace is the very prototype of the Sevillian palace ?
+A > Casa de Pilatos *
+B > Casa del Cordon
+C > Casa de las Conchas
+D > Llotja de Palma
+Anecdote: Built in the 15th and 16th centuries, it combines Mudejar, Gothic and Renaissance styles around several patios and gardens.
+
+[27 - Expert]
+Question: Which city in Andalusia is famous for the leather industry ?
+A > Campillos *
+B > Malaga
+C > Huelva
+D > Cordoba
+Anecdote: The first trace of the town of Campillos dates back to 1492, when it was created under the authority of the Catholic Monarchs.
+
+[28 - Expert]
+Question: What hospital was built in Seville to house a charitable institution ?
+A > Five Wounds *
+B > Incarnation
+C > Charles V
+D > San Telmo
+Anecdote: This gigantic building, typical of the hospital architecture of the time, was classified as an Asset of Cultural Interest in 1931.
+
+[29 - Expert]
+Question: What is the name of the father of the sculptor Luisa Roldan, renowned artist ?
+A > Pedro *
+B > Paulo
+C > Rodrigo
+D > Octavio
+Anecdote: Pedro Roldán is a Spanish Baroque sculptor who in 1638 joined Alonso de Mena's studio in Granada.
+
+[30 - Expert]
+Question: Which Andalusian city has a museum dedicated to the artist Pablo Picasso ?
+A > Malaga *
+B > Cordoba
+C > Seville
+D > Granada
+Anecdote: Opened in 2003 and subsequently renovated, the Picasso Museum occupies the Palacio de Buenavista in Malaga, Spain.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Andalusien ist eine Region im Süden welchen Landes ?
+A > Spanien *
+B > Griechenland
+C > Italien
+D > Portugal
+Anecdote: Es liegt im Süden der Iberischen Halbinsel, gegenüber Marokko (Rif-Region) und nordwestlich von Algerien (Oranie).
+
+[2 - Débutant]
+Question: In wie viele Provinzhauptstädte ist Andalusien unterteilt ?
+A > Acht *
+B > Sechs
+C > Vier
+D > Zehn
+Anecdote: Die acht Provinzen sind die folgenden : Almeria, Cadiz, Crdoue, Granada, Huelva, Jaen, Malaga und Sevilla.
+
+[3 - Débutant]
+Question: Welche Stadt in Südspanien ist die Hauptstadt von Andalusien ?
+A > Sevilla *
+B > Granada
+C > Málaga
+D > Cordoba
+Anecdote: Im Zentrum einer reichen landwirtschaftlichen Region gelegen, ist die Stadt das wirtschaftliche, politische und kulturelle Herz Andalusiens.
+
+[4 - Débutant]
+Question: Wer wurde sechsmal zum Präsidenten der andalusischen Regierung gewählt ?
+A > Manuel Chaves *
+B > Joaquin Almunia
+C > Jesus Caldera
+D > Eduardo Zaplana
+Anecdote: Manchmal gehörte Nicknamed Manolo, geboren am 7. Juli 1945 in Ceuta, Manuel Chaves an der spanischen Arbeiter Sozialistischen Partei (PSOE).
+
+[5 - Débutant]
+Question: Für welche Musik- und Tanzform ist Andalusien bekannt ?
+A > Flamenco *
+B > Ruck
+C > Walzer
+D > Rumba
+Anecdote: Ein arabischer Einfluss, präsenter als in der übrigen spanischen Musik, scheint der andalusischen Musik gemeinsam zu sein.
+
+[6 - Débutant]
+Question: Welcher Palastkomplex gehört zu den bedeutendsten Denkmälern Granadas ?
+A > Alhambra *
+B > Escurial
+C > Altamira
+D > Bustillo
+Anecdote: Sie ist mit der Großen Moschee von Cordoba das prestigeträchtigste Zeugnis der muslimischen Präsenz in Spanien.
+
+[7 - Débutant]
+Question: Welcher Sevillaner ist einer der Hauptvertreter der spanischen Malerei ?
+A > Diego Velasquez *
+B > Diego Polo
+C > Alonso Cano
+D > Francisco Barrera
+Anecdote: In den letzten zehn Jahren seines Lebens wurde sein Stil schematischer und erreichte eine bemerkenswerte Dominanz des Lichts.
+
+[8 - Débutant]
+Question: Für welche Aktivität ist Andalusien durch seine Arenen ein hoher Ort ?
+A > Stierkampf *
+B > Falknerei
+C > Schwanz Strippen
+D > Fuchswurf
+Anecdote: Die Stierkampfarena der Real Maestranza in Sevilla und die Stierkampfarena der Kalifen in Cordoba sind zwei Sitze erster Klasse.
+
+[9 - Débutant]
+Question: Welches Stierkampffestival in Spanien zeichnet sich durch eine Reihe von Stierkämpfen aus ?
+A > Feria *
+B > Atanda
+C > Borroka
+D > Maloya
+Anecdote: Je nach Region oder Land werden Bullen wie in Pamplona auf den Straßen ausgesetzt.
+
+[10 - Débutant]
+Question: Welche Suppe aus gemischtem Rohgemüse kalt serviert ist in Andalusien sehr beliebt ?
+A > Gazpacho *
+B > Clamato
+C > Salmorejo
+D > Bruschetta
+Anecdote: Da Gazpacho aus rohem Gemüse hergestellt wird, enthält sie mehr Vitamine als eine Suppe aus gekochtem Gemüse.
+
+[11 - Confirmé]
+Question: Welcher große Fluss fließt zwischen der Sierra Morena und dem Betic-System ?
+A > Guadalquivir *
+B > Valdavia
+C > Douro
+D > Zadorra
+Anecdote: Mit seinen 657 km langen, ist es der fünfte Fluss der iberischen Halbinsel, der einen Pool von fast 58.000 km² verliert.
+
+[12 - Confirmé]
+Question: Welche natürliche Barriere erstreckt sich vom Golf von Cadiz bis Alicante ?
+A > Betic-System *
+B > Pyrenäen Piemont
+C > Sierra Elvira
+D > Toledo-Gebirge
+Anecdote: Die wichtigsten Kreuzungspunkte des Betic-Systems sind der Pass des Mohrenseufzers und die Stadt Antequera.
+
+[13 - Confirmé]
+Question: Welches Volksfest ist für die Gaditaner groß ?
+A > Karneval von Cadiz *
+B > Abril Feria
+C > Terrassenpartys
+D > Tomaten
+Anecdote: Dieser Karneval erfreut sich aufgrund der Bemühungen zur Förderung des Tourismus einer sehr wichtigen Außenbesucher.
+
+[14 - Confirmé]
+Question: Welche Schlacht fand 1805 in der Nähe von Cadiz in der Neuzeit statt ?
+A > Trafalgar *
+B > Marbella
+C > Gibraltar
+D > Sorondo
+Anecdote: Nelson wird dort getötet, aber seine Taktik wird den Briten einen totalen Sieg einbringen.
+
+[15 - Confirmé]
+Question: Wie viele Millionen Touristen empfängt Andalusien jedes Jahr ?
+A > 7 Millionen *
+B > 5 Millionen
+C > 3 Millionen
+D > 9 Millionen
+Anecdote: Auch nach einer spektakulären wirtschaftlichen Entwicklung bleibt Andalusien die am wenigsten wohlhabende Region Spaniens.
+
+[16 - Confirmé]
+Question: Wie viel Prozent der Andalusier leben in Armut oder prekären Verhältnissen ?
+A > 31% *
+B > 21%
+C > 11%
+D > 41%
+Anecdote: Mit der Wirtschaftskrise von 2008 verzeichnete Andalusien, eine arme Region Spaniens, im September 2013 fast 37 % Arbeitslosigkeit.
+
+[17 - Confirmé]
+Question: Welche Choreografin ist für ihre Interpretationen des Flamenco-Tangos bekannt ?
+A > La Argentinita *
+B > Clara Alonso
+C > Olga Ferri
+D > Luisana Lopilato
+Anecdote: La Argentinita begann im Alter von vier Jahren mit dem Tanzen, wobei ihr Vater Felix Lopez sie an der Gitarre begleitete.
+
+[18 - Confirmé]
+Question: In welcher andalusischen Stadt wurde aus einem Tempel eine Kirche, eine Moschee und dann eine Kathedrale ?
+A > Cordoba *
+B > Sevilla
+C > Granada
+D > Cadiz
+Anecdote: Die Moschee-Kathedrale von Cordoba ist das vollendetste Denkmal der Umayyaden-Kunst in Cordoba.
+
+[19 - Confirmé]
+Question: Welches religiöse Fest ist in Sevilla und Malaga besonders üppig ?
+A > Karwoche *
+B > Gründonnerstag
+C > Karfreitag
+D > Karsamstag
+Anecdote: Für Christen soll diese Woche vor Ostern der Passion Christi gedenken.
+
+[20 - Confirmé]
+Question: In welchem Jahr trat Andalusiens erstes Autonomiestatut in Kraft ?
+A > 1981 *
+B > 1971
+C > 1961
+D > 1951
+Anecdote: Das erste Statut wird vom Referendum am 20. Oktober 1981 übernommen und von King Juan Carlos I am 30. Dezember nach dem Anschluss angesteuert.
+
+[21 - Expert]
+Question: In welchem Palast ist die Präsidentschaft der andalusischen Regierung installiert ?
+A > San Telmo *
+B > Calatrava
+C > Coria
+D > San Félix
+Anecdote: Es trägt den Namen von Saint Elmo, dem Schutzpatron der Seefahrer, und gilt als eines der vollständigsten Beispiele des sevillanischen Barocks.
+
+[22 - Expert]
+Question: Welche Stadt in Andalusien ist berühmt für ihre Erdbeerproduktion ?
+A > Huelva *
+B > Campillos
+C > Cordoba
+D > Málaga
+Anecdote: Von einem sehr nahe gelegenen Dorf, Palos de la Frontera, aus unternahm Christoph Kolumbus seine erste Reise.
+
+[23 - Expert]
+Question: Welche Brauerei wurde 1904 von Roberto und Tomas Osborne in Sevilla gegründet ?
+A > Cruzcampo *
+B > Estrella Damm
+C > Moritz
+D > San Miguel
+Anecdote: Obwohl es in Andalusien besonders getrunken wird (das meistgetrunkene in Sevilla), wird Cruzcampo im ganzen Land verkauft.
+
+[24 - Expert]
+Question: Welche Flamenco-Gitarre unterscheidet sich von der klassischen Gitarre ?
+A > Flamenca *
+B > Bordonua
+C > Charango
+D > Jarana
+Anecdote: Die Lieder, die das Flamenco-Repertoire ausmachen, befriedigen oft das Unglück, die Verfolgungen und die Hoffnung auf eine bessere Welt.
+
+[25 - Expert]
+Question: Dank welchem Dichter wurde das Café de Chinitas in Malaga bekannt ?
+A > Garcia Lorca *
+B > Emilio Prados
+C > Gabriel Celaya
+D > Pedro Salinas
+Anecdote: Am Ufer des Uruguay-Flusses trägt eine Mauer das Gedicht von Antonio Machado, das den Tod von Garcia Lorca in Granada bedauert.
+
+[26 - Expert]
+Question: Welcher Adelspalast ist der Prototyp des sevillanischen Palastes ?
+A > Casa de Pilatos *
+B > Casa del Cordon
+C > Casa de las Conchas
+D > Llotja de Palma
+Anecdote: Sie erbaut im fünfzehnten und sechzehnten Jahrhundert, heiratet sie um mehrere Terrassen und Gärten Mudejar, Gothic- und Renaissance-Stilen.
+
+[27 - Expert]
+Question: Welche Stadt in Andalusien ist berühmt für die Lederindustrie ?
+A > Campillos *
+B > Málaga
+C > Huelva
+D > Cordoba
+Anecdote: Die ersten Spuren der Stadt Campillos stammen aus dem Jahr 1492, als sie unter der Autorität der Katholischen Könige gegründet wurde.
+
+[28 - Expert]
+Question: Welches Krankenhaus wurde in Sevilla gebaut, um eine wohltätige Einrichtung zu beherbergen ?
+A > Fünf Wunden *
+B > Inkarnation
+C > Karl V.
+D > San Telmo
+Anecdote: Dieses gigantische Gebäude, typisch für die damalige Krankenhausarchitektur, wurde 1931 als Kulturgut eingestuft.
+
+[29 - Expert]
+Question: Wie heißt der Vater der Bildhauerin Luisa Roldan, einer renommierten Künstlerin ?
+A > Pedro *
+B > Paulo
+C > Rodrigo
+D > Octavio
+Anecdote: Pedro Roldán ist ein spanischer Barockbildhauer, der 1638 in das Atelier von Alonso de Mena in Granada eintrat.
+
+[30 - Expert]
+Question: Welche andalusische Stadt hat ein Museum, das dem Künstler Pablo Picasso gewidmet ist ?
+A > Málaga *
+B > Cordoba
+C > Sevilla
+D > Granada
+Anecdote: Das 2003 eröffnete und anschließend renovierte Picasso-Museum befindet sich im Palacio de Buenavista in Malaga, Spanien.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: Andalucía es una región ubicada en el sur de qué país ?
+A > España *
+B > Grecia
+C > Italia ","Italie
+D > Portugal
+Anecdote: Se encuentra en el sur de la Península Ibérica, frente a Marruecos (región del Rif) y al noroeste de Argelia (Oranie).
+
+[2 - Débutant]
+Question: ¿En cuántas capitales de provincia se divide Andalucía ?
+A > Ocho *
+B > Seis
+C > Cuatro
+D > Diez
+Anecdote: Las ocho provincias son las siguientes : Almería, Cádiz, Crdoue, Granada, Huelva, Jaén, Málaga y Sevilla.
+
+[3 - Débutant]
+Question: ¿Qué ciudad del sur de España es la capital de Andalucía ?
+A > Sevilla *
+B > Granada
+C > Málaga
+D > Córdoba
+Anecdote: Situada en el centro de una rica región agrícola, la ciudad es el corazón económico, político y cultural de Andalucía.
+
+[4 - Débutant]
+Question: ¿Quién fue elegido presidente de la Junta de Andalucía seis veces ?
+A > Manuel Chaves *
+B > Joaquin Almunia
+C > Jesus Caldera
+D > Eduardo Zaplana
+Anecdote: A veces apodado Manolo, nacido el 7 de julio de 1945 en Ceuta, Manuel Chaves pertenecía al Partido Socialista Obrero Español (PSOE).
+
+[5 - Débutant]
+Question: ¿Por qué forma de música y danza se conoce a Andalucía ?
+A > Flamenco *
+B > Jerk
+C > Vals
+D > Rumba
+Anecdote: Una influencia árabe, más presente que en el resto de la música española, parece ser común a la música andaluza.
+
+[6 - Débutant]
+Question: ¿Qué conjunto palaciego constituye uno de los principales monumentos de Granada ?
+A > Alhambra *
+B > Escurial
+C > Altamira
+D > Bustillo
+Anecdote: Es con la Gran Mezquita de Córdoba el testigo más prestigioso de la presencia musulmana en España.
+
+[7 - Débutant]
+Question: ¿Qué sevillano es uno de los principales representantes de la pintura española ?
+A > Diego Vélasquez *
+B > Diego Polo
+C > Alonso Cano
+D > Francisco Barrera
+Anecdote: Durante los últimos diez años de su vida, su estilo se volvió más esquemático, alcanzando un notable dominio de la luz.
+
+[8 - Débutant]
+Question: ¿Para qué actividad es Andalucía un lugar destacado a través de sus arenas ?
+A > Tauromaquia *
+B > Cetrería
+C > Pelar la polla
+D > Tiro de zorro
+Anecdote: La plaza de toros de la Real Maestranza de Sevilla y la Plaza de Toros de los Califas de Córdoba son dos plazas de primera.
+
+[9 - Débutant]
+Question: ¿Qué fiesta taurina en España se caracteriza por una serie de corridas de toros ?
+A > Feria *
+B > Atanda
+C > Borroka
+D > Maloya
+Anecdote: Según la región o el país, los toros se sueltan en las calles como en Pamplona.
+
+[10 - Débutant]
+Question: ¿Qué sopa de verduras crudas mixtas servida fría es muy popular en Andalucía ?
+A > Gazpacho *
+B > Clamato
+C > Salmorejo
+D > Bruschetta
+Anecdote: Dado que está hecho de verduras crudas, el gazpacho contiene más vitaminas que una sopa de verduras cocidas.
+
+[11 - Confirmé]
+Question: ¿Qué gran río fluye entre Sierra Morena y el sistema Bético ?
+A > Guadalquivir *
+B > Valdavia
+C > Douro
+D > Zadorra
+Anecdote: Con sus 657 km de largo, es el quinto río de la Península Ibérica, drenando una piscina de casi 58,000 km².
+
+[12 - Confirmé]
+Question: ¿Qué barrera natural se extiende desde el golfo de Cádiz hasta Alicante ?
+A > Sistema Bético *
+B > Piamonte pirenaico
+C > Sierra Elvira
+D > Montañas de Toledo
+Anecdote: Los principales puntos de paso del sistema Bético son el Puerto del Suspiro del Moro y la localidad de Antequera.
+
+[13 - Confirmé]
+Question: ¿Qué fiesta popular es grande para los gaditanos ?
+A > Carnaval de Cádiz *
+B > Abril Feria
+C > Fiestas en patios
+D > Tomatina
+Anecdote: Este carnaval goza de una asistencia exterior muy importante a raíz de los esfuerzos por promover el turismo.
+
+[14 - Confirmé]
+Question: ¿Qué batalla tuvo lugar cerca de Cádiz en 1805 durante la época moderna ?
+A > Trafalgar *
+B > Marbella
+C > Gibraltar
+D > Sorondo
+Anecdote: Nelson será asesinado allí, pero las tácticas que implementó le darán a los británicos una victoria total.
+
+[15 - Confirmé]
+Question: ¿A cuántos millones de turistas recibe Andalucía cada año ?
+A > 7 millones *
+B > 5 millones
+C > 3 millones
+D > 9 millones
+Anecdote: Incluso después de un espectacular desarrollo económico, Andalucía sigue siendo la segunda región menos rica de España.
+
+[16 - Confirmé]
+Question: ¿Qué porcentaje de andaluces vive en situación de pobreza o precariedad ?
+A > 31% *
+B > 21%
+C > 11%
+D > 41%
+Anecdote: Con la crisis económica de 2008, Andalucía, una región pobre de España, registró en septiembre de 2013 casi un 37% de desempleo.
+
+[17 - Confirmé]
+Question: ¿Qué coreógrafa es conocida por sus interpretaciones del tango flamenco ?
+A > La Argentinita *
+B > Clara Alonso
+C > Olga Ferri
+D > Luisana Lopilato
+Anecdote: La Argentinita comenzó a bailar a los cuatro años, con su padre Félix López acompañándola en la guitarra.
+
+[18 - Confirmé]
+Question: ¿En qué ciudad andaluza un templo se convirtió en iglesia, mezquita y luego catedral ?
+A > Córdoba *
+B > Sevilla
+C > Granada
+D > Cádiz
+Anecdote: La Mezquita-Catedral de Córdoba es el monumento más consumado del arte omeya en Córdoba.
+
+[19 - Confirmé]
+Question: ¿Qué fiesta religiosa es especialmente fastuosa en Sevilla y Málaga ?
+A > Semana santa *
+B > Jueves Santo
+C > Viernes Santo
+D > Sábado Santo
+Anecdote: Para los cristianos, esta semana antes de la Pascua está destinada a conmemorar la Pasión de Cristo.
+
+[20 - Confirmé]
+Question: ¿En qué año entró en vigor el primer estatuto de autonomía de Andalucía ?
+A > 1981 *
+B > 1971
+C > 1961
+D > 1951
+Anecdote: El primer estatuto fue adoptado por referéndum el 20 de octubre de 1981 y promulgado por el rey Juan Carlos I el 30 de diciembre siguiente.
+
+[21 - Expert]
+Question: ¿En qué palacio está instalada la presidencia de la Junta de Andalucía ?
+A > San Telmo *
+B > Calatrava
+C > Coria
+D > San Félix
+Anecdote: Lleva el nombre de San Telmo, patrón de los marineros, y está considerado uno de los ejemplos más completos del barroco sevillano.
+
+[22 - Expert]
+Question: ¿Qué ciudad de Andalucía es famosa por su producción de fresa ?
+A > Huelva *
+B > Campillos
+C > Córdoba
+D > Málaga
+Anecdote: Desde un pueblo muy cercano, Palos de la Frontera, se embarcó Cristóbal Colón en su primer viaje.
+
+[23 - Expert]
+Question: ¿Qué cervecería fue fundada en 1904 por Roberto y Tomas Osborne en Sevilla ?
+A > Cruzcampo *
+B > Estrella Damm
+C > Moritz
+D > San Miguel
+Anecdote: Aunque se bebe especialmente en Andalucía (el más bebido en Sevilla), el Cruzcampo se vende en todo el país.
+
+[24 - Expert]
+Question: ¿Qué guitarra de flamenco se diferencia de la clásica ?
+A > Flamenca *
+B > Bordonua
+C > Charango
+D > Jarana
+Anecdote: Los cantes que constituyen el repertorio flamenco a menudo contienen las desgracias, las persecuciones y la esperanza de un mundo mejor.
+
+[25 - Expert]
+Question: ¿Gracias a qué poeta se dio a conocer el Café de Chinitas de Málaga ?
+A > García Lorca *
+B > Emilio Prados
+C > Gabriel Celaya
+D > Pedro Salinas
+Anecdote: En la ribera del río Uruguay, una pared lleva el poema de Antonio Machado que lamenta la muerte de García Lorca en Granada.
+
+[26 - Expert]
+Question: ¿Qué palacio aristocrático es el prototipo del palacio sevillano ?
+A > Casa de Pilatos *
+B > Casa del Cordon
+C > Casa de las Conchas
+D > Llotja de Palma
+Anecdote: Construida en los siglos XV y XVI, combina los estilos mudéjar, gótico y renacentista en torno a varios patios y jardines.
+
+[27 - Expert]
+Question: ¿Qué ciudad de Andalucía es famosa por la industria del cuero ?
+A > Campillos *
+B > Málaga
+C > Huelva
+D > Córdoba
+Anecdote: El primer vestigio del pueblo de Campillos se remonta a 1492, cuando fue creado bajo la autoridad de los Reyes Católicos.
+
+[28 - Expert]
+Question: ¿Qué hospital se construyó en Sevilla para albergar una institución benéfica ?
+A > Cinco heridas *
+B > Encarnación
+C > Carlos V
+D > San Telmo
+Anecdote: Este gigantesco edificio, típico de la arquitectura hospitalaria de la época, fue catalogado como Bien de Interés Cultural en 1931.
+
+[29 - Expert]
+Question: ¿Cómo se llama el padre de la escultora Luisa Roldan, reconocida artista ?
+A > Pedro *
+B > Paulo
+C > Rodrigo
+D > Octavio
+Anecdote: Pedro Roldán es un escultor barroco español que en 1638 se incorporó al estudio de Alonso de Mena en Granada.
+
+[30 - Expert]
+Question: ¿Qué ciudad andaluza tiene un museo dedicado al artista Pablo Picasso ?
+A > Málaga *
+B > Córdoba
+C > Sevilla
+D > Granada
+Anecdote: Inaugurado en 2003 y posteriormente renovado, el Museo Picasso ocupa el Palacio de Buenavista en Málaga, España.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: L'Andalusia è una regione situata nel sud di quale paese ?
+A > Spagna *
+B > Grecia
+C > Italia
+D > Portogallo
+Anecdote: Si trova nel sud della penisola iberica, di fronte al Marocco (regione del Rif) ea nord-ovest dell'Algeria (Oranie).
+
+[2 - Débutant]
+Question: In quanti capoluoghi di provincia è suddivisa l'Andalusia ?
+A > Otto *
+B > Sei
+C > Quattro
+D > Dieci
+Anecdote: Le otto province sono le seguenti : Almeria, Cadice, Crdoue, Granada, Huelva, Jaen, Malaga e Siviglia.
+
+[3 - Débutant]
+Question: Quale città nel sud della Spagna è la capitale dell'Andalusia ?
+A > Siviglia *
+B > Granada
+C > Málaga
+D > Cordova
+Anecdote: Situata al centro di una ricca regione agricola, la città è il cuore economico, politico e culturale dell'Andalusia.
+
+[4 - Débutant]
+Question: Chi è stato eletto sei volte presidente del governo andaluso ?
+A > Manuel Chaves *
+B > Joaquin Almunia
+C > Gesù Caldera
+D > Eduardo Zaplana
+Anecdote: A volte soprannominato Manolo, nato il 7 luglio 1945 a Ceuta, Manuel Chaves apparteneva al Partito Socialista Operaio Spagnolo (PSOE).
+
+[5 - Débutant]
+Question: Per quale forma di musica e danza è conosciuta l'Andalusia ?
+A > Flamenco *
+B > coglione
+C > Valzer
+D > Rumba
+Anecdote: Un'influenza araba, più presente che nel resto della musica spagnola, sembra essere comune alla musica andalusa.
+
+[6 - Débutant]
+Question: Quale complesso di palazzi costituisce uno dei maggiori monumenti di Granada ?
+A > Alhambra *
+B > Escuriale
+C > Altamira
+D > Bustillo
+Anecdote: È con la Grande Moschea di Cordoba la testimonianza più prestigiosa della presenza musulmana in Spagna.
+
+[7 - Débutant]
+Question: Quale sivigliano è uno dei principali rappresentanti della pittura spagnola ?
+A > Diego Velasquez *
+B > Diego Polo
+C > Alonso Cano
+D > Francisco Barrara
+Anecdote: Negli ultimi dieci anni della sua vita il suo stile si è fatto più schematico, raggiungendo un notevole dominio della luce.
+
+[8 - Débutant]
+Question: Per quale attività l'Andalusia è un luogo alto attraverso le sue arene ?
+A > corrida *
+B > Falconeria
+C > Spogliarello del cazzo
+D > Lancio della volpe
+Anecdote: L'arena della Real Maestranza a Siviglia e l'arena dei califfi a Cordoba sono due posti di prima classe.
+
+[9 - Débutant]
+Question: Quale festa della corrida in Spagna è caratterizzata da una serie di corride ?
+A > Feria *
+B > Atanda
+C > Borroka
+D > Maloya
+Anecdote: A seconda della regione o del paese, i tori vengono rilasciati nelle strade come a Pamplona.
+
+[10 - Débutant]
+Question: Quale zuppa di verdure crude miste servite fredda è molto popolare in Andalusia ?
+A > Gazpacho *
+B > Clamato
+C > Salmorejo
+D > Bruschette
+Anecdote: Essendo composto da verdure crude, il gazpacho contiene più vitamine di una zuppa di verdure cotte.
+
+[11 - Confirmé]
+Question: Quale grande fiume scorre tra la Sierra Morena e il sistema Betico ?
+A > Guadalquivir *
+B > Valdavia
+C > Douro
+D > Zadorra
+Anecdote: Con i suoi 657 km di lunghezza, è il quinto fiume della penisola iberica, drenando una piscina di quasi 58.000 km².
+
+[12 - Confirmé]
+Question: Quale barriera naturale si estende dal Golfo di Cadice ad Alicante ?
+A > Sistema Betic *
+B > Piemonte pirenaico
+C > Sierra Elvira
+D > Montagne di Toledo
+Anecdote: I principali punti di attraversamento del sistema Betic sono il Passo del Sospiro del Moro e la città di Antequera.
+
+[13 - Confirmé]
+Question: Quale festa popolare è grande per i gaditan ?
+A > Carnevale di Cadice *
+B > Aprile Feria
+C > Feste nel patio
+D > Tomatina
+Anecdote: Questo carnevale gode di una frequentazione esterna molto importante in seguito agli sforzi di promozione turistica.
+
+[14 - Confirmé]
+Question: Quale battaglia ha avuto luogo vicino a Cadice nel 1805 durante i tempi moderni ?
+A > Trafalgar *
+B > Marbella
+C > Gibilterra
+D > Sorondo
+Anecdote: Nelson verrà ucciso lì, ma le tattiche che ha implementato faranno guadagnare agli inglesi una vittoria totale.
+
+[15 - Confirmé]
+Question: Quanti milioni di turisti accoglie ogni anno l'Andalusia ?
+A > 7 milioni *
+B > 5 milioni
+C > 3 milioni
+D > 9 milioni
+Anecdote: Anche dopo uno spettacolare sviluppo economico, l'Andalusia rimane la seconda regione meno ricca della Spagna.
+
+[16 - Confirmé]
+Question: Quale percentuale di andalusi vive in povertà o precarietà ?
+A > 31% *
+B > 21%
+C > 11%
+D > 41%
+Anecdote: Con la crisi economica del 2008, l'Andalusia, una regione povera della Spagna, ha registrato nel settembre 2013 quasi il 37% di disoccupazione.
+
+[17 - Confirmé]
+Question: Quale coreografa è nota per le sue interpretazioni del tango flamenco ?
+A > La Argentina *
+B > Clara Alonso
+C > Olga Ferri
+D > Luisana Lopilato
+Anecdote: La Argentinita ha iniziato a ballare all'età di quattro anni, con suo padre Felix Lopez che l'accompagnava alla chitarra.
+
+[18 - Confirmé]
+Question: In quale città andalusa un tempio è diventato chiesa, moschea e poi cattedrale ?
+A > Cordova *
+B > Siviglia
+C > Granada
+D > Cadice
+Anecdote: La Moschea-Cattedrale di Cordoba è il monumento più compiuto dell'arte omayyade a Cordoba.
+
+[19 - Confirmé]
+Question: Quale festa religiosa è particolarmente ricca a Siviglia e Malaga ?
+A > Settimana Santa *
+B > Giovedì Santo
+C > Venerdì Santo
+D > Sabato Santo
+Anecdote: Per i cristiani, questa settimana prima di Pasqua è destinata a commemorare la Passione di Cristo.
+
+[20 - Confirmé]
+Question: In quale anno è entrato in vigore il primo statuto di autonomia dell'Andalusia ?
+A > 1981 *
+B > 1971
+C > 1961
+D > 1951
+Anecdote: Il primo statuto fu adottato con referendum il 20 ottobre 1981 e promulgato dal re Juan Carlos I il 30 dicembre successivo.
+
+[21 - Expert]
+Question: In quale palazzo è installata la presidenza del governo andaluso ?
+A > San Telmo *
+B > Calatrava
+C > Coria
+D > San Felice
+Anecdote: Porta il nome di Sant'Elmo, patrono dei marinai, ed è considerato uno degli esempi più completi del barocco sivigliano.
+
+[22 - Expert]
+Question: Quale città dell'Andalusia è famosa per la sua produzione di fragole ?
+A > Huelva *
+B > Campillos
+C > Cordova
+D > Málaga
+Anecdote: Fu da un villaggio molto vicino, Palos de la Frontera, che Cristoforo Colombo si imbarcò per il suo primo viaggio.
+
+[23 - Expert]
+Question: Quale birrificio è stato fondato nel 1904 da Roberto e Tomas Osborne a Siviglia ?
+A > Cruzcampo *
+B > Estrella Damm
+C > Moritz
+D > San Miguel
+Anecdote: Sebbene sia particolarmente bevuto in Andalusia (il più bevuto a Siviglia), Cruzcampo è venduto in tutto il paese.
+
+[24 - Expert]
+Question: Quale chitarra usata per il flamenco differisce dalla chitarra classica ?
+A > Flamenca *
+B > Bordonua
+C > Charango
+D > Jarana
+Anecdote: Le canzoni che costituiscono il repertorio flamenco spesso accontentano le disgrazie, le persecuzioni e la speranza in un mondo migliore.
+
+[25 - Expert]
+Question: Grazie a quale poeta è diventato famoso il Café de Chinitas di Malaga ?
+A > Garcia Lorca *
+B > Emilio Prados
+C > Gabriel Celaya
+D > Pedro Salinas
+Anecdote: Sulla riva del fiume Uruguay, un muro porta la poesia di Antonio Machado che si rammarica della morte di Garcia Lorca a Granada.
+
+[26 - Expert]
+Question: Quale palazzo aristocratico è il prototipo stesso del palazzo sivigliano ?
+A > Casa de Pilatos *
+B > Casa del Cordon
+C > Casa de las Conchas
+D > Llotja de Palma
+Anecdote: Costruito nel XV e XVI secolo, combina gli stili mudéjar, gotico e rinascimentale intorno a diversi patii e giardini.
+
+[27 - Expert]
+Question: Quale città dell'Andalusia è famosa per l'industria della pelle ?
+A > Campillos *
+B > Málaga
+C > Huelva
+D > Cordova
+Anecdote: La prima traccia della città di Campillos risale al 1492, quando fu creata sotto l'autorità dei Re Cattolici.
+
+[28 - Expert]
+Question: Quale ospedale è stato costruito a Siviglia per ospitare un'istituzione caritativa ?
+A > Cinque ferite *
+B > Incarnazione
+C > Carlo V
+D > San Telmo
+Anecdote: Questo gigantesco edificio, tipico dell'architettura ospedaliera dell'epoca, è stato classificato Bene di Interesse Culturale nel 1931.
+
+[29 - Expert]
+Question: Come si chiama il padre della scultrice Luisa Roldan, artista di fama ?
+A > Pedro *
+B > Paolo
+C > Rodrigo
+D > Ottavio
+Anecdote: Pedro Roldán è uno scultore barocco spagnolo che nel 1638 entrò nello studio di Alonso de Mena a Granada.
+
+[30 - Expert]
+Question: Quale città andalusa ha un museo dedicato all'artista Pablo Picasso ?
+A > Málaga *
+B > Cordova
+C > Siviglia
+D > Granada
+Anecdote: Inaugurato nel 2003 e successivamente rinnovato, il Museo Picasso occupa il Palacio de Buenavista a Malaga, in Spagna.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Andalusië is een regio in het zuiden van welk land ?
+A > Spanje *
+B > Griekenland
+C > Italië
+D > Portugal
+Anecdote: Het is gelegen in het zuiden van het Iberisch schiereiland, tegenover Marokko (Rif-regio) en ten noordwesten van Algerije (Oranie).
+
+[2 - Débutant]
+Question: In hoeveel provinciehoofdsteden is Andalusië verdeeld ?
+A > Acht *
+B > Zes
+C > Vier
+D > tien
+Anecdote: De acht provincies zijn de volgende : Almeria, Cadiz, Crdoue, Granada, Huelva, Jaen, Malaga en Sevilla.
+
+[3 - Débutant]
+Question: Welke stad in Zuid-Spanje is de hoofdstad van Andalusië ?
+A > Sevilla *
+B > Grenada
+C > Málaga
+D > Córdoba
+Anecdote: Gelegen in het centrum van een rijke agrarische regio, is de stad het economische, politieke en culturele hart van Andalusië.
+
+[4 - Débutant]
+Question: Wie werd zes keer tot president van de Andalusische regering gekozen ?
+A > Manuel Chaves *
+B > Joaquín Almunia
+C > Jezus Caldera
+D > Eduardo Zaplana
+Anecdote: Manuel Chaves, ook wel Manolo genoemd, geboren op 7 juli 1945 in Ceuta, behoorde tot de Spaanse Socialistische Arbeiderspartij (PSOE).
+
+[5 - Débutant]
+Question: Om welke vorm van muziek en dans staat Andalusië bekend ?
+A > Flamenco *
+B > ruk
+C > Wals
+D > Rumba
+Anecdote: Een Arabische invloed, meer aanwezig dan in de rest van de Spaanse muziek, lijkt gebruikelijk te zijn in de Andalusische muziek.
+
+[6 - Débutant]
+Question: Welk paleiscomplex vormt een van de belangrijkste monumenten van Granada ?
+A > Alhambra *
+B > Escuriaal
+C > Altamira
+D > Bustillo
+Anecdote: Het is met de Grote Moskee van Cordoba de meest prestigieuze getuige van de moslimaanwezigheid in Spanje.
+
+[7 - Débutant]
+Question: Welke Sevillian is een van de belangrijkste vertegenwoordigers van de Spaanse schilderkunst ?
+A > Diego Velasquez *
+B > Diego Polo
+C > Alonso Cano
+D > Francisco Barrera
+Anecdote: Gedurende de laatste tien jaar van zijn leven werd zijn stijl meer schematisch en bereikte een opmerkelijke overheersing van het licht.
+
+[8 - Débutant]
+Question: Voor welke activiteit is Andalusië een hoogtepunt door zijn arena's ?
+A > Stierenvechten *
+B > Valkerij
+C > Pik strippen
+D > Vossenworp
+Anecdote: De arena van de Real Maestranza in Sevilla en de arena van de kaliefen in Cordoba zijn twee eersteklas zitplaatsen.
+
+[9 - Débutant]
+Question: Welk stierenvechtfestival in Spanje wordt gekenmerkt door een reeks stierengevechten ?
+A > Feria *
+B > Atanda
+C > Borroka
+D > Maloya
+Anecdote: Afhankelijk van de regio of het land worden stieren losgelaten op straat zoals in Pamplona.
+
+[10 - Débutant]
+Question: Welke soep gemaakt van gemengde rauwe groenten koud geserveerd is erg populair in Andalusië ?
+A > Gazpacho *
+B > Clamato
+C > Salmorejo
+D > Bruschetta
+Anecdote: Omdat het gemaakt is van rauwe groenten, bevat gazpacho meer vitamines dan een soep van gekookte groenten.
+
+[11 - Confirmé]
+Question: Welke grote rivier stroomt tussen de Sierra Morena en het Betic-systeem ?
+A > Guadalquivir *
+B > Valdavia
+C > Douro
+D > Zadorra
+Anecdote: Met zijn 657 km lang, is het de vijfde rivier van het Iberische schiereiland, een zwembad van bijna 58.000 km².
+
+[12 - Confirmé]
+Question: Welke natuurlijke barrière strekt zich uit van de Golf van Cadiz tot Alicante ?
+A > Betic-systeem *
+B > Pyreneese Piemonte
+C > Sierra Elvira
+D > Toledo-gebergte
+Anecdote: De belangrijkste kruispunten van het Betic-systeem zijn de Pass of the Moor's Sigh en de stad Antequera.
+
+[13 - Confirmé]
+Question: Welk populaire festival is groot voor de gaditans ?
+A > Carnaval van Cádiz *
+B > Abril Feria
+C > Terrasfeesten
+D > Tomaat
+Anecdote: Dit carnaval geniet een zeer belangrijke aanwezigheid van buitenaf na inspanningen om het toerisme te promoten.
+
+[14 - Confirmé]
+Question: Welke veldslag vond plaats in de buurt van Cadiz in 1805 in de moderne tijd ?
+A > Trafalgar *
+B > Marbella
+C > Gibraltar
+D > Sorondo
+Anecdote: Nelson zal daar worden gedood, maar de tactiek die hij heeft toegepast zal de Britten een totale overwinning opleveren.
+
+[15 - Confirmé]
+Question: Hoeveel miljoenen toeristen verwelkomt Andalusië jaarlijks ?
+A > 7 miljoen *
+B > 5 miljoen
+C > 3 miljoen
+D > 9 miljoen
+Anecdote: Zelfs na een spectaculaire economische ontwikkeling blijft Andalusië de op één na minst welvarende regio van Spanje.
+
+[16 - Confirmé]
+Question: Welk percentage van de Andalusiërs leeft in armoede of onzekerheid ?
+A > 31% *
+B > 21%
+C > 11%
+D > 41%
+Anecdote: Met de economische crisis van 2008 registreerde Andalusië, een arme regio van Spanje, in september 2013 bijna 37% werkloosheid.
+
+[17 - Confirmé]
+Question: Welke choreografe staat bekend om haar interpretaties van flamencotango ?
+A > La Argentinita *
+B > Clara Alonso
+C > Olga Ferri
+D > Luisana Lopilato
+Anecdote: La Argentinita begon op vierjarige leeftijd met dansen, waarbij haar vader Felix Lopez haar begeleidde op de gitaar.
+
+[18 - Confirmé]
+Question: In welke Andalusische stad werd een tempel een kerk, een moskee en daarna een kathedraal ?
+A > Córdoba *
+B > Sevilla
+C > Grenada
+D > Cádiz
+Anecdote: De moskee-kathedraal van Cordoba is het meest volbrachte monument van Umayyad-kunst in Cordoba.
+
+[19 - Confirmé]
+Question: Welk religieus festival is bijzonder uitbundig in Sevilla en Malaga ?
+A > Heilige week *
+B > Witte Donderdag
+C > Goede Vrijdag
+D > Stille Zaterdag
+Anecdote: Voor christenen is deze week voor Pasen bedoeld om het lijden van Christus te herdenken.
+
+[20 - Confirmé]
+Question: In welk jaar trad het eerste statuut van autonomie van Andalusië in werking ?
+A > 1981 *
+B > 1971
+C > 1961
+D > 1951
+Anecdote: Het eerste statuut werd op 20 oktober 1981 bij referendum aangenomen en op 30 december afgekondigd door koning Juan Carlos I.
+
+[21 - Expert]
+Question: In welk paleis is het presidentschap van de Andalusische regering geïnstalleerd ?
+A > San Telmo *
+B > Calatrava
+C > Coria
+D > San Felix
+Anecdote: Het draagt de naam van Saint Elmo, patroonheilige van zeelieden, en wordt beschouwd als een van de meest complete voorbeelden van Sevilliaanse barok.
+
+[22 - Expert]
+Question: Welke stad in Andalusië staat bekend om zijn aardbeienproductie ?
+A > Huelva *
+B > Campillo's
+C > Córdoba
+D > Málaga
+Anecdote: Het was vanuit een zeer nabijgelegen dorp, Palos de la Frontera, dat Christoffel Columbus aan zijn eerste reis begon.
+
+[23 - Expert]
+Question: Welke brouwerij werd in 1904 opgericht door Roberto en Tomas Osborne in Sevilla ?
+A > Cruzcampo *
+B > Estrella Damm
+C > Moritz
+D > San Miguel
+Anecdote: Hoewel het vooral gedronken wordt in Andalusië (de meest gedronken in Sevilla), wordt Cruzcampo door het hele land verkocht.
+
+[24 - Expert]
+Question: Welke gitaar voor flamenco verschilt van klassieke gitaar ?
+A > Flamenca *
+B > Bordonua
+C > Charango
+D > Jarana
+Anecdote: De liederen die het flamencorepertoire vormen, bevredigen vaak de tegenslagen, de vervolgingen en de hoop op een betere wereld.
+
+[25 - Expert]
+Question: Dankzij welke dichter is Café de Chinitas in Malaga bekend geworden ?
+A > Garcia Lorca *
+B > Emilio Prados
+C > Gabriël Celaya
+D > Pedro Salinas
+Anecdote: Aan de oever van de Uruguay-rivier staat op een muur het gedicht van Antonio Machado dat de dood van Garcia Lorca in Granada betreurt.
+
+[26 - Expert]
+Question: Welk aristocratisch paleis is het prototype van het Sevillaanse paleis ?
+A > Casa de Pilatos *
+B > Casa del Cordon
+C > Casa de las Conchas
+D > Llotja de Palma
+Anecdote: Gebouwd in de 15e en 16e eeuw, combineert het mudejar-, gotische en renaissancestijlen rond verschillende patio's en tuinen.
+
+[27 - Expert]
+Question: Welke stad in Andalusië staat bekend om de leerindustrie ?
+A > Campillo's *
+B > Málaga
+C > Huelva
+D > Córdoba
+Anecdote: Het eerste spoor van de stad Campillos dateert uit 1492, toen het werd opgericht onder het gezag van de katholieke vorsten.
+
+[28 - Expert]
+Question: Welk ziekenhuis werd in Sevilla gebouwd om een liefdadigheidsinstelling te huisvesten ?
+A > Vijf wonden *
+B > incarnatie
+C > Karel V
+D > San Telmo
+Anecdote: Dit gigantische gebouw, typerend voor de ziekenhuisarchitectuur van die tijd, werd in 1931 geclassificeerd als een bezit van cultureel belang.
+
+[29 - Expert]
+Question: Wat is de naam van de vader van de beeldhouwer Luisa Roldan, bekend kunstenaar ?
+A > Pedro *
+B > Paulo
+C > Rodrigo
+D > Octavio
+Anecdote: Pedro Roldán is een Spaanse barokke beeldhouwer die in 1638 toetrad tot het atelier van Alonso de Mena in Granada.
+
+[30 - Expert]
+Question: Welke Andalusische stad heeft een museum gewijd aan de kunstenaar Pablo Picasso ?
+A > Málaga *
+B > Córdoba
+C > Sevilla
+D > Grenada
+Anecdote: Het Picasso Museum, geopend in 2003 en vervolgens gerenoveerd, is gevestigd in het Palacio de Buenavista in Malaga, Spanje.
+
+* = Bonne réponse

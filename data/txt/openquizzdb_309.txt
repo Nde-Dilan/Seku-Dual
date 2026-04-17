@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Botanique
+** [ L'étude des végétaux ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle collection de plantes est souvent pressée entre des feuilles de papier ?
+A > Herbier *
+B > Plantier
+C > Fleurier
+D > Grainier
+Anecdote: Le terme herbier (herbarium) désigne également l'établissement ou l'institution qui assure la conservation d'une telle collection.
+
+[2 - Débutant]
+Question: Quelle structure semi-ouverte translucide est destinée à la production agricole ?
+A > Serre *
+B > Ferme
+C > Séchoir
+D > Grange
+Anecdote: La serre vise à protéger les cultures vivrières ou de loisir des éléments climatiques, afin d'améliorer la production des plantes.
+
+[3 - Débutant]
+Question: Dans quelle partie d'un jardin sont principalement plantés des rosiers ?
+A > Roseraie *
+B > Conserverie
+C > Alpinum
+D > Serre
+Anecdote: Pour certains, il convient de distinguer la roseraie, en tant que collection botanique, du jardin de roses, à vocation ornementale.
+
+[4 - Débutant]
+Question: Quel support de culture naturel est formé de terre végétale enrichie ?
+A > Terreau *
+B > Argile
+C > Sable
+D > Tourbe
+Anecdote: Ce terme, initialement synonyme d'humus, tend à ne plus désigner que des suppléments horticoles apporté au sol des cultures.
+
+[5 - Débutant]
+Question: Quel élément mobile mâle produit par la fleur peut nous donner des allergies ?
+A > Pollen *
+B > Pistil
+C > Étamine
+D > Spore
+Anecdote: Ce sont des grains minuscules, de forme plus ou moins ovoïde, initialement contenus dans l'anthère à l'extrémité des étamines.
+
+[6 - Débutant]
+Question: Quel espace de terrain est dévolu à la culture d'arbres fruitiers ?
+A > Verger *
+B > Pépinière
+C > Herbier
+D > Charmille
+Anecdote: Il en existe différents types : les vergers conservatoires, les prés-vergers, les vergers commerciaux et de jardin potager.
+
+[7 - Débutant]
+Question: Comment appelle-t-on des graines sélectionnées pour être semées ?
+A > Semences *
+B > Greffes
+C > Germes
+D > Céréales
+Anecdote: Depuis 10 000 ans, les premiers agriculteurs mettaient à part les graines des plants répondant au mieux aux critères agronomiques.
+
+[8 - Débutant]
+Question: Quel axe végétatif polarisé prolonge la racine et porte les feuilles d'une plante ?
+A > Tige *
+B > Tubercule
+C > Collerette
+D > Greffe
+Anecdote: Concernant les arbres, les botanistes distinguent souvent le tronc du houppier, formé de l'ensemble branches maîtresses et rameaux.
+
+[9 - Débutant]
+Question: Quel organe souterrain d'une plante sert à la fixer au sol ?
+A > Racine *
+B > Bulbe
+C > Tige
+D > Germe
+Anecdote: Les racines peuvent présenter des adaptations afin de faciliter le développement de la plante dans un environnement particulier.
+
+[10 - Débutant]
+Question: Quelle sorte de paire de ciseaux robuste permet de couper de petites branches ?
+A > Sécateur *
+B > Scarificateur
+C > Plantoir
+D > Manchon
+Anecdote: Les sécateurs sont formés de deux poignées mobiles reliées par un axe et prolongées par une lame et par une contre-lame.
+
+[11 - Confirmé]
+Question: Quel tissu végétal forme la plus grande partie du tronc des plantes ligneuses ?
+A > Bois *
+B > Racine
+C > Feuille
+D > Sève
+Anecdote: Le bois assure le rôle de conduction de la sève brute des racines jusqu'aux feuilles, et le rôle de soutien mécanique de l'arbre.
+
+[12 - Confirmé]
+Question: Quel jardin est cultivé sous une structure métallique publique largement vitrée ?
+A > Jardin d'hiver *
+B > Jardin sauvage
+C > Jardin d'essai
+D > Jardin flottant
+Anecdote: Chauffé ou non, il abrite des plantes d'intérieur toute l'année, exotiques ou non, ou des plantes qui ne supportent pas le froid.
+
+[13 - Confirmé]
+Question: Quelle opération vise à changer une plante de pot pour développer ses racines ?
+A > Rempotage *
+B > Transplantoir
+C > Défanage
+D > Cordeau
+Anecdote: Cette opération d'horticulture nécessite de déterminer au plus juste la taille du nouveau pot et d'utiliser le terreau adapté.
+
+[14 - Confirmé]
+Question: Dans le cycle de vie, quelle structure contient et protège un embryon végétal ?
+A > Graine *
+B > Épine
+C > Écorce
+D > Foliole
+Anecdote: La graine permet ainsi à la plante d'échapper aux conditions d'un milieu devenu hostile en attendant des circonstances favorables.
+
+[15 - Confirmé]
+Question: Quel type d'entreprise est spécialisée dans la production de plantes ligneuses ?
+A > Pépinière *
+B > Herboristerie
+C > Canopée
+D > Tanière
+Anecdote: Les pépiniéristes-éleveurs reçoivent les végétaux des producteurs de jeunes plants pour ensuite les mettre en culture.
+
+[16 - Confirmé]
+Question: Quel organe est spécialisé dans la photosynthèse chez les plantes vasculaires ?
+A > Feuille *
+B > Fleur
+C > Écorce
+D > Épine
+Anecdote: Une feuille est souvent formée d'une lame plate et fine aérienne, le limbe, qui lui permet d'exposer une grande surface à la lumière.
+
+[17 - Confirmé]
+Question: En botanique, quel organe végétal contient une ou plusieurs graines ?
+A > Fruit *
+B > Foliole
+C > Fleur
+D > Vrille
+Anecdote: Le fruit succède à la fleur par transformation du pistil, la paroi de l'ovaire formant le péricarpe du fruit et l'ovule donnant la graine.
+
+[18 - Confirmé]
+Question: Chez les angiospermes, quel organe, une fois fécondé, se transforme en fruit ?
+A > Fleur *
+B > Calice
+C > Corolle
+D > Graine
+Anecdote: La plupart des fleurs sont hermaphrodites, c'est-à-dire qu'elles ont à la fois des organes reproducteurs mâles et femelles.
+
+[19 - Confirmé]
+Question: Quelle profession nécessite un savoir-faire issus de nombreux corps de métiers ?
+A > Jardinier *
+B > Botaniste
+C > Rosiériste
+D > Gardien
+Anecdote: Les professionnels doivent être polyvalents, et ce à tous les niveaux : travaux publics, génie civil, architecture et décoration.
+
+[20 - Confirmé]
+Question: Quel insecte est entre autres élevé pour la pollinisation des cultures ?
+A > Abeille *
+B > Guêpe
+C > Bourdon
+D > Frelon
+Anecdote: Les abeilles peuvent être classées selon leur mode de vie : domestiques ou sauvages, solitaires ou bien sociales.
+
+[21 - Expert]
+Question: Où abrite-t-on pendant la mauvaise saison les agrumes plantés dans des bacs ?
+A > Orangerie *
+B > Chalot
+C > Grenier
+D > Séchoir
+Anecdote: En Italie, pays qui en lança la mode, pendant la Renaissance, en vitrant les arcades où on les entreposait, elle est appelée limonaia.
+
+[22 - Expert]
+Question: Quel processus bioénergétique utilise l'énergie lumineuse et l'eau ?
+A > Photosynthèse *
+B > Chimiosynthèse
+C > Radiosynthèse
+D > Mécanosynthèse
+Anecdote: Ce processus commence toujours par l'absorption de l'énergie lumineuse par des protéines appelées centres réactionnels.
+
+[23 - Expert]
+Question: Quel est le principal pigment assimilateur des végétaux photosynthétiques ?
+A > Chlorophylle *
+B > Bryophyte
+C > Phycologie
+D > Fruiticetum
+Anecdote: Ces pigments des chloroplastes des cellules interviennent dans la photosynthèse pour capter l'énergie lumineuse.
+
+[24 - Expert]
+Question: Quel orifice permet les échanges gazeux entre une plante et l'air ambiant ?
+A > Stomate *
+B > Xylème
+C > Arboretum
+D > Phytotron
+Anecdote: Lorsque les stomates sont totalement ouverts, la surface cumulée des ostioles représente de l'ordre de 2 % de la surface foliaire.
+
+[25 - Expert]
+Question: Quelle science étudie tout particulièrement les champignons ?
+A > Mycologie *
+B > Toxicologie
+C > Pomologie
+D > Ostéologie
+Anecdote: Ce qu'on appelle couramment champignon n'est en fait que la fructification temporaire et visible d'un organisme durable et discret.
+
+[26 - Expert]
+Question: Quel organisme constitue la base des chaînes alimentaires des eaux saumâtres ?
+A > Algue *
+B > Roseau
+C > Vase
+D > Limon
+Anecdote: Les algues ont souvent été définies par défaut, par simple opposition aux végétaux terrestres ou aquatiques pluricellulaires.
+
+[27 - Expert]
+Question: Quelle opération apporte artificiellement de l'eau à de grandes surfaces ?
+A > Irrigation *
+B > Évaporation
+C > Fertilisation
+D > Abissage
+Anecdote: Il est d'usage d'employer le terme d'arrosage pour les petites surfaces, réservant le terme d'irrigation pour les grandes surfaces.
+
+[28 - Expert]
+Question: Sur quelle plante ligneuse décapitée implante-t-on un greffon ou une bouture ?
+A > Porte-greffe *
+B > Cordeau
+C > Drageon
+D > Hautain
+Anecdote: Selon les cas, ce peut-être un clone, provenant du bouturage, ou bien d'un semis qui peut-être issu d'un croisement spontané.
+
+[29 - Expert]
+Question: Quel processus optimise les surfaces d'échanges avec le milieu extérieur ?
+A > Ramification *
+B > Bourgeon
+C > Bulbe
+D > Foliole
+Anecdote: La division des axes en plusieurs organes juvéniles aériens et souterrains participe à l'architecture et au port des plantes.
+
+[30 - Expert]
+Question: Quel groupe est composé de cellules végétales indifférenciées divisibles ?
+A > Méristème *
+B > Phytotron
+C > Alpinum
+D > Gamétophyte
+Anecdote: Les méristèmes forment des tissus tels que des tissus conducteurs, et parfois des organes entiers comme les feuilles.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which plant collection is often squeezed between sheets of paper ?
+A > Herbarium *
+B > Planter
+C > Fleurier
+D > Grainier
+Anecdote: The term herbarium (herbarium) also designates the establishment or institution which ensures the conservation of such a collection.
+
+[2 - Débutant]
+Question: Which translucent semi-open structure is intended for agricultural production ?
+A > Greenhouse *
+B > Farm
+C > Dryer
+D > Barn
+Anecdote: The greenhouse aims to protect food or leisure crops from climatic elements, in order to improve plant production.
+
+[3 - Débutant]
+Question: In which part of a garden are mainly planted rose bushes ?
+A > Rose garden *
+B > Canning
+C > Alpinum
+D > Greenhouse
+Anecdote: For some, it is appropriate to distinguish the rose garden, as a botanical collection, from the rose garden, with an ornamental vocation.
+
+[4 - Débutant]
+Question: What natural growing medium is made from enriched topsoil ?
+A > Potting soil *
+B > Clay
+C > Sand
+D > Peat
+Anecdote: This term, initially synonymous with humus, tends to no longer designate only horticultural supplements added to the crop soil.
+
+[5 - Débutant]
+Question: Which male mobile element produced by the flower can give us allergies ?
+A > Pollen *
+B > Pistil
+C > Cheesecloth
+D > Spore
+Anecdote: These are tiny grains, more or less ovoid in shape, initially contained in the anther at the end of the stamens.
+
+[6 - Débutant]
+Question: How much land is allocated to growing fruit trees ?
+A > Orchard *
+B > Nursery
+C > Herbarium
+D > Charmille
+Anecdote: There are different types : conservatory orchards, meadow orchards, commercial orchards and vegetable gardens.
+
+[7 - Débutant]
+Question: What are seeds selected for sowing called ?
+A > Seeds *
+B > Registries
+C > Sprouts
+D > Cereals
+Anecdote: For 10,000 years, the first farmers have been separating the seeds of plants that best meet agronomic criteria.
+
+[8 - Débutant]
+Question: Which polarized vegetative axis extends the root and carries the leaves of a plant ?
+A > Stem *
+B > Tuber
+C > Collar
+D > Registry
+Anecdote: Concerning trees, botanists often distinguish the trunk from the crown, made up of the main branches and twigs.
+
+[9 - Débutant]
+Question: Which underground organ of a plant serves to attach it to the ground ?
+A > Root *
+B > Bulb
+C > Stem
+D > Germ
+Anecdote: The roots can present adaptations to facilitate the development of the plant in a particular environment.
+
+[10 - Débutant]
+Question: What kind of sturdy pair of scissors can cut small branches ?
+A > Secateurs *
+B > Scarifier
+C > Planter
+D > Sleeve
+Anecdote: Secateurs are made up of two mobile handles connected by an axis and extended by a blade and a counter-blade.
+
+[11 - Confirmé]
+Question: What plant tissue forms most of the trunk of woody plants ?
+A > Wood *
+B > Root
+C > Leaf
+D > Sap
+Anecdote: Wood plays the role of conducting raw sap from the roots to the leaves, and the role of mechanical support for the tree.
+
+[12 - Confirmé]
+Question: What garden is cultivated under a largely glazed public metal structure ?
+A > Winter garden *
+B > Wild garden
+C > Test garden
+D > Floating garden
+Anecdote: Heated or not, it houses indoor plants all year round, exotic or not, or plants that cannot stand the cold.
+
+[13 - Confirmé]
+Question: What operation aims to change a potted plant to develop its roots ?
+A > Repotting *
+B > Transplanter
+C > Tree removal
+D > Cordeau
+Anecdote: This horticultural operation requires determining the size of the new pot as accurately as possible and using the appropriate potting soil.
+
+[14 - Confirmé]
+Question: In the life cycle, what structure contains and protects a plant embryo ?
+A > Seed *
+B > Thorn
+C > Bark
+D > Leaflet
+Anecdote: The seed thus allows the plant to escape the conditions of an environment that has become hostile while waiting for favorable circumstances.
+
+[15 - Confirmé]
+Question: What type of business specializes in the production of woody plants ?
+A > Nursery *
+B > Herbalism
+C > Canopy
+D > Den
+Anecdote: Nursery growers receive plants from producers of young plants and then put them into cultivation.
+
+[16 - Confirmé]
+Question: Which organ is specialized for photosynthesis in vascular plants ?
+A > Leaf *
+B > Flower
+C > Bark
+D > Thorn
+Anecdote: A leaf is often made up of a flat, thin aerial blade, the limb, which allows it to expose a large surface area to light.
+
+[17 - Confirmé]
+Question: In botany, which plant organ contains one or more seeds ?
+A > Fruit *
+B > Leaflet
+C > Flower
+D > Spin
+Anecdote: The fruit succeeds the flower by transformation of the pistil, the wall of the ovary forming the pericarp of the fruit and the ovule giving the seed.
+
+[18 - Confirmé]
+Question: In angiosperms, which organ, once fertilized, transforms into fruit ?
+A > Flower *
+B > Chalice
+C > Corolla
+D > Seed
+Anecdote: Most flowers are hermaphrodite, meaning they have both male and female reproductive organs.
+
+[19 - Confirmé]
+Question: Which profession requires know-how from many trades ?
+A > Gardener *
+B > Botanist
+C > Rose grower
+D > Guardian
+Anecdote: Professionals must be versatile at all levels : public works, civil engineering, architecture and decoration.
+
+[20 - Confirmé]
+Question: Which insect is, among other things, bred for crop pollination ?
+A > Bee *
+B > Wasp
+C > Bumblebee
+D > Hornet
+Anecdote: Bees can be classified according to their lifestyle : domestic or wild, solitary or social.
+
+[21 - Expert]
+Question: Where do we store citrus fruits planted in containers during the bad season ?
+A > Orangery *
+B > Shalot
+C > Attic
+D > Dryer
+Anecdote: In Italy, a country which launched the fashion for it during the Renaissance, by glazing the arcades where they were stored, it is called limonaia.
+
+[22 - Expert]
+Question: Which bioenergetic process uses light energy and water ?
+A > Photosynthesis *
+B > Chemosynthesis
+C > Radiosynthesis
+D > Mechanosynthesis
+Anecdote: This process always begins with the absorption of light energy by proteins called reaction centers.
+
+[23 - Expert]
+Question: What is the main assimilatory pigment in photosynthetic plants ?
+A > Chlorophyll *
+B > Bryophyte
+C > Phycology
+D > Fruiticetum
+Anecdote: These pigments in the chloroplasts of cells are involved in photosynthesis to capture light energy.
+
+[24 - Expert]
+Question: Which orifice allows gas exchanges between a plant and the ambient air ?
+A > Stomata *
+B > Xylem
+C > Arboretum
+D > Phytotron
+Anecdote: When the stomata are completely open, the cumulative surface area of \u200b\u200bthe ostioles represents around 2% of the leaf surface area.
+
+[25 - Expert]
+Question: What science specifically studies mushrooms ?
+A > Mycology *
+B > Toxicology
+C > Pomology
+D > Osteology
+Anecdote: What is commonly called a mushroom is in fact only the temporary and visible fruiting of a durable and discreet organism.
+
+[26 - Expert]
+Question: Which organism forms the basis of brackish water food chains ?
+A > Algae *
+B > Reed
+C > Vase
+D > Silt
+Anecdote: Algae have often been defined by default, simply in opposition to multicellular terrestrial or aquatic plants.
+
+[27 - Expert]
+Question: What operation artificially brings water to large areas ?
+A > Irrigation *
+B > Evaporation
+C > Fertilization
+D > Abissage
+Anecdote: It is customary to use the term watering for small areas, reserving the term irrigation for large areas.
+
+[28 - Expert]
+Question: On which decapitated woody plant do we implant a graft or a cutting ?
+A > Rootstock *
+B > Cordeau
+C > Sucker
+D > Haughty
+Anecdote: Depending on the case, it may be a clone, coming from cuttings, or from a seedling which may be the result of a spontaneous crossing.
+
+[29 - Expert]
+Question: What process optimizes the exchange surfaces with the external environment ?
+A > Branching *
+B > Bud
+C > Bulb
+D > Leaflet
+Anecdote: The division of the axes into several aerial and underground juvenile organs participates in the architecture and habit of plants.
+
+[30 - Expert]
+Question: Which group is made up of divisible undifferentiated plant cells ?
+A > Meristem *
+B > Phytotron
+C > Alpinum
+D > Gametophyte
+Anecdote: Meristems form tissues such as conductive tissue, and sometimes entire organs such as leaves.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Pflanzensammlung wird oft zwischen Papierbögen eingeklemmt ?
+A > Herbarium *
+B > Pflanzer
+C > Fleurier
+D > Körniger
+Anecdote: Der Begriff Herbarium (Herbarium) bezeichnet auch die Einrichtung oder Institution, die für die Erhaltung einer solchen Sammlung sorgt.
+
+[2 - Débutant]
+Question: Welche lichtdurchlässige halboffene Struktur ist für die landwirtschaftliche Produktion vorgesehen ?
+A > Gewächshaus *
+B > Bauernhof
+C > Trockner
+D > Scheune
+Anecdote: Ziel des Gewächshauses ist es, Nahrungs- oder Freizeitpflanzen vor klimatischen Einflüssen zu schützen, um die Pflanzenproduktion zu verbessern.
+
+[3 - Débutant]
+Question: In welchem Teil eines Gartens werden hauptsächlich Rosensträucher gepflanzt ?
+A > Rosengarten *
+B > Einmachen
+C > Alpinum
+D > Gewächshaus
+Anecdote: Für einige ist es angebracht, den Rosengarten als botanische Sammlung vom Rosengarten mit einer dekorativen Berufung zu unterscheiden.
+
+[4 - Débutant]
+Question: Welches natürliche Wachstumsmedium wird aus angereichertem Mutterboden hergestellt ?
+A > Blumenerde *
+B > Ton
+C > Sand
+D > Torf
+Anecdote: Mit diesem zunächst gleichbedeutenden Begriff für Humus sind heute nicht mehr nur gärtnerische Zusatzstoffe gemeint, die der Kulturerde zugesetzt werden.
+
+[5 - Débutant]
+Question: Welches von der Blüte produzierte männliche mobile Element kann bei uns Allergien auslösen ?
+A > Pollen *
+B > Stempel
+C > Käsetuch
+D > Spore
+Anecdote: Dabei handelt es sich um winzige, mehr oder weniger eiförmige Körner, die zunächst im Staubbeutel am Ende der Staubblätter enthalten sind.
+
+[6 - Débutant]
+Question: Wie viel Land ist für den Anbau von Obstbäumen vorgesehen ?
+A > Obstgarten *
+B > Kindergarten
+C > Herbarium
+D > Charmille
+Anecdote: Es gibt verschiedene Arten : Wintergärten, Streuobstwiesen, Nutzobstgärten und Gemüsegärten.
+
+[7 - Débutant]
+Question: Wie heißen die zur Aussaat ausgewählten Samen ?
+A > Samen *
+B > Register
+C > Sprossen
+D > Getreide
+Anecdote: Seit 10.000 Jahren trennen die ersten Bauern die Samen der Pflanzen, die den agronomischen Kriterien am besten entsprechen.
+
+[8 - Débutant]
+Question: Welche polarisierte vegetative Achse verlängert die Wurzel und trägt die Blätter einer Pflanze ?
+A > Stamm *
+B > Knolle
+C > Kragen
+D > Registrierung
+Anecdote: Bei Bäumen unterscheiden Botaniker häufig den Stamm von der Krone, die aus den Hauptästen und Zweigen besteht.
+
+[9 - Débutant]
+Question: Welches unterirdische Organ einer Pflanze dient der Befestigung am Boden ?
+A > Wurzel *
+B > Glühbirne
+C > Stamm
+D > Keim
+Anecdote: Die Wurzeln können Anpassungen aufweisen, um die Entwicklung der Pflanze in einer bestimmten Umgebung zu erleichtern.
+
+[10 - Débutant]
+Question: Welche stabile Schere kann kleine Äste schneiden ?
+A > Gartenschere *
+B > Vertikutierer
+C > Pflanzer
+D > Ärmel
+Anecdote: Gartenscheren bestehen aus zwei beweglichen Griffen, die durch eine Achse verbunden sind und durch eine Klinge und eine Gegenklinge verlängert werden.
+
+[11 - Confirmé]
+Question: Welches Pflanzengewebe bildet den größten Teil des Stammes von Gehölzen ?
+A > Holz *
+B > Wurzel
+C > Blatt
+D > Saft
+Anecdote: Holz hat die Aufgabe, den Rohsaft von den Wurzeln zu den Blättern zu leiten und den Baum mechanisch zu stützen.
+
+[12 - Confirmé]
+Question: Welcher Garten wird unter einer weitgehend verglasten öffentlichen Metallkonstruktion gepflegt ?
+A > Wintergarten *
+B > Wilder Garten
+C > Testgarten
+D > Schwimmender Garten
+Anecdote: Ob beheizt oder nicht, es beherbergt das ganze Jahr über Zimmerpflanzen, ob exotisch oder nicht, oder Pflanzen, die die Kälte nicht vertragen.
+
+[13 - Confirmé]
+Question: Welche Operation zielt darauf ab, eine Topfpflanze so zu verändern, dass sie ihre Wurzeln entwickelt ?
+A > Umtopfen *
+B > Pflanzmaschine
+C > Baumentfernung
+D > Cordeau
+Anecdote: Bei diesem gärtnerischen Eingriff ist es erforderlich, die Größe des neuen Topfes möglichst genau zu bestimmen und die passende Blumenerde zu verwenden.
+
+[14 - Confirmé]
+Question: Welche Struktur enthält und schützt im Lebenszyklus einen Pflanzenembryo ?
+A > Samen *
+B > Dorn
+C > Rinde
+D > Broschüre
+Anecdote: Der Samen ermöglicht es der Pflanze somit, den Bedingungen einer feindselig gewordenen Umgebung zu entkommen, während sie auf günstige Umstände wartet.
+
+[15 - Confirmé]
+Question: Welche Art von Unternehmen ist auf die Produktion von Gehölzen spezialisiert ?
+A > Kindergarten *
+B > Kräuterkunde
+C > Baldachin
+D > Höhle
+Anecdote: Gärtnereien erhalten Pflanzen von Jungpflanzenproduzenten und kultivieren diese dann.
+
+[16 - Confirmé]
+Question: Welches Organ ist bei Gefäßpflanzen auf die Photosynthese spezialisiert ?
+A > Blatt *
+B > Blume
+C > Rinde
+D > Dorn
+Anecdote: Ein Blatt besteht oft aus einer flachen, dünnen Luftspreite, dem Ast, der es ihm ermöglicht, eine große Oberfläche dem Licht auszusetzen.
+
+[17 - Confirmé]
+Question: Welches Pflanzenorgan enthält in der Botanik einen oder mehrere Samen ?
+A > Obst *
+B > Broschüre
+C > Blume
+D > Drehen
+Anecdote: Die Frucht folgt auf die Blüte durch Umwandlung des Stempels, wobei die Wand des Eierstocks die Fruchtwand der Frucht bildet und die Samenanlage den Samen ergibt.
+
+[18 - Confirmé]
+Question: Welches Organ verwandelt sich bei Angiospermen nach der Befruchtung in Früchte ?
+A > Blume *
+B > Kelch
+C > Krone
+D > Samen
+Anecdote: Die meisten Blüten sind Zwitter, das heißt, sie besitzen sowohl männliche als auch weibliche Fortpflanzungsorgane.
+
+[19 - Confirmé]
+Question: Welcher Beruf erfordert Know-how aus vielen Gewerken ?
+A > Gärtner *
+B > Botaniker
+C > Rosenzüchter
+D > Wächter
+Anecdote: Fachkräfte müssen auf allen Ebenen vielseitig sein : öffentliche Arbeiten, Bauingenieurwesen, Architektur und Dekoration.
+
+[20 - Confirmé]
+Question: Welches Insekt wird unter anderem zur Bestäubung von Nutzpflanzen gezüchtet ?
+A > Biene *
+B > Wespe
+C > Hummel
+D > Hornisse
+Anecdote: Bienen können nach ihrem Lebensstil eingeteilt werden : heimisch oder wild, einzelgängerisch oder sozial.
+
+[21 - Expert]
+Question: Wo lagern wir in der schlechten Jahreszeit im Container gepflanzte Zitrusfrüchte ?
+A > Orangerie *
+B > Schalotte
+C > Dachboden
+D > Trockner
+Anecdote: In Italien, einem Land, das in der Renaissance die Mode eingeführt hat, nennt man es Limonaia, indem man die Arkaden, in denen sie aufbewahrt wurden, verglaste.
+
+[22 - Expert]
+Question: Welcher bioenergetische Prozess nutzt Lichtenergie und Wasser ?
+A > Photosynthese *
+B > Chemosynthese
+C > Radiosynthese
+D > Mechanosynthese
+Anecdote: Dieser Prozess beginnt immer mit der Absorption von Lichtenergie durch Proteine, sogenannte Reaktionszentren.
+
+[23 - Expert]
+Question: Was ist das wichtigste assimilatorische Pigment in photosynthetischen Pflanzen ?
+A > Chlorophyll *
+B > Bryophyt
+C > Phykologie
+D > Fruiticetum
+Anecdote: Diese Pigmente in den Chloroplasten von Zellen sind an der Photosynthese beteiligt, um Lichtenergie einzufangen.
+
+[24 - Expert]
+Question: Welche Öffnung ermöglicht den Gasaustausch zwischen einer Pflanze und der Umgebungsluft ?
+A > Stomata *
+B > Xylem
+C > Arboretum
+D > Phytotron
+Anecdote: Bei vollständig geöffneten Stomata beträgt die kumulierte Oberfläche der Ostiolen etwa 2 % der Blattoberfläche.
+
+[25 - Expert]
+Question: Welche Wissenschaft untersucht speziell Pilze ?
+A > Mykologie *
+B > Toxikologie
+C > Pomologie
+D > Osteologie
+Anecdote: Was allgemein als Pilz bezeichnet wird, ist in Wirklichkeit nur die vorübergehende und sichtbare Fruchtbildung eines langlebigen und diskreten Organismus.
+
+[26 - Expert]
+Question: Welcher Organismus bildet die Grundlage der Nahrungsketten im Brackwasser ?
+A > Algen *
+B > Schilf
+C > Vase
+D > Schlick
+Anecdote: Algen wurden oft standardmäßig definiert, einfach im Gegensatz zu vielzelligen Land- oder Wasserpflanzen.
+
+[27 - Expert]
+Question: Welche Operation bringt künstlich Wasser in große Gebiete ?
+A > Bewässerung *
+B > Verdunstung
+C > Düngung
+D > Abissage
+Anecdote: Es ist üblich, den Begriff Bewässerung für kleine Flächen zu verwenden, während der Begriff Bewässerung für große Flächen reserviert ist.
+
+[28 - Expert]
+Question: Auf welches enthauptete Gehölz pflanzen wir ein Transplantat oder einen Steckling ein ?
+A > Wurzelstock *
+B > Cordeau
+C > Trottel
+D > Hochmütig
+Anecdote: Je nach Fall kann es sich um einen Klon handeln, der aus Stecklingen stammt, oder um einen Sämling, der das Ergebnis einer spontanen Kreuzung sein kann.
+
+[29 - Expert]
+Question: Welcher Prozess optimiert die Austauschflächen mit der äußeren Umgebung ?
+A > Verzweigung *
+B > Knospe
+C > Glühbirne
+D > Broschüre
+Anecdote: Die Aufteilung der Achsen in mehrere oberirdische und unterirdische Jungorgane trägt zur Architektur und zum Habitus der Pflanzen bei.
+
+[30 - Expert]
+Question: Welche Gruppe besteht aus teilbaren undifferenzierten Pflanzenzellen ?
+A > Meristem *
+B > Phytotron
+C > Alpinum
+D > Gametophyt
+Anecdote: Meristeme bilden Gewebe wie leitfähiges Gewebe und manchmal ganze Organe wie Blätter.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué colección de plantas suele estar escurrida entre hojas de papel ?
+A > Herbario *
+B > Jardinera
+C > florero
+D > Más granulado
+Anecdote: El término herbario (herbario) designa también el establecimiento o institución que vela por la conservación de dicha colección.
+
+[2 - Débutant]
+Question: ¿Qué estructura translúcida semiabierta está destinada a la producción agrícola ?
+A > invernadero *
+B > Granja
+C > Secadora
+D > Granero
+Anecdote: El invernadero tiene como objetivo proteger los cultivos alimentarios o recreativos de los elementos climáticos, con el fin de mejorar la producción vegetal.
+
+[3 - Débutant]
+Question: ¿En qué parte de un jardín se plantan principalmente rosales ?
+A > Jardín de rosas *
+B > Enlatado
+C > Alpino
+D > invernadero
+Anecdote: Para algunos, conviene distinguir la rosaleda, como colección botánica, de la rosaleda, con vocación ornamental.
+
+[4 - Débutant]
+Question: ¿Qué medio de cultivo natural se elabora a partir de tierra vegetal enriquecida ?
+A > Tierra para macetas *
+B > Arcilla
+C > Arena
+D > Turba
+Anecdote: Este término, inicialmente sinónimo de humus, tiende a no designar únicamente los complementos hortícolas añadidos al suelo de cultivo.
+
+[5 - Débutant]
+Question: ¿Qué elemento móvil masculino producido por la flor puede provocarnos alergias ?
+A > polen *
+B > Pistilo
+C > Estopilla
+D > Espora
+Anecdote: Se trata de granos diminutos, de forma más o menos ovoide, inicialmente contenidos en la antera al final de los estambres.
+
+[6 - Débutant]
+Question: ¿Cuánta tierra se asigna al cultivo de árboles frutales ?
+A > Huerto *
+B > Guardería
+C > Herbario
+D > Charmille
+Anecdote: Los hay de diferentes tipos : huertos de invernadero, huertos de pradera, huertos comerciales y huertas.
+
+[7 - Débutant]
+Question: ¿Cómo se llaman las semillas seleccionadas para la siembra ?
+A > Semillas *
+B > Registros
+C > Brotes
+D > Cereales
+Anecdote: Desde hace 10.000 años, los primeros agricultores separan las semillas de las plantas que mejor cumplen los criterios agronómicos.
+
+[8 - Débutant]
+Question: ¿Qué eje vegetativo polarizado extiende la raíz y sostiene las hojas de una planta ?
+A > Tallo *
+B > Tubérculo
+C > Cuello
+D > Registro
+Anecdote: En los árboles, los botánicos suelen distinguir el tronco de la copa, formada por las ramas principales y las ramitas.
+
+[9 - Débutant]
+Question: ¿Qué órgano subterráneo de una planta sirve para fijarla al suelo ?
+A > Raíz *
+B > Bombilla
+C > Tallo
+D > Germen
+Anecdote: Las raíces pueden presentar adaptaciones para facilitar el desarrollo de la planta en un ambiente particular.
+
+[10 - Débutant]
+Question: ¿Qué tipo de tijeras resistentes pueden cortar ramas pequeñas ?
+A > Tijeras de podar *
+B > Escarificador
+C > Jardinera
+D > Manga
+Anecdote: Las tijeras de podar están formadas por dos mangos móviles unidos por un eje y prolongados por una hoja y una contrahoja.
+
+[11 - Confirmé]
+Question: ¿Qué tejido vegetal forma la mayor parte del tronco de las plantas leñosas ?
+A > Madera *
+B > Raíz
+C > Hoja
+D > savia
+Anecdote: La madera desempeña el papel de conducir la savia cruda desde las raíces a las hojas y el papel de soporte mecánico del árbol.
+
+[12 - Confirmé]
+Question: ¿Qué jardín se cultiva bajo una estructura metálica pública en gran parte acristalada ?
+A > Jardín de invierno *
+B > Jardín salvaje
+C > Jardín de prueba
+D > Jardín flotante
+Anecdote: Climatizada o no, alberga durante todo el año plantas de interior, exóticas o no, o plantas que no soportan el frío.
+
+[13 - Confirmé]
+Question: ¿Qué operación pretende cambiar una planta en maceta para que desarrolle sus raíces ?
+A > Trasplante *
+B > Trasplantadora
+C > Remoción de árboles
+D > Cordeau
+Anecdote: Esta operación hortícola requiere determinar con la mayor precisión posible el tamaño de la nueva maceta y utilizar la tierra para macetas adecuada.
+
+[14 - Confirmé]
+Question: En el ciclo de vida, ¿qué estructura contiene y protege al embrión de una planta ?
+A > Semilla *
+B > espina
+C > corteza
+D > Folleto
+Anecdote: La semilla permite así a la planta escapar de las condiciones de un entorno que se ha vuelto hostil a la espera de circunstancias favorables.
+
+[15 - Confirmé]
+Question: ¿Qué tipo de empresa se especializa en la producción de plantas leñosas ?
+A > Guardería *
+B > Herboristería
+C > dosel
+D > Guarida
+Anecdote: Los productores de viveros reciben plantas de los productores de plantas jóvenes y luego las ponen en cultivo.
+
+[16 - Confirmé]
+Question: ¿Qué órgano está especializado en la fotosíntesis en las plantas vasculares ?
+A > Hoja *
+B > Flor
+C > corteza
+D > espina
+Anecdote: Una hoja suele estar formada por una lámina aérea delgada y plana, la rama, que le permite exponer una gran superficie a la luz.
+
+[17 - Confirmé]
+Question: En botánica, ¿qué órgano vegetal contiene una o más semillas ?
+A > Fruta *
+B > Folleto
+C > Flor
+D > Girar
+Anecdote: El fruto sucede a la flor por transformación del pistilo, la pared del ovario forma el pericarpio del fruto y el óvulo da la semilla.
+
+[18 - Confirmé]
+Question: En las angiospermas, ¿qué órgano una vez fecundado se transforma en fruto ?
+A > Flor *
+B > Cáliz
+C > Corola
+D > Semilla
+Anecdote: La mayoría de las flores son hermafroditas, lo que significa que tienen órganos reproductores masculinos y femeninos.
+
+[19 - Confirmé]
+Question: ¿Qué profesión requiere conocimientos de muchos oficios ?
+A > Jardinero *
+B > Botánico
+C > Productor de rosas
+D > Guardián
+Anecdote: Los profesionales deben ser polivalentes a todos los niveles : obra pública, ingeniería civil, arquitectura y decoración.
+
+[20 - Confirmé]
+Question: ¿Qué insecto se cría, entre otras cosas, para la polinización de cultivos ?
+A > Abeja *
+B > Avispa
+C > Abejorro
+D > Avispón
+Anecdote: Las abejas se pueden clasificar según su estilo de vida : domésticas o salvajes, solitarias o sociales.
+
+[21 - Expert]
+Question: ¿Dónde almacenamos los cítricos plantados en contenedores durante la mala temporada ?
+A > Invernadero *
+B > chalote
+C > Ático
+D > Secadora
+Anecdote: En Italia, país que puso de moda durante el Renacimiento, vidriando las arcadas donde se almacenaban, se llama limonaia.
+
+[22 - Expert]
+Question: ¿Qué proceso bioenergético utiliza energía luminosa y agua ?
+A > Fotosíntesis *
+B > Quimiosíntesis
+C > Radiosíntesis
+D > Mecanosíntesis
+Anecdote: Este proceso siempre comienza con la absorción de la energía luminosa por unas proteínas llamadas centros de reacción.
+
+[23 - Expert]
+Question: ¿Cuál es el principal pigmento asimilador en las plantas fotosintéticas ?
+A > Clorofila *
+B > Briófito
+C > Ficología
+D > Fruiticeto
+Anecdote: Estos pigmentos en los cloroplastos de las células participan en la fotosíntesis para capturar la energía luminosa.
+
+[24 - Expert]
+Question: ¿Qué orificio permite los intercambios de gases entre una planta y el aire ambiente ?
+A > Estomas *
+B > xilema
+C > Arboreto
+D > Fitotrón
+Anecdote: Cuando los estomas están completamente abiertos, la superficie acumulada de los ostiolos representa alrededor del 2% de la superficie foliar.
+
+[25 - Expert]
+Question: ¿Qué ciencia estudia específicamente los hongos ?
+A > Micología *
+B > Toxicología
+C > Pomología
+D > Osteología
+Anecdote: Lo que comúnmente se llama hongo no es en realidad más que la fructificación temporal y visible de un organismo duradero y discreto.
+
+[26 - Expert]
+Question: ¿Qué organismo forma la base de las cadenas alimentarias de agua salobre ?
+A > Algas *
+B > caña
+C > Florero
+D > Limo
+Anecdote: Las algas a menudo se han definido por defecto, simplemente en oposición a las plantas multicelulares terrestres o acuáticas.
+
+[27 - Expert]
+Question: ¿Qué operación lleva agua artificialmente a grandes superficies ?
+A > Riego *
+B > Evaporación
+C > Fertilización
+D > Abissage
+Anecdote: Es habitual utilizar el término riego para superficies pequeñas, reservando el término riego para superficies grandes.
+
+[28 - Expert]
+Question: ¿Sobre qué planta leñosa decapitada implantamos un injerto o un esqueje ?
+A > Portainjerto *
+B > Cordeau
+C > Tonto
+D > Altivo
+Anecdote: Según el caso, puede tratarse de un clon, procedente de esquejes, o de una plántula que puede ser fruto de un cruce espontáneo.
+
+[29 - Expert]
+Question: ¿Qué proceso optimiza las superficies de intercambio con el medio externo ?
+A > Ramificación *
+B > Brote
+C > Bombilla
+D > Folleto
+Anecdote: La división de los ejes en varios órganos juveniles aéreos y subterráneos participa en la arquitectura y hábito de las plantas.
+
+[30 - Expert]
+Question: ¿Qué grupo está formado por células vegetales divisibles e indiferenciadas ?
+A > Meristemo *
+B > Fitotrón
+C > Alpino
+D > Gametofito
+Anecdote: Los meristemas forman tejidos como el tejido conductor y, a veces, órganos enteros como las hojas.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale collezione di piante viene spesso schiacciata tra i fogli di carta ?
+A > Erbario *
+B > Fioriera
+C > Fleurier
+D > Più granuloso
+Anecdote: Il termine erbario (erbario) designa anche l'istituto o l'istituzione che assicura la conservazione di tale collezione.
+
+[2 - Débutant]
+Question: Quale struttura traslucida semiaperta è destinata alla produzione agricola ?
+A > Serra *
+B > Fattoria
+C > Asciugatrice
+D > Fienile
+Anecdote: La serra ha lo scopo di proteggere le colture alimentari o ricreative dagli elementi climatici, al fine di migliorare la produzione vegetale.
+
+[3 - Débutant]
+Question: In quale parte del giardino sono piantati principalmente cespugli di rose ?
+A > Roseto *
+B > Inscatolamento
+C > Alpinum
+D > Serra
+Anecdote: Per alcuni è opportuno distinguere il roseto, in quanto collezione botanica, dal roseto, a vocazione ornamentale.
+
+[4 - Débutant]
+Question: Quale mezzo di coltura naturale è costituito dal terriccio arricchito ?
+A > Terriccio *
+B > Argilla
+C > Sabbia
+D > Torba
+Anecdote: Questo termine, inizialmente sinonimo di humus, tende a non designare più soltanto gli integratori orticoli aggiunti al terreno colturale.
+
+[5 - Débutant]
+Question: Quale elemento mobile maschile prodotto dal fiore può provocarci allergie ?
+A > Polline *
+B > Pistillo
+C > Garza
+D > Spore
+Anecdote: Si tratta di minuscoli granelli, di forma più o meno ovoidale, inizialmente contenuti nell'antera all'estremità degli stami.
+
+[6 - Débutant]
+Question: Quanta terra è destinata alla coltivazione di alberi da frutto ?
+A > Frutteto *
+B > Asilo nido
+C > Erbario
+D > Charmille
+Anecdote: Ne esistono diverse tipologie : frutteti d'inverno, frutteti su prato, frutteti commerciali e orti.
+
+[7 - Débutant]
+Question: Come si chiamano i semi selezionati per la semina ?
+A > Semi *
+B > Registri
+C > Germogli
+D > Cereali
+Anecdote: Da 10.000 anni i primi agricoltori separano i semi delle piante che meglio soddisfano i criteri agronomici.
+
+[8 - Débutant]
+Question: Quale asse vegetativo polarizzato estende la radice e trasporta le foglie di una pianta ?
+A > Gambo *
+B > Tubero
+C > Collare
+D > Registro
+Anecdote: Per quanto riguarda gli alberi, i botanici spesso distinguono il tronco dalla chioma, costituita dai rami principali e dai rametti.
+
+[9 - Débutant]
+Question: Quale organo sotterraneo di una pianta serve per fissarla al terreno ?
+A > Radice *
+B > Lampadina
+C > Gambo
+D > Germe
+Anecdote: Le radici possono presentare adattamenti per facilitare lo sviluppo della pianta in un particolare ambiente.
+
+[10 - Débutant]
+Question: Che tipo di robuste forbici possono tagliare piccoli rami ?
+A > Cesoie *
+B > Scarificatore
+C > Fioriera
+D > Manica
+Anecdote: Le cesoie sono costituite da due manici mobili collegati da un asse e prolungati da una lama e da una controlama.
+
+[11 - Confirmé]
+Question: Quale tessuto vegetale costituisce la maggior parte del tronco delle piante legnose ?
+A > Legno *
+B > Radice
+C > Foglia
+D > Linfa
+Anecdote: Il legno svolge il ruolo di condurre la linfa grezza dalle radici alle foglie e il ruolo di supporto meccanico per l'albero.
+
+[12 - Confirmé]
+Question: Quale giardino è coltivato sotto una struttura metallica pubblica in gran parte vetrata ?
+A > Giardino d'inverno *
+B > Giardino selvaggio
+C > Giardino di prova
+D > Giardino galleggiante
+Anecdote: Riscaldata o meno, ospita tutto l'anno piante da interno, esotiche e non, o piante che temono il freddo.
+
+[13 - Confirmé]
+Question: Quale operazione ha lo scopo di modificare una pianta in vaso affinché sviluppi le sue radici ?
+A > Rinvaso *
+B > Trapiantatrice
+C > Rimozione alberi
+D > Cordeau
+Anecdote: Questa operazione orticola richiede di determinare la dimensione del nuovo vaso nel modo più accurato possibile e di utilizzare il terriccio appropriato.
+
+[14 - Confirmé]
+Question: Nel ciclo vitale, quale struttura contiene e protegge un embrione vegetale ?
+A > Seme *
+B > Spina
+C > Corteccia
+D > Opuscolo
+Anecdote: Il seme permette così alla pianta di sfuggire alle condizioni di un ambiente divenuto ostile in attesa di circostanze favorevoli.
+
+[15 - Confirmé]
+Question: Che tipo di azienda è specializzata nella produzione di piante legnose ?
+A > Asilo nido *
+B > Erboristeria
+C > Baldacchino
+D > Tana
+Anecdote: I coltivatori di vivai ricevono piante dai produttori di piante giovani e poi le mettono in coltivazione.
+
+[16 - Confirmé]
+Question: Quale organo è specializzato per la fotosintesi nelle piante vascolari ?
+A > Foglia *
+B > Fiore
+C > Corteccia
+D > Spina
+Anecdote: Una foglia è spesso costituita da una lamina aerea piatta e sottile, il lembo, che le permette di esporre alla luce un'ampia superficie.
+
+[17 - Confirmé]
+Question: In botanica, quale organo vegetale contiene uno o più semi ?
+A > Frutta *
+B > Opuscolo
+C > Fiore
+D > Girare
+Anecdote: Il frutto succede al fiore per trasformazione del pistillo, della parete dell'ovario che forma il pericarpo del frutto e dell'ovulo che dà il seme.
+
+[18 - Confirmé]
+Question: Nelle angiosperme quale organo, una volta fecondato, si trasforma in frutto ?
+A > Fiore *
+B > Calice
+C > Corolla
+D > Seme
+Anecdote: La maggior parte dei fiori sono ermafroditi, nel senso che hanno organi riproduttivi sia maschili che femminili.
+
+[19 - Confirmé]
+Question: Quale professione richiede il know-how di molti mestieri ?
+A > Giardiniere *
+B > Botanico
+C > Coltivatore di rose
+D > Guardiano
+Anecdote: I professionisti devono essere versatili a tutti i livelli : lavori pubblici, ingegneria civile, architettura e decorazione.
+
+[20 - Confirmé]
+Question: Quale insetto viene, tra le altre cose, allevato per l'impollinazione delle colture ?
+A > Ape *
+B > Vespa
+C > Calabrone
+D > Calabrone
+Anecdote: Le api possono essere classificate in base al loro stile di vita : domestiche o selvatiche, solitarie o sociali.
+
+[21 - Expert]
+Question: Dove conserviamo gli agrumi piantati in contenitori durante la brutta stagione ?
+A > Orangerie *
+B > Scalogno
+C > Soffitta
+D > Asciugatrice
+Anecdote: In Italia, paese che ne lanciò la moda durante il Rinascimento, vetrificando i portici dove venivano conservati, si chiama limonaia.
+
+[22 - Expert]
+Question: Quale processo bioenergetico utilizza l'energia della luce e dell'acqua ?
+A > Fotosintesi *
+B > Chemiosintesi
+C > Radiosintesi
+D > Meccasintesi
+Anecdote: Questo processo inizia sempre con l'assorbimento dell'energia luminosa da parte di proteine chiamate centri di reazione.
+
+[23 - Expert]
+Question: Qual è il principale pigmento assimilatore nelle piante fotosintetiche ?
+A > Clorofilla *
+B > Briofita
+C > Ficologia
+D > Fruiticetum
+Anecdote: Questi pigmenti nei cloroplasti delle cellule sono coinvolti nella fotosintesi per catturare l'energia luminosa.
+
+[24 - Expert]
+Question: Quale orifizio consente gli scambi di gas tra una pianta e l'aria ambiente ?
+A > Stomi *
+B > Xilema
+C > Arboreto
+D > Fitotrone
+Anecdote: Quando gli stomi sono completamente aperti, la superficie cumulativa degli ostioli rappresenta circa il 2% della superficie fogliare.
+
+[25 - Expert]
+Question: Quale scienza studia specificamente i funghi ?
+A > Micologia *
+B > Tossicologia
+C > Pomologia
+D > Osteologia
+Anecdote: Quello che comunemente viene chiamato fungo è in realtà solo la fruttificazione temporanea e visibile di un organismo durevole e discreto.
+
+[26 - Expert]
+Question: Quale organismo costituisce la base della catena alimentare delle acque salmastre ?
+A > Alghe *
+B > Canna
+C > Vaso
+D > Limo
+Anecdote: Le alghe sono state spesso definite per impostazione predefinita, semplicemente in opposizione alle piante terrestri o acquatiche multicellulari.
+
+[27 - Expert]
+Question: Quale operazione porta artificialmente l'acqua in vaste aree ?
+A > Irrigazione *
+B > Evaporazione
+C > Fecondazione
+D > Abissaggio
+Anecdote: È consuetudine utilizzare il termine irrigazione per le piccole aree, riservando il termine irrigazione alle grandi aree.
+
+[28 - Expert]
+Question: Su quale pianta legnosa decapitata impiantiamo un innesto o una talea ?
+A > Portinnesto *
+B > Cordeau
+C > Ventosa
+D > Altezzoso
+Anecdote: A seconda dei casi può trattarsi di un clone, proveniente da talea, oppure da una piantina che può essere il risultato di un incrocio spontaneo.
+
+[29 - Expert]
+Question: Quale processo ottimizza le superfici di scambio con l'ambiente esterno ?
+A > Ramificazione *
+B > Germoglio
+C > Lampadina
+D > Opuscolo
+Anecdote: La divisione degli assi in più organi giovanili aerei e sotterranei partecipa all'architettura e al portamento delle piante.
+
+[30 - Expert]
+Question: Quale gruppo è costituito da cellule vegetali divisibili indifferenziate ?
+A > Meristema *
+B > Fitotrone
+C > Alpinum
+D > Gametofito
+Anecdote: I meristemi formano tessuti come il tessuto conduttivo e talvolta interi organi come le foglie.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke plantencollectie wordt vaak tussen vellen papier geperst ?
+A > Herbarium *
+B > Plantenbak
+C > Fleurier
+D > Korreliger
+Anecdote: Met de term herbarium (herbarium) wordt tevens de instelling of instelling bedoeld die zorgdraagt voor het behoud van een dergelijke collectie.
+
+[2 - Débutant]
+Question: Welke doorschijnende halfopen structuur is bedoeld voor de landbouwproductie ?
+A > Kas *
+B > Boerderij
+C > Droger
+D > Schuur
+Anecdote: De kas heeft tot doel voedsel- of vrijetijdsgewassen te beschermen tegen klimaatelementen, om de plantenproductie te verbeteren.
+
+[3 - Débutant]
+Question: In welk deel van een tuin worden voornamelijk rozenstruiken geplant ?
+A > Rozentuin *
+B > Inblikken
+C > Alpinum
+D > Kas
+Anecdote: Voor sommigen is het passend om de rozentuin, als botanische collectie, te onderscheiden van de rozentuin, met een decoratieve roeping.
+
+[4 - Débutant]
+Question: Welk natuurlijk groeimedium wordt gemaakt van verrijkte bovengrond ?
+A > Potgrond *
+B > Klei
+C > Zand
+D > Turf
+Anecdote: Deze term, aanvankelijk synoniem met humus, heeft de neiging niet langer alleen tuinbouwsupplementen aan te duiden die aan de gewasbodem worden toegevoegd.
+
+[5 - Débutant]
+Question: Welk mannelijk mobiel element geproduceerd door de bloem kan ons allergieën bezorgen ?
+A > Stuifmeel *
+B > Stamper
+C > Kaasdoek
+D > Sporen
+Anecdote: Dit zijn kleine korrels, min of meer eivormig van vorm, die aanvankelijk in de helmknop aan het uiteinde van de meeldraden zitten.
+
+[6 - Débutant]
+Question: Hoeveel land wordt toegewezen aan de teelt van fruitbomen ?
+A > Boomgaard *
+B > Kinderkamer
+C > Herbarium
+D > Charmille
+Anecdote: Er zijn verschillende soorten : serreboomgaarden, weideboomgaarden, bedrijfsboomgaarden en moestuinen.
+
+[7 - Débutant]
+Question: Hoe worden zaden genoemd die zijn geselecteerd voor zaaien ?
+A > Zaden *
+B > Registers
+C > Spruiten
+D > Granen
+Anecdote: Al 10.000 jaar lang scheiden de eerste boeren de zaden van planten die het beste aan agronomische criteria voldoen.
+
+[8 - Débutant]
+Question: Welke gepolariseerde vegetatieve as verlengt de wortel en draagt de bladeren van een plant ?
+A > Stam *
+B > Knol
+C > Halsband
+D > Register
+Anecdote: Wat bomen betreft, maken plantkundigen vaak onderscheid tussen de stam en de kroon, bestaande uit de hoofdtakken en twijgen.
+
+[9 - Débutant]
+Question: Welk ondergrondse orgaan van een plant zorgt ervoor dat deze zich aan de grond hecht ?
+A > Wortel *
+B > Lamp
+C > Stam
+D > Kiem
+Anecdote: De wortels kunnen aanpassingen bieden om de ontwikkeling van de plant in een bepaalde omgeving te vergemakkelijken.
+
+[10 - Débutant]
+Question: Welke stevige schaar kan kleine takken knippen ?
+A > Snoeischaar *
+B > Verticuteermachine
+C > Plantenbak
+D > Mouw
+Anecdote: Snoeischaren bestaan uit twee mobiele handgrepen, verbonden door een as en verlengd door een mes en een tegenmes.
+
+[11 - Confirmé]
+Question: Welk plantenweefsel vormt het grootste deel van de stam van houtige planten ?
+A > Hout *
+B > Wortel
+C > Blad
+D > Sap
+Anecdote: Hout speelt de rol bij het geleiden van ruw sap van de wortels naar de bladeren, en de rol van mechanische ondersteuning voor de boom.
+
+[12 - Confirmé]
+Question: Welke tuin wordt aangelegd onder een grotendeels glazen openbare metalen constructie ?
+A > Wintertuin *
+B > Wilde tuin
+C > Proeftuin
+D > Drijvende tuin
+Anecdote: Verwarmd of niet, het herbergt het hele jaar door kamerplanten, exotisch of niet, of planten die niet tegen de kou kunnen.
+
+[13 - Confirmé]
+Question: Welke operatie heeft tot doel een potplant te veranderen zodat hij zijn wortels kan ontwikkelen ?
+A > Verpotten *
+B > Transplantator
+C > Boom verwijderen
+D > Cordeau
+Anecdote: Deze tuinbouwoperatie vereist het zo nauwkeurig mogelijk bepalen van de maat van de nieuwe pot en het gebruik van de juiste potgrond.
+
+[14 - Confirmé]
+Question: Welke structuur bevat en beschermt een plantenembryo tijdens de levenscyclus ?
+A > Zaad *
+B > Doorn
+C > Schors
+D > Folder
+Anecdote: Het zaad zorgt er dus voor dat de plant kan ontsnappen aan de omstandigheden van een omgeving die vijandig is geworden in afwachting van gunstige omstandigheden.
+
+[15 - Confirmé]
+Question: Welk type bedrijf is gespecialiseerd in de productie van houtachtige planten ?
+A > Kinderkamer *
+B > Kruidengeneeskunde
+C > Luifel
+D > Den
+Anecdote: Kwekerijtelers ontvangen planten van producenten van jonge planten en zetten deze vervolgens in de teelt.
+
+[16 - Confirmé]
+Question: Welk orgaan is gespecialiseerd voor fotosynthese in vaatplanten ?
+A > Blad *
+B > Bloem
+C > Schors
+D > Doorn
+Anecdote: Een blad bestaat vaak uit een plat, dun luchtblad, de ledemaat, waardoor het een groot oppervlak aan licht kan blootstellen.
+
+[17 - Confirmé]
+Question: Welk plantenorgaan bevat in de plantkunde een of meer zaden ?
+A > Vruchten *
+B > Folder
+C > Bloem
+D > Draai
+Anecdote: De vrucht volgt de bloem op door transformatie van de stamper, waarbij de wand van de eierstok het vruchtwand van de vrucht vormt en de eicel die het zaad geeft.
+
+[18 - Confirmé]
+Question: Welk orgaan bij angiospermen verandert, zodra het bevrucht is, in fruit ?
+A > Bloem *
+B > Kelk
+C > Bloemkroon
+D > Zaad
+Anecdote: De meeste bloemen zijn hermafrodiet, wat betekent dat ze zowel mannelijke als vrouwelijke voortplantingsorganen hebben.
+
+[19 - Confirmé]
+Question: Welk beroep vereist kennis uit vele vakgebieden ?
+A > Tuinman *
+B > Botanicus
+C > Rozenkweker
+D > Bewaker
+Anecdote: Professionals moeten veelzijdig zijn op alle niveaus : openbare werken, civiele techniek, architectuur en decoratie.
+
+[20 - Confirmé]
+Question: Welk insect wordt onder andere gekweekt voor de bestuiving van gewassen ?
+A > Bij *
+B > Wesp
+C > Hommel
+D > Horzel
+Anecdote: Bijen kunnen worden ingedeeld op basis van hun levensstijl : gedomesticeerd of wild, solitair of sociaal.
+
+[21 - Expert]
+Question: Waar bewaren we citrusvruchten die tijdens het slechte seizoen in containers zijn geplant ?
+A > Oranjerie *
+B > Sjalot
+C > Zolder
+D > Droger
+Anecdote: In Italië, een land dat tijdens de Renaissance de mode ervoor lanceerde, door de arcades waar ze waren opgeslagen te beglazing, wordt het limonaia genoemd.
+
+[22 - Expert]
+Question: Welk bio-energetisch proces maakt gebruik van lichtenergie en water ?
+A > Fotosynthese *
+B > Chemosynthese
+C > Radiosynthese
+D > Mechanosynthese
+Anecdote: Dit proces begint altijd met de absorptie van lichtenergie door eiwitten die reactiecentra worden genoemd.
+
+[23 - Expert]
+Question: Wat is het belangrijkste assimilerende pigment in fotosynthetische planten ?
+A > Chlorofyl *
+B > Bryofiet
+C > Fycologie
+D > Fruiticetum
+Anecdote: Deze pigmenten in de chloroplasten van cellen zijn betrokken bij fotosynthese om lichtenergie op te vangen.
+
+[24 - Expert]
+Question: Welke opening maakt gasuitwisseling mogelijk tussen een plant en de omgevingslucht ?
+A > Huidmondjes *
+B > Xyleem
+C > Arboretum
+D > Fytotron
+Anecdote: Wanneer de huidmondjes volledig open zijn, vertegenwoordigt het cumulatieve oppervlak van de ostiolen ongeveer 2% van het bladoppervlak.
+
+[25 - Expert]
+Question: Welke wetenschap bestudeert specifiek paddenstoelen ?
+A > Mycologie *
+B > Toxicologie
+C > Pomologie
+D > Osteologie
+Anecdote: Wat gewoonlijk een paddenstoel wordt genoemd, is in feite slechts de tijdelijke en zichtbare vruchtzetting van een duurzaam en discreet organisme.
+
+[26 - Expert]
+Question: Welk organisme vormt de basis van brakwatervoedselketens ?
+A > Algen *
+B > Riet
+C > Vaas
+D > Slib
+Anecdote: Algen worden vaak standaard gedefinieerd, eenvoudigweg in tegenstelling tot meercellige land- of waterplanten.
+
+[27 - Expert]
+Question: Welke operatie brengt kunstmatig water naar grote gebieden ?
+A > Irrigatie *
+B > Verdamping
+C > Bemesting
+D > Abissage
+Anecdote: Het is gebruikelijk om de term water geven te gebruiken voor kleine gebieden, terwijl de term irrigatie gereserveerd wordt voor grote gebieden.
+
+[28 - Expert]
+Question: Op welke onthoofde houtachtige plant implanteren we een ent of een stek ?
+A > Onderstam *
+B > Cordeau
+C > Sukkel
+D > Hooghartig
+Anecdote: Afhankelijk van het geval kan het een kloon zijn, afkomstig uit stekken, of uit een zaailing die het resultaat kan zijn van een spontane kruising.
+
+[29 - Expert]
+Question: Welk proces optimaliseert de uitwisselingsoppervlakken met de externe omgeving ?
+A > Vertakking *
+B > Knop
+C > Lamp
+D > Folder
+Anecdote: De verdeling van de assen in verschillende lucht- en ondergrondse jeugdorganen neemt deel aan de architectuur en gewoonte van planten.
+
+[30 - Expert]
+Question: Welke groep bestaat uit deelbare, ongedifferentieerde plantencellen ?
+A > Meristeem *
+B > Fytotron
+C > Alpinum
+D > Gametofyt
+Anecdote: Meristemen vormen weefsels zoals geleidend weefsel, en soms hele organen zoals bladeren.
+
+* = Bonne réponse

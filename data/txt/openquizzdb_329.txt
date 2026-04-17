@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Spurs San Antonio
+** [ Les éperons de la NBA ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Qui est le seul joueur à avoir remporté les cinq titres des Spurs ?
+A > Tim Duncan *
+B > Bruce Bowen
+C > David Robinson
+D > Steve Kerr
+Anecdote: Tim Duncan a joué durant 19 saisons dans l'équipe des Spurs de San Antonio avec laquelle il remporte cinq titres de champion NBA.
+
+[2 - Débutant]
+Question: Quel pivot était surnommé l'Amiral suite à son passage à l'US Navy ?
+A > David Robinson *
+B > Gerard King
+C > Will Perdue
+D > Sean Elliott
+Anecdote: David Robinson est l'un des meilleurs pivots de l'histoire de la ligue et figure parmi les joueurs ayant réussi un quadruple-double.
+
+[3 - Débutant]
+Question: Qui est le meilleur passeur des Spurs avec plus de 6 800 passes décisives ?
+A > Tony Parker *
+B > Paul Pierce
+C > Kobe Bryant
+D > Dwyane Wade
+Anecdote: Formé au Centre fédéral, Tony Parker a commencé sa carrière au Paris Basket Racing en 1999 avant d'être drafté en 2001.
+
+[4 - Débutant]
+Question: Dans quelle conférence les joueurs des Spurs évoluent-ils ?
+A > Ouest *
+B > Est
+C > Nord
+D > Sud
+Anecdote: Fondée en 1967 sous le nom des Dallas Chaparrals, la franchise fait partie des onze équipes à disputer la première saison de ABA.
+
+[5 - Débutant]
+Question: Quel joueur espagnol les Spurs ont-ils recruté en juillet 2016 ?
+A > Pau Gasol *
+B > Albert Miralles
+C > Josep Brunet
+D > Xavi Crespo
+Anecdote: Son frère cadet, Marc Gasol, est également basketteur professionnel en NBA et évolue à ses côtés en équipe d'Espagne.
+
+[6 - Débutant]
+Question: Quelle est avec le noir la couleur officielle des Spurs de San Antonio ?
+A > Argent *
+B > Rouge
+C > Bleu
+D > Or
+Anecdote: Le rouge, blanc et bleu des Chapparals sera abandonné au profit du noir et argent qui sont aujourd'hui encore les couleurs du club.
+
+[7 - Débutant]
+Question: Avec quel entraîneur les Spurs ont-ils remporté leur cinq premiers titres ?
+A > Gregg Popovich *
+B > Larry Brown
+C > Sam Mitchell
+D > Byron Scott
+Anecdote: Il a reçu à trois reprises le Red Auerbach Award, trophée récompensant l'entraîneur NBA de l'année, en 2003, 2012 et 2014.
+
+[8 - Débutant]
+Question: Qui est le joueur le plus adroit au tir à 3 points de l'histoire de la NBA ?
+A > Steve Kerr *
+B > Ray Allen
+C > Tim Legler
+D > Glen Rice
+Anecdote: Kerr a inscrit le tir gagnant lors du sixième match de la finale NBA 1997 contre les Jazz sur une passe décisive de Michael Jordan.
+
+[9 - Débutant]
+Question: Quel est le numéro du maillot retiré de la franchise de David Robinson ?
+A > 50 *
+B > 40
+C > 30
+D > 20
+Anecdote: Le 6 avril 2009, David Robinson est entré au Basketball Hall of Fame de la NBA, le Panthéon du basket nord-américain.
+
+[10 - Débutant]
+Question: Qui est avec 26 496 points le joueur des Spurs ayant marqué le plus ?
+A > Tim Duncan *
+B > Kevin Willis
+C > Stephen Jackson
+D > Speedy Claxton
+Anecdote: Retraité de la NBA depuis 2016, Tim Duncan a été considéré comme le meilleur ailier fort de tous les temps par le magazine SLAM.
+
+[11 - Confirmé]
+Question: Quel international argentin a marqué le plus de paniers à 3 points pour le Spurs ?
+A > Manu Ginobili *
+B > Omar Monza
+C > Patricio Garino
+D > Jorge Racca
+Anecdote: Perçu comme un des meilleurs joueurs non-américains à avoir joué en NBA, Manu Ginobili jouait un jeu rapide et intense.
+
+[12 - Confirmé]
+Question: Par quoi les Spurs ont-ils débuté les playoffs de 2011-12 ?
+A > Sweep *
+B > Par
+C > Boogie
+D > Strike
+Anecdote: Après quatre victoires à zéro, face au Jazz de l'Utah, ils s'imposent de la même manière en demi-finale de conférence face aux Clippers.
+
+[13 - Confirmé]
+Question: Combien de titres David Robinson a-t-il remporté au moment de sa retraite NBA ?
+A > Deux *
+B > Trois
+C > Quatre
+D > Cinq
+Anecdote: David Robinson sera champion NBA en 1999 et 2003 avec les Spurs de San Antonio, mais aussi champion de la Conférence Ouest.
+
+[14 - Confirmé]
+Question: Quel ancien des Spurs a accepté de céder son numéro 12 à LaMarcus Aldridge ?
+A > Bruce Bowen *
+B > Brent Barry
+C > Matt Bonner
+D > Robert Horry
+Anecdote: Bien qu'il soit essentiellement connu pour ses qualités défensives, Bruce Bowen était également un excellent joueur en attaque.
+
+[15 - Confirmé]
+Question: Quel joueur des Spurs était surnommé le Big Shot Rob ?
+A > Robert Horry *
+B > Sean Marks
+C > Glenn Robinson
+D > Bruce Bowen
+Anecdote: Avec sept titres NBA, Robert Horry était surtout connu pour ses paniers marqués à des moments-clés de matches importants.
+
+[16 - Confirmé]
+Question: Qui est le premier joueur italien à avoir obtenu un titre en NBA ?
+A > Marco Belinelli *
+B > Andrea Pecile
+C > Luca Garri
+D > Angelo Gigli
+Anecdote: Lors du Championnat d'Europe 2011, l'Italie est parvenue à réunir 3 joueurs NBA : Marco Belinelli, Danilo Gallinari et Andrea Bargnani.
+
+[17 - Confirmé]
+Question: Dans quelle salle les Spurs jouent-ils désormais à domicile ?
+A > ATT Center *
+B > Cow Palace
+C > Silverdome
+D > TD Garden
+Anecdote: Sa capacité est de 18 797 places pour le basket-ball, 13 400 pour le hockey sur glace et 17 444 places au maximum pour les concerts.
+
+[18 - Confirmé]
+Question: Quelle fut la meilleure saison de l'histoire des Spurs avec 62 victoires ?
+A > 1994-95 *
+B > 1996-97
+C > 1998-99
+D > 2000-01
+Anecdote: Favoris pour le titre, malgré une belle saison, les Spurs seront battus en finales de conférence par les Rockets de Houston.
+
+[19 - Confirmé]
+Question: Sous quel nom la franchise des Spurs fut-elle fondée en 1967 ?
+A > Chaparrals *
+B > Capitols
+C > Squires
+D > Mavericks
+Anecdote: Onze franchises participèrent à la première édition en 1968 : parmi celles-ci, seules deux équipes ont gardé le même nom en NBA.
+
+[20 - Confirmé]
+Question: Qui a sorti le meilleur pourcentage aux tirs à 3 points en 2010-11 ?
+A > Matt Bonner *
+B > Patrick Mills
+C > Bryn Forbes
+D > Marco Belinelli
+Anecdote: Le 6 janvier 2017, Matt Bonner annonce sa retraite en se retirant de façon ironique et humoristique, après 11 saisons à San Antonio.
+
+[21 - Expert]
+Question: Qui n'a occupé le poste d'entraîneur que lors d'une seule rencontre ?
+A > Rex Hughes *
+B > Cliff Hagan
+C > Gregg Popovich
+D > Bob Hill
+Anecdote: Rex Hughes est né le 24 septembre 1938 à Hermosa Beach, en Californie, et mort le 9 mai 2016 à Nipomo, également en Californie.
+
+[22 - Expert]
+Question: Durant quelle saison les Spurs ont-ils remporté leur premier titre NBA ?
+A > 1998-99 *
+B > 2000-01
+C > 2002-03
+D > 2004-05
+Anecdote: Les Spurs de San Antonio ont été champions NBA à cinq reprises : 1999, 2003, 2005, 2007 et 2014, et ce avec Gregg Popovich.
+
+[23 - Expert]
+Question: Quel rookie des Hurricanes a été drafté en 2018 pour 12 millions de dollars ?
+A > Lonnie Walker *
+B > Kevin Huerter
+C > Aaron Holiday
+D > Robert Williams
+Anecdote: Mesurant 1,96m pour 93kg, né en Pennsylvanie, Lonnie Walker est un joueur de basket-ball américain évoluant au poste d'arrière.
+
+[24 - Expert]
+Question: De qui Gregg Popovich était-il assistant en 1988 avant de devenir entraîneur ?
+A > Larry Brown *
+B > Bob Weiss
+C > Bob Bass
+D > Jerry Tarkanian
+Anecdote: En trente ans de carrière, Larry Brown, réputé pour imposer un style de jeu collectif, a remporté plus de 1 000 matchs en ABA et en NBA.
+
+[25 - Expert]
+Question: Combien de victoires les Spurs ont-ils remporté en première saison NBA ?
+A > 44 *
+B > 33
+C > 22
+D > 11
+Anecdote: Pour sa première saison, la franchise dispute les playoffs, s'inclinant au premier tour face aux Celtics de Boston sur un sweep.
+
+[26 - Expert]
+Question: Qui a gagné le concours de dunk en 1996 grâce à la technique du free throw ?
+A > Brent Barry *
+B > Steve Blake
+C > Travis Hansen
+D > Mario Austin
+Anecdote: Du haut de ses 2.01m, Brent Barry est le fils d'un autre célèbre joueur, Rick Barry, vainqueur des finales NBA en 1975.
+
+[27 - Expert]
+Question: Chez les Spurs, qui a remplacé Tony Parker durant la saison 2002-03 ?
+A > Speedy Claxton *
+B > Norman Richardson
+C > Jamar Wilson
+D > Marqus Blakely
+Anecdote: À l'été 2003, il est signé par les Warriors de Golden State, qui le transfèrent en février 2005 en compagnie de Dale Davis.
+
+[28 - Expert]
+Question: Qui fut envoyé aux Spurs de San Antonio en échange de Nando de Colo ?
+A > Austin Daye *
+B > Boris Diaw
+C > Tiago Splitter
+D > Damion James
+Anecdote: Évoluant au poste d'ailier fort, Austin Daye suit les traces de son père, Darren Daye, qui a lui aussi joué cinq saisons en NBA.
+
+[29 - Expert]
+Question: Combien de victoires consécutives les Spurs ont-il réussi en 2013-14 ?
+A > 19 *
+B > 17
+C > 15
+D > 13
+Anecdote: Disputant les finales NBA face au Heat de Miami dans un remake de 2013, les Spurs s'imposeront par quatre victoires à une.
+
+[30 - Expert]
+Question: Quel français a remporté les Finales NBA avec les Spurs en 2013-14 ?
+A > Boris Diaw *
+B > Laurent Sciarra
+C > Tony Dorsey
+D > Cyril Julian
+Anecdote: Capable d'évoluer à chacun des cinq postes du basket-ball, Boris Diaw privilégie le jeu collectif à ses statistiques personnelles.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Who is the only player to win all five Spurs titles ?
+A > Tim Duncan *
+B > Bruce Bowen
+C > David Robinson
+D > Steve Kerr
+Anecdote: Tim Duncan played for 19 seasons in the San Antonio Spurs team with which he won five NBA championship titles.
+
+[2 - Débutant]
+Question: Which kingpin was nicknamed the Admiral following his time in the US Navy ?
+A > David Robinson *
+B > Gerard King
+C > Will Perdue
+D > Sean Elliott
+Anecdote: David Robinson is one of the best centers in league history and is among the players to have scored a quadruple-double.
+
+[3 - Débutant]
+Question: Who is Spurs' top passer with over 6,800 assists ?
+A > Tony Parker *
+B > Paul Pierce
+C > Kobe Bryant
+D > Dwyane Wade
+Anecdote: Trained at the Federal Center, Tony Parker began his career at Paris Basket Racing in 1999 before being drafted in 2001.
+
+[4 - Débutant]
+Question: What conference do Spurs players play in ?
+A > West *
+B > East
+C > North
+D > South
+Anecdote: Founded in 1967 as the Dallas Chaparrals, the franchise was one of eleven teams to play in ABA's first season.
+
+[5 - Débutant]
+Question: Which Spanish player did Spurs sign in July 2016 ?
+A > Pau Gasol *
+B > Albert Miralles
+C > Josep Brunet
+D > Xavi Crespo
+Anecdote: His younger brother, Marc Gasol, is also a professional basketball player in the NBA and plays alongside him in the Spanish team.
+
+[6 - Débutant]
+Question: What is the official color of the San Antonio Spurs along with black ?
+A > Money *
+B > Red
+C > Blue
+D > Gold
+Anecdote: The red, white and blue of the Chapparals will be abandoned in favor of the black and silver which are still the colors of the club today.
+
+[7 - Débutant]
+Question: With which coach did Spurs win their first five titles ?
+A > Gregg Popovich *
+B > Larry Brown
+C > Sam Mitchell
+D > Byron Scott
+Anecdote: He received the Red Auerbach Award three times, trophy rewarding the NBA coach of the year, in 2003, 2012 and 2014.
+
+[8 - Débutant]
+Question: Who is the most skilled 3-point shooter in NBA history ?
+A > Steve Kerr *
+B > Ray Allen
+C > Tim Legler
+D > Glen Rice
+Anecdote: Kerr scored the game-winning shot in Game 6 of the 1997 NBA Finals against the Jazz on an assist from Michael Jordan.
+
+[9 - Débutant]
+Question: What is David Robinson's retired franchise jersey number ?
+A > 50 *
+B > 40
+C > 30
+D > 20
+Anecdote: On April 6, 2009, David Robinson was inducted into the NBA Basketball Hall of Fame, the Hall of Fame of North American basketball.
+
+[10 - Débutant]
+Question: Who is Spurs' highest scoring player with 26,496 points ?
+A > Tim Duncan *
+B > Kevin Willis
+C > Stephen Jackson
+D > Speedy Claxton
+Anecdote: Retired from the NBA in 2016, Tim Duncan was considered the best power forward of all time by SLAM magazine.
+
+[11 - Confirmé]
+Question: Which Argentina international has scored the most 3-pointers for Spurs ?
+A > Manu Ginobili *
+B > Omar Monza
+C > Patricio Garino
+D > Jorge Racca
+Anecdote: Perceived as one of the best non-American players to have played in the NBA, Manu Ginobili played a fast and intense game.
+
+[12 - Confirmé]
+Question: How did Spurs start the 2011-12 playoffs ?
+A > Sweep *
+B > Par
+C > Boogie
+D > Strike
+Anecdote: After four wins to zero, against the Utah Jazz, they won the same way in the conference semifinals against the Clippers.
+
+[13 - Confirmé]
+Question: How many titles did David Robinson win when he retired from the NBA ?
+A > Two *
+B > Three
+C > Four
+D > Five
+Anecdote: David Robinson will be NBA champion in 1999 and 2003 with the San Antonio Spurs, but also champion of the Western Conference.
+
+[14 - Confirmé]
+Question: Which former Spurs has agreed to give up his number 12 to LaMarcus Aldridge ?
+A > Bruce Bowen *
+B > Brent Barry
+C > Matt Bonner
+D > Robert Horry
+Anecdote: Although he is mainly known for his defensive qualities, Bruce Bowen was also an excellent player in attack.
+
+[15 - Confirmé]
+Question: Which Spurs player was nicknamed the Big Shot Rob ?
+A > Robert Horry *
+B > Sean Marks
+C > Glenn Robinson
+D > Bruce Bowen
+Anecdote: With seven NBA titles, Robert Horry was best known for his baskets scored at key moments in important games.
+
+[16 - Confirmé]
+Question: Who is the first Italian player to win an NBA title ?
+A > Marco Belinelli *
+B > Andrea Pecile
+C > Luca Garri
+D > Angelo Gigli
+Anecdote: During the 2011 European Championship, Italy managed to bring together 3 NBA players : Marco Belinelli, Danilo Gallinari and Andrea Bargnani.
+
+[17 - Confirmé]
+Question: In which room do Spurs now play at home ?
+A > ATT Center *
+B > Cow Palace
+C > Silverdome
+D > TD Garden
+Anecdote: Its capacity is 18,797 seats for basketball, 13,400 for ice hockey and a maximum of 17,444 seats for concerts.
+
+[18 - Confirmé]
+Question: What was the best season in Spurs history with 62 wins ?
+A > 1994-95 *
+B > 1996-97
+C > 1998-99
+D > 2000-01
+Anecdote: Favorites for the title, despite a good season, the Spurs will be beaten in the conference finals by the Houston Rockets.
+
+[19 - Confirmé]
+Question: Under what name was the Spurs franchise founded in 1967 ?
+A > Chaparrals *
+B > Capitols
+C > Squires
+D > Mavericks
+Anecdote: Eleven franchises participated in the first edition in 1968 : among these, only two teams kept the same name in the NBA.
+
+[20 - Confirmé]
+Question: Who had the best 3-point shooting percentage in 2010-11 ?
+A > Matt Bonner *
+B > Patrick Mills
+C > Bryn Forbes
+D > Marco Belinelli
+Anecdote: On January 6, 2017, Matt Bonner announced his retirement by retiring in an ironic and humorous way, after 11 seasons in San Antonio.
+
+[21 - Expert]
+Question: Who has held the position of coach for only one meeting ?
+A > Rex Hughes *
+B > Cliff Hagan
+C > Gregg Popovich
+D > Bob Hill
+Anecdote: Rex Hughes was born September 24, 1938 in Hermosa Beach, California and died May 9, 2016 in Nipomo, also California.
+
+[22 - Expert]
+Question: In which season did the Spurs win their first NBA title ?
+A > 1998-99 *
+B > 2000-01
+C > 2002-03
+D > 2004-05
+Anecdote: The San Antonio Spurs have been NBA champions five times : 1999, 2003, 2005, 2007 and 2014, with Gregg Popovich.
+
+[23 - Expert]
+Question: Which Hurricanes rookie was drafted in 2018 for $12 million ?
+A > Lonnie Walker *
+B > Kevin Huerter
+C > Aaron Holiday
+D > Robert Williams
+Anecdote: Measuring 1.96m for 93kg, born in Pennsylvania, Lonnie Walker is an American basketball player playing as a fullback.
+
+[24 - Expert]
+Question: Who was Gregg Popovich assistant to in 1988 before becoming a coach ?
+A > Larry Brown *
+B > Bob Weiss
+C > Bob Bass
+D > Jerry Tarkanian
+Anecdote: In thirty years of career, Larry Brown, renowned for imposing a collective style of play, has won more than 1,000 games in the ABA and the NBA.
+
+[25 - Expert]
+Question: How many wins did the Spurs have in the first NBA season ?
+A > 44 *
+B > 33
+C > 22
+D > 11
+Anecdote: For its first season, the franchise is playing in the playoffs, losing in the first round against the Boston Celtics on a sweep.
+
+[26 - Expert]
+Question: Who won the dunk contest in 1996 using the free throw technique ?
+A > Brent Barry *
+B > Steve Blake
+C > Travis Hansen
+D > Mario Austin
+Anecdote: Standing 2.01m tall, Brent Barry is the son of another famous player, Rick Barry, winner of the NBA Finals in 1975.
+
+[27 - Expert]
+Question: At Spurs, who replaced Tony Parker during the 2002-03 season ?
+A > Speedy Claxton *
+B > Norman Richardson
+C > Jamar Wilson
+D > Marqus Blakely
+Anecdote: In the summer of 2003, he was signed by the Golden State Warriors, who transferred him in February 2005 along with Dale Davis.
+
+[28 - Expert]
+Question: Who was sent to the San Antonio Spurs in exchange for Nando de Colo ?
+A > Austin Daye *
+B > Boris Diaw
+C > Tiago Splitter
+D > Damion James
+Anecdote: Playing as a strong winger, Austin Daye follows in the footsteps of his father, Darren Daye, who also played five seasons in the NBA.
+
+[29 - Expert]
+Question: How many consecutive wins did Spurs manage in 2013-14 ?
+A > 19 *
+B > 17
+C > 15
+D > 13
+Anecdote: Playing in the NBA Finals against the Miami Heat in a 2013 remake, the Spurs would win by four wins to one.
+
+[30 - Expert]
+Question: Which Frenchman won the NBA Finals with the Spurs in 2013-14 ?
+A > Boris Diaw *
+B > Laurent Sciarra
+C > Tony Dorsey
+D > Cyril Julian
+Anecdote: Able to evolve in each of the five basketball positions, Boris Diaw favors collective play over his personal statistics.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wer ist der einzige Spieler, der alle fünf Titel der Spurs gewonnen hat ?
+A > Tim Duncan *
+B > Bruce Bowen
+C > David Robinson
+D > Steve Kerr
+Anecdote: Tim Duncan spielte 19 Spielzeiten im Team der San Antonio Spurs, mit denen er fünf NBA-Meistertitel gewann.
+
+[2 - Débutant]
+Question: Welcher Kingpin wurde nach seiner Zeit bei der US Navy „Admiral“ genannt ?
+A > David Robinson *
+B > Gerard King
+C > Will Perdue
+D > Sean Elliott
+Anecdote: David Robinson ist einer der besten Center der Ligageschichte und gehört zu den Spielern, die ein Quadruple-Double erzielt haben.
+
+[3 - Débutant]
+Question: Wer ist der beste Passgeber der Spurs mit über 6.800 Assists ?
+A > Toni Parker *
+B > Paul Pierce
+C > Kobe Bryant
+D > Dwyane Wade
+Anecdote: Tony Parker wurde am Federal Center ausgebildet und begann seine Karriere 1999 bei Paris Basket Racing, bevor er 2001 eingezogen wurde.
+
+[4 - Débutant]
+Question: In welcher Konferenz spielen Spurs-Spieler ?
+A > Westen *
+B > Osten
+C > Norden
+D > Süden
+Anecdote: Das Franchise wurde 1967 als Dallas Chaparrals gegründet und war eines von elf Teams, die in der ersten Saison von ABA spielten.
+
+[5 - Débutant]
+Question: Welchen spanischen Spieler haben die Spurs im Juli 2016 unter Vertrag genommen ?
+A > Pau Gasol *
+B > Albert Miralles
+C > Josep Brunet
+D > Xavi Crespo
+Anecdote: Sein jüngerer Bruder Marc Gasol ist ebenfalls Profi-Basketballer in der NBA und spielt neben ihm im spanischen Team.
+
+[6 - Débutant]
+Question: Was ist neben Schwarz die offizielle Farbe der San Antonio Spurs ?
+A > Geld *
+B > Rot
+C > Blau
+D > Gold
+Anecdote: Das Rot, Weiß und Blau der Chapparals wird zugunsten von Schwarz und Silber aufgegeben, die noch heute die Farben des Clubs sind.
+
+[7 - Débutant]
+Question: Mit welchem Trainer gewannen die Spurs ihre ersten fünf Titel ?
+A > Gregg Popovich *
+B > Larry Brown
+C > Sam Mitchell
+D > Byron Scott
+Anecdote: 2003, 2012 und 2014 erhielt er dreimal den Red Auerbach Award, die Trophäe für den NBA-Trainer des Jahres.
+
+[8 - Débutant]
+Question: Wer ist der geschickteste 3-Punkte-Shooter in der NBA-Geschichte ?
+A > Steve Kerr *
+B > Ray Allen
+C > Tim Legler
+D > Glen Rice
+Anecdote: Kerr erzielte in Spiel 6 der NBA Finals 1997 den entscheidenden Schuss gegen den Jazz mit einer Vorlage von Michael Jordan.
+
+[9 - Débutant]
+Question: Wie lautet die Franchise-Trikotnummer von David Robinson ?
+A > 50 *
+B > 40
+C > 30
+D > 20
+Anecdote: Am 6. April 2009 wurde David Robinson in die NBA Basketball Hall of Fame, die Hall of Fame des nordamerikanischen Basketballs, aufgenommen.
+
+[10 - Débutant]
+Question: Wer ist mit 26.496 Punkten der erfolgreichste Spieler der Spurs ?
+A > Tim Duncan *
+B > Kevin Willis
+C > Stephen Jackson
+D > Speedy Claxton
+Anecdote: Tim Duncan, der 2016 aus der NBA ausgeschieden ist, wurde vom Magazin SLAM als der beste Power Forward aller Zeiten angesehen.
+
+[11 - Confirmé]
+Question: Welcher argentinische Nationalspieler hat die meisten 3-Punkte-Punkte für die Spurs erzielt ?
+A > Manu Ginobili *
+B > Omar Monza
+C > Patricio Garino
+D > Jorge Racca
+Anecdote: Manu Ginobili gilt als einer der besten nichtamerikanischen Spieler, die je in der NBA gespielt haben, und spielte ein schnelles und intensives Spiel.
+
+[12 - Confirmé]
+Question: Wie sind die Spurs in die Playoffs 2011/12 gestartet ?
+A > Sweep *
+B > Par
+C > Boogie
+D > Strike
+Anecdote: Nach vier Siegen zu null gegen die Utah Jazz gewannen sie auf die gleiche Weise im Conference-Halbfinale gegen die Clippers.
+
+[13 - Confirmé]
+Question: Wie viele Titel gewann David Robinson, als er sich aus der NBA zurückzog ?
+A > zwei *
+B > Drei
+C > Vier
+D > Fünf
+Anecdote: David Robinson wird mit den San Antonio Spurs 1999 und 2003 NBA-Champion, aber auch Champion der Western Conference.
+
+[14 - Confirmé]
+Question: Welcher ehemalige Spurs hat zugestimmt, seine Nummer 12 an LaMarcus Aldridge abzugeben ?
+A > Bruce Bowen *
+B > Brent Barry
+C > Matt Bonner
+D > Robert Horry
+Anecdote: Obwohl er vor allem für seine defensiven Qualitäten bekannt ist, war Bruce Bowen auch ein hervorragender Angriffsspieler.
+
+[15 - Confirmé]
+Question: Welcher Spurs-Spieler wurde Big Shot Rob genannt ?
+A > Robert Horry *
+B > Sean Marks
+C > Glenn Robinson
+D > Bruce Bowen
+Anecdote: Mit sieben NBA-Titeln war Robert Horry vor allem für seine Körbe bekannt, die er in Schlüsselmomenten wichtiger Spiele erzielte.
+
+[16 - Confirmé]
+Question: Wer ist der erste italienische Spieler, der einen NBA-Titel gewonnen hat ?
+A > Marco Belinelli *
+B > Andrea Pecile
+C > Luca Garri
+D > Angelo Gigli
+Anecdote: Während der Europameisterschaft 2011 gelang es Italien, 3 NBA-Spieler zusammenzubringen : Marco Belinelli, Danilo Gallinari und Andrea Bargnani.
+
+[17 - Confirmé]
+Question: In welchem Raum spielen die Spurs jetzt zu Hause ?
+A > ATT Center *
+B > Cow Palace
+C > Silverdome
+D > TD Garden
+Anecdote: Seine Kapazität beträgt 18.797 Sitzplätze für Basketball, 13.400 für Eishockey und maximal 17.444 Sitzplätze für Konzerte.
+
+[18 - Confirmé]
+Question: Was war mit 62 Siegen die beste Saison in der Geschichte der Spurs ?
+A > 1994-95 *
+B > 1996-97
+C > 1998-99
+D > 2000-01
+Anecdote: Als Titelfavoriten werden sich die Spurs trotz einer guten Saison im Conference-Finale den Houston Rockets geschlagen geben.
+
+[19 - Confirmé]
+Question: Unter welchem Namen wurde das Spurs-Franchise 1967 gegründet ?
+A > Chaparrals *
+B > Capitols
+C > Squires
+D > Mavericks
+Anecdote: An der ersten Ausgabe im Jahr 1968 nahmen elf Franchise-Unternehmen teil, von denen nur zwei Teams denselben Namen in der NBA behielten.
+
+[20 - Confirmé]
+Question: Wer hatte 2010-11 die beste 3-Punkte-Wurfquote ?
+A > Matt Bonner *
+B > Patrick Mills
+C > Bryn Forbes
+D > Marco Belinelli
+Anecdote: Am 6. Januar 2017 gab Matt Bonner seinen Rücktritt bekannt, indem er sich nach 11 Saisons in San Antonio auf ironische und humorvolle Weise zurückzog.
+
+[21 - Expert]
+Question: Wer hat die Position des Trainers nur für eine Sitzung inne ?
+A > Rex Hughes *
+B > Klippe Hagan
+C > Gregg Popovich
+D > Bob Hill
+Anecdote: Rex Hughes wurde am 24.
+
+[22 - Expert]
+Question: In welcher Saison gewannen die Spurs ihren ersten NBA-Titel ?
+A > 1998-99 *
+B > 2000-01
+C > 2002-03
+D > 2004-05
+Anecdote: Die San Antonio Spurs waren fünfmal NBA-Meister : 1999, 2003, 2005, 2007 und 2014 mit Gregg Popovich.
+
+[23 - Expert]
+Question: Welcher Hurricanes-Rookie wurde 2018 für 12 Millionen Dollar eingezogen ?
+A > Lonnie Walker *
+B > Kevin Huerter
+C > Aaron Holiday
+D > Robert Williams
+Anecdote: Lonnie Walker, 1,96 m groß und 93 kg schwer, wurde in Pennsylvania geboren und ist ein amerikanischer Basketballspieler, der als Außenverteidiger spielt.
+
+[24 - Expert]
+Question: Von wem war Gregg Popovich 1988 Assistent, bevor er Trainer wurde ?
+A > Larry Brown *
+B > Bob Weiss
+C > Bob Bass
+D > Jerry Tarkanian
+Anecdote: In dreißig Jahren Karriere hat Larry Brown, der dafür bekannt ist, einen kollektiven Spielstil durchzusetzen, mehr als 1.000 Spiele in der ABA und der NBA gewonnen.
+
+[25 - Expert]
+Question: Wie viele Siege hatten die Spurs in der ersten NBA-Saison ?
+A > 44 *
+B > 33
+C > 22
+D > 11
+Anecdote: In seiner ersten Saison spielt das Franchise in den Playoffs und verliert in der ersten Runde gegen die Boston Celtics mit einem Schlag.
+
+[26 - Expert]
+Question: Wer hat 1996 den Dunk-Contest mit der Freiwurftechnik gewonnen ?
+A > Brent Barry *
+B > Steve Blake
+C > Travis Hansen
+D > Mario Austin
+Anecdote: Brent Barry ist 2,01 m groß und der Sohn eines anderen berühmten Spielers, Rick Barry, Gewinner des NBA-Finals im Jahr 1975.
+
+[27 - Expert]
+Question: Wer ersetzte Tony Parker in der Saison 2002/03 bei den Spurs ?
+A > Speedy Claxton *
+B > Norman Richardson
+C > Jamar Wilson
+D > Marqus Blakely
+Anecdote: Im Sommer 2003 wurde er von den Golden State Warriors unter Vertrag genommen, die ihn im Februar 2005 zusammen mit Dale Davis transferierten.
+
+[28 - Expert]
+Question: Wer wurde im Austausch gegen Nando de Colo zu den San Antonio Spurs geschickt ?
+A > Austin Daye *
+B > Boris Diaw
+C > Tiago Splitter
+D > Damion James
+Anecdote: Als starker Flügelspieler tritt Austin Daye in die Fußstapfen seines Vaters Darren Daye, der ebenfalls fünf Saisons in der NBA spielte.
+
+[29 - Expert]
+Question: Wie viele Siege in Folge erzielten die Spurs 2013-14 ?
+A > 19 *
+B > 17
+C > 15
+D > 13
+Anecdote: Beim NBA-Finale gegen die Miami Heat in einem Remake von 2013 würden die Spurs mit vier Siegen zu einem gewinnen.
+
+[30 - Expert]
+Question: Welcher Franzose gewann 2013/14 mit den Spurs das NBA-Finale ?
+A > Boris Diaw *
+B > Laurent Sciarra
+C > Tony Dorsey
+D > Cyril Julian
+Anecdote: Boris Diaw kann sich auf jeder der fünf Basketballpositionen weiterentwickeln und zieht das kollektive Spiel seinen persönlichen Statistiken vor.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Quién es el único jugador en ganar los cinco títulos de los Spurs ?
+A > Tim Duncan *
+B > Bruce Bowen
+C > David Robinson
+D > Steve Kerr
+Anecdote: Tim Duncan jugó durante 19 temporadas en el equipo San Antonio Spurs con el que ganó cinco títulos de campeonato de la NBA.
+
+[2 - Débutant]
+Question: ¿Qué capo fue apodado el Almirante después de su tiempo en la Marina de los EE. UU. ?
+A > David Robinson *
+B > Gerard King
+C > Will Perdue
+D > Sean Elliott
+Anecdote: David Robinson es uno de los mejores centros en la historia de la liga y se encuentra entre los jugadores que han anotado un cuádruple-doble.
+
+[3 - Débutant]
+Question: ¿Quién es el mejor pasador de los Spurs con más de 6.800 asistencias ?
+A > Tony Parker *
+B > Paul Pierce
+C > Kobe Bryant
+D > Dwyane Wade
+Anecdote: Formado en el Centro Federal, Tony Parker comenzó su carrera en Paris Basket Racing en 1999 antes de ser reclutado en 2001.
+
+[4 - Débutant]
+Question: ¿En qué conferencia juegan los jugadores de los Spurs ?
+A > Oeste *
+B > Este
+C > Norte
+D > Sur
+Anecdote: Fundada en 1967 como Dallas Chaparrals, la franquicia fue uno de los once equipos que jugaron en la primera temporada de ABA.
+
+[5 - Débutant]
+Question: ¿Qué jugador español fichó el Spurs en julio de 2016 ?
+A > Pau Gasol *
+B > Albert Miralles
+C > Josep Brunet
+D > Xavi Crespo
+Anecdote: Su hermano menor, Marc Gasol, también es jugador profesional de baloncesto de la NBA y juega junto a él en la selección española.
+
+[6 - Débutant]
+Question: ¿Cuál es el color oficial de los San Antonio Spurs junto con el negro ?
+A > Dinero *
+B > rojo
+C > Azul
+D > Oro
+Anecdote: El rojo, el blanco y el azul de los Chapparals se abandonarán en favor del negro y el plateado, que siguen siendo los colores del club en la actualidad.
+
+[7 - Débutant]
+Question: ¿Con qué entrenador ganaron los Spurs sus primeros cinco títulos ?
+A > Gregg Popovich *
+B > Larry Brown
+C > Sam Mitchell
+D > Byron Scott
+Anecdote: Recibió en tres ocasiones el premio Red Auerbach, trofeo que premia al entrenador del año de la NBA, en 2003, 2012 y 2014.
+
+[8 - Débutant]
+Question: ¿Quién es el tirador de triples más habilidoso en la historia de la NBA ?
+A > Steve Kerr *
+B > Ray Allen
+C > Tim Legler
+D > Glen Rice
+Anecdote: Kerr anotó el tiro ganador en el Juego 6 de las Finales de la NBA de 1997 contra el Jazz con una asistencia de Michael Jordan.
+
+[9 - Débutant]
+Question: ¿Cuál es el número de camiseta de la franquicia retirada de David Robinson ?
+A > 50 *
+B > 40
+C > 30
+D > 20
+Anecdote: El 6 de abril de 2009, David Robinson fue incluido en el Salón de la Fama del Baloncesto de la NBA, el Salón de la Fama del baloncesto norteamericano.
+
+[10 - Débutant]
+Question: ¿Quién es el jugador más anotador de los Spurs con 26.496 puntos ?
+A > Tim Duncan *
+B > Kevin Willis
+C > Stephen Jackson
+D > Speedy Claxton
+Anecdote: Retirado de la NBA en 2016, Tim Duncan fue considerado el mejor ala-pívot de todos los tiempos por la revista SLAM.
+
+[11 - Confirmé]
+Question: ¿Qué internacional argentino ha anotado más triples para los Spurs ?
+A > Manu Ginóbili *
+B > Omar Monza
+C > Patricio Garino
+D > Jorge Racca
+Anecdote: Percibido como uno de los mejores jugadores no estadounidenses que ha jugado en la NBA, Manu Ginóbili jugó un partido rápido e intenso.
+
+[12 - Confirmé]
+Question: ¿Cómo comenzaron los Spurs los playoffs 2011-12 ?
+A > Sweep *
+B > Par
+C > Boogie
+D > Strike
+Anecdote: Tras cuatro victorias a cero, ante los Utah Jazz, vencieron de la misma forma en semifinales de conferencia ante los Clippers.
+
+[13 - Confirmé]
+Question: ¿Cuántos títulos ganó David Robinson cuando se retiró de la NBA ?
+A > Dos *
+B > Tres
+C > Cuatro
+D > Cinco
+Anecdote: David Robinson será campeón de la NBA en 1999 y 2003 con los San Antonio Spurs, pero también campeón de la Conferencia Oeste.
+
+[14 - Confirmé]
+Question: ¿Qué ex Spurs ha accedido a ceder su número 12 a LaMarcus Aldridge ?
+A > Bruce Bowen *
+B > Brent Barry
+C > Matt Bonner
+D > Robert Horry
+Anecdote: Aunque es conocido principalmente por sus cualidades defensivas, Bruce Bowen también fue un excelente jugador en ataque.
+
+[15 - Confirmé]
+Question: ¿Qué jugador de los Spurs fue apodado Big Shot Rob ?
+A > Robert Horry *
+B > Sean Marks
+C > Glenn Robinson
+D > Bruce Bowen
+Anecdote: Con siete títulos de la NBA, Robert Horry era mejor conocido por sus canastas anotadas en momentos clave de partidos importantes.
+
+[16 - Confirmé]
+Question: ¿Quién es el primer jugador italiano en ganar un título de la NBA ?
+A > Marco Belinelli *
+B > Andrea Pecile
+C > Luca Garri
+D > Angelo Gigli
+Anecdote: Durante el Campeonato de Europa de 2011, Italia logró reunir a 3 jugadores de la NBA : Marco Belinelli, Danilo Gallinari y Andrea Bargnani.
+
+[17 - Confirmé]
+Question: ¿En qué habitación juegan ahora los Spurs en casa ?
+A > ATT Center *
+B > Cow Palace
+C > Silverdome
+D > TD Garden
+Anecdote: Su capacidad es de 18.797 localidades para baloncesto, 13.400 para hockey sobre hielo y un máximo de 17.444 localidades para conciertos.
+
+[18 - Confirmé]
+Question: ¿Cuál fue la mejor temporada en la historia de los Spurs con 62 victorias ?
+A > 1994-95 *
+B > 1996-97
+C > 1998-99
+D > 2000-01
+Anecdote: Favoritos al título, a pesar de una buena temporada, los Spurs serán derrotados en la final de conferencia por los Houston Rockets.
+
+[19 - Confirmé]
+Question: ¿Con qué nombre se fundó la franquicia de los Spurs en 1967 ?
+A > Chaparrals *
+B > Capitols
+C > Squires
+D > Mavericks
+Anecdote: Once franquicias participaron en la primera edición en 1968 : entre estas, solo dos equipos mantuvieron el mismo nombre en la NBA.
+
+[20 - Confirmé]
+Question: ¿Quién tuvo el mejor porcentaje de tiros de 3 puntos en 2010-11 ?
+A > Matt Bonner *
+B > Patrick Mills
+C > Bryn Forbes
+D > Marco Belinelli
+Anecdote: El 6 de enero de 2017, Matt Bonner anunció su retiro retirándose de manera irónica y humorística, luego de 11 temporadas en San Antonio.
+
+[21 - Expert]
+Question: ¿Quién ha ocupado el cargo de entrenador durante un solo encuentro ?
+A > Rex Hughes *
+B > Acantilado Hagan
+C > Gregg Popovich
+D > Colina de Bob
+Anecdote: Rex Hughes nació el 24 de septiembre de 1938 en Hermosa Beach, California y murió el 9 de mayo de 2016 en Nipomo, también California.
+
+[22 - Expert]
+Question: ¿En qué temporada los Spurs ganaron su primer título de la NBA ?
+A > 1998-99 *
+B > 2000-01
+C > 2002-03
+D > 2004-05
+Anecdote: Los San Antonio Spurs han sido campeones de la NBA en cinco ocasiones : 1999, 2003, 2005, 2007 y 2014, con Gregg Popovich.
+
+[23 - Expert]
+Question: ¿Qué novato de los Hurricanes fue reclutado en 2018 por $12 millones ?
+A > Lonnie Walker *
+B > Kevin Huerter
+C > Aaron Holiday
+D > Robert Williams
+Anecdote: Con una altura de 1,96 m y 93 kg, nacido en Pensilvania, Lonnie Walker es un jugador de baloncesto estadounidense que juega como fullback.
+
+[24 - Expert]
+Question: ¿Quién fue asistente de Gregg Popovich en 1988 antes de convertirse en entrenador ?
+A > Larry Brown *
+B > Bob Weiss
+C > Bob Bass
+D > Jerry Tarkanian
+Anecdote: En treinta años de carrera, Larry Brown, reconocido por imponer un estilo de juego colectivo, ha ganado más de 1.000 partidos en la ABA y la NBA.
+
+[25 - Expert]
+Question: ¿Cuántas victorias tuvieron los Spurs en la primera temporada de la NBA ?
+A > 44 *
+B > 33
+C > 22
+D > 11
+Anecdote: Para su primera temporada, la franquicia está jugando en los playoffs, perdiendo en la primera ronda contra los Boston Celtics en una barrida.
+
+[26 - Expert]
+Question: ¿Quién ganó el concurso de volcadas en 1996 usando la técnica de tiros libres ?
+A > Brent Barry *
+B > Steve Blake
+C > Travis Hansen
+D > Mario Austin
+Anecdote: Con una altura de 2,01 m, Brent Barry es hijo de otro jugador famoso, Rick Barry, ganador de las Finales de la NBA en 1975.
+
+[27 - Expert]
+Question: En los Spurs, ¿quién reemplazó a Tony Parker durante la temporada 2002-03 ?
+A > Speedy Claxton *
+B > Norman Richardson
+C > Jamar Wilson
+D > Marqus Blakely
+Anecdote: En el verano de 2003, fue fichado por los Golden State Warriors, quienes lo transfirieron en febrero de 2005 junto con Dale Davis.
+
+[28 - Expert]
+Question: ¿Quién fue enviado a los San Antonio Spurs a cambio de Nando de Colo ?
+A > Austin Daye *
+B > Boris Diaw
+C > Tiago Splitter
+D > Damion James
+Anecdote: Jugando como un extremo fuerte, Austin Daye sigue los pasos de su padre, Darren Daye, quien también jugó cinco temporadas en la NBA.
+
+[29 - Expert]
+Question: ¿Cuántas victorias consecutivas lograron los Spurs en 2013-14 ?
+A > 19 *
+B > 17
+C > 15
+D > 13
+Anecdote: Jugando en las Finales de la NBA contra Miami Heat en una nueva versión de 2013, los Spurs ganarían por cuatro victorias a uno.
+
+[30 - Expert]
+Question: ¿Qué francés ganó las Finales de la NBA con los Spurs en 2013-14 ?
+A > Boris Diaw *
+B > Laurent Sciarra
+C > Tony Dorsey
+D > Cyril Julian
+Anecdote: Capaz de evolucionar en cada una de las cinco posiciones de baloncesto, Boris Diaw privilegia el juego colectivo sobre sus estadísticas personales.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Chi è l'unico giocatore ad aver vinto tutti e cinque i titoli degli Spurs ?
+A > Tim Duncan *
+B > Bruce Bowen
+C > david robinson
+D > Steve Kerr
+Anecdote: Tim Duncan ha giocato per 19 stagioni nella squadra dei San Antonio Spurs con cui ha vinto cinque titoli di campionato NBA.
+
+[2 - Débutant]
+Question: Quale boss è stato soprannominato l'Ammiraglio dopo il suo periodo nella Marina degli Stati Uniti ?
+A > David Robinson *
+B > Gerard King
+C > Will Perdue
+D > Sean Elliott
+Anecdote: David Robinson è uno dei migliori centri nella storia del campionato ed è tra i giocatori ad aver segnato una quadrupla doppia.
+
+[3 - Débutant]
+Question: Chi è il miglior passante degli Spurs con oltre 6.800 assist ?
+A > Tony Parker *
+B > Paul Pierce
+C > Kobe Bryant
+D > Dwyane Wade
+Anecdote: Formatosi al Federal Center, Tony Parker ha iniziato la sua carriera al Paris Basket Racing nel 1999 prima di essere arruolato nel 2001.
+
+[4 - Débutant]
+Question: In quale conferenza giocano i giocatori degli Spurs ?
+A > Ovest *
+B > Est
+C > Nord
+D > Sud
+Anecdote: Fondata nel 1967 come Dallas Chaparrals, la franchigia è stata una delle undici squadre a giocare nella prima stagione dell'ABA.
+
+[5 - Débutant]
+Question: Quale giocatore spagnolo ha ingaggiato gli Spurs a luglio 2016 ?
+A > Pau Gasol *
+B > Albert Miralles
+C > Josep Brunet
+D > Xavi Crespo
+Anecdote: Suo fratello minore, Marc Gasol, è anche un giocatore di basket professionista nella NBA e gioca al suo fianco nella squadra spagnola.
+
+[6 - Débutant]
+Question: Qual è il colore ufficiale dei San Antonio Spurs insieme al nero ?
+A > Denaro *
+B > Rosso
+C > Blu
+D > Oro
+Anecdote: Il rosso, il bianco e il blu dei Chapparals saranno abbandonati a favore del nero e dell'argento che sono ancora oggi i colori del club.
+
+[7 - Débutant]
+Question: Con quale allenatore gli Spurs hanno vinto i loro primi cinque titoli ?
+A > Gregg Popovich *
+B > Larry Brown
+C > Sam Mitchell
+D > Byron Scott
+Anecdote: Ha ricevuto tre volte il Red Auerbach Award, trofeo che premia l'allenatore NBA dell'anno, nel 2003, 2012 e 2014.
+
+[8 - Débutant]
+Question: Chi è il tiratore da 3 punti più abile nella storia della NBA ?
+A > Steve Kerr *
+B > Ray Allen
+C > Tim Legler
+D > Glen Rice
+Anecdote: Kerr ha segnato il tiro vincente in Gara 6 delle finali NBA del 1997 contro i Jazz su assist di Michael Jordan.
+
+[9 - Débutant]
+Question: Qual è il numero di maglia della franchigia in pensione di David Robinson ?
+A > 5 *
+B > 4
+C > 30
+D > 20
+Anecdote: Il 6 aprile 2009, David Robinson è stato inserito nella NBA Basketball Hall of Fame, la Hall of Fame del basket nordamericano.
+
+[10 - Débutant]
+Question: Chi è il giocatore con il punteggio più alto degli Spurs con 26.496 punti ?
+A > Tim Duncan *
+B > Kevin Willis
+C > Stephen Jackson
+D > Speedy Claxton
+Anecdote: Ritiratosi dalla NBA nel 2016, Tim Duncan è stato considerato il miglior attaccante di tutti i tempi dalla rivista SLAM.
+
+[11 - Confirmé]
+Question: Quale nazionale argentino ha segnato il maggior numero di triple per gli Spurs ?
+A > Manu Ginobili *
+B > Omar Monza
+C > Patricio Garino
+D > Jorge Racca
+Anecdote: Percepito come uno dei migliori giocatori non americani ad aver giocato in NBA, Manu Ginobili ha giocato una partita veloce e intensa.
+
+[12 - Confirmé]
+Question: In che modo gli Spurs hanno iniziato i playoff 2011-12 ?
+A > Sweep *
+B > Par
+C > Boogie
+D > Strike
+Anecdote: Dopo quattro vittorie a zero, contro gli Utah Jazz, hanno vinto allo stesso modo in semifinale di conference contro i Clippers.
+
+[13 - Confirmé]
+Question: Quanti titoli ha vinto David Robinson quando si è ritirato dalla NBA ?
+A > Due *
+B > Tre
+C > Quattro
+D > Cinque
+Anecdote: David Robinson sarà campione NBA nel 1999 e nel 2003 con i San Antonio Spurs, ma anche campione della Western Conference.
+
+[14 - Confirmé]
+Question: Quale ex Spurs ha accettato di cedere il suo numero 12 a LaMarcus Aldridge ?
+A > Bruce Bowen *
+B > Brent Barry
+C > Matt Bonner
+D > Robert Horry
+Anecdote: Sebbene sia principalmente noto per le sue qualità difensive, Bruce Bowen è stato anche un ottimo giocatore in attacco.
+
+[15 - Confirmé]
+Question: Quale giocatore degli Spurs è stato soprannominato Big Shot Rob ?
+A > Robert Horry *
+B > Sean Marks
+C > Glenn Robinson
+D > Bruce Bowen
+Anecdote: Con sette titoli NBA, Robert Horry era meglio conosciuto per i suoi canestri segnati nei momenti chiave delle partite importanti.
+
+[16 - Confirmé]
+Question: Chi è il primo giocatore italiano a vincere un titolo NBA ?
+A > Marco Belinelli *
+B > Andrea Pecile
+C > Luca Garri
+D > Angelo Gigli
+Anecdote: Durante il Campionato Europeo 2011, l'Italia è riuscita a riunire 3 giocatori NBA : Marco Belinelli, Danilo Gallinari e Andrea Bargnani.
+
+[17 - Confirmé]
+Question: In quale stanza giocano ora gli Spurs in casa ?
+A > ATT Center *
+B > Cow Palace
+C > Silverdome
+D > TD Garden
+Anecdote: La sua capienza è di 18.797 posti per il basket, 13.400 per l'hockey su ghiaccio e un massimo di 17.444 posti per i concerti.
+
+[18 - Confirmé]
+Question: Qual è stata la migliore stagione nella storia degli Spurs con 62 vittorie ?
+A > 1994-95 *
+B > 1996-97
+C > 1998-99
+D > 2000-01
+Anecdote: Favoriti per il titolo, nonostante una buona stagione, gli Spurs saranno battuti nelle finali di conference dagli Houston Rockets.
+
+[19 - Confirmé]
+Question: Con quale nome è stata fondata la franchigia degli Spurs nel 1967 ?
+A > Chaparrals *
+B > Capitols
+C > Squires
+D > Mavericks
+Anecdote: Alla prima edizione nel 1968 parteciparono undici franchigie : di queste, solo due mantennero lo stesso nome in NBA.
+
+[20 - Confirmé]
+Question: Chi ha avuto la migliore percentuale di tiri da 3 punti nel 2010-11 ?
+A > Matt Bonner *
+B > Patrick Mills
+C > Bryn Forbes
+D > Marco Belinelli
+Anecdote: Il 6 gennaio 2017, Matt Bonner ha annunciato il suo ritiro ritirandosi in modo ironico e umoristico, dopo 11 stagioni a San Antonio.
+
+[21 - Expert]
+Question: Chi ha ricoperto la carica di allenatore per un solo incontro ?
+A > Rex Hughes *
+B > Scogliera Hagan
+C > Gregg Popovich
+D > Bob Collina
+Anecdote: Rex Hughes è nato il 24 settembre 1938 a Hermosa Beach, in California ed è morto il 9 maggio 2016 a Nipomo, sempre in California.
+
+[22 - Expert]
+Question: In quale stagione gli Spurs hanno vinto il loro primo titolo NBA ?
+A > 1998-99 *
+B > 2000-01
+C > 2002-03
+D > 2004-05
+Anecdote: I San Antonio Spurs sono stati campioni NBA cinque volte : 1999, 2003, 2005, 2007 e 2014, con Gregg Popovich.
+
+[23 - Expert]
+Question: Quale debuttante di Hurricanes è stato arruolato nel 2018 per $ 12 milioni ?
+A > Lonnie Walker *
+B > Kevin Huerter
+C > Aaron Holiday
+D > Robert Williams
+Anecdote: Misurando 1,96 m per 93 kg, nato in Pennsylvania, Lonnie Walker è un giocatore di basket americano che gioca come terzino.
+
+[24 - Expert]
+Question: Di chi era assistente Gregg Popovich nel 1988 prima di diventare allenatore ?
+A > Larry Brown *
+B > Bob Weiss
+C > Bob Bass
+D > Jerry Tarkanian
+Anecdote: In trent'anni di carriera, Larry Brown, famoso per aver imposto uno stile di gioco collettivo, ha vinto più di 1.000 partite in ABA e NBA.
+
+[25 - Expert]
+Question: Quante vittorie hanno ottenuto gli Spurs nella prima stagione NBA ?
+A > 44 *
+B > 33
+C > 22
+D > 11
+Anecdote: Per la sua prima stagione, la franchigia sta giocando nei playoff, perdendo al primo turno contro i Boston Celtics in maniera netta.
+
+[26 - Expert]
+Question: Chi ha vinto la gara di schiacciate nel 1996 usando la tecnica del tiro libero ?
+A > Brent Barry *
+B > Steve Blake
+C > Travis Hansen
+D > Mario Austin
+Anecdote: Alto 2,01 m, Brent Barry è figlio di un altro famoso giocatore, Rick Barry, vincitore delle finali NBA nel 1975.
+
+[27 - Expert]
+Question: Agli Spurs, chi ha sostituito Tony Parker durante la stagione 2002-03 ?
+A > Speedy Claxton *
+B > Norman Richardson
+C > Jamar Wilson
+D > Marqus Blakely
+Anecdote: Nell'estate del 2003, è stato ingaggiato dai Golden State Warriors, che lo hanno trasferito nel febbraio 2005 insieme a Dale Davis.
+
+[28 - Expert]
+Question: Chi è stato mandato ai San Antonio Spurs in cambio di Nando de Colo ?
+A > Austin Daye *
+B > Boris Diaw
+C > Tiago Splitter
+D > Damion James
+Anecdote: Giocando come una forte ala, Austin Daye segue le orme di suo padre, Darren Daye, che ha anche giocato cinque stagioni nella NBA.
+
+[29 - Expert]
+Question: Quante vittorie consecutive hanno ottenuto gli Spurs nel 2013-14 ?
+A > 19 *
+B > 17
+C > 15
+D > 13
+Anecdote: Giocando nelle finali NBA contro i Miami Heat in un remake del 2013, gli Spurs avrebbero vinto per quattro vittorie a uno.
+
+[30 - Expert]
+Question: Quale francese ha vinto le finali NBA con gli Spurs nel 2013-14 ?
+A > Boris Diaw *
+B > Laurent Sciarra
+C > Tony Dorsey
+D > Cyril Julian
+Anecdote: In grado di evolversi in ciascuna delle cinque posizioni del basket, Boris Diaw preferisce il gioco collettivo alle sue statistiche personali.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wie is de enige speler die alle vijf de Spurs-titels heeft gewonnen ?
+A > Tim Duncan *
+B > Bruce Bowen
+C > David Robinson
+D > Steve Kerr
+Anecdote: Tim Duncan speelde 19 seizoenen in het San Antonio Spurs-team waarmee hij vijf NBA-kampioenstitels won.
+
+[2 - Débutant]
+Question: Welke kingpin kreeg de bijnaam de admiraal na zijn tijd bij de Amerikaanse marine ?
+A > David Robinson *
+B > Gerard King
+C > Will Perdue
+D > Sean Elliott
+Anecdote: David Robinson is een van de beste centra in de competitiegeschiedenis en behoort tot de spelers die een quadruple-double hebben gescoord.
+
+[3 - Débutant]
+Question: Wie is de toppasser van Spurs met meer dan 6.800 assists ?
+A > Tony Parker *
+B > Paul Pierce
+C > Kobe Bryant
+D > Dwyane Wade
+Anecdote: Tony Parker, opgeleid aan het Federal Center, begon zijn carrière in 1999 bij Paris Basket Racing voordat hij in 2001 werd opgeroepen.
+
+[4 - Débutant]
+Question: In welke conferentie spelen Spurs-spelers ?
+A > westen *
+B > Oosten
+C > Noord
+D > Zuid
+Anecdote: De franchise, opgericht in 1967 als de Dallas Chaparrals, was een van de elf teams die in het eerste seizoen van ABA speelden.
+
+[5 - Débutant]
+Question: Welke Spaanse speler heeft Spurs in juli 2016 getekend ?
+A > Paul Gasol *
+B > Albert Miralles
+C > Josep Brunet
+D > Xavi Crespo
+Anecdote: Zijn jongere broer, Marc Gasol, is ook een professionele basketbalspeler in de NBA en speelt naast hem in het Spaanse team.
+
+[6 - Débutant]
+Question: Wat is de officiële kleur van de San Antonio Spurs samen met zwart ?
+A > Geld *
+B > rood
+C > Blauw
+D > Goud
+Anecdote: Het rood, wit en blauw van de Chapparals zal worden verlaten ten gunste van zwart en zilver, wat nog steeds de kleuren van de club zijn.
+
+[7 - Débutant]
+Question: Met welke coach won Spurs hun eerste vijf titels ?
+A > Gregg Popovich *
+B > Larry Brown
+C > Sam Mitchell
+D > Byron Scott
+Anecdote: Hij ontving drie keer de Red Auerbach Award, een trofee die de NBA-coach van het jaar beloont, in 2003, 2012 en 2014.
+
+[8 - Débutant]
+Question: Wie is de meest bekwame 3-punts schutter in de geschiedenis van de NBA ?
+A > Steve Kerr *
+B > Ray Allen
+C > Tim Legler
+D > Glen Rice
+Anecdote: Kerr scoorde het winnende schot in Game 6 van de NBA Finals van 1997 tegen de Jazz op assist van Michael Jordan.
+
+[9 - Débutant]
+Question: Wat is het rugnummer van de gepensioneerde franchise van David Robinson ?
+A > 50 *
+B > 40
+C > 30
+D > 20
+Anecdote: Op 6 april 2009 werd David Robinson opgenomen in de NBA Basketball Hall of Fame, de Hall of Fame van het Noord-Amerikaanse basketbal.
+
+[10 - Débutant]
+Question: Wie is Spurs' hoogst scorende speler met 26.496 punten ?
+A > Tim Duncan *
+B > Kevin Willis
+C > Stephen Jackson
+D > Speedy Claxton
+Anecdote: Tim Duncan, die in 2016 met pensioen ging bij de NBA, werd door het tijdschrift SLAM beschouwd als de beste power forward aller tijden.
+
+[11 - Confirmé]
+Question: Welke Argentijnse international scoorde de meeste driepunters voor Spurs ?
+A > Manu Ginobili *
+B > Omar Monza
+C > Patricio Garino
+D > Jorge Racca
+Anecdote: Manu Ginobili wordt beschouwd als een van de beste niet-Amerikaanse spelers die ooit in de NBA hebben gespeeld en speelde een snel en intens spel.
+
+[12 - Confirmé]
+Question: Hoe begonnen Spurs aan de play-offs van 2011-2012 ?
+A > Sweep *
+B > Par
+C > Boogie
+D > Strike
+Anecdote: Na vier overwinningen tegen de Utah Jazz, wonnen ze op dezelfde manier in de halve finales van de conferentie tegen de Clippers.
+
+[13 - Confirmé]
+Question: Hoeveel titels won David Robinson toen hij stopte bij de NBA ?
+A > Twee *
+B > Drie
+C > Vier
+D > Vijf
+Anecdote: David Robinson wordt met de San Antonio Spurs in 1999 en 2003 NBA-kampioen, maar ook kampioen van de Western Conference.
+
+[14 - Confirmé]
+Question: Welke voormalige Spurs heeft ermee ingestemd zijn nummer 12 af te staan aan LaMarcus Aldridge ?
+A > Bruce Bowen *
+B > Brent Barry
+C > Matt Bonner
+D > Robert Horry
+Anecdote: Hoewel hij vooral bekend staat om zijn verdedigende kwaliteiten, was Bruce Bowen ook aanvallend een uitstekende speler.
+
+[15 - Confirmé]
+Question: Welke Spurs-speler kreeg de bijnaam de Big Shot Rob ?
+A > Robert Horry *
+B > Sean Marks
+C > Glenn Robinson
+D > Bruce Bowen
+Anecdote: Met zeven NBA-titels was Robert Horry vooral bekend om zijn doelpunten op sleutelmomenten in belangrijke wedstrijden.
+
+[16 - Confirmé]
+Question: Wie is de eerste Italiaanse speler die een NBA-titel wint ?
+A > Marco Belinelli *
+B > Andrea Pecile
+C > Luca Garri
+D > Angelo Gigli
+Anecdote: Tijdens het EK 2011 slaagde Italië erin om 3 NBA-spelers samen te brengen : Marco Belinelli, Danilo Gallinari en Andrea Bargnani.
+
+[17 - Confirmé]
+Question: In welke zaal spelen Spurs nu thuis ?
+A > ATT Center *
+B > Cow Palace
+C > Silverdome
+D > TD Garden
+Anecdote: De capaciteit is 18.797 zitplaatsen voor basketbal, 13.400 voor ijshockey en maximaal 17.444 zitplaatsen voor concerten.
+
+[18 - Confirmé]
+Question: Wat was het beste seizoen in de geschiedenis van de Spurs met 62 overwinningen ?
+A > 1994-95 *
+B > 1996-97
+C > 1998-99
+D > 2000-01
+Anecdote: Favorieten voor de titel, ondanks een goed seizoen, worden de Spurs in de conference finale verslagen door de Houston Rockets.
+
+[19 - Confirmé]
+Question: Onder welke naam werd de Spurs-franchise opgericht in 1967 ?
+A > Chaparrals *
+B > Capitols
+C > Squires
+D > Mavericks
+Anecdote: Elf franchises namen deel aan de eerste editie in 1968 : hiervan behielden slechts twee teams dezelfde naam in de NBA.
+
+[20 - Confirmé]
+Question: Wie had het beste 3-punts schietpercentage in 2010-11 ?
+A > Matt Bonner *
+B > Patrick Mills
+C > Bryn Forbes
+D > Marco Belinelli
+Anecdote: Op 6 januari 2017 kondigde Matt Bonner zijn pensionering aan door op een ironische en humoristische manier met pensioen te gaan, na 11 seizoenen in San Antonio.
+
+[21 - Expert]
+Question: Wie heeft slechts één vergadering de functie van coach vervuld ?
+A > Rex Hughes *
+B > Klif Hagan
+C > Gregg Popovich
+D > Bob Hill
+Anecdote: Rex Hughes werd geboren op 24 september 1938 in Hermosa Beach, Californië en stierf op 9 mei 2016 in Nipomo, ook Californië.
+
+[22 - Expert]
+Question: In welk seizoen wonnen de Spurs hun eerste NBA-titel ?
+A > 1998-99 *
+B > 2000-01
+C > 2002-03
+D > 2004-05
+Anecdote: De San Antonio Spurs zijn vijf keer NBA-kampioen geweest : 1999, 2003, 2005, 2007 en 2014, met Gregg Popovich.
+
+[23 - Expert]
+Question: Welke rookie van Hurricanes werd in 2018 opgeroepen voor $ 12 miljoen ?
+A > Lonnie Walker *
+B > Kevin Huerter
+C > Aaron Holiday
+D > Robert Willems
+Anecdote: Lonnie Walker, geboren in Pennsylvania, meet 1,96 m voor 93 kg en is een Amerikaanse basketballer die als vleugelverdediger speelt.
+
+[24 - Expert]
+Question: Van wie was Gregg Popovich assistent in 1988 voordat hij coach werd ?
+A > Larry Brown *
+B > Bob Weiss
+C > Bob Bass
+D > Jerry Tarkanian
+Anecdote: In dertig jaar carrière heeft Larry Brown, bekend om het opleggen van een collectieve speelstijl, meer dan 1.000 wedstrijden gewonnen in de ABA en de NBA.
+
+[25 - Expert]
+Question: Hoeveel overwinningen behaalden de Spurs in het eerste NBA-seizoen ?
+A > 44 *
+B > 33
+C > 22
+D > 11
+Anecdote: Voor het eerste seizoen speelt de franchise in de play-offs en verliest in de eerste ronde met een sweep van de Boston Celtics.
+
+[26 - Expert]
+Question: Wie won de dunkwedstrijd in 1996 met de vrije worptechniek ?
+A > Brent Barry *
+B > Steve Blake
+C > Travis Hansen
+D > Mario Austin
+Anecdote: Brent Barry is 2,01 m lang en is de zoon van een andere beroemde speler, Rick Barry, winnaar van de NBA Finals in 1975.
+
+[27 - Expert]
+Question: Wie verving bij Spurs Tony Parker tijdens het seizoen 2002-2003 ?
+A > Speedy Claxton *
+B > Norman Richardson
+C > Jamar Wilson
+D > Marqus Blakely
+Anecdote: In de zomer van 2003 werd hij gecontracteerd door de Golden State Warriors, die hem in februari 2005 samen met Dale Davis overbrachten.
+
+[28 - Expert]
+Question: Wie werd er naar de San Antonio Spurs gestuurd in ruil voor Nando de Colo ?
+A > Austin Daye *
+B > Boris Diaw
+C > Tiago Splitter
+D > Damion James
+Anecdote: Austin Daye speelt als een sterke vleugelspeler en treedt in de voetsporen van zijn vader, Darren Daye, die ook vijf seizoenen in de NBA speelde.
+
+[29 - Expert]
+Question: Hoeveel opeenvolgende overwinningen behaalde Spurs in 2013-2014 ?
+A > 19 *
+B > 17
+C > 15
+D > 13
+Anecdote: De Spurs speelden in de NBA-finale tegen de Miami Heat in een remake uit 2013 en wonnen met vier overwinningen tegen één.
+
+[30 - Expert]
+Question: Welke Fransman won de NBA Finals met de Spurs in 2013-14 ?
+A > Boris Diaw *
+B > Laurent Sciarra
+C > Tony Dorsey
+D > Cyril Julian
+Anecdote: In staat om te evolueren in elk van de vijf basketbalposities, geeft Boris Diaw de voorkeur aan collectief spel boven zijn persoonlijke statistieken.
+
+* = Bonne réponse

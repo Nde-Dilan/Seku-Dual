@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Géants du Web
+** [ Acteurs Internet d'envergure mondiale ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle entreprise a été créée dans le garage de la maison d'enfance de Steve Jobs ?
+A > Apple *
+B > Microsoft
+C > Logitech
+D > Netflix
+Anecdote: Selon un classement du magazine Fortune, Apple fut la société la plus admirée dans le monde consécutivement de 2006 à 2013.
+
+[2 - Débutant]
+Question: Quelle plateforme payante de location de logements de particuliers fut fondée en 2007 ?
+A > Airbnb *
+B > Hospitality
+C > Tripping
+D > Gloveler
+Anecdote: En mars 2017, à la suite de nouvelles levées de fonds, la valorisation de la plateforme Airbnb fut portée à 31 milliards de dollars.
+
+[3 - Débutant]
+Question: Quel réseau social fut d'abord réservé aux étudiants de l'université d'Harvard ?
+A > Facebook *
+B > LinkedIn
+C > Viadeo
+D > Yammer
+Anecdote: Troisième site web le plus visité au monde, Facebook a franchi en juin 2017 le nombre de deux milliards d'utilisateurs actifs.
+
+[4 - Débutant]
+Question: Quelle entreprise de 1998 s'est fait connaître par son moteur de recherche simplifié ?
+A > Google *
+B > Adobe
+C > Symantec
+D > Oracle
+Anecdote: Google s'est donné comme mission d'organiser l'information à l'échelle mondiale et de la rendre universellement accessible et utile.
+
+[5 - Débutant]
+Question: Quelle entreprise de Los Gatos propose des séries télévisées en flux continu sur Internet ?
+A > Netflix *
+B > Picasa
+C > Spotify
+D > Megaupload
+Anecdote: L'idée est venue à Reed Hastings d'une contrariété après avoir dû verser 40 dollars à la suite d'un film loué rendu trop tard.
+
+[6 - Débutant]
+Question: Sur quel réseau social de microblogage les messages sont-ils limités à 280 caractères ?
+A > Twitter *
+B > Friendster
+C > Edmodo
+D > Tumblr
+Anecdote: Le service est rapidement devenu populaire, jusqu'à réunir plus de 500 millions d'utilisateurs dans le monde fin février 2012.
+
+[7 - Débutant]
+Question: Quel site web de commerce électronique est basé sur le concept d'achat groupé ?
+A > Groupon *
+B > Shopify
+C > Yingo
+D > Vinted
+Anecdote: Groupon a acquis plusieurs sites qui étaient des sites de type achat groupé et qui opéraient hors des États-Unis.
+
+[8 - Débutant]
+Question: Quel site offre des avis et des conseils touristiques émanant de consommateurs ?
+A > TripAdvisor *
+B > Expedia
+C > Gray Line
+D > Carlson
+Anecdote: TripAdvisor possède une unité intitulée TripAdvisor for Business destinée à faciliter le contact des professionnels du tourisme.
+
+[9 - Débutant]
+Question: Quel service de partage de photos et de vidéos appartient à Facebook ?
+A > Instagram *
+B > Snapchat
+C > Flickr
+D > Picasa
+Anecdote: L'application Instagram fut fondée et lancée par l'Américain Kevin Systrom et le Brésilien Michel Mike Krieger en octobre 2010.
+
+[10 - Débutant]
+Question: Quel site web d'hébergement de vidéos a été racheté par Google en 2006 ?
+A > YouTube *
+B > Blip
+C > Cloudflare
+D > Vimeo
+Anecdote: Lorsqu'une personne regarde une vidéo, d'autres vidéos en rapport avec celle visionnée lui sont proposées à l'écran à droite.
+
+[11 - Confirmé]
+Question: Quelle entreprise fondée par Jeff Bezos avait pour spécialité initiale la vente de livres ?
+A > Amazon *
+B > Kapaza
+C > Booking
+D > Pixmania
+Anecdote: Jeff Bezos a déclaré avoir créé Amazon pour minimiser le regret qu'il aurait eu de ne pas avoir profité de la ruée vers Internet.
+
+[12 - Confirmé]
+Question: Quel service en ligne permet de payer avec un e-mail et un mot de passe ?
+A > PayPal *
+B > Stripe
+C > Payline
+D > Ingenico
+Anecdote: Les clients de PayPal ne sont pas protégés par les programmes de garantie des dépôts financiers du Luxembourg.
+
+[13 - Confirmé]
+Question: Quelle entreprise met en contact des conducteurs se mettant à votre service ?
+A > Uber *
+B > Udemy
+C > Uplay
+D > Unsplash
+Anecdote: Uber fait l'objet de nombreuses polémiques, en raison de débats sur ses pratiques, la concurrence déloyale et le travail dissimulé.
+
+[14 - Confirmé]
+Question: Quel annuaire Web fut créé par David Filo et Jerry Yang à l'université Stanford en 1994 ?
+A > Yahoo! *
+B > Lycos
+C > Bing
+D > AltaVista
+Anecdote: L'acronyme Yet Another Hierarchical Officious Oracle créé en avril 1994 est souvent cité comme signification de l'annuaire.
+
+[15 - Confirmé]
+Question: Quelle entreprise allemande gère un comparateur d'hôtels sur Internet ?
+A > Trivago *
+B > Kelkoo
+C > Liligo
+D > Next Impact
+Anecdote: En 2013, le groupe américain Expedia a racheté 60 % des parts de Trivago pour un montant total de 477 millions d'euros.
+
+[16 - Confirmé]
+Question: Quel réseau social fut racheté par Microsoft en 2016 pour 23 milliards d'euros ?
+A > LinkedIn *
+B > Palm
+C > Uber
+D > Verisign
+Anecdote: LinkedIn peut être utilisé pour tout ce qui concerne la vie professionnelle : travail, employeurs, prestataires et affaires.
+
+[17 - Confirmé]
+Question: Quelle appli de SMS est utilisée par un milliard de personnes ?
+A > WhatsApp *
+B > Gajim
+C > Spark
+D > Jabbin
+Anecdote: WhatsApp fut rachetée par Facebook en février 2014 pour environ 19 milliards de dollars, dont 15 milliards en actions Facebook.
+
+[18 - Confirmé]
+Question: Quel service de partage de copies de fichiers locaux a été co-fondé par Drew Houston ?
+A > Dropbox *
+B > MediaFire
+C > RapidShare
+D > Playbuzz
+Anecdote: Drew Houston aurait eu l'idée de Dropbox après avoir oublié à plusieurs reprises sa clé USB lorsqu'il était étudiant au MIT.
+
+[19 - Confirmé]
+Question: Quel site de réservation d'hébergement Pricelice.com a-t-elle racheté en 2005 ?
+A > Booking.com *
+B > TravelBird
+C > Agoda
+D > Jumia Travel
+Anecdote: Le site néerlandais, aujourd'hui décliné en 43 autres langues, a commencé comme une petite start-up à Enschede en 1996.
+
+[20 - Confirmé]
+Question: Quel site de ventes aux enchères a été créé par le Français Pierre Omidyar ?
+A > eBay *
+B > iBazar
+C > Aucland
+D > Artnet
+Anecdote: Porté par le boom d'Internet et du commerce électronique, le site eBay connaît un énorme succès depuis ses débuts.
+
+[21 - Expert]
+Question: Quel acronyme fut créé au milieu des années 2000 pour désigner les géants du Web ?
+A > GAFA *
+B > AJAX
+C > CMOS
+D > FIFO
+Anecdote: Ces sociétés partagent comme caractéristiques d'avoir créé de volumineuses bases d'utilisateurs et de rénover l'informatique.
+
+[22 - Expert]
+Question: Quel homme d'affaires chinois est devenu le premier marchand en ligne au monde ?
+A > Jack Ma *
+B > Gordon Wu
+C > Stanley Ho
+D > Victor Li
+Anecdote: Il a créé le site internet de commerce électronique Alibaba.com et est le président d'Alibaba Group, qui possède aliexpress.com.
+
+[23 - Expert]
+Question: Dans quel pays se trouve le siège social du service de streaming Spotify ?
+A > Suède *
+B > États-Unis
+C > Canada
+D > Japon
+Anecdote: Depuis septembre 2014, Spotify est disponible au Canada et au début de l'année suivante, sur PlayStation 3 et 4.
+
+[24 - Expert]
+Question: Avec qui Bill Gates a-t-il fondé en 1975 la multinationale informatique Microsoft ?
+A > Paul Allen *
+B > Steve Ballmer
+C > Satya Nadella
+D > Steve Jobs
+Anecdote: Les meilleures ventes historiques de Microsoft sont portées par le système d'exploitation Windows et la suite bureautique Office.
+
+[25 - Expert]
+Question: Quelle société chinoise à capital privé possède son siège social à Hangzhou ?
+A > Alibaba Group *
+B > Panguso
+C > Baidu
+D > NetEase
+Anecdote: En 2011, Alibaba Group et les filiales du chinois Jack Ma employaient plus de 22 000 personnes dans plus de 70 villes.
+
+[26 - Expert]
+Question: Laquelle de ces entreprises américaines était à l'origine spécialisée dans les routeurs ?
+A > Cisco Systems *
+B > Panda
+C > Symantec
+D > Intego
+Anecdote: L'implication de Cisco Systems dans la censure de l'internet chinois a donné lieu à des critiques à l'encontre de cette entreprise.
+
+[27 - Expert]
+Question: Quelle filiale s'occupe du développement et du marketing du navigateur Mozilla Firefox ?
+A > Mozilla Corporation *
+B > Cygnus Solutions
+C > Red Hat
+D > Sun Microsystems
+Anecdote: La quasi-totalité des employés de Mozilla sont payés par la Corporation. En août 2017, Mozilla totalise environ 1 200 employés.
+
+[28 - Expert]
+Question: Quelle société est le premier distributeur du système d'exploitation GNU/Linux ?
+A > Red Hat *
+B > Debian
+C > Fedora
+D > Ubuntu
+Anecdote: L'entreprise est principalement connue pour son produit Red Hat Enterprise Linux, un système d'exploitation destiné aux entreprises.
+
+[29 - Expert]
+Question: Lequel de ces anciens fournisseurs d'accès à Internet est américain ?
+A > AOL *
+B > Tiscali
+C > Infonie
+D > Wanadoo
+Anecdote: En septembre 2006, AOL a vendu son activité de fournisseur d'accès à Internet (FAI) au groupe Neuf Cegetel.
+
+[30 - Expert]
+Question: Quelle plate-forme de microblogage s'appuie principalement sur le reblogage ?
+A > Tumblr *
+B > Drupal
+C > Nucleus
+D > Ghost
+Anecdote: En mai 2013, Yahoo! a racheté Tumblr pour 1 milliard de dollars, Oath devenant la maison mère de Tumblr en juin 2017.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What business was started in the garage of Steve Jobs' childhood home ?
+A > Apple *
+B > Microsoft
+C > Logitech
+D > Netflix
+Anecdote: According to a Fortune magazine ranking, Apple was the most admired company in the world consecutively from 2006 to 2013.
+
+[2 - Débutant]
+Question: What paid platform for the rental of private homes was founded in 2007 ?
+A > Airbnb *
+B > Hospitality
+C > Tripping
+D > Gloveler
+Anecdote: In March 2017, following new fundraising, the valuation of the Airbnb platform was raised to $ 31 billion.
+
+[3 - Débutant]
+Question: Which social network was first reserved for students at Harvard University ?
+A > Facebook *
+B > LinkedIn
+C > Viadeo
+D > Yammer
+Anecdote: The third most visited website in the world, Facebook crossed the number of two billion active users in June 2017.
+
+[4 - Débutant]
+Question: Which company created in 1998 made itself known by its simplified search engine ?
+A > Google *
+B > Adobe
+C > Symantec
+D > Oracle
+Anecdote: Google's mission is to organize information on a global scale and make it universally accessible and useful.
+
+[5 - Débutant]
+Question: Which Los Gatos company offers streaming TV series on the Internet ?
+A > Netflix *
+B > Picasa
+C > Spotify
+D > Megaupload
+Anecdote: The idea came to Reed Hastings out of annoyance after having to pay $ 40 for a rented movie made too late.
+
+[6 - Débutant]
+Question: On which microblogging social network are posts limited to 280 characters ?
+A > Twitter *
+B > Friendster
+C > Edmodo
+D > Tumblr
+Anecdote: The service quickly became popular, reaching more than 500 million users worldwide at the end of February 2012.
+
+[7 - Débutant]
+Question: Which e-commerce website is based on the concept of group buying ?
+A > Groupon *
+B > Shopify
+C > Yingo
+D > Vinted
+Anecdote: Groupon acquired several sites that were group buy-type sites and that operated outside of the United States.
+
+[8 - Débutant]
+Question: What site offers tourist advice and advice from consumers ?
+A > TripAdvisor *
+B > Expedia
+C > Gray Line
+D > Carlson
+Anecdote: TripAdvisor has a unit called TripAdvisor for Business designed to facilitate contact for tourism professionals.
+
+[9 - Débutant]
+Question: Which photo and video sharing service belongs to Facebook ?
+A > Instagram *
+B > Snapchat
+C > Flickr
+D > Picasa
+Anecdote: The Instagram application was founded and launched by the American Kevin Systrom and the Brazilian Michel Mike Krieger in October 2010.
+
+[10 - Débutant]
+Question: Which video hosting website was bought by Google in 2006 ?
+A > YouTube *
+B > Blip
+C > Cloudflare
+D > Vimeo
+Anecdote: When a person watches a video, other videos related to the one viewed are displayed on the screen on the right.
+
+[11 - Confirmé]
+Question: What company founded by Jeff Bezos initially specialized in selling books ?
+A > Amazon *
+B > Kapaza
+C > Booking
+D > Pixmania
+Anecdote: Jeff Bezos said he created Amazon to play down any regret he would have had for not taking advantage of the internet rush.
+
+[12 - Confirmé]
+Question: Which online service allows you to pay with an email and password ?
+A > PayPal *
+B > Stripe
+C > Payline
+D > Ingenico
+Anecdote: PayPal customers are not protected by Luxembourg's financial deposit guarantee programs.
+
+[13 - Confirmé]
+Question: Which company puts in contact drivers providing transport services ?
+A > Uber *
+B > Asus
+C > Tesla
+D > Oppo
+Anecdote: Uber is the subject of much controversy, due to debates over its practices, unfair competition and undeclared work.
+
+[14 - Confirmé]
+Question: What web directory was created by David Filo and Jerry Yang at Stanford University in 1994 ?
+A > Yahoo! *
+B > Lycos
+C > Bing
+D > AltaVista
+Anecdote: The acronym Yet Another Hierarchical Official Oracle created in April 1994 is often cited as meaning of the directory.
+
+[15 - Confirmé]
+Question: Which German company manages a hotel comparator on the Internet ?
+A > Trivago *
+B > Kelkoo
+C > Liligo
+D > Next Impact
+Anecdote: In 2013, the American group Expedia bought back 60% of Trivago's shares for a total amount of 477 million euros.
+
+[16 - Confirmé]
+Question: Which social network was bought by Microsoft in 2016 for 23 billion euros ?
+A > LinkedIn *
+B > Palm
+C > Uber
+D > Verisign
+Anecdote: LinkedIn can be used for everything related to professional life : work, employers, contractors and business.
+
+[17 - Confirmé]
+Question: Which SMS app is used by a billion people every day ?
+A > WhatsApp *
+B > Gajim
+C > Spark
+D > Jabbin
+Anecdote: WhatsApp was bought by Facebook in February 2014 for around $ 19 billion, including $ 15 billion in Facebook shares.
+
+[18 - Confirmé]
+Question: What local file copy sharing service was co-founded by Drew Houston ?
+A > Dropbox *
+B > MediaFire
+C > RapidShare
+D > Playbuzz
+Anecdote: Drew Houston reportedly came up with the idea for Dropbox after repeatedly forgetting his USB drive when he was a student at MIT.
+
+[19 - Confirmé]
+Question: Which accommodation reservation site did Pricelice.com buy in 2005 ?
+A > Booking.com *
+B > TravelBird
+C > Agoda
+D > Jumia Travel
+Anecdote: The Dutch site, now available in 43 other languages, started as a small start-up in Enschede in 1996.
+
+[20 - Confirmé]
+Question: Which auction site was created by Frenchman Pierre Omidyar ?
+A > eBay *
+B > iBazaar
+C > Aucland
+D > Artnet
+Anecdote: Driven by the boom in the Internet and e-commerce, the eBay site has enjoyed enormous success since its inception.
+
+[21 - Expert]
+Question: What acronym appeared in the mid-2000s to designate the giants of the Web ?
+A > GAFA *
+B > AJAX
+C > CMOS
+D > FIFO
+Anecdote: These companies share the characteristics of having created large user bases and renovating IT.
+
+[22 - Expert]
+Question: Which Chinese businessman is known as the world's leading online merchant ?
+A > Jack Ma *
+B > Gordon Wu
+C > Stanley Ho
+D > Victor Li
+Anecdote: He created the Alibaba.com e-commerce website and is the President of Alibaba Group, who owns AliExpress.com.
+
+[23 - Expert]
+Question: In which country is the head office of the streaming service Spotify located ?
+A > Sweden *
+B > United States
+C > Canada
+D > Japan
+Anecdote: Since September 2014, Spotify has been available in Canada and at the start of the following year, on PlayStation 3 and 4.
+
+[24 - Expert]
+Question: With whom did Bill Gates found the multinational computer company Microsoft in 1975 ?
+A > Paul Allen *
+B > Steve Ballmer
+C > Satya Nadella
+D > Steve Jobs
+Anecdote: Microsoft's historic bestsellers are driven by the Windows operating system and the Office office suite.
+
+[25 - Expert]
+Question: Which Chinese privately owned company has its head office in Hangzhou ?
+A > Alibaba Group *
+B > Panguso
+C > Baidu
+D > NetEase
+Anecdote: In 2011, Alibaba Group and subsidiaries of Chinese Jack Ma employed more than 22,000 people in more than 70 cities.
+
+[26 - Expert]
+Question: Which of these American companies originally specialized in routers ?
+A > Cisco Systems *
+B > Panda
+C > Symantec
+D > Intego
+Anecdote: Cisco Systems' involvement in Chinese internet censorship has given rise to criticism of the company.
+
+[27 - Expert]
+Question: Which subsidiary is responsible for the development and marketing of the Mozilla Firefox browser ?
+A > Mozilla Corporation *
+B > Cygnus Solutions
+C > Red Hat
+D > Sun Microsystems
+Anecdote: Almost all Mozilla employees are paid by the corporation. In August 2017, Mozilla totals around 1,200 employees.
+
+[28 - Expert]
+Question: Which company is the leading distributor of the GNU / Linux operating system ?
+A > Red Hat *
+B > Debian
+C > Fedora
+D > Ubuntu
+Anecdote: The company is best known for its Red Hat Enterprise Linux product, an operating system for businesses.
+
+[29 - Expert]
+Question: Which of these former ISPs is American ?
+A > AOL *
+B > Tiscali
+C > Infonie
+D > Wanadoo
+Anecdote: In September 2006, AOL sold its Internet Service Provider (ISP) business to the Neuf Cegetel group.
+
+[30 - Expert]
+Question: Which microblogging platform primarily relies on blogging ?
+A > Tumblr *
+B > Drupal
+C > Nucleus
+D > Ghost
+Anecdote: In May 2013, Yahoo! Redeemed Tumblr for $ 1 billion, OATH becoming the Mother House of Tumblr in June 2017.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welches Geschäft wurde in der Garage von Steve Jobs' Elternhaus gegründet ?
+A > Apfel *
+B > Microsoft
+C > Logitech
+D > Netflix
+Anecdote: Laut einem Ranking der Zeitschrift Fortune war Apple von 2006 bis 2013 in Folge das meistbewunderte Unternehmen der Welt.
+
+[2 - Débutant]
+Question: Welche kostenpflichtige Plattform für die Vermietung von Eigenheimen wurde 2007 gegründet ?
+A > Airbnb *
+B > Gastfreundschaft
+C > Auslösen
+D > Gloveler
+Anecdote: Im März 2017 wurde die Bewertung der Airbnb-Plattform nach neuer Mittelbeschaffung auf 31 Milliarden US-Dollar angehoben.
+
+[3 - Débutant]
+Question: Welches soziale Netzwerk war ursprünglich für Studenten der Harvard University reserviert ?
+A > Facebook *
+B > LinkedIn
+C > Viadeo
+D > Yammer
+Anecdote: Facebook ist die drittmeistbesuchte Website der Welt und hat im Juni 2017 die Zahl von zwei Milliarden aktiven Nutzern überschritten.
+
+[4 - Débutant]
+Question: Welches 1998 gegründete Unternehmen hat sich durch seine vereinfachte Suchmaschine bekannt gemacht ?
+A > Google *
+B > Adobe
+C > Symantec
+D > Orakel
+Anecdote: Die Mission von Google ist es, Informationen auf globaler Ebene zu organisieren und universell zugänglich und nützlich zu machen.
+
+[5 - Débutant]
+Question: Welches Unternehmen in Los Gatos bietet Streaming-TV-Serien im Internet an ?
+A > Netflix *
+B > Picasa
+C > Spotify
+D > Megaupload
+Anecdote: Die Idee kam Reed Hastings aus Ärger, nachdem er 40 Dollar für einen zu spät gedrehten Leihfilm bezahlen musste.
+
+[6 - Débutant]
+Question: In welchem sozialen Microblogging-Netzwerk sind Beiträge auf 280 Zeichen beschränkt ?
+A > Twitter *
+B > Friendster
+C > Edmodo
+D > Tumblr
+Anecdote: Der Dienst wurde schnell populär und erreichte Ende Februar 2012 weltweit mehr als 500 Millionen Nutzer.
+
+[7 - Débutant]
+Question: Welche E-Commerce-Website basiert auf dem Konzept des Gruppenkaufs ?
+A > Groupon *
+B > Shopify
+C > Yingo
+D > Vinted
+Anecdote: Groupon erwarb mehrere Sites, bei denen es sich um Gruppenkauf-Sites handelte, die außerhalb der Vereinigten Staaten betrieben wurden.
+
+[8 - Débutant]
+Question: Welche Website bietet touristische Ratschläge und Ratschläge von Verbrauchern ?
+A > TripAdvisor *
+B > Expedia
+C > Graue Linie
+D > Carlson
+Anecdote: TripAdvisor hat eine Einheit namens TripAdvisor for Business, die Tourismusfachleuten den Kontakt erleichtern soll.
+
+[9 - Débutant]
+Question: Welcher Foto- und Video-Sharing-Dienst gehört zu Facebook ?
+A > Instagram *
+B > Snapchat
+C > Flickr
+D > Picasa
+Anecdote: Die Instagram-Anwendung wurde im Oktober 2010 von dem Amerikaner Kevin Systrom und dem Brasilianer Michel Mike Krieger gegründet und gestartet.
+
+[10 - Débutant]
+Question: Welche Video-Hosting-Website wurde 2006 von Google gekauft ?
+A > YouTube *
+B > Blip
+C > Cloudflare
+D > Vimeo
+Anecdote: Wenn sich eine Person ein Video ansieht, werden auf dem Bildschirm rechts andere Videos angezeigt, die sich auf das angesehene Video beziehen.
+
+[11 - Confirmé]
+Question: Welches von Jeff Bezos gegründete Unternehmen hat sich ursprünglich auf den Verkauf von Büchern spezialisiert ?
+A > Amazon *
+B > Kapaza
+C > Buchung
+D > Pixmania
+Anecdote: Jeff Bezos sagte, er habe Amazon gegründet, um das Bedauern herunterzuspielen, das er gehabt hätte, den Internet-Ansturm nicht genutzt zu haben.
+
+[12 - Confirmé]
+Question: Bei welchem Onlinedienst können Sie mit E-Mail und Passwort bezahlen ?
+A > PayPal *
+B > Stripe
+C > Payline
+D > Ingenico
+Anecdote: PayPal-Kunden sind nicht durch die luxemburgischen Einlagensicherungsprogramme geschützt.
+
+[13 - Confirmé]
+Question: Welches Unternehmen bringt Fahrer zusammen, die Transportdienstleistungen erbringen ?
+A > Über *
+B > Asus
+C > Tesla
+D > Oppo
+Anecdote: Uber ist aufgrund von Debatten über seine Praktiken, unlauterem Wettbewerb und nicht angemeldeter Erwerbstätigkeit Gegenstand vieler Kontroversen.
+
+[14 - Confirmé]
+Question: Welches Webverzeichnis wurde 1994 von David Filo und Jerry Yang an der Stanford University erstellt ?
+A > Yahoo! *
+B > Lycos
+C > Bing
+D > AltaVista
+Anecdote: Das Akronym Noch ein weiteres hierarchisches offizielles Oracle, das im April 1994 erstellt wurde, wird häufig als Bedeutung des Verzeichnisses genannt.
+
+[15 - Confirmé]
+Question: Welches deutsche Unternehmen führt einen Hotelvergleicher im Internet ?
+A > Trivago *
+B > Kelkoo
+C > Liligo
+D > Next Impact
+Anecdote: 2013 kaufte der amerikanische Konzern Expedia 60 % der Trivago-Aktien für insgesamt 477 Millionen Euro zurück.
+
+[16 - Confirmé]
+Question: Welches soziale Netzwerk wurde 2016 von Microsoft für 23 Milliarden Euro gekauft ?
+A > LinkedIn *
+B > Palm
+C > Über
+D > Verisign
+Anecdote: LinkedIn kann für alles verwendet werden, was mit dem Berufsleben zu tun hat : Arbeit, Arbeitgeber, Auftragnehmer und Geschäft.
+
+[17 - Confirmé]
+Question: Welche SMS-App wird täglich von einer Milliarde Menschen genutzt ?
+A > WhatsApp *
+B > Gajim
+C > Spark
+D > Jabbin
+Anecdote: WhatsApp wurde im Februar 2014 von Facebook für rund 19 Milliarden Dollar gekauft, davon 15 Milliarden Dollar in Facebook-Aktien.
+
+[18 - Confirmé]
+Question: Welcher lokale Dateikopie-Sharing-Dienst wurde von Drew Houston mitbegründet ?
+A > Dropbox *
+B > MediaFire
+C > RapidShare
+D > Playbuzz
+Anecdote: Drew Houston kam Berichten zufolge auf die Idee zu Dropbox, nachdem er während seines Studiums am MIT wiederholt sein USB-Laufwerk vergessen hatte.
+
+[19 - Confirmé]
+Question: Welche Unterkunftsreservierungsseite hat Pricelice.com 2005 gekauft ?
+A > Booking.com *
+B > TravelBird
+C > Agoda
+D > Jumia Travel
+Anecdote: Die niederländische Website, die jetzt in 43 weiteren Sprachen verfügbar ist, startete 1996 als kleines Start-up in Enschede.
+
+[20 - Confirmé]
+Question: Welche Auktionsseite wurde vom Franzosen Pierre Omidyar erstellt ?
+A > eBay *
+B > iBazaar
+C > Aucland
+D > Artnet
+Anecdote: Getrieben vom Boom des Internets und des E-Commerce hat die eBay-Site seit ihrer Gründung enormen Erfolg.
+
+[21 - Expert]
+Question: Welches Akronym tauchte Mitte der 2000er Jahre auf, um die Giganten des Webs zu bezeichnen ?
+A > GAFA *
+B > AJAX
+C > CMOS
+D > FIFO
+Anecdote: Diese Unternehmen teilen die Merkmale, dass sie große Benutzerbasen geschaffen haben und die IT renovieren.
+
+[22 - Expert]
+Question: Welcher chinesische Geschäftsmann gilt als der weltweit führende Online-Händler ?
+A > Jack Ma *
+B > Gordon Wu
+C > Stanley Ho
+D > Victor Li
+Anecdote: Er schuf die Website Alibaba.com E-Commerce und ist der Präsident der Alibaba Group, der Aliexpress.com besitzt.
+
+[23 - Expert]
+Question: In welchem Land befindet sich der Hauptsitz des Streamingdienstes Spotify ?
+A > Schweden *
+B > Vereinigte Staaten
+C > Kanada
+D > Japan
+Anecdote: Seit September 2014 ist Spotify in Kanada und Anfang des Folgejahres auf PlayStation 3 und 4 verfügbar.
+
+[24 - Expert]
+Question: Mit wem gründete Bill Gates 1975 den multinationalen Computerkonzern Microsoft ?
+A > Paul Allen *
+B > Steve Ballmer
+C > Satya Nadella
+D > Steve Jobs
+Anecdote: Die historischen Bestseller von Microsoft werden vom Windows-Betriebssystem und der Office-Suite Office angetrieben.
+
+[25 - Expert]
+Question: Welches chinesische Privatunternehmen hat seinen Hauptsitz in Hangzhou ?
+A > Alibaba-Gruppe *
+B > Panguso
+C > Baidu
+D > NetEase
+Anecdote: Im Jahr 2011 beschäftigten die Alibaba Group und Tochtergesellschaften des Chinesen Jack Ma mehr als 22.000 Mitarbeiter in mehr als 70 Städten.
+
+[26 - Expert]
+Question: Welches dieser amerikanischen Unternehmen hat sich ursprünglich auf Router spezialisiert ?
+A > Cisco-Systeme *
+B > Panda
+C > Symantec
+D > Intego
+Anecdote: Die Beteiligung von Cisco Systems an der chinesischen Internetzensur hat zu Kritik am Unternehmen geführt.
+
+[27 - Expert]
+Question: Welche Tochtergesellschaft ist für die Entwicklung und Vermarktung des Browsers Mozilla Firefox zuständig ?
+A > Mozilla Corporation *
+B > Cygnus-Lösungen
+C > Roter Hut
+D > Sonne Mikrosysteme
+Anecdote: Fast alle Mozilla-Mitarbeiter werden vom Unternehmen bezahlt. Im August 2017 setzt Mozilla rund 1.200 Mitarbeiter an.
+
+[28 - Expert]
+Question: Welches Unternehmen ist der führende Distributor des GNU/Linux-Betriebssystems ?
+A > Roter Hut *
+B > Debian
+C > Fedora
+D > Ubuntu
+Anecdote: Das Unternehmen ist vor allem für sein Produkt Red Hat Enterprise Linux bekannt, ein Betriebssystem für Unternehmen.
+
+[29 - Expert]
+Question: Welcher dieser ehemaligen ISPs ist Amerikaner ?
+A > AOL *
+B > Tiscali
+C > Infonie
+D > Wanadoo
+Anecdote: Im September 2006 verkaufte AOL sein Internet Service Provider (ISP)-Geschäft an die Neuf Cegetel-Gruppe.
+
+[30 - Expert]
+Question: Welche Microblogging-Plattform setzt hauptsächlich auf Bloggen ?
+A > Tumblr *
+B > Drupal
+C > Nucleus
+D > Ghost
+Anecdote: Im Mai 2013, Yahoo! Tumblr für 1 Milliarde US-Dollar eingelöst, wobei der Eid im Juni 2017 zum Mutterhaus von Tumblr wird.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué negocio se inició en el garaje de la casa de la infancia de Steve Jobs ?
+A > Apple *
+B > Microsoft
+C > Logitech
+D > Netflix
+Anecdote: Según un ranking de la revista Fortune, Apple fue la empresa más admirada del mundo de forma consecutiva de 2006 a 2013.
+
+[2 - Débutant]
+Question: ¿Qué plataforma de pago para el alquiler de viviendas particulares se fundó en 2007 ?
+A > Airbnb *
+B > Hospitalidad
+C > Tripping
+D > Gloveler
+Anecdote: En marzo de 2017, tras una nueva recaudación de fondos, la valoración de la plataforma Airbnb se elevó a 31.
+
+[3 - Débutant]
+Question: ¿Qué red social se reservó por primera vez para los estudiantes de la Universidad de Harvard ?
+A > Facebook *
+B > LinkedIn
+C > Viadeo
+D > Yammer
+Anecdote: Facebook, el tercer sitio web más visitado del mundo, superó la cifra de dos mil millones de usuarios activos en junio de 2017.
+
+[4 - Débutant]
+Question: ¿Qué empresa creada en 1998 se dio a conocer gracias a su motor de búsqueda simplificado ?
+A > Google *
+B > Adobe
+C > Symantec
+D > Oracle
+Anecdote: La misión de Google es organizar la información a escala global y hacerla universalmente accesible y útil.
+
+[5 - Débutant]
+Question: ¿Qué empresa de Los Gatos ofrece series de TV en streaming en Internet ?
+A > Netflix *
+B > Picasa
+C > Spotify
+D > Megaupload
+Anecdote: La idea le vino a Reed Hastings por molestia después de tener que pagar $ 40 por una película alquilada que se hizo demasiado tarde.
+
+[6 - Débutant]
+Question: ¿En qué red social de microblogging las publicaciones están limitadas a 280 caracteres ?
+A > Twitter *
+B > Friendster
+C > Edmodo
+D > Tumblr
+Anecdote: El servicio se popularizó rápidamente y llegó a más de 500 millones de usuarios en todo el mundo a finales de febrero de 2012.
+
+[7 - Débutant]
+Question: ¿Qué sitio web de comercio electrónico se basa en el concepto de compra grupal ?
+A > Groupon *
+B > Shopify
+C > Yingo
+D > Vinted
+Anecdote: Groupon adquirió varios sitios que eran sitios de tipo compra grupal y que operaban fuera de los Estados Unidos.
+
+[8 - Débutant]
+Question: ¿Qué sitio ofrece asesoramiento turístico y asesoramiento a los consumidores ?
+A > TripAdvisor *
+B > Expedia
+C > Gray Line
+D > Carlson
+Anecdote: TripAdvisor tiene una unidad llamada TripAdvisor for Business diseñada para facilitar el contacto de los profesionales del turismo.
+
+[9 - Débutant]
+Question: ¿Qué servicio para compartir fotos y videos pertenece a Facebook ?
+A > Instagram *
+B > Snapchat
+C > Flickr
+D > Picasa
+Anecdote: La aplicación de Instagram fue fundada y lanzada por el estadounidense Kevin Systrom y el brasileño Michel Mike Krieger en octubre de 2010.
+
+[10 - Débutant]
+Question: ¿Qué sitio web de alojamiento de vídeos compró Google en 2006 ?
+A > YouTube *
+B > Blip
+C > Cloudflare
+D > Vimeo
+Anecdote: Cuando una persona mira un video, otros videos relacionados con el visto se muestran en la pantalla de la derecha.
+
+[11 - Confirmé]
+Question: ¿Qué empresa fundada por Jeff Bezos se especializó inicialmente en la venta de libros ?
+A > Amazonas *
+B > Kapaza
+C > Reservas
+D > Pixmania
+Anecdote: Jeff Bezos dijo que creó Amazon para restar importancia a cualquier arrepentimiento que hubiera tenido por no aprovechar la fiebre de Internet.
+
+[12 - Confirmé]
+Question: ¿Qué servicio en línea le permite pagar con un correo electrónico y una contraseña ?
+A > PayPal *
+B > Stripe
+C > Payline
+D > Ingenico
+Anecdote: Los clientes de PayPal no están protegidos por los programas de garantía de depósitos financieros de Luxemburgo.
+
+[13 - Confirmé]
+Question: ¿Qué empresa agrupa a los conductores que prestan servicios de transporte ?
+A > Uber *
+B > Asus
+C > Tesla
+D > Oppo
+Anecdote: Uber es objeto de mucha controversia, debido a los debates sobre sus prácticas, la competencia desleal y el trabajo no declarado.
+
+[14 - Confirmé]
+Question: ¿Qué directorio web fue creado por David Filo y Jerry Yang en la Universidad de Stanford en 1994 ?
+A > Yahoo! *
+B > Lycos
+C > Bing
+D > AltaVista
+Anecdote: El acrónimo pero otro oráculo oficial jerárquico creado en abril de 1994 a menudo se cita como el significado del directorio.
+
+[15 - Confirmé]
+Question: ¿Qué empresa alemana gestiona un comparador de hoteles en Internet ?
+A > Trivago *
+B > Kelkoo
+C > Liligo
+D > Next Impact
+Anecdote: En 2013, el grupo estadounidense Expedia recompró el 60% de las acciones de Trivago por un importe total de 477 millones de euros.
+
+[16 - Confirmé]
+Question: ¿Qué red social compró Microsoft en 2016 por 23.000 millones de euros ?
+A > LinkedIn *
+B > Palm
+C > Uber
+D > Verisign
+Anecdote: LinkedIn se puede utilizar para todo lo relacionado con la vida profesional : trabajo, empleadores, contratistas y negocios.
+
+[17 - Confirmé]
+Question: ¿Qué aplicación de SMS utilizan mil millones de personas todos los días ?
+A > WhatsApp *
+B > Gajim
+C > Spark
+D > Jabbin
+Anecdote: Facebook compró WhatsApp en febrero de 2014 por alrededor de $ 19 mil millones, incluidos $ 15 mil millones en acciones de Facebook.
+
+[18 - Confirmé]
+Question: ¿Qué servicio local de intercambio de copias de archivos fue cofundado por Drew Houston ?
+A > Dropbox *
+B > MediaFire
+C > RapidShare
+D > Playbuzz
+Anecdote: Según los informes, a Drew Houston se le ocurrió la idea de Dropbox después de olvidar repetidamente su unidad USB cuando era estudiante en el MIT.
+
+[19 - Confirmé]
+Question: ¿Qué sitio de reserva de alojamiento compró Pricelice.com en 2005 ?
+A > Booking.com *
+B > TravelBird
+C > Agoda
+D > Jumia Travel
+Anecdote: El sitio holandés, ahora disponible en otros 43 idiomas, comenzó como una pequeña empresa en Enschede en 1996.
+
+[20 - Confirmé]
+Question: ¿Qué sitio de subastas fue creado por el francés Pierre Omidyar ?
+A > eBay *
+B > iBazaar
+C > Aucland
+D > Artnet
+Anecdote: Impulsado por el auge de Internet y el comercio electrónico, el sitio de eBay ha disfrutado de un enorme éxito desde sus inicios.
+
+[21 - Expert]
+Question: ¿Qué acrónimo apareció a mediados de la década de 2000 para designar a los gigantes de la Web ?
+A > GAFA *
+B > AJAX
+C > CMOS
+D > FIFO
+Anecdote: Estas empresas comparten las características de haber creado grandes bases de usuarios y renovar las TI.
+
+[22 - Expert]
+Question: ¿Qué empresario chino es conocido como el principal comerciante en línea del mundo ?
+A > Jack Ma *
+B > Gordon Wu
+C > Stanley Ho
+D > Victor Li
+Anecdote: Creó el sitio web de Alibaba.com e-Commerce y es el presidente de Alibaba Group, quien posee aliexpress.com.
+
+[23 - Expert]
+Question: ¿En qué país se encuentra la sede del servicio de streaming Spotify ?
+A > Suecia *
+B > Estados Unidos ","États-Unis
+C > Canadá
+D > Japón
+Anecdote: Desde septiembre de 2014, Spotify está disponible en Canadá y, a principios del año siguiente, en PlayStation 3 y 4.
+
+[24 - Expert]
+Question: ¿Con quién fundó Bill Gates la multinacional informática Microsoft en 1975 ?
+A > Paul Allen *
+B > Steve Ballmer
+C > Satya Nadella
+D > Steve Jobs
+Anecdote: Los éxitos de ventas históricos de Microsoft están impulsados por el sistema operativo Windows y la suite de oficina Office.
+
+[25 - Expert]
+Question: ¿Qué empresa privada china tiene su oficina central en Hangzhou ?
+A > Grupo Alibaba *
+B > Panguso
+C > Baidu
+D > NetEase
+Anecdote: En 2011, Alibaba Group y las filiales de Chinese Jack Ma emplearon a más de 22.000 personas en más de 70 ciudades.
+
+[26 - Expert]
+Question: ¿Cuáles de estas empresas estadounidenses se especializaron originalmente en enrutadores ?
+A > Cisco Systems *
+B > Panda
+C > Symantec
+D > Intego
+Anecdote: La participación de Cisco Systems en la censura china de Internet ha dado lugar a críticas a la empresa.
+
+[27 - Expert]
+Question: ¿Qué subsidiaria es responsable del desarrollo y marketing del navegador Mozilla Firefox ?
+A > Mozilla Corporation *
+B > Soluciones Cygnus
+C > Red Hat
+D > Sun Microsystems
+Anecdote: Casi todos los empleados de Mozilla son pagados por la Corporación. En agosto de 2017, Mozilla totaliza alrededor de 1,200 empleados.
+
+[28 - Expert]
+Question: ¿Qué empresa es el distribuidor líder del sistema operativo GNU / Linux ?
+A > Red Hat *
+B > Debian
+C > Fedora
+D > Ubuntu
+Anecdote: La compañía es mejor conocida por su producto Red Hat Enterprise Linux, un sistema operativo para empresas.
+
+[29 - Expert]
+Question: ¿Cuál de estos antiguos ISP es estadounidense ?
+A > AOL *
+B > Tiscali
+C > Infonie
+D > Wanadoo
+Anecdote: En septiembre de 2006, AOL vendió su negocio de proveedor de servicios de Internet (ISP) al grupo Neuf Cegetel.
+
+[30 - Expert]
+Question: ¿Qué plataforma de microblogging se basa principalmente en los blogs ?
+A > Tumblr *
+B > Drupal
+C > Nucleus
+D > Ghost
+Anecdote: En mayo de 2013, Yahoo! Reditó a Tumblr por $ 1 mil millones, juramento convirtiéndose en la Casa Madre de Tumblr en junio de 2017.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale attività è stata avviata nel garage della casa d'infanzia di Steve Jobs ?
+A > mela *
+B > Microsoft
+C > Logitech
+D > Netflix
+Anecdote: Secondo una classifica della rivista Fortune, Apple è stata l'azienda più ammirata al mondo consecutivamente dal 2006 al 2013.
+
+[2 - Débutant]
+Question: Quale piattaforma a pagamento per l'affitto di case private è stata fondata nel 2007 ?
+A > Airbnb *
+B > Ospitalità
+C > Inciampare
+D > Guantoni
+Anecdote: A marzo 2017, a seguito di una nuova raccolta fondi, la valutazione della piattaforma Airbnb è stata portata a 31 miliardi di dollari.
+
+[3 - Débutant]
+Question: Quale social network è stato riservato per primo agli studenti dell'Università di Harvard ?
+A > Facebook *
+B > LinkedIn
+C > Viadeo
+D > Yammer
+Anecdote: Il terzo sito web più visitato al mondo, Facebook ha superato i due miliardi di utenti attivi nel giugno 2017.
+
+[4 - Débutant]
+Question: Quale azienda creata nel 1998 si è fatta conoscere con il suo motore di ricerca semplificato ?
+A > Google *
+B > Adobe
+C > Symantec
+D > Oracolo
+Anecdote: La missione di Google è organizzare le informazioni su scala globale e renderle universalmente accessibili e utili.
+
+[5 - Débutant]
+Question: Quale compagnia di Los Gatos offre serie TV in streaming su Internet ?
+A > Netflix *
+B > Picasa
+C > Spotify
+D > Megaupload
+Anecdote: L'idea è venuta a Reed Hastings per il fastidio dopo aver dovuto pagare $ 40 per un film a noleggio fatto troppo tardi.
+
+[6 - Débutant]
+Question: Su quale social network di microblogging i post sono limitati a 280 caratteri ?
+A > Twitter *
+B > Friendster
+C > Edmodo
+D > Tumblr
+Anecdote: Il servizio è diventato rapidamente popolare, raggiungendo oltre 500 milioni di utenti in tutto il mondo alla fine di febbraio 2012.
+
+[7 - Débutant]
+Question: Quale sito di e-commerce si basa sul concetto di acquisto di gruppo ?
+A > Groupon *
+B > Shopify
+C > Yingo
+D > Vinted
+Anecdote: Groupon ha acquisito diversi siti che erano siti di tipo acquisto di gruppo e che operavano al di fuori degli Stati Uniti.
+
+[8 - Débutant]
+Question: Quale sito offre consigli turistici e consigli da parte dei consumatori ?
+A > TripAdvisor *
+B > Expedia
+C > Linea grigia
+D > Carlson
+Anecdote: TripAdvisor ha un'unità chiamata TripAdvisor for Business progettata per facilitare il contatto tra i professionisti del turismo.
+
+[9 - Débutant]
+Question: Quale servizio di condivisione di foto e video appartiene a Facebook ?
+A > Instagram *
+B > Snapchat
+C > Flickr
+D > Picasa
+Anecdote: L'applicazione Instagram è stata fondata e lanciata dall'americano Kevin Systrom e dal brasiliano Michel Mike Krieger nell'ottobre 2010.
+
+[10 - Débutant]
+Question: Quale sito di hosting video è stato acquistato da Google nel 2006 ?
+A > YouTube *
+B > Blip
+C > Cloudflare
+D > Vimeo
+Anecdote: Quando una persona guarda un video, sullo schermo a destra vengono visualizzati altri video relativi a quello visualizzato.
+
+[11 - Confirmé]
+Question: Quale azienda fondata da Jeff Bezos inizialmente era specializzata nella vendita di libri ?
+A > Amazon *
+B > Kapaza
+C > Prenotazione
+D > Pixmania
+Anecdote: Jeff Bezos ha affermato di aver creato Amazon per minimizzare qualsiasi rimpianto che avrebbe avuto per non aver approfittato della corsa a Internet.
+
+[12 - Confirmé]
+Question: Quale servizio online ti permette di pagare con email e password ?
+A > PayPal *
+B > Stripe
+C > Payline
+D > Ingenico
+Anecdote: I clienti PayPal non sono protetti dai programmi di garanzia dei depositi finanziari del Lussemburgo.
+
+[13 - Confirmé]
+Question: Quale azienda riunisce i conducenti che forniscono servizi di trasporto ?
+A > Uber *
+B > Asus
+C > Tesla
+D > Oppo
+Anecdote: Uber è oggetto di molte controversie, a causa di dibattiti sulle sue pratiche, concorrenza sleale e lavoro sommerso.
+
+[14 - Confirmé]
+Question: Quale directory web è stata creata da David Filo e Jerry Yang alla Stanford University nel 1994 ?
+A > Yahoo! *
+B > Lycos
+C > Bing
+D > AltaVista
+Anecdote: L'acronimo ancora un altro oracolo ufficiale gerarchico creato nell'aprile 1994 è spesso citato come significato della directory.
+
+[15 - Confirmé]
+Question: Quale azienda tedesca gestisce un comparatore di hotel su Internet ?
+A > Trivago *
+B > Kelkoo
+C > Liligo
+D > Next Impact
+Anecdote: Nel 2013, il gruppo americano Expedia ha riacquistato il 60% delle azioni di Trivago per un importo complessivo di 477 milioni di euro.
+
+[16 - Confirmé]
+Question: Quale social è stato acquistato da Microsoft nel 2016 per 23 miliardi di euro ?
+A > LinkedIn *
+B > Palm
+C > Uber
+D > Verisign
+Anecdote: LinkedIn può essere utilizzato per tutto ciò che riguarda la vita professionale : lavoro, datori di lavoro, appaltatori e affari.
+
+[17 - Confirmé]
+Question: Quale app SMS viene utilizzata da un miliardo di persone ogni giorno ?
+A > WhatsApp *
+B > Gajim
+C > Spark
+D > Jabbin
+Anecdote: WhatsApp è stata acquistata da Facebook nel febbraio 2014 per circa 19 miliardi di dollari, di cui 15 miliardi di dollari in azioni Facebook.
+
+[18 - Confirmé]
+Question: Quale servizio di condivisione di copie di file locale è stato co-fondato da Drew Houston ?
+A > Dropbox *
+B > MediaFire
+C > RapidShare
+D > Playbuzz
+Anecdote: Secondo quanto riferito, Drew Houston ha avuto l'idea di Dropbox dopo aver dimenticato ripetutamente la sua unità USB quando era studente al MIT.
+
+[19 - Confirmé]
+Question: Quale sito di prenotazione di alloggi ha acquistato Pricelice.com nel 2005 ?
+A > Booking.com *
+B > TravelBird
+C > Agoda
+D > Jumia Travel
+Anecdote: Il sito olandese, ora disponibile in altre 43 lingue, è iniziato come una piccola start-up a Enschede nel 1996.
+
+[20 - Confirmé]
+Question: Quale sito di aste è stato creato dal francese Pierre Omidyar ?
+A > eBay *
+B > iBazaar
+C > Aucland
+D > Artnet
+Anecdote: Spinto dal boom di Internet e dell'e-commerce, il sito eBay ha riscosso un enorme successo sin dal suo inizio.
+
+[21 - Expert]
+Question: Quale acronimo è apparso a metà degli anni 2000 per designare i colossi del web ?
+A > GAFA *
+B > AJAX
+C > CMOS
+D > FIFO
+Anecdote: Queste aziende condividono le caratteristiche di aver creato grandi basi di utenti e di rinnovare l'IT.
+
+[22 - Expert]
+Question: Quale uomo d'affari cinese è conosciuto come il principale commerciante online del mondo ?
+A > Jack Ma *
+B > Gordon Wu
+C > Stanley Ho
+D > Victor Li
+Anecdote: Ha creato il sito di Alibaba.com e-Commerce ed è il presidente del gruppo Alibaba, che possiede AliExpress.com.
+
+[23 - Expert]
+Question: In quale paese si trova la sede del servizio di streaming Spotify ?
+A > Svezia *
+B > Stati Uniti
+C > Canada
+D > Giappone
+Anecdote: Da settembre 2014, Spotify è disponibile in Canada e all'inizio dell'anno successivo, su PlayStation 3 e 4.
+
+[24 - Expert]
+Question: Con chi Bill Gates ha fondato la multinazionale di computer Microsoft nel 1975 ?
+A > Paul Allen *
+B > Steve Ballmer
+C > Satya Nadella
+D > Steve Jobs
+Anecdote: I bestseller storici di Microsoft sono guidati dal sistema operativo Windows e dalla suite Office Office.
+
+[25 - Expert]
+Question: Quale azienda cinese di proprietà privata ha sede a Hangzhou ?
+A > Gruppo Alibaba *
+B > Panguso
+C > Baidu
+D > NetEase
+Anecdote: Nel 2011, Alibaba Group e le filiali della cinese Jack Ma hanno impiegato più di 22.000 persone in più di 70 città.
+
+[26 - Expert]
+Question: Quale di queste aziende americane era originariamente specializzata in router ?
+A > Sistemi Cisco *
+B > Panda
+C > Symantec
+D > Intego
+Anecdote: Il coinvolgimento di Cisco Systems nella censura di Internet cinese ha suscitato critiche nei confronti dell'azienda.
+
+[27 - Expert]
+Question: Quale filiale è responsabile dello sviluppo e della commercializzazione del browser Mozilla Firefox ?
+A > Mozilla Corporation *
+B > Soluzioni Cygnus
+C > Cappello Rosso
+D > Microsistemi solari
+Anecdote: Quasi tutti i dipendenti di Mozilla sono pagati dalla società. Nell'agosto 2017, Mozilla totalizza circa 1.200 dipendenti.
+
+[28 - Expert]
+Question: Quale azienda è il principale distributore del sistema operativo GNU/Linux ?
+A > Cappello Rosso *
+B > Debian
+C > Fedora
+D > Ubuntu
+Anecdote: L'azienda è nota soprattutto per il suo prodotto Red Hat Enterprise Linux, un sistema operativo per le aziende.
+
+[29 - Expert]
+Question: Quale di questi ex ISP è americano ?
+A > AOL *
+B > Tiscali
+C > Infonie
+D > Wanadoo
+Anecdote: Nel settembre 2006, AOL ha venduto la sua attività di provider di servizi Internet (ISP) al gruppo Neuf Cegetel.
+
+[30 - Expert]
+Question: Quale piattaforma di microblogging si basa principalmente sui blog ?
+A > Tumblr *
+B > Drupal
+C > Nucleus
+D > Ghost
+Anecdote: A maggio 2013, Yahoo! Tumblr riscattato per $ 1 miliardo, giuramento che diventa la casa madre del Tumblr nel giugno 2017.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welk bedrijf werd gestart in de garage van het ouderlijk huis van Steve Jobs ?
+A > Appel *
+B > Microsoft
+C > Logitech
+D > Netflix
+Anecdote: Volgens een ranglijst van Fortune Magazine was Apple van 2006 tot 2013 achtereenvolgens het meest bewonderde bedrijf ter wereld.
+
+[2 - Débutant]
+Question: Welk betaald platform voor de verhuur van particuliere woningen is in 2007 opgericht ?
+A > Airbnb *
+B > Gastvrijheid
+C > Struikelen
+D > Handschoen
+Anecdote: In maart 2017 werd, na nieuwe fondsenwerving, de waardering van het Airbnb-platform verhoogd naar $ 31 miljard.
+
+[3 - Débutant]
+Question: Welk sociaal netwerk was eerst gereserveerd voor studenten van Harvard University ?
+A > Facebook *
+B > LinkedIn
+C > Viadeo
+D > Yammer
+Anecdote: De op twee na meest bezochte website ter wereld, Facebook passeerde in juni 2017 het aantal van twee miljard actieve gebruikers.
+
+[4 - Débutant]
+Question: Welk bedrijf dat in 1998 werd opgericht, maakte zich bekend door zijn vereenvoudigde zoekmachine ?
+A > Google *
+B > Adobe
+C > Symantec
+D > Orakel
+Anecdote: De missie van Google is om informatie op wereldwijde schaal te organiseren en universeel toegankelijk en bruikbaar te maken.
+
+[5 - Débutant]
+Question: Welk bedrijf in Los Gatos biedt streaming tv-series op internet aan ?
+A > Netflix *
+B > Picasa
+C > Spotify
+D > Mega-upload
+Anecdote: Het idee kwam bij Reed Hastings uit ergernis nadat hij $ 40 moest betalen voor een te laat gemaakte gehuurde film.
+
+[6 - Débutant]
+Question: Op welk sociaal microblogging-netwerk zijn berichten beperkt tot 280 tekens ?
+A > Twitter *
+B > Friendster
+C > Edmodo
+D > Tumblr
+Anecdote: De dienst werd snel populair en bereikte eind februari 2012 meer dan 500 miljoen gebruikers wereldwijd.
+
+[7 - Débutant]
+Question: Welke e-commerce website is gebaseerd op het concept van groepsaankopen ?
+A > Groupon *
+B > Shopify
+C > Yingo
+D > Vinted
+Anecdote: Groupon verwierf verschillende sites die sites van het type groepsaankoop waren en die buiten de Verenigde Staten opereerden.
+
+[8 - Débutant]
+Question: Welke site biedt toeristisch advies en advies van consumenten ?
+A > TripAdvisor *
+B > Expedia
+C > Grijze lijn
+D > Carlson
+Anecdote: TripAdvisor heeft een unit genaamd TripAdvisor for Business die is ontworpen om het contact voor toerismeprofessionals te vergemakkelijken.
+
+[9 - Débutant]
+Question: Welke service voor het delen van foto's en video's is van Facebook ?
+A > Instagram *
+B > Snapchat
+C > Flickr
+D > Picasa
+Anecdote: De Instagram-applicatie is in oktober 2010 opgericht en gelanceerd door de Amerikaan Kevin Systrom en de Braziliaan Michel Mike Krieger.
+
+[10 - Débutant]
+Question: Welke videohostingwebsite is in 2006 door Google gekocht ?
+A > YouTube *
+B > Blip
+C > Cloudflare
+D > Vimeo
+Anecdote: Wanneer een persoon een video bekijkt, worden andere video's die gerelateerd zijn aan de bekeken video weergegeven op het scherm aan de rechterkant.
+
+[11 - Confirmé]
+Question: Welk bedrijf, opgericht door Jeff Bezos, specialiseerde zich aanvankelijk in de verkoop van boeken ?
+A > Amazone *
+B > Kapaza
+C > Boeking
+D > Pixmania
+Anecdote: Jeff Bezos zei dat hij Amazon heeft opgericht om eventuele spijt te bagatelliseren die hij zou hebben gehad omdat hij niet had geprofiteerd van de internetdrukte.
+
+[12 - Confirmé]
+Question: Met welke online service kunt u betalen met een e-mail en wachtwoord ?
+A > PayPal *
+B > Stripe
+C > Payline
+D > Ingenico
+Anecdote: PayPal-klanten worden niet beschermd door de Luxemburgse financiële depositogarantieprogramma's.
+
+[13 - Confirmé]
+Question: Welk bedrijf brengt chauffeurs samen die transportdiensten aanbieden ?
+A > Uber *
+B > Asus
+C > Tesla
+D > Oppo
+Anecdote: Uber is het onderwerp van veel controverse als gevolg van debatten over zijn praktijken, oneerlijke concurrentie en zwartwerk.
+
+[14 - Confirmé]
+Question: Welke webdirectory is in 1994 gemaakt door David Filo en Jerry Yang aan de Stanford University ?
+A > Yahoo! *
+B > Lycos
+C > Bing
+D > AltaVista
+Anecdote: Het acroniem en nog een ander hiërarchisch officieel Oracle gemaakt in april 1994 wordt vaak als betekenis van de map geciteerd.
+
+[15 - Confirmé]
+Question: Welk Duits bedrijf beheert een hotelvergelijker op internet ?
+A > Trivago *
+B > Kelkoo
+C > Liligo
+D > Next Impact
+Anecdote: In 2013 kocht de Amerikaanse groep Expedia 60% van de aandelen van Trivago terug voor een totaalbedrag van 477 miljoen euro.
+
+[16 - Confirmé]
+Question: Welk sociaal netwerk werd in 2016 door Microsoft gekocht voor 23 miljard euro ?
+A > LinkedIn *
+B > Palm
+C > Uber
+D > Verisign
+Anecdote: LinkedIn kan worden gebruikt voor alles wat met het professionele leven te maken heeft : werk, werkgevers, aannemers en zaken.
+
+[17 - Confirmé]
+Question: Welke sms-app wordt dagelijks door een miljard mensen gebruikt ?
+A > WhatsApp *
+B > Gajim
+C > Spark
+D > Jabbin
+Anecdote: WhatsApp werd in februari 2014 door Facebook gekocht voor ongeveer $ 19 miljard, inclusief $ 15 miljard aan Facebook-aandelen.
+
+[18 - Confirmé]
+Question: Welke lokale service voor het delen van bestanden is mede opgericht door Drew Houston ?
+A > Dropbox *
+B > MediaFire
+C > RapidShare
+D > Playbuzz
+Anecdote: Drew Houston kwam naar verluidt op het idee voor Dropbox nadat hij herhaaldelijk zijn USB-stick was vergeten toen hij student was aan het MIT.
+
+[19 - Confirmé]
+Question: Welke accommodatiereserveringssite heeft Pricelic.com in 2005 gekocht ?
+A > Booking.com *
+B > TravelBird
+C > Agoda
+D > Jumia Travel
+Anecdote: De Nederlandse site, nu beschikbaar in 43 andere talen, begon in 1996 als een kleine start-up in Enschede.
+
+[20 - Confirmé]
+Question: Welke veilingsite is gemaakt door de Fransman Pierre Omidyar ?
+A > eBay *
+B > iBazaar
+C > Aucland
+D > Artnet
+Anecdote: Gedreven door de hausse in internet en e-commerce, heeft de eBay-site sinds de oprichting enorm veel succes gekend.
+
+[21 - Expert]
+Question: Welk acroniem verscheen in het midden van de jaren 2000 om de reuzen van het web aan te duiden ?
+A > GAFA *
+B > Ajax
+C > CMOS
+D > FIFO
+Anecdote: Deze bedrijven delen de kenmerken van het creëren van grote gebruikersgroepen en het renoveren van IT.
+
+[22 - Expert]
+Question: Welke Chinese zakenman staat bekend als's werelds grootste online handelaar ?
+A > Jack Ma *
+B > Gordon Wu
+C > Stanley Ho
+D > Victor Li
+Anecdote: Hij creëerde de Alibaba.com e-commerce-website en is de president van Alibaba Group, die AliExpress.com bezit.
+
+[23 - Expert]
+Question: In welk land is het hoofdkantoor van de streamingdienst Spotify gevestigd ?
+A > Zweden *
+B > Verenigde Staten
+C > Canada
+D > Japan
+Anecdote: Sinds september 2014 is Spotify beschikbaar in Canada en begin volgend jaar ook op PlayStation 3 en 4.
+
+[24 - Expert]
+Question: Met wie richtte Bill Gates in 1975 het multinationale computerbedrijf Microsoft op ?
+A > Paul Allen *
+B > Steve Ballmer
+C > Satya Nadella
+D > Steve Jobs
+Anecdote: De historische bestsellers van Microsoft worden aangedreven door het Windows-besturingssysteem en de Office-kantoorsuite.
+
+[25 - Expert]
+Question: Welk Chinees particulier bedrijf heeft zijn hoofdkantoor in Hangzhou ?
+A > Alibaba Groep *
+B > Panguso
+C > Baidu
+D > NetEase
+Anecdote: In 2011 hadden Alibaba Group en dochterondernemingen van het Chinese Jack Ma meer dan 22.000 mensen in dienst in meer dan 70 steden.
+
+[26 - Expert]
+Question: Welke van deze Amerikaanse bedrijven specialiseerde zich oorspronkelijk in routers ?
+A > Cisco-systemen *
+B > Panda
+C > Symantec
+D > Intego
+Anecdote: De betrokkenheid van Cisco Systems bij de Chinese internetcensuur heeft aanleiding gegeven tot kritiek op het bedrijf.
+
+[27 - Expert]
+Question: Welke dochteronderneming is verantwoordelijk voor de ontwikkeling en marketing van de Mozilla Firefox-browser ?
+A > Mozilla Corporation *
+B > Cygnus-oplossingen
+C > Rode Hoed
+D > Sun Microsystemen
+Anecdote: Bijna alle medewerkers van Mozilla worden betaald door de Corporation. In augustus 2017 zit Mozilla ongeveer 1.200 werknemers.
+
+[28 - Expert]
+Question: Welk bedrijf is de grootste distributeur van het GNU/Linux-besturingssysteem ?
+A > Rode Hoed *
+B > Debian
+C > Fedora
+D > Ubuntu
+Anecdote: Het bedrijf is vooral bekend om zijn Red Hat Enterprise Linux-product, een besturingssysteem voor bedrijven.
+
+[29 - Expert]
+Question: Welke van deze voormalige ISP's is Amerikaans ?
+A > AOL *
+B > Tiscali
+C > Infonie
+D > Wanadoo
+Anecdote: In september 2006 verkocht AOL zijn Internet Service Provider (ISP)-activiteiten aan de Neuf Cegetel-groep.
+
+[30 - Expert]
+Question: Welk microblogging-platform vertrouwt voornamelijk op bloggen ?
+A > Tumblr *
+B > Drupal
+C > Nucleus
+D > Ghost
+Anecdote: In mei 2013, Yahoo! Verloofde tumblr voor $ 1 miljard, EDH wordt het moederhuis van Tumblr in juni 2017.
+
+* = Bonne réponse

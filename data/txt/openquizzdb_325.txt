@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Accord parfait
+** [ En harmonie avec l'orchestre ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Dans la famille de l'octobasse, quel est le plus grand des instruments à cordes ?
+A > Contrebasse *
+B > Violoncelle
+C > Violon
+D > Épinette
+Anecdote: La contrebasse est aussi utilisée dans les autres styles comme le blues, le bluegrass, le rock, le rockabilly, le jazz rap et le tango.
+
+[2 - Débutant]
+Question: De quel instrument jouez-vous si vous possédez un Stradivarius ?
+A > Violon *
+B > Piano
+C > Saxophone
+D > Trompette
+Anecdote: C'est à Crémone que Niccolò Amati, Andrea Guarneri et surtout Antonio Stradivarius amenèrent le violon à sa forme actuelle.
+
+[3 - Débutant]
+Question: Sur quel grand instrument fait-on frapper un marteau pour taper une corde ?
+A > Piano *
+B > Marimba
+C > Carillon
+D > Alto
+Anecdote: Le nom de l'instrument provient d'une abréviation de piano-forte, son ancêtre du XVIIIe siècle, décrit par Scipione Maffei.
+
+[4 - Débutant]
+Question: Quelle nom de flûte provient du jeu latéral du musicien par rapport à l'instrument ?
+A > Flûte traversière *
+B > Flûte à bec
+C > Flûte en sol
+D > Piccolo
+Anecdote: La famille des flûtes traversières modernes est une famille d'instruments destinés à être joués dans un orchestre contemporain.
+
+[5 - Débutant]
+Question: Malgré son nom, quel instrument n'est pas un cor et n'a rien de vraiment anglais ?
+A > Cor anglais *
+B > Cornet à pistons
+C > Cor des Alpes
+D > Cor de chasse
+Anecdote: Le terme « cor » s'explique probablement par la forme, semblable à celle des véritables cors (arquée et au pavillon très évasé).
+
+[6 - Débutant]
+Question: Quel instrument à cordes frottées se joue assis et tenu entre les jambes ?
+A > Violoncelle *
+B > Alto
+C > Luth
+D > Clavicorde
+Anecdote: Il repose maintenant sur une pique escamotable, mais fut longtemps joué posé entre les jambes, sur les mollets ou sur la poitrine.
+
+[7 - Débutant]
+Question: Quel instrument suspendu proviendrait des percussions en bronze de Chine ?
+A > Gong *
+B > Riqq
+C > Krap
+D > Ching
+Anecdote: Les plus grands gongs peuvent être préparés en les frappant légèrement avant de donner le véritable coup pour améliorer le son.
+
+[8 - Débutant]
+Question: Quel instrument est  constitué de lames que l'on frappe avec de petits maillets ?
+A > Xylophone *
+B > Bongo
+C > Conga
+D > Clavecin
+Anecdote: Dans la musique européenne, les xylophones sont accordés selon une échelle pentatonique, heptatonique, diatonique ou chromatique.
+
+[9 - Débutant]
+Question: Quel instrument à vent de la famille des bois comporte huit trous de jeu ?
+A > Flûte à bec *
+B > Clarinette
+C > Contrebasson
+D > Hautbois
+Anecdote: La famille Hotteterre est connue pour avoir apporté de grandes innovations vers 1670, notamment la flûte démontable.
+
+[10 - Débutant]
+Question: Quel est l'instrument le plus grave de la famille des cuivres ?
+A > Tuba *
+B > Clairon
+C > Cor
+D > Trombone
+Anecdote: La sonorité varie en fonction de la géométrie globale et de la proportion de tube conique ou cylindrique par rapport à la longueur.
+
+[11 - Confirmé]
+Question: Quel instrument de musique à cordes pincées est muni de plusieurs claviers ?
+A > Clavecin *
+B > Épinette
+C > Mandoline
+D > Piccolo
+Anecdote: Instruments spécifiques de la musique européenne, les clavecins ont connu leur apogée au cours des XVIIe et XVIIIe siècles.
+
+[12 - Confirmé]
+Question: Quel cuivre très simple, au son doux, ne possède ni piston ni coulisse ?
+A > Clairon *
+B > Bugle
+C > Mellophone
+D > Fiscorn
+Anecdote: Le clairon est originellement un instrument d'ordonnance, servant à la transmission des ordres militaires grâce à des sonneries.
+
+[13 - Confirmé]
+Question: Quel instrument de musique porte le même nom qu'un petit accessoire de bureau ?
+A > Trombone *
+B > Perforatrice
+C > Feutre
+D > Ciseaux
+Anecdote: Le terme désigne implicitement le trombone à coulisse (coulisse télescopique), mais il existe également le trombone à pistons.
+
+[14 - Confirmé]
+Question: Quel instrument de musique consiste en un disque percé en son centre ?
+A > Cymbale *
+B > Gimbarde
+C > Triangle
+D > Lingo
+Anecdote: La forme générale de la cymbale est précisée par un tournage en machine, qui lui donne une forme circulaire quasiment parfaite.
+
+[15 - Confirmé]
+Question: Quels instruments forment un type de cloche qui produit un son distinctif ?
+A > Grelots *
+B > Claves
+C > Roues
+D > Marimbas
+Anecdote: Les grelots sont parfois accordés et utilisés comme une alternative moins coûteuse pour des petites cloches classiques.
+
+[16 - Confirmé]
+Question: Quel xylophone à résonateurs, latino-américain, fut développé au Mexique ?
+A > Marimba *
+B > Quijada
+C > Vibraslap
+D > Balafon
+Anecdote: Les xylophones européens et hypothétiquement des instruments précolombiens ont pu avoir contribué à la formation de l'instrument.
+
+[17 - Confirmé]
+Question: Quel instrument est tenu par une paume et le pouce et frappé des deux mains ?
+A > Tambourin *
+B > Caisse claire
+C > Djembé
+D > Caja
+Anecdote: Les techniques permettent de différencier des sons sourds ou clairs selon que la percussion soit au centre ou plus périphérique.
+
+[18 - Confirmé]
+Question: À quel instrument à cordes la culture classique celtique est-elle fortement liée ?
+A > Harpe *
+B > Clavecin
+C > Violon
+D > Violoncelle
+Anecdote: Cet instrument médiéval, qui se joue avec les ongles, a fortement évolué pour aboutir à ce que l'on appelle les néo harpes celtiques.
+
+[19 - Confirmé]
+Question: Quel instrument a fait la célébrité de Maurice André et Franck Pulcini ?
+A > Trompette *
+B > Clarinette
+C > Tuba
+D > Basson
+Anecdote: Le métal utilisé pour fabriquer la trompette est surtout le laiton : en moyenne, 70 % de la trompette est fabriquée avec du laiton.
+
+[20 - Confirmé]
+Question: Quel instrument est tenu d'une main par le musicien à l'aide d'une petite corde ?
+A > Triangle *
+B > Tambourin
+C > Timbale
+D > Tam tam
+Anecdote: Sa sonorité cristalline et aiguë lui permet d'être perceptible même lorsqu'il est joué dans un orchestre, amenant une partie rythmique.
+
+[21 - Expert]
+Question: Quel petit luth à manche court des pays méditerranéens est originaire d'Italie ?
+A > Mandoline *
+B > Viole de gambe
+C > Archiluth
+D > Bongo
+Anecdote: La mandoline comporte une caisse de résonance bombée en lamellé-collé et une table d'harmonie avec une grande ouïe centrale.
+
+[22 - Expert]
+Question: Quelle petite flûte se distingue du fifre par la présence d'un clétage ?
+A > Piccolo *
+B > Cornet à pistons
+C > Alto
+D > Luth
+Anecdote: Il est d'usage d'écrire les parties de piccolo à l'octave inférieure, afin de conserver la correspondance doigtés/sons de la grande flûte.
+
+[23 - Expert]
+Question: Quel instrument à anche simple aurait été créé sur base du chalumeau ?
+A > Clarinette *
+B > Saxophone
+C > Basson
+D > Hautbois
+Anecdote: De tous les instruments à vent de sa famille, la clarinette possède la plus grande tessiture avec trois octaves plus une sixte mineure.
+
+[24 - Expert]
+Question: Quel instrument, inventé à Dinant, appartient à la famille des bois ?
+A > Saxophone *
+B > Clarinette
+C > Trombone
+D > Clairon
+Anecdote: Le saxophone ne doit pas être confondu avec le saxhorn, de la famille des cuivres, mis au point, lui aussi, par Adolphe Sax.
+
+[25 - Expert]
+Question: Quel instrument est formé d'un long tuyau conique pouvant atteindre 2,50 m de long ?
+A > Basson *
+B > Luth
+C > Fouet
+D > Saxhorn
+Anecdote: L'anche double est fixée au bout d'un tube métallique de 30 cm, également conique et en forme de point d'interrogation.
+
+[26 - Expert]
+Question: Comment appelle-t-on un musicien jouant du hautbois ?
+A > Hauboïste *
+B > Haubétiste
+C > Haubeurre
+D > Hautbinnier
+Anecdote: Le hautbois est avant tout un instrument mélodique : il a un caractère agreste, plein de tendresse, voire même de timidité.
+
+[27 - Expert]
+Question: Quelle est la version moderne du cor à pistons, inventé au XIXe siècle ?
+A > Cor d'harmonie *
+B > Cornet à bouquin
+C > Clarino
+D > Cor naturel
+Anecdote: Il possède un ensemble de pistons permettant à l'exécutant de modifier instantanément la longueur, et donc l'accord.
+
+[28 - Expert]
+Question: Quel tambour de nonante centimètres de haut est également appelée tumba ?
+A > Conga *
+B > Bongo
+C > Tambourin
+D > Vuvuzela
+Anecdote: Une peau épaisse est fixée sur le dessus à l'aide de liens à l'origine et aujourd'hui à l'aide de cerclages et de fixations métalliques.
+
+[29 - Expert]
+Question: Quel instrument membranophone large était utilisé en musique baroque ?
+A > Grosse caisse *
+B > Djembé
+C > Bongo
+D > Timbale
+Anecdote: Une grosse caisse est composée d'un fût cylindrique, de deux peaux (de frappe et de résonance) et de son accastillage.
+
+[30 - Expert]
+Question: Quel instrument de percussion permet de fournir une note de hauteur déterminée ?
+A > Timbales *
+B > Batterie
+C > Pandero
+D > Tambourin
+Anecdote: Fait assez rare pour les instruments de percussion à membrane, des pédales permettent de modifier la hauteur du son.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In the octobass family, what is the largest stringed instrument ?
+A > Double bass *
+B > Cello
+C > Violin
+D > Spruce
+Anecdote: The double bass is also used in other styles such as blues, bluegrass, rock, rockabilly, jazz rap and tango.
+
+[2 - Débutant]
+Question: What instrument do you play if you own a Stradivarius ?
+A > Violin *
+B > Piano
+C > Saxophone
+D > Trumpet
+Anecdote: It was in Cremona that Niccolò Amati, Andrea Guarneri and especially Antonio Stradivarius brought the violin to its current form.
+
+[3 - Débutant]
+Question: On what large instrument is a hammer struck to strike a string ?
+A > Piano *
+B > Marimba
+C > Chime
+D > Viola
+Anecdote: The name of the instrument comes from an abbreviation of pianoforte, its 18th century ancestor, described by Scipione Maffei.
+
+[4 - Débutant]
+Question: What flute name comes from the player's sideways playing in relation to the instrument ?
+A > Transverse flute *
+B > Recorder
+C > Flute in G
+D > Piccolo
+Anecdote: The modern transverse flute family is a family of instruments intended to be played in a contemporary orchestra.
+
+[5 - Débutant]
+Question: Despite its name, what instrument is not a horn and has nothing truly English about it ?
+A > English horn *
+B > Cornet
+C > Alphorn
+D > Hunting horn
+Anecdote: The term horn is probably explained by the shape, similar to that of real horns (arched and with a very flared bell).
+
+[6 - Débutant]
+Question: Which bowed string instrument is played seated and held between the legs ?
+A > Cello *
+B > Viola
+C > Lute
+D > Clavichord
+Anecdote: It now rests on a retractable pike, but was long played placed between the legs, on the calves or on the chest.
+
+[7 - Débutant]
+Question: Which hanging instrument is believed to have originated from Chinese bronze percussion ?
+A > Gong *
+B > Riqq
+C > Krap
+D > Ching
+Anecdote: Larger gongs can be prepared by striking them lightly before giving the actual blow to improve the sound.
+
+[8 - Débutant]
+Question: What instrument is made up of blades that are struck with small mallets ?
+A > Xylophone *
+B > Bongo
+C > Conga
+D > Harpsichord
+Anecdote: In European music, xylophones are tuned in a pentatonic, heptatonic, diatonic, or chromatic scale.
+
+[9 - Débutant]
+Question: Which woodwind instrument has eight playing holes ?
+A > Recorder *
+B > Clarinet
+C > Double bassoon
+D > Oboe
+Anecdote: The Hotteterre family is known for having made great innovations around 1670, notably the removable flute.
+
+[10 - Débutant]
+Question: What is the lowest-pitched instrument in the brass family ?
+A > Snorkel *
+B > Bugle
+C > Horn
+D > Trombone
+Anecdote: The sound varies depending on the overall geometry and the proportion of conical or cylindrical tube to length.
+
+[11 - Confirmé]
+Question: Which plucked musical instrument has several keyboards ?
+A > Harpsichord *
+B > Spruce
+C > Mandolin
+D > Piccolo
+Anecdote: Specific instruments of European music, harpsichords reached their peak during the 17th and 18th centuries.
+
+[12 - Confirmé]
+Question: Which very simple brass instrument, with a soft sound, has neither piston nor slide ?
+A > Bugle *
+B > Flugelhorn
+C > Mellophone
+D > Fiscorn
+Anecdote: The bugle is originally an instrument of order, used to transmit military orders through ringing.
+
+[13 - Confirmé]
+Question: What musical instrument has the same name as a small desk accessory ?
+A > Trombone *
+B > Hole punch
+C > Felt
+D > Scissors
+Anecdote: The term implicitly refers to the slide trombone (telescopic slide), but there is also the valve trombone.
+
+[14 - Confirmé]
+Question: What musical instrument consists of a disc with a hole in its center ?
+A > Cymbal *
+B > Gimbarde
+C > Triangle
+D > Lingo
+Anecdote: The general shape of the cymbal is clarified by machine turning, which gives it an almost perfect circular shape.
+
+[15 - Confirmé]
+Question: What instruments form a type of bell that produces a distinctive sound ?
+A > Bells *
+B > Claves
+C > Wheels
+D > Marimbas
+Anecdote: Jingle bells are sometimes tuned and used as a less expensive alternative to smaller, conventional bells.
+
+[16 - Confirmé]
+Question: Which Latin American resonator xylophone was developed in Mexico ?
+A > Marimba *
+B > Quijada
+C > Vibraslap
+D > Balafon
+Anecdote: European xylophones and hypothetically pre-Columbian instruments may have contributed to the formation of the instrument.
+
+[17 - Confirmé]
+Question: What instrument is held by a palm and thumb and struck with both hands ?
+A > Tambourine *
+B > Snare drum
+C > Djembe
+D > Caja
+Anecdote: The techniques make it possible to differentiate between muffled and clear sounds depending on whether the percussion is central or more peripheral.
+
+[18 - Confirmé]
+Question: What stringed instrument is Celtic classical culture strongly linked to ?
+A > Harp *
+B > Harpsichord
+C > Violin
+D > Cello
+Anecdote: This medieval instrument, which is played with the nails, has evolved significantly to lead to what we call neo-Celtic harps.
+
+[19 - Confirmé]
+Question: What instrument made Maurice André and Franck Pulcini famous ?
+A > Trumpet *
+B > Clarinet
+C > Snorkel
+D > Bassoon
+Anecdote: The metal used to make the trumpet is mainly brass : on average, 70% of the trumpet is made from brass.
+
+[20 - Confirmé]
+Question: What instrument is held in one hand by the musician using a small string ?
+A > Triangle *
+B > Tambourine
+C > Timpani
+D > Tam tam
+Anecdote: Its crystal clear and high sound allows it to be perceptible even when played in an orchestra, providing a rhythmic part.
+
+[21 - Expert]
+Question: Which small short-necked lute from Mediterranean countries originated in Italy ?
+A > Mandolin *
+B > Violation of the gamba
+C > Archlute
+D > Bongo
+Anecdote: The mandolin features a domed glulam sound box and a soundboard with a large central sound hole.
+
+[22 - Expert]
+Question: Which small flute is distinguished from the fife by the presence of a keywork ?
+A > Piccolo *
+B > Cornet
+C > Viola
+D > Lute
+Anecdote: It is customary to write piccolo parts one octave lower, in order to maintain the fingering/sound correspondence of the great flute.
+
+[23 - Expert]
+Question: What simple reed instrument would have been created based on the chalumeau ?
+A > Clarinet *
+B > Saxophone
+C > Bassoon
+D > Oboe
+Anecdote: Of all the wind instruments in its family, the clarinet has the largest range with three octaves plus a minor sixth.
+
+[24 - Expert]
+Question: Which instrument, invented in Dinant, belongs to the woodwind family ?
+A > Saxophone *
+B > Clarinet
+C > Trombone
+D > Bugle
+Anecdote: The saxophone should not be confused with the saxhorn, from the brass family, also developed by Adolphe Sax.
+
+[25 - Expert]
+Question: Which instrument is made up of a long conical pipe that can reach 2.50 m in length ?
+A > Bassoon *
+B > Lute
+C > Whisk
+D > Saxhorn
+Anecdote: The double reed is attached to the end of a 30 cm metal tube, also conical and shaped like a question mark.
+
+[26 - Expert]
+Question: What do you call a musician playing the oboe ?
+A > Hauboist *
+B > Haubeter
+C > Buttermilk
+D > Hautbinnier
+Anecdote: The oboe is above all a melodic instrument : it has a rustic character, full of tenderness, even shyness.
+
+[27 - Expert]
+Question: What is the modern version of the French horn, invented in the 19th century ?
+A > French horn *
+B > Book cone
+C > Clarino
+D > Natural horn
+Anecdote: It has a set of pistons allowing the player to instantly change the length, and therefore the tuning.
+
+[28 - Expert]
+Question: Which ninety centimeter high drum is also called tumba ?
+A > Conga *
+B > Bongo
+C > Tambourine
+D > Vuvuzela
+Anecdote: A thick skin is attached on top using ties originally and today using strapping and metal fasteners.
+
+[29 - Expert]
+Question: What large membranophone instrument was used in Baroque music ?
+A > Bass drum *
+B > Djembe
+C > Bongo
+D > Timpani
+Anecdote: A bass drum is made up of a cylindrical barrel, two heads (strike and resonance) and its hardware.
+
+[30 - Expert]
+Question: Which percussion instrument provides a specific pitch note ?
+A > Timpani *
+B > Battery
+C > Pandero
+D > Tambourine
+Anecdote: Quite rare for membrane percussion instruments, pedals allow you to modify the pitch of the sound.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welches ist das größte Saiteninstrument der Oktobass-Familie ?
+A > Kontrabass *
+B > Cello
+C > Violine
+D > Fichte
+Anecdote: Der Kontrabass wird auch in anderen Stilrichtungen wie Blues, Bluegrass, Rock, Rockabilly, Jazz-Rap und Tango verwendet.
+
+[2 - Débutant]
+Question: Welches Instrument spielen Sie, wenn Sie eine Stradivari besitzen ?
+A > Violine *
+B > Klavier
+C > Saxophon
+D > Trompete
+Anecdote: In Cremona brachten Niccolò Amati, Andrea Guarneri und insbesondere Antonio Stradivarius die Geige zu ihrer heutigen Form.
+
+[3 - Débutant]
+Question: Auf welchem großen Instrument wird ein Hammer angeschlagen, um eine Saite anzuschlagen ?
+A > Klavier *
+B > Marimba
+C > Glockenspiel
+D > Bratsche
+Anecdote: Der Name des Instruments stammt von einer Abkürzung für Pianoforte, seinem Vorfahren aus dem 18. Jahrhundert, der von Scipione Maffei beschrieben wurde.
+
+[4 - Débutant]
+Question: Welcher Flötenname kommt vom seitlichen Spiel des Spielers im Verhältnis zum Instrument ?
+A > Querflöte *
+B > Rekorder
+C > Flöte in G
+D > Piccolo
+Anecdote: Die moderne Querflötenfamilie ist eine Instrumentenfamilie, die für den Einsatz in einem zeitgenössischen Orchester gedacht ist.
+
+[5 - Débutant]
+Question: Welches Instrument ist trotz seines Namens kein Horn und hat nichts wirklich Englisches an sich ?
+A > Englischhorn *
+B > Kornett
+C > Alphorn
+D > Jagdhorn
+Anecdote: Der Begriff Horn erklärt sich wahrscheinlich durch die Form, die der echter Hörner ähnelt (gewölbt und mit stark ausgestelltem Schallbecher).
+
+[6 - Débutant]
+Question: Welches Streichinstrument wird im Sitzen zwischen den Beinen gespielt ?
+A > Cello *
+B > Bratsche
+C > Laute
+D > Clavichord
+Anecdote: Es ruht nun auf einem einziehbaren Spieß, wurde aber lange Zeit zwischen den Beinen, auf den Waden oder auf der Brust platziert gespielt.
+
+[7 - Débutant]
+Question: Welches hängende Instrument stammt vermutlich aus der chinesischen Bronzeperkussion ?
+A > Gong *
+B > Riqq
+C > Krap
+D > Ching
+Anecdote: Größere Gongs können vorbereitet werden, indem man sie vor dem eigentlichen Schlag leicht anschlägt, um den Klang zu verbessern.
+
+[8 - Débutant]
+Question: Welches Instrument besteht aus Klingen, die mit kleinen Schlägeln angeschlagen werden ?
+A > Xylophon *
+B > Bongo
+C > Conga
+D > Cembalo
+Anecdote: In der europäischen Musik sind Xylophone in einer pentatonischen, heptatonischen, diatonischen oder chromatischen Tonleiter gestimmt.
+
+[9 - Débutant]
+Question: Welches Holzblasinstrument hat acht Spiellöcher ?
+A > Rekorder *
+B > Klarinette
+C > Kontrafagott
+D > Oboe
+Anecdote: Die Familie Hotteterre ist dafür bekannt, dass sie um 1670 große Innovationen hervorgebracht hat, insbesondere die abnehmbare Flöte.
+
+[10 - Débutant]
+Question: Was ist das tiefste Instrument der Blechbläserfamilie ?
+A > Schnorchel *
+B > Signalhorn
+C > Hupe
+D > Posaune
+Anecdote: Der Klang variiert je nach Gesamtgeometrie und dem Verhältnis von konischem oder zylindrischem Rohr zur Länge.
+
+[11 - Confirmé]
+Question: Welches Zupfinstrument hat mehrere Tastaturen ?
+A > Cembalo *
+B > Fichte
+C > Mandoline
+D > Piccolo
+Anecdote: Als spezifische Instrumente der europäischen Musik erreichten Cembali im 17. und 18. Jahrhundert ihren Höhepunkt.
+
+[12 - Confirmé]
+Question: Welches sehr einfache Blechblasinstrument mit weichem Klang hat weder Kolben noch Zug ?
+A > Signalhorn *
+B > Flügelhorn
+C > Mellophon
+D > Fiscorn
+Anecdote: Das Signalhorn ist ursprünglich ein Ordnungsinstrument, mit dem militärische Befehle durch Läuten übermittelt werden.
+
+[13 - Confirmé]
+Question: Welches Musikinstrument trägt den gleichen Namen wie ein kleines Schreibtischaccessoire ?
+A > Posaune *
+B > Locher
+C > Filz
+D > Schere
+Anecdote: Mit dem Begriff ist implizit die Zugposaune (Teleskopposaune) gemeint, es gibt aber auch die Ventilposaune.
+
+[14 - Confirmé]
+Question: Welches Musikinstrument besteht aus einer Scheibe mit einem Loch in der Mitte ?
+A > Becken *
+B > Gimbarde
+C > Dreieck
+D > Jargon
+Anecdote: Die allgemeine Form des Beckens wird durch maschinelles Drehen geklärt, wodurch es eine nahezu perfekte Kreisform erhält.
+
+[15 - Confirmé]
+Question: Welche Instrumente bilden eine Art Glocke, die einen unverwechselbaren Klang erzeugt ?
+A > Glocken *
+B > Claves
+C > Räder
+D > Marimbas
+Anecdote: Jingle Bells werden manchmal gestimmt und als kostengünstigere Alternative zu kleineren, herkömmlichen Glocken verwendet.
+
+[16 - Confirmé]
+Question: Welches lateinamerikanische Resonator-Xylophon wurde in Mexiko entwickelt ?
+A > Marimba *
+B > Quijada
+C > Vibraslap
+D > Balafon
+Anecdote: Europäische Xylophone und hypothetisch präkolumbianische Instrumente könnten zur Entstehung des Instruments beigetragen haben.
+
+[17 - Confirmé]
+Question: Welches Instrument wird mit der Handfläche und dem Daumen gehalten und mit beiden Händen angeschlagen ?
+A > Tamburin *
+B > Kleine Trommel
+C > Djembe
+D > Caja
+Anecdote: Die Techniken ermöglichen es, zwischen gedämpften und klaren Klängen zu unterscheiden, je nachdem, ob die Perkussion zentral oder eher peripher ist.
+
+[18 - Confirmé]
+Question: Mit welchem Saiteninstrument ist die keltische klassische Kultur eng verbunden ?
+A > Harfe *
+B > Cembalo
+C > Violine
+D > Cello
+Anecdote: Dieses mittelalterliche Instrument, das mit den Nägeln gespielt wird, hat sich erheblich weiterentwickelt und zu dem geführt, was wir neokeltische Harfen nennen.
+
+[19 - Confirmé]
+Question: Welches Instrument machte Maurice André und Franck Pulcini berühmt ?
+A > Trompete *
+B > Klarinette
+C > Schnorchel
+D > Fagott
+Anecdote: Das für die Herstellung der Trompete verwendete Metall ist hauptsächlich Messing : Im Durchschnitt bestehen 70 % der Trompete aus Messing.
+
+[20 - Confirmé]
+Question: Welches Instrument hält der Musiker mit einer kleinen Saite in einer Hand ?
+A > Dreieck *
+B > Tamburin
+C > Pauke
+D > Tamtam
+Anecdote: Durch seinen kristallklaren und hohen Klang ist es auch im Orchester wahrnehmbar und sorgt für einen rhythmischen Part.
+
+[21 - Expert]
+Question: Welche kleine Kurzhalslaute aus Mittelmeerländern hat ihren Ursprung in Italien ?
+A > Mandoline *
+B > Verletzung der Gambe
+C > Erzlaute
+D > Bongo
+Anecdote: Die Mandoline verfügt über einen gewölbten Resonanzkörper aus Brettschichtholz und einen Resonanzboden mit einem großen zentralen Schallloch.
+
+[22 - Expert]
+Question: Welche kleine Flöte unterscheidet sich von der Pfeife durch das Vorhandensein einer Klappe ?
+A > Piccolo *
+B > Kornett
+C > Bratsche
+D > Laute
+Anecdote: Es ist üblich, Piccolostimmen eine Oktave tiefer zu schreiben, um die Fingersatz-/Klangübereinstimmung der großen Flöte beizubehalten.
+
+[23 - Expert]
+Question: Welches einfache Rohrblattinstrument wäre auf der Grundlage des Chalumeau entstanden ?
+A > Klarinette *
+B > Saxophon
+C > Fagott
+D > Oboe
+Anecdote: Von allen Blasinstrumenten ihrer Familie verfügt die Klarinette mit drei Oktaven plus einer kleinen Sexte über den größten Tonumfang.
+
+[24 - Expert]
+Question: Welches in Dinant erfundene Instrument gehört zur Familie der Holzblasinstrumente ?
+A > Saxophon *
+B > Klarinette
+C > Posaune
+D > Signalhorn
+Anecdote: Das Saxophon sollte nicht mit dem Saxhorn aus der Familie der Blechbläser verwechselt werden, das ebenfalls von Adolphe Sax entwickelt wurde.
+
+[25 - Expert]
+Question: Welches Instrument besteht aus einem langen konischen Rohr, das eine Länge von 2,50 m erreichen kann ?
+A > Fagott *
+B > Laute
+C > Schneebesen
+D > Saxhorn
+Anecdote: Das Doppelrohrblatt ist am Ende eines 30 cm langen Metallrohrs befestigt, das ebenfalls konisch ist und die Form eines Fragezeichens hat.
+
+[26 - Expert]
+Question: Wie nennt man einen Musiker, der Oboe spielt ?
+A > Hauboist *
+B > Haubeter
+C > Buttermilch
+D > Hautbinnier
+Anecdote: Die Oboe ist vor allem ein Melodieinstrument : Sie hat einen rustikalen Charakter, voller Zärtlichkeit, ja sogar Schüchternheit.
+
+[27 - Expert]
+Question: Was ist die moderne Version des im 19. Jahrhundert erfundenen Waldhorns ?
+A > Waldhorn *
+B > Buchkegel
+C > Clarino
+D > Naturhorn
+Anecdote: Es verfügt über einen Satz Kolben, mit denen der Spieler die Länge und damit die Stimmung sofort ändern kann.
+
+[28 - Expert]
+Question: Welche neunzig Zentimeter hohe Trommel wird auch Tumba genannt ?
+A > Conga *
+B > Bongo
+C > Tamburin
+D > Vuvuzela
+Anecdote: Oben wird ein dickes Fell ursprünglich mit Bändern befestigt, heute mit Bändern und Metallverschlüssen.
+
+[29 - Expert]
+Question: Welches große Membranophon-Instrument wurde in der Barockmusik verwendet ?
+A > Basstrommel *
+B > Djembe
+C > Bongo
+D > Pauke
+Anecdote: Eine Bassdrum besteht aus einem zylindrischen Lauf, zwei Fellen (Schlag und Resonanz) und ihrer Hardware.
+
+[30 - Expert]
+Question: Welches Schlaginstrument liefert eine bestimmte Tonhöhe ?
+A > Pauke *
+B > Batterie
+C > Pandero
+D > Tamburin
+Anecdote: Pedale sind eine Seltenheit bei Membran-Schlaginstrumenten und ermöglichen die Veränderung der Tonhöhe.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: En la familia del octobajo, ¿cuál es el instrumento de cuerda más grande ?
+A > Contrabajo *
+B > violonchelo
+C > violín
+D > Abeto
+Anecdote: El contrabajo también se utiliza en otros estilos como blues, bluegrass, rock, rockabilly, jazz rap y tango.
+
+[2 - Débutant]
+Question: ¿Qué instrumento tocas si tienes un Stradivarius ?
+A > violín *
+B > Piano
+C > Saxofón
+D > Trompeta
+Anecdote: Fue en Cremona donde Niccolò Amati, Andrea Guarneri y especialmente Antonio Stradivarius llevaron el violín a su forma actual.
+
+[3 - Débutant]
+Question: ¿Sobre qué instrumento grande se golpea un martillo para golpear una cuerda ?
+A > Piano *
+B > Marimba
+C > Timbre
+D > viola
+Anecdote: El nombre del instrumento proviene de una abreviatura de pianoforte, su antepasado del siglo XVIII, descrito por Scipione Maffei.
+
+[4 - Débutant]
+Question: ¿Qué nombre de flauta proviene del toque lateral del intérprete en relación con el instrumento ?
+A > Flauta transversal *
+B > Grabadora
+C > Flauta en sol
+D > Piccolo
+Anecdote: La familia de flautas traveseras modernas es una familia de instrumentos destinados a ser tocados en una orquesta contemporánea.
+
+[5 - Débutant]
+Question: A pesar de su nombre, ¿qué instrumento no es una trompa y no tiene nada verdaderamente inglés ?
+A > Corno inglés *
+B > Corneta
+C > trompa alpina
+D > Cuerno de caza
+Anecdote: El término cuerno probablemente se explica por su forma, similar a la de los cuernos reales (arqueada y con una campana muy acampanada).
+
+[6 - Débutant]
+Question: ¿Qué instrumento de cuerda frotada se toca sentado y sostenido entre las piernas ?
+A > violonchelo *
+B > viola
+C > Laúd
+D > Clavicordio
+Anecdote: Ahora descansa sobre una pica retráctil, pero durante mucho tiempo se jugaba colocada entre las piernas, sobre las pantorrillas o sobre el pecho.
+
+[7 - Débutant]
+Question: ¿Qué instrumento colgante se cree que se originó a partir de la percusión de bronce china ?
+A > Gongo *
+B > Riqq
+C > Krap
+D > Ching
+Anecdote: Se pueden preparar gongs más grandes golpeándolos ligeramente antes de dar el golpe real para mejorar el sonido.
+
+[8 - Débutant]
+Question: ¿Qué instrumento está formado por hojas que se golpean con pequeños mazos ?
+A > Xilófono *
+B > Bongó
+C > Conga
+D > Clavicémbalo
+Anecdote: En la música europea, los xilófonos se afinan en una escala pentatónica, heptatónica, diatónica o cromática.
+
+[9 - Débutant]
+Question: ¿Qué instrumento de viento tiene ocho hoyos ?
+A > Grabadora *
+B > Clarinete
+C > Contrafagot
+D > Oboe
+Anecdote: La familia Hotteterre es conocida por haber realizado grandes innovaciones hacia 1670, en particular la flauta extraíble.
+
+[10 - Débutant]
+Question: ¿Cuál es el instrumento de tono más bajo de la familia de los metales ?
+A > Snorkel *
+B > Corneta
+C > Cuerno
+D > Trombón
+Anecdote: El sonido varía según la geometría general y la proporción entre el tubo cónico o cilíndrico y su longitud.
+
+[11 - Confirmé]
+Question: ¿Qué instrumento musical pulsado tiene varios teclados ?
+A > Clavicémbalo *
+B > Abeto
+C > mandolina
+D > Piccolo
+Anecdote: Instrumentos específicos de la música europea, los clavecines alcanzaron su apogeo durante los siglos XVII y XVIII.
+
+[12 - Confirmé]
+Question: ¿Qué instrumento de metal muy sencillo, de sonido suave, no tiene pistón ni corredera ?
+A > Corneta *
+B > Fliscorno
+C > Melófono
+D > Fiscornio
+Anecdote: La corneta es originalmente un instrumento de orden, utilizado para transmitir órdenes militares a través del repique.
+
+[13 - Confirmé]
+Question: ¿Qué instrumento musical tiene el mismo nombre que un pequeño accesorio de escritorio ?
+A > Trombón *
+B > Perforadora
+C > Fieltro
+D > Tijeras
+Anecdote: El término se refiere implícitamente al trombón de corredera (corredera telescópica), pero también existe el trombón de válvulas.
+
+[14 - Confirmé]
+Question: ¿Qué instrumento musical consta de un disco con un agujero en el centro ?
+A > Platillo *
+B > Gimbarda
+C > Triángulo
+D > jerga
+Anecdote: La forma general del platillo se aclara mediante torneado mecánico, lo que le da una forma circular casi perfecta.
+
+[15 - Confirmé]
+Question: ¿Qué instrumentos forman un tipo de campana que produce un sonido distintivo ?
+A > Campanas *
+B > Claves
+C > Ruedas
+D > Marimbas
+Anecdote: Los cascabeles a veces se afinan y se utilizan como una alternativa menos costosa a las campanas convencionales más pequeñas.
+
+[16 - Confirmé]
+Question: ¿Qué xilófono resonador latinoamericano se desarrolló en México ?
+A > Marimba *
+B > Quijada
+C > Vibraslap
+D > Balafón
+Anecdote: Los xilófonos europeos y los instrumentos hipotéticamente precolombinos pueden haber contribuido a la formación del instrumento.
+
+[17 - Confirmé]
+Question: ¿Qué instrumento se sostiene con la palma y el pulgar y se golpea con ambas manos ?
+A > Pandereta *
+B > Caja
+C > Djembé
+D > Caja
+Anecdote: Las técnicas permiten diferenciar entre sonidos apagados y claros según si la percusión es central o más periférica.
+
+[18 - Confirmé]
+Question: ¿A qué instrumento de cuerda está fuertemente ligada la cultura clásica celta ?
+A > Arpa *
+B > Clavicémbalo
+C > violín
+D > violonchelo
+Anecdote: Este instrumento medieval, que se toca con los clavos, ha evolucionado notablemente hasta dar lugar a lo que llamamos arpas neoceltas.
+
+[19 - Confirmé]
+Question: ¿Qué instrumento hizo famosos a Maurice André y Franck Pulcini ?
+A > Trompeta *
+B > Clarinete
+C > Snorkel
+D > Fagot
+Anecdote: El metal utilizado para fabricar la trompeta es principalmente latón : en promedio, el 70% de la trompeta está hecha de latón.
+
+[20 - Confirmé]
+Question: ¿Qué instrumento sostiene el músico en una mano usando una cuerda pequeña ?
+A > Triángulo *
+B > Pandereta
+C > Timbales
+D > tam-tam
+Anecdote: Su sonido cristalino y agudo le permite ser perceptible incluso cuando se toca en una orquesta, proporcionando una parte rítmica.
+
+[21 - Expert]
+Question: ¿Qué pequeño laúd de cuello corto procedente de los países mediterráneos se originó en Italia ?
+A > mandolina *
+B > Violación de la gamba
+C > Archilaúd
+D > Bongó
+Anecdote: La mandolina cuenta con una caja de resonancia abovedada de madera laminada y una tapa armónica con una gran boca central.
+
+[22 - Expert]
+Question: ¿Qué flauta pequeña se distingue del pífano por la presencia de una llave ?
+A > Piccolo *
+B > Corneta
+C > viola
+D > Laúd
+Anecdote: Es costumbre escribir las partes de piccolo una octava más baja, para mantener la correspondencia entre digitación y sonido de la gran flauta.
+
+[23 - Expert]
+Question: ¿Qué sencillo instrumento de lengüeta se habría creado a partir del chalumeau ?
+A > Clarinete *
+B > Saxofón
+C > Fagot
+D > Oboe
+Anecdote: De todos los instrumentos de viento de su familia, el clarinete tiene el rango más amplio con tres octavas más una sexta menor.
+
+[24 - Expert]
+Question: ¿Qué instrumento, inventado en Dinant, pertenece a la familia de los instrumentos de viento ?
+A > Saxofón *
+B > Clarinete
+C > Trombón
+D > Corneta
+Anecdote: El saxofón no debe confundirse con el saxhorn, de la familia de los metales, también desarrollado por Adolphe Sax.
+
+[25 - Expert]
+Question: ¿Qué instrumento está formado por un largo tubo cónico que puede alcanzar 2,50 m de longitud ?
+A > Fagot *
+B > Laúd
+C > Batir
+D > Cuerno de saxo
+Anecdote: La doble caña está sujeta al extremo de un tubo metálico de 30 cm, también cónico y con forma de signo de interrogación.
+
+[26 - Expert]
+Question: ¿Cómo se llama a un músico que toca el oboe ?
+A > Haboísta *
+B > Haubeter
+C > Suero de leche
+D > Hautbinnier
+Anecdote: El oboe es ante todo un instrumento melódico : tiene un carácter rústico, lleno de ternura, incluso de timidez.
+
+[27 - Expert]
+Question: ¿Cuál es la versión moderna del corno francés, inventada en el siglo XIX ?
+A > corno francés *
+B > Cono de libro
+C > clarino
+D > Cuerno natural
+Anecdote: Tiene un conjunto de pistones que permiten al músico cambiar instantáneamente la longitud y, por tanto, la afinación.
+
+[28 - Expert]
+Question: ¿Qué tambor de noventa centímetros de alto también se llama tumba ?
+A > Conga *
+B > Bongó
+C > Pandereta
+D > Vuvuzela
+Anecdote: Una piel gruesa se une en la parte superior mediante ataduras originalmente y hoy mediante flejes y sujetadores metálicos.
+
+[29 - Expert]
+Question: ¿Qué instrumento membranófono de gran tamaño se utilizó en la música barroca ?
+A > bombo *
+B > Djembé
+C > Bongó
+D > Timbales
+Anecdote: Un bombo se compone de un barril cilíndrico, dos parches (golpe y resonancia) y su hardware.
+
+[30 - Expert]
+Question: ¿Qué instrumento de percusión proporciona una nota tonal específica ?
+A > Timbales *
+B > Batería
+C > Pandero
+D > Pandereta
+Anecdote: Algo bastante raro en los instrumentos de percusión de membrana, los pedales permiten modificar el tono del sonido.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Nella famiglia degli ottobassi, qual è lo strumento a corda più grande ?
+A > Contrabbasso *
+B > Violoncello
+C > Violino
+D > Abete rosso
+Anecdote: Il contrabbasso viene utilizzato anche in altri stili come blues, bluegrass, rock, rockabilly, jazz rap e tango.
+
+[2 - Débutant]
+Question: Che strumento suoni se possiedi uno Stradivari ?
+A > Violino *
+B > Pianoforte
+C > Sassofono
+D > Tromba
+Anecdote: Fu a Cremona che Niccolò Amati, Andrea Guarneri e soprattutto Antonio Stradivari portarono il violino alla sua forma attuale.
+
+[3 - Débutant]
+Question: Su quale grande strumento si batte un martello per colpire una corda ?
+A > Pianoforte *
+B > Marimba
+C > Carillon
+D > Viola
+Anecdote: Il nome dello strumento deriva da un'abbreviazione di pianoforte, suo antenato del XVIII secolo, descritto da Scipione Maffei.
+
+[4 - Débutant]
+Question: Quale nome di flauto deriva dal modo in cui il suonatore suona lateralmente rispetto allo strumento ?
+A > Flauto traverso *
+B > Registratore
+C > Flauto in sol
+D > Piccolo
+Anecdote: La famiglia dei flauti traversi moderni è una famiglia di strumenti destinati ad essere suonati in un'orchestra contemporanea.
+
+[5 - Débutant]
+Question: Nonostante il nome, quale strumento non è un corno e non ha nulla di veramente inglese ?
+A > Corno inglese *
+B > Cornetto
+C > Corno delle Alpi
+D > Corno da caccia
+Anecdote: Il termine corno si spiega probabilmente con la forma, simile a quella dei corni veri e propri (arcuati e con campana molto svasata).
+
+[6 - Débutant]
+Question: Quale strumento ad arco viene suonato seduti e tenuto tra le gambe ?
+A > Violoncello *
+B > Viola
+C > Liuto
+D > Clavicordo
+Anecdote: Ora poggia su una picca retrattile, ma per molto tempo è stata posizionata tra le gambe, sui polpacci o sul petto.
+
+[7 - Débutant]
+Question: Quale strumento sospeso si ritiene abbia avuto origine dalle percussioni cinesi in bronzo ?
+A > Gong *
+B > Riqq
+C > Krap
+D > Qing
+Anecdote: Si possono preparare gong più grandi colpendoli leggermente prima di dare il colpo vero e proprio per migliorare il suono.
+
+[8 - Débutant]
+Question: Quale strumento è formato da lame che vengono percosse con piccole mazze ?
+A > Xilofono *
+B > Bongo
+C > Conga
+D > Clavicembalo
+Anecdote: Nella musica europea, gli xilofoni sono accordati su una scala pentatonica, eptatonica, diatonica o cromatica.
+
+[9 - Débutant]
+Question: Quale strumento a fiato ha otto buche ?
+A > Registratore *
+B > Clarinetto
+C > Doppio fagotto
+D > Oboe
+Anecdote: La famiglia Hotteterre è nota per aver apportato grandi innovazioni intorno al 1670, in particolare il flauto rimovibile.
+
+[10 - Débutant]
+Question: Qual è lo strumento dal tono più basso della famiglia degli ottoni ?
+A > Fare snorkeling *
+B > Tromba
+C > Corno
+D > Trombone
+Anecdote: Il suono varia a seconda della geometria complessiva e della proporzione del tubo conico o cilindrico rispetto alla lunghezza.
+
+[11 - Confirmé]
+Question: Quale strumento musicale a pizzico ha più tastiere ?
+A > Clavicembalo *
+B > Abete rosso
+C > Mandolino
+D > Piccolo
+Anecdote: Strumenti specifici della musica europea, i clavicembali raggiunsero il loro apice durante i secoli XVII e XVIII.
+
+[12 - Confirmé]
+Question: Quale semplicissimo strumento d'ottone, dal suono morbido, non ha né pistone né carrello ?
+A > Tromba *
+B > Flicorno
+C > Mellofono
+D > Fiscorn
+Anecdote: La tromba è originariamente uno strumento d'ordine, utilizzato per trasmettere ordini militari attraverso il suono.
+
+[13 - Confirmé]
+Question: Quale strumento musicale ha lo stesso nome di un piccolo accessorio da scrivania ?
+A > Trombone *
+B > Perforatore
+C > Sentito
+D > Forbici
+Anecdote: Il termine si riferisce implicitamente al trombone a coulisse (slitta telescopica), ma esiste anche il trombone a valvole.
+
+[14 - Confirmé]
+Question: Quale strumento musicale è costituito da un disco con un foro al centro ?
+A > Piatto *
+B > Gimbarde
+C > Triangolo
+D > Linguaggio
+Anecdote: La forma generale del piatto è chiarita dalla tornitura a macchina, che gli conferisce una forma circolare quasi perfetta.
+
+[15 - Confirmé]
+Question: Quali strumenti formano un tipo di campana che produce un suono caratteristico ?
+A > Campane *
+B > Claves
+C > Ruote
+D > Marimba
+Anecdote: I jingle bell vengono talvolta accordati e utilizzati come alternativa meno costosa ai campanelli convenzionali più piccoli.
+
+[16 - Confirmé]
+Question: Quale xilofono con risonatore latinoamericano è stato sviluppato in Messico ?
+A > Marimba *
+B > Quijada
+C > Vibraschiaffo
+D > Balafon
+Anecdote: Gli xilofoni europei e ipoteticamente strumenti precolombiani potrebbero aver contribuito alla formazione dello strumento.
+
+[17 - Confirmé]
+Question: Quale strumento si tiene con il palmo e il pollice e si percuote con entrambe le mani ?
+A > Tamburello *
+B > Rullante
+C > Djembe
+D > Caja
+Anecdote: Le tecniche permettono di distinguere tra suoni ovattati e suoni chiari a seconda che la percussione sia centrale o più periferica.
+
+[18 - Confirmé]
+Question: A quale strumento a corda è fortemente legata la cultura classica celtica ?
+A > Arpa *
+B > Clavicembalo
+C > Violino
+D > Violoncello
+Anecdote: Questo strumento medievale, che si suona con i chiodi, si è evoluto in modo significativo fino a portare a quelle che chiamiamo arpe neo-celtiche.
+
+[19 - Confirmé]
+Question: Quale strumento ha reso famosi Maurice André e Franck Pulcini ?
+A > Tromba *
+B > Clarinetto
+C > Fare snorkeling
+D > Fagotto
+Anecdote: Il metallo utilizzato per realizzare la tromba è principalmente l'ottone : in media il 70% della tromba è realizzato in ottone.
+
+[20 - Confirmé]
+Question: Quale strumento viene tenuto in una mano dal musicista utilizzando una piccola corda ?
+A > Triangolo *
+B > Tamburello
+C > Timpani
+D > Tam tam
+Anecdote: Il suo suono cristallino e acuto gli permette di essere percepibile anche quando viene suonato in un'orchestra, fornendo una parte ritmica.
+
+[21 - Expert]
+Question: Quale piccolo liuto a manico corto proveniente dai paesi del Mediterraneo è originario dell'Italia ?
+A > Mandolino *
+B > Violazione della gamba
+C > Arciliuto
+D > Bongo
+Anecdote: Il mandolino è dotato di una cassa armonica in legno lamellare a cupola e di una tavola armonica con una grande buca centrale.
+
+[22 - Expert]
+Question: Quale piccolo flauto si distingue dal piffero per la presenza di una chiavetta ?
+A > Piccolo *
+B > Cornetto
+C > Viola
+D > Liuto
+Anecdote: È consuetudine scrivere le parti dell'ottavino un'ottava più in basso, in modo da mantenere la corrispondenza diteggiatura/suono del flauto grande.
+
+[23 - Expert]
+Question: Quale semplice strumento ad ancia sarebbe stato creato sulla base dello chalumeau ?
+A > Clarinetto *
+B > Sassofono
+C > Fagotto
+D > Oboe
+Anecdote: Di tutti gli strumenti a fiato della sua famiglia, il clarinetto ha l'estensione più ampia con tre ottave più una sesta minore.
+
+[24 - Expert]
+Question: Quale strumento, inventato a Dinant, appartiene alla famiglia dei legni ?
+A > Sassofono *
+B > Clarinetto
+C > Trombone
+D > Tromba
+Anecdote: Il sassofono non deve essere confuso con il saxhorn, della famiglia degli ottoni, anch'esso sviluppato da Adolphe Sax.
+
+[25 - Expert]
+Question: Quale strumento è costituito da un lungo tubo conico che può raggiungere i 2,50 m di lunghezza ?
+A > Fagotto *
+B > Liuto
+C > Frusta
+D > Corno di sassofono
+Anecdote: L'ancia doppia è fissata all'estremità di un tubo metallico di 30 cm, anch'esso conico e a forma di punto interrogativo.
+
+[26 - Expert]
+Question: Come si chiama un musicista che suona l'oboe ?
+A > Hauboist *
+B > Haubeter
+C > Latticello
+D > Hautbinnier
+Anecdote: L'oboe è soprattutto uno strumento melodico : ha un carattere rustico, pieno di tenerezza, perfino di timidezza.
+
+[27 - Expert]
+Question: Qual è la versione moderna del corno francese, inventato nel XIX secolo ?
+A > Corno francese *
+B > Cono del libro
+C > Clarino
+D > Corno naturale
+Anecdote: Ha una serie di pistoni che consentono al musicista di modificare istantaneamente la lunghezza e quindi l'accordatura.
+
+[28 - Expert]
+Question: Quale tamburo alto novanta centimetri è chiamato anche tumba ?
+A > Conga *
+B > Bongo
+C > Tamburello
+D > Vuvuzela
+Anecdote: Una spessa pelle è attaccata sulla parte superiore originariamente tramite lacci e oggi tramite reggette e chiusure metalliche.
+
+[29 - Expert]
+Question: Quale grande strumento membranofono veniva utilizzato nella musica barocca ?
+A > Grancassa *
+B > Djembe
+C > Bongo
+D > Timpani
+Anecdote: Una grancassa è composta da una canna cilindrica, due pelli (percussione e risonanza) e il suo hardware.
+
+[30 - Expert]
+Question: Quale strumento a percussione fornisce una nota di altezza specifica ?
+A > Timpani *
+B > Batteria
+C > Pandero
+D > Tamburello
+Anecdote: Abbastanza raro per gli strumenti a percussione a membrana, i pedali consentono di modificare l'altezza del suono.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wat is het grootste snaarinstrument in de octobasfamilie ?
+A > Contrabas *
+B > Cello
+C > Viool
+D > Spar
+Anecdote: De contrabas wordt ook gebruikt in andere stijlen zoals blues, bluegrass, rock, rockabilly, jazzrap en tango.
+
+[2 - Débutant]
+Question: Welk instrument speel je als je een Stradivarius bezit ?
+A > Viool *
+B > Piano
+C > Saxofoon
+D > Trompet
+Anecdote: Het was in Cremona dat Niccolò Amati, Andrea Guarneri en vooral Antonio Stradivarius de viool tot zijn huidige vorm brachten.
+
+[3 - Débutant]
+Question: Op welk groot instrument wordt een hamer geslagen om een snaar te raken ?
+A > Piano *
+B > Marimba
+C > Bel
+D > Altviool
+Anecdote: De naam van het instrument komt van een afkorting van pianoforte, de 18e-eeuwse voorouder, beschreven door Scipione Maffei.
+
+[4 - Débutant]
+Question: Welke fluitnaam komt van het zijwaartse spel van de speler ten opzichte van het instrument ?
+A > Dwarsfluit *
+B > Recorder
+C > Fluit in G
+D > Piccolo
+Anecdote: De moderne dwarsfluitfamilie is een familie van instrumenten die bedoeld zijn om in een hedendaags orkest te worden bespeeld.
+
+[5 - Débutant]
+Question: Welk instrument is, ondanks de naam, geen hoorn en heeft niets echt Engels ?
+A > Engelse hoorn *
+B > Kornet
+C > Alpenhoorn
+D > Jachthoorn
+Anecdote: De term hoorn wordt waarschijnlijk verklaard door de vorm, vergelijkbaar met die van echte hoorns (gebogen en met een zeer uitlopende bel).
+
+[6 - Débutant]
+Question: Welk strijkinstrument wordt zittend bespeeld en tussen de benen gehouden ?
+A > Cello *
+B > Altviool
+C > Luit
+D > Klavichord
+Anecdote: Hij rust nu op een intrekbare snoek, maar werd lange tijd tussen de benen, op de kuiten of op de borst geplaatst.
+
+[7 - Débutant]
+Question: Welk hangend instrument zou afkomstig zijn van Chinees bronzen percussie ?
+A > Gong *
+B > Riqq
+C > Krap
+D > Ching
+Anecdote: Grotere gongs kunnen worden voorbereid door er lichtjes op te slaan voordat de daadwerkelijke slag wordt gegeven om het geluid te verbeteren.
+
+[8 - Débutant]
+Question: Welk instrument bestaat uit bladen die met kleine hamers worden aangeslagen ?
+A > Xylofoon *
+B > Bongo
+C > Conga
+D > Klavecimbel
+Anecdote: In de Europese muziek worden xylofoons gestemd in een pentatonische, heptatonische, diatonische of chromatische toonladder.
+
+[9 - Débutant]
+Question: Welk houtblazersinstrument heeft acht speelgaten ?
+A > Recorder *
+B > Klarinet
+C > Contrafagot
+D > Hobo
+Anecdote: De familie Hotteterre staat bekend om haar grote innovaties rond 1670, met name de verwijderbare fluit.
+
+[10 - Débutant]
+Question: Wat is het laagste instrument uit de koperfamilie ?
+A > Snorkelen *
+B > Bugel
+C > Hoorn
+D > Trombone
+Anecdote: Het geluid varieert afhankelijk van de algehele geometrie en de verhouding tussen conische of cilindrische buis en lengte.
+
+[11 - Confirmé]
+Question: Welk tokkelinstrument heeft meerdere toetsenborden ?
+A > Klavecimbel *
+B > Spar
+C > Mandoline
+D > Piccolo
+Anecdote: Specifieke instrumenten van de Europese muziek, klavecimbels, bereikten hun hoogtepunt in de 17e en 18e eeuw.
+
+[12 - Confirmé]
+Question: Welk heel eenvoudig koperblaasinstrument, met een zachte klank, heeft geen zuiger of schuif ?
+A > Bugel *
+B > Bugel
+C > Mellofoon
+D > Viscorn
+Anecdote: De bugel is oorspronkelijk een orde-instrument, gebruikt om militaire bevelen door middel van gerinkel over te brengen.
+
+[13 - Confirmé]
+Question: Welk muziekinstrument heeft dezelfde naam als een klein bureauaccessoire ?
+A > Trombone *
+B > Perforator
+C > Vilt
+D > Schaar
+Anecdote: De term verwijst impliciet naar de schuiftrombone (telescopische schuif), maar er bestaat ook de kleptrombone.
+
+[14 - Confirmé]
+Question: Welk muziekinstrument bestaat uit een schijf met een gat in het midden ?
+A > Cimbaal *
+B > Gimbarde
+C > Driehoek
+D > Taalkundig
+Anecdote: De algemene vorm van het bekken wordt verduidelijkt door machinaal draaien, waardoor het een bijna perfecte ronde vorm krijgt.
+
+[15 - Confirmé]
+Question: Welke instrumenten vormen een soort bel die een onderscheidend geluid produceert ?
+A > Bellen *
+B > Klaven
+C > Wielen
+D > Marimba's
+Anecdote: Jingle Bells worden soms gestemd en gebruikt als een goedkoper alternatief voor kleinere, conventionele bellen.
+
+[16 - Confirmé]
+Question: Welke Latijns-Amerikaanse resonatorxylofoon is in Mexico ontwikkeld ?
+A > Marimba *
+B > Quijada
+C > Vibraslap
+D > Balafoon
+Anecdote: Europese xylofoons en hypothetisch precolumbiaanse instrumenten hebben mogelijk bijgedragen aan de vorming van het instrument.
+
+[17 - Confirmé]
+Question: Welk instrument wordt met de handpalm en de duim vastgehouden en met beide handen aangeslagen ?
+A > Tamboerijn *
+B > Snaredrum
+C > Djembé
+D > Caja
+Anecdote: De technieken maken het mogelijk om onderscheid te maken tussen gedempte en heldere geluiden, afhankelijk van of de percussie centraal of meer perifeer is.
+
+[18 - Confirmé]
+Question: Met welk snaarinstrument is de Keltische klassieke cultuur sterk verbonden ?
+A > Harp *
+B > Klavecimbel
+C > Viool
+D > Cello
+Anecdote: Dit middeleeuwse instrument, dat met de spijkers wordt bespeeld, is aanzienlijk geëvolueerd en heeft geleid tot wat wij neo-Keltische harpen noemen.
+
+[19 - Confirmé]
+Question: Welk instrument heeft Maurice André en Franck Pulcini beroemd gemaakt ?
+A > Trompet *
+B > Klarinet
+C > Snorkelen
+D > Fagot
+Anecdote: Het metaal dat wordt gebruikt om de trompet te maken is voornamelijk messing : gemiddeld is 70% van de trompet gemaakt van messing.
+
+[20 - Confirmé]
+Question: Welk instrument wordt door de muzikant met een kleine snaar in één hand gehouden ?
+A > Driehoek *
+B > Tamboerijn
+C > Pauken
+D > Tam-tam
+Anecdote: Dankzij het kristalheldere en hoge geluid is het zelfs waarneembaar als het in een orkest wordt gespeeld, waardoor een ritmische partij ontstaat.
+
+[21 - Expert]
+Question: Welke kleine luit met korte hals uit de mediterrane landen vindt zijn oorsprong in Italië ?
+A > Mandoline *
+B > Overtreding van de gamba
+C > Aartsluit
+D > Bongo
+Anecdote: De mandoline heeft een koepelvormige gelamineerde klankkast en een klankbord met een groot centraal klankgat.
+
+[22 - Expert]
+Question: Welke kleine fluit onderscheidt zich van de vijf door de aanwezigheid van een sleutelwerk ?
+A > Piccolo *
+B > Kornet
+C > Altviool
+D > Luit
+Anecdote: Het is gebruikelijk om piccolopartijen een octaaf lager te schrijven, om de vingerzetting/klankovereenkomst van de grote fluit te behouden.
+
+[23 - Expert]
+Question: Welk eenvoudig rietinstrument zou op basis van de chalumeau zijn gemaakt ?
+A > Klarinet *
+B > Saxofoon
+C > Fagot
+D > Hobo
+Anecdote: Van alle blaasinstrumenten in zijn familie heeft de klarinet het grootste bereik met drie octaven plus een kleine sext.
+
+[24 - Expert]
+Question: Welk instrument, uitgevonden in Dinant, behoort tot de houtblazersfamilie ?
+A > Saxofoon *
+B > Klarinet
+C > Trombone
+D > Bugel
+Anecdote: De saxofoon moet niet worden verward met de saxhoorn, uit de koperblazersfamilie, eveneens ontwikkeld door Adolphe Sax.
+
+[25 - Expert]
+Question: Welk instrument bestaat uit een lange conische pijp die een lengte van 2,50 m kan bereiken ?
+A > Fagot *
+B > Luit
+C > Klop
+D > Saxhoorn
+Anecdote: Het dubbele riet is bevestigd aan het uiteinde van een metalen buis van 30 cm, eveneens conisch en in de vorm van een vraagteken.
+
+[26 - Expert]
+Question: Hoe noem je een muzikant die hobo speelt ?
+A > Hauboist *
+B > Haubeter
+C > Karnemelk
+D > Hautbinnier
+Anecdote: De hobo is vooral een melodisch instrument : het heeft een rustiek karakter, vol tederheid, zelfs verlegenheid.
+
+[27 - Expert]
+Question: Wat is de moderne versie van de Franse hoorn, uitgevonden in de 19e eeuw ?
+A > Franse hoorn *
+B > Boekenkegel
+C > Clarino
+D > Natuurhoorn
+Anecdote: Het heeft een set zuigers waarmee de speler onmiddellijk de lengte en dus de stemming kan veranderen.
+
+[28 - Expert]
+Question: Welke negentig centimeter hoge trommel wordt ook wel tumba genoemd ?
+A > Conga *
+B > Bongo
+C > Tamboerijn
+D > Vuvuzela
+Anecdote: Oorspronkelijk werd er een dikke huid bovenop bevestigd met behulp van banden en tegenwoordig met omsnoeringsbanden en metalen bevestigingsmiddelen.
+
+[29 - Expert]
+Question: Welk groot membranofooninstrument werd in de barokmuziek gebruikt ?
+A > Bassdrum *
+B > Djembé
+C > Bongo
+D > Pauken
+Anecdote: Een basdrum bestaat uit een cilindrische loop, twee koppen (slag en resonantie) en de hardware.
+
+[30 - Expert]
+Question: Welk percussie-instrument geeft een specifieke toonhoogte ?
+A > Pauken *
+B > Batterij
+C > Pandero
+D > Tamboerijn
+Anecdote: Vrij zeldzaam bij membraanpercussie-instrumenten, kunt u met pedalen de toonhoogte van het geluid wijzigen.
+
+* = Bonne réponse

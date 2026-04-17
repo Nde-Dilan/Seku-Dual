@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Histoire, simplement
+** [ Oublier son passé c'est devoir le revivre ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Qui chantait en pays d'oc les amours courtois des chevaliers ?
+A > Troubadour *
+B > Barde
+C > Druide
+D > Sherpa
+Anecdote: Un troubadour est un compositeur et musicien médiéval qui faisait interpréter ses oeuvres poétiques par des ménestrels.
+
+[2 - Débutant]
+Question: Qui abandonna ses fonctions de président de l'URSS en décembre 1991 ?
+A > Mikhaïl Gorbatchev *
+B > Andreï Gromyko
+C > Léonid Brejnev
+D > Iouri Andropov
+Anecdote: Résolument réformateur, il lança la libéralisation économique, culturelle et politique connue sous les noms de perestroïka.
+
+[3 - Débutant]
+Question: Quelle affaire est à l'origine de la lettre « J'accuse », d'Émile Zola ?
+A > Affaire Dreyfus *
+B > Affaire Mortara
+C > Affaire Frank
+D > Affaire Montel
+Anecdote: La condamnation fin 1894 du capitaine Alfred Dreyfus était une erreur voire un complot judiciaire sur fond d'espionnage.
+
+[4 - Débutant]
+Question: Quel célèbre navigateur malouin atteignit Terre-Neuve en 1534 ?
+A > Jacques Cartier *
+B > Samuel de Champlain
+C > Charles Cuny
+D > Max Douguet
+Anecdote: Jacques Cartier est l'auteur de cartes ayant permis l'apparition du golfe du Saint-Laurent sur les représentations du globe.
+
+[5 - Débutant]
+Question: Quel président fut la victime d'un coup d'État sanglant au Chili en 1973 ?
+A > Salvador Allende *
+B > Augusto Pinochet
+C > Ricardo Lagos
+D > Manuel Bulnes
+Anecdote: Le coup d'État du 11 septembre 1973 mené par Augusto Pinochet, soutenu par les États-Unis, mit fin à son mandat par la force.
+
+[6 - Débutant]
+Question: Quel ministère Ségolène Royal occupa-t-elle dans le gouvernement Bérégovoy ?
+A > Environnement *
+B > Défense
+C > Affaires sociales
+D > Justice
+Anecdote: Emmanuel Macron la nommera ensuite ambassadrice chargée de la négociation internationale pour les pôles arctique et antarctique.
+
+[7 - Débutant]
+Question: Quel ouragan de forte amplitude a ravagé la Louisiane en août 2005 ?
+A > Katrina *
+B > Andrew
+C > Mitch
+D > Camille
+Anecdote: Les dégâts ont été estimés à plus de 108 milliards de dollars, soit environ le quadruple de ceux causés par Andrew en 1992.
+
+[8 - Débutant]
+Question: Sur quelle place Mao déclara-t-il la fondation de la République populaire de Chine ?
+A > Tian'anmen *
+B > Xinghai
+C > Hotan
+D > Du Peuple
+Anecdote: Elle s'appelle ainsi car elle se trouve au sud de la porte de la Paix céleste, qui commandait l'entrée sud de la cité impériale.
+
+[9 - Débutant]
+Question: Quelle célèbre construction parisienne fut engagée en janvier 1887 ?
+A > Tour Eiffel *
+B > Musée du Louvre
+C > Palais Bourbon
+D > La Géode
+Anecdote: La tour Eiffel est située à l'extrémité nord-ouest du parc du Champ-de-Mars, en bordure de la Seine, dans le 7e arrondissement.
+
+[10 - Débutant]
+Question: Quelle candidate s'est présentée six fois aux élections présidentielles en France ?
+A > Arlette Laguiller *
+B > Dominique Voynet
+C > Ségolène Royal
+D > Christiane Taubira
+Anecdote: Porte-parole du mouvement Lutte ouvrière, elle est la première femme à s'être présentée à une élection présidentielle française.
+
+[11 - Confirmé]
+Question: Au Moyen-Âge, quelle cérémonie transformait un bachelier en chevalier ?
+A > Adoubement *
+B > Quintaine
+C > Amendement
+D > Heaume
+Anecdote: Au XIe siècle, l'adoubement était d'abord une cérémonie séculière et laïque par laquelle le jeune homme franchissait un rite de passage.
+
+[12 - Confirmé]
+Question: Au nom de quel roi Jacques Cartier prit-il possession du Canada ?
+A > François Ier *
+B > Henri IV
+C > Hugues Capet
+D > Philippe III
+Anecdote: Il désirait ainsi découvrir certaines îles et pays où l'on dit qu'il se doit trouver grande quantité d'or et autres riches choses.
+
+[13 - Confirmé]
+Question: Quelle ville fut fondée par l'explorateur Samuel de Champlain en 1608 ?
+A > Québec *
+B > Montréal
+C > Laval
+D > Gatineau
+Anecdote: En juillet 2016, la ville fortifiée de Québec, siège de nombreuses institutions dont le Parlement, comptait 531 902 habitants.
+
+[14 - Confirmé]
+Question: Sous quel nom est bien davantage connu Lev Davidovitch Bronstein ?
+A > Léon Trotski *
+B > Boris Pankine
+C > Dmitri Chepilov
+D > Fiodor Golovine
+Anecdote: Militant marxiste, plusieurs fois déporté en Sibérie, il deviendra président du soviet de Pétrograd lors de la révolution russe de 1905.
+
+[15 - Confirmé]
+Question: Par quel moyen de transport Léon Gambetta quitta-t-il Paris le 7 octobre 1870 ?
+A > Ballon *
+B > Taxi
+C > Hydravion
+D > Calèche
+Anecdote: Léon Gambetta fut l'une des personnalités politiques les plus importantes des premières années de la Troisième République.
+
+[16 - Confirmé]
+Question: En 1485, quel roi d'Angleterre s'est dit prêt à donner son royaume pour un cheval ?
+A > Henri IV *
+B > Richard III
+C > Édouard V
+D > Charles II
+Anecdote: Son père, Jean de Gand, troisième fils d'Édouard III, a joui d'une influence considérable pendant le règne de son cousin Richard II.
+
+[17 - Confirmé]
+Question: Qui a remporté l'élection présidentielle en Palestine aux premiers jours de 2005 ?
+A > Mahmoud Abbas *
+B > Nabil Chaath
+C > Ahmed Qoreï
+D > Ismaël Haniyeh
+Anecdote: C'est sous la présidence de Mahmoud Abbas que le statut d'État observateur non membre de l'ONU a été reconnu pour la Palestine.
+
+[18 - Confirmé]
+Question: Comment appelle-t-on une succession de dirigeants d'une même famille ?
+A > Dynastie *
+B > Monarchie
+C > République
+D > Souveraineté
+Anecdote: L'histoire politique a été façonnée par des dynasties séculaires telles que les Carolingiens, les Capétiens ou les Habsbourg.
+
+[19 - Confirmé]
+Question: Dans la pratique de quelle activité chevaleresque Henri II perdit-il la vie en 1559 ?
+A > Tournoi *
+B > Boxe
+C > Joute nautique
+D > Escrime
+Anecdote: Gabriel de Montgommery, capitaine de sa garde écossaise, le blesse d'un éclat de lance dans l'oeil. Il en meurt dix jours plus tard.
+
+[20 - Confirmé]
+Question: Quel édit a permis d'éteindre en 1598 les guerres de Religion en France ?
+A > Édit de Nantes *
+B > Édit de Pau
+C > Édit de Versailles
+D > Édit de Troyes
+Anecdote: La première version de l'édit, effectivement signée et scellée à Nantes, est perdue et n'est plus connue que par une copie au BGE.
+
+[21 - Expert]
+Question: Quel roi demanda à Bayard de le faire chevalier au lendemain de Marignan ?
+A > François Ier *
+B > Louis XII
+C > Henri II
+D > Charles VII
+Anecdote: La légende évoquée en 1525 aurait été inventée afin de faire oublier les liens filiaux qui liaient le roi et son traitreux sujet.
+
+[22 - Expert]
+Question: Tentant de fuir, dans quelle ville Louis XVI fut-il arrêté le 21 juin 1791 ?
+A > Varennes *
+B > Versailles
+C > Strasbourg
+D > Fontainebleau
+Anecdote: Ce départ raté aura un retentissement important dans l'opinion et sera à l'origine d'une fracture politique entre conventionnels.
+
+[23 - Expert]
+Question: Quel titre fut accordé à Caius Octavius en 27 avant Jésus-Christ ?
+A > Auguste *
+B > Caligula
+C > Néron
+D > Titus
+Anecdote: Caius Octavius descend d'une vieille et riche famille de l'ordre équestre, dont il fut le premier représentant au sénat romain.
+
+[24 - Expert]
+Question: Quel était le nom de Bayard, le chevalier sans peur et sans reproche ?
+A > Pierre Terrail *
+B > Jacques Rambaud
+C > André de Foix
+D > Martin du Bellay
+Anecdote: Ce noble dauphinois, mort dans le Piémont, s'illustra notamment comme chevalier durant les guerres d'Italie (XVe et XVIe siècles).
+
+[25 - Expert]
+Question: Dans quelle île le capitaine Dreyfus fut-il transféré après sa condamnation en 1895 ?
+A > Île du Diable *
+B > Île de Belair
+C > Île de Caher
+D > Île de Lerne
+Anecdote: Durant ces années de trouble, une large partie de l'opinion française se divisa entre dreyfusards et anti-dreyfusards.
+
+[26 - Expert]
+Question: Laquelle des soeurs de Bonaparte fut reine de Naples de 1808 à 1814 ?
+A > Caroline *
+B > Sophie
+C > Béatrice
+D > Dorothée
+Anecdote: Caroline Bonaparte fut grande-duchesse consort de Berg puis reine consort de Naples par son mariage avec Joachim Murat.
+
+[27 - Expert]
+Question: Quelle carrière le jeune Léon Trotski envisageait-il de suivre ?
+A > Mathématicien *
+B > Médecin
+C > Avocat
+D > Vétérinaire
+Anecdote: En 1917, Trotski est le principal acteur, avec Lénine, de la révolution d'Octobre qui permettra aux bolcheviks d'arriver au pouvoir.
+
+[28 - Expert]
+Question: Qui l'empereur Auguste désigna-t-il dans son testament pour lui succéder ?
+A > Tibère *
+B > Domitien
+C > Marc Aurèle
+D > Nerva
+Anecdote: Tibère, politicien habile et prudent, a pourtant été durement critiqué par les historiens antiques tels que Tacite et Suétone.
+
+[29 - Expert]
+Question: Qui le roi Henri IV, dit le Grand, a-t-il épousé en 1600 ?
+A > Marie de Médicis *
+B > Anne d'Autriche
+C > Jeanne de France
+D > Isabelle d'Aragon
+Anecdote: Henri est le fils de Jeanne d'Albret, reine de Navarre, et d'Antoine de Bourbon, chef de la maison de Bourbon et descendant de Louis IX.
+
+[30 - Expert]
+Question: Quel roi de France ordonna en 1588 l'assassinat du duc de Guise ?
+A > Henri III *
+B > Louis III
+C > Charles III
+D > Philippe III
+Anecdote: Il fit assassiner le duc de Guise et le lendemain à coups de hallebarde son frère, le cardinal de Guise, jugé aussi dangereux.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Who sang the courtly loves of the knights in the oceans of the country ?
+A > Troubadour *
+B > Bard
+C > Druid
+D > Sherpa
+Anecdote: A troubadour is a medieval composer and musician who had his poetic works interpreted by minstrels.
+
+[2 - Débutant]
+Question: Who left his post as president of the USSR in December 1991 ?
+A > Mikhail Gorbachev *
+B > Andrei Gromyko
+C > Leonid Brezhnev
+D > Yuri Andropov
+Anecdote: Resolutely reformist, he launched the economic, cultural and political liberalization known under the names of perestroika.
+
+[3 - Débutant]
+Question: What case is at the origin of the letter « J'accuse », by Émile Zola ?
+A > Dreyfus Affair *
+B > Mortara case
+C > Frank case
+D > Montel case
+Anecdote: The conviction at the end of 1894 of Captain Alfred Dreyfus was an error or even a legal conspiracy against a background of espionage.
+
+[4 - Débutant]
+Question: What famous Saint-Malo navigator reached Newfoundland in 1534 ?
+A > Jacques Cartier *
+B > Samuel de Champlain
+C > Charles Cuny
+D > Max Douguet
+Anecdote: Jacques Cartier is the author of maps which have enabled the Gulf of St. Lawrence to appear on representations of the globe.
+
+[5 - Débutant]
+Question: Which president was the victim of a bloody coup in Chile in 1973 ?
+A > Salvador Allende *
+B > Augusto Pinochet
+C > Ricardo Lagos
+D > Manuel Bulnes
+Anecdote: The coup of September 11, 1973 led by Augusto Pinochet, supported by the United States, ended his mandate by force.
+
+[6 - Débutant]
+Question: What ministry did Ségolène Royal occupy in the Bérégovoy government ?
+A > Environment *
+B > Defense
+C > Social affairs
+D > Justice
+Anecdote: Emmanuel Macron will then appoint her ambassador in charge of international negotiations for the Arctic and Antarctic poles.
+
+[7 - Débutant]
+Question: What high amplitude hurricane ravaged Louisiana in August 2005 ?
+A > Katrina *
+B > Andrew
+C > Mitch
+D > Camille
+Anecdote: The damage was estimated at more than $ 108 billion, about four times that caused by Andrew in 1992.
+
+[8 - Débutant]
+Question: Where did Mao declare the founding of the People's Republic of China ?
+A > Tian'anmen *
+B > Xinghai
+C > Hotan
+D > Of the People
+Anecdote: It is so called because it is located south of the Gate of Heavenly Peace, which commanded the southern entrance to the Imperial City.
+
+[9 - Débutant]
+Question: What famous Parisian construction was started in January 1887 ?
+A > Eiffel Tower *
+B > Louvre Museum
+C > Bourbon Palace
+D > The Geode
+Anecdote: The Eiffel Tower is located at the north-western end of the Champ-de-Mars park, on the banks of the Seine, in the 7th arrondissement.
+
+[10 - Débutant]
+Question: Which candidate has run for president six times in France ?
+A > Arlette Laguiller *
+B > Dominique Voynet
+C > Ségolène Royal
+D > Christiane Taubira
+Anecdote: Spokeswoman for the Lutte Ouvrière movement, she is the first woman to stand for a French presidential election.
+
+[11 - Confirmé]
+Question: In the Middle Ages, what ceremony transformed a bachelor into a knight ?
+A > Doubting *
+B > Quintaine
+C > Amendment
+D > Helm
+Anecdote: In the eleventh century, dubbing was first a secular and secular ceremony by which the young man went through a rite of passage.
+
+[12 - Confirmé]
+Question: In whose name did Jacques Cartier take possession of Canada ?
+A > Francis I *
+B > Henry IV
+C > Hugues Capet
+D > Philip III
+Anecdote: He wanted to discover certain islands and countries where it is said that there must be a great deal of gold and other rich things.
+
+[13 - Confirmé]
+Question: Which city was founded by explorer Samuel de Champlain in 1608 ?
+A > Quebec *
+B > Montreal
+C > Laval
+D > Gatineau
+Anecdote: In July 2016, the fortified city of Quebec, seat of many institutions including Parliament, had 531,902 inhabitants.
+
+[14 - Confirmé]
+Question: Under what name is Lev Davidovich Bronstein much better known ?
+A > Leon Trotsky *
+B > Boris Pankine
+C > Dmitri Chepilov
+D > Fyodor Golovin
+Anecdote: Marxist activist, deported several times to Siberia, he became president of the Petrograd Soviet during the Russian Revolution of 1905.
+
+[15 - Confirmé]
+Question: By what means of transport did Léon Gambetta leave Paris on October 7, 1870 ?
+A > Balloon *
+B > Taxi
+C > Seaplane
+D > Horse-drawn carriage
+Anecdote: Léon Gambetta was one of the most important political figures of the first years of the Third Republic.
+
+[16 - Confirmé]
+Question: In 1485, which king of England said he was ready to give his kingdom for a horse ?
+A > Henry IV *
+B > Richard III
+C > Edward V
+D > Charles II
+Anecdote: His father, John of Ghent, third son of Edward III, enjoyed considerable influence during the reign of his cousin Richard II.
+
+[17 - Confirmé]
+Question: Who won the presidential election in Palestine in the early days of 2005 ?
+A > Mahmoud Abbas *
+B > Nabil Chaath
+C > Ahmed Qoreï
+D > Ismaël Haniyeh
+Anecdote: It was under the presidency of Mahmoud Abbas that the status of non-member observer state of the United Nations was recognized for Palestine.
+
+[18 - Confirmé]
+Question: What do you call a succession of leaders from the same family ?
+A > Dynasty *
+B > Monarchy
+C > Republic
+D > Sovereignty
+Anecdote: Political history has been shaped by secular dynasties such as the Carolingians, Capetians or Habsburgs.
+
+[19 - Confirmé]
+Question: In the practice of what chivalrous activity did Henry II lose his life in 1559 ?
+A > Tournament *
+B > Boxing
+C > Nautical joust
+D > Fencing
+Anecdote: Gabriel de Montgommery, captain of his Scottish guard, wounds him with a shard of a lance in the eye.
+
+[20 - Confirmé]
+Question: What edict made it possible to put an end to the Wars of Religion in France in 1598 ?
+A > Edict of Nantes *
+B > Edict of Pau
+C > Edict of Versailles
+D > Edict of Troyes
+Anecdote: The first version of the edict, effectively signed and sealed in Nantes, is lost and is no longer known except through a copy at the BGE.
+
+[21 - Expert]
+Question: Which king asked Bayard to knight him the day after Marignan ?
+A > Francis I *
+B > Louis XII
+C > Henry II
+D > Charles VII
+Anecdote: The legend mentioned in 1525 would have been invented in order to forget the filial ties which bound the king and his traitorous subject.
+
+[22 - Expert]
+Question: Trying to flee, in which city was Louis XVI arrested on June 21, 1791 ?
+A > Varennes *
+B > Versailles
+C > Strasbourg
+D > Fontainebleau
+Anecdote: This failed departure will have a major impact on public opinion and will be at the origin of a political divide between conventional members.
+
+[23 - Expert]
+Question: What title was given to Caius Octavius in 27 BC ?
+A > Augustus *
+B > Caligula
+C > Nero
+D > Titus
+Anecdote: Caius Octavius comes from an old and wealthy family of the equestrian order, of which he was the first representative in the Roman senate.
+
+[24 - Expert]
+Question: What was the name of Bayard, the fearless and blameless knight ?
+A > Pierre Terrail *
+B > Jacques Rambaud
+C > André de Foix
+D > Martin du Bellay
+Anecdote: This noble Dauphinois, who died in Piedmont, distinguished himself in particular as a knight during the Italian wars (15th and 16th centuries).
+
+[25 - Expert]
+Question: To which island was Captain Dreyfus transferred after his conviction in 1895 ?
+A > Devil's Island *
+B > Belair Island
+C > Caher Island
+D > Island of Lerne
+Anecdote: During these years of trouble, a large part of French opinion was divided between Dreyfusards and anti-Dreyfusards.
+
+[26 - Expert]
+Question: Which of Bonaparte's sisters was Queen of Naples from 1808 to 1814 ?
+A > Caroline *
+B > Sophie
+C > Beatrice
+D > Dorothy
+Anecdote: Caroline Bonaparte was Grand Duchess Consort of Berg then Queen Consort of Naples through her marriage to Joachim Murat.
+
+[27 - Expert]
+Question: What career did young Leon Trotsky plan to follow ?
+A > Mathematician *
+B > Doctor
+C > Lawyer
+D > Veterinarian
+Anecdote: In 1917, Trotsky was the main actor, along with Lenin, in the October Revolution which allowed the Bolsheviks to come to power.
+
+[28 - Expert]
+Question: Who did Emperor Augustus designate in his will to succeed him ?
+A > Tiberius *
+B > Domitian
+C > Marc Aurèle
+D > Nerva
+Anecdote: Tiberius, a skilful and prudent politician, has yet been harshly criticized by ancient historians such as Tacitus and Suetonius.
+
+[29 - Expert]
+Question: Who did King Henry IV, says the Great, marry in 1600 ?
+A > Marie de Medici *
+B > Anne of Austria
+C > Joan of France
+D > Isabelle of Aragon
+Anecdote: Henri is the son of Jeanne d'Albret, Queen of Navarre, and Antoine de Bourbon, head of the House of Bourbon and descendant of Louis IX.
+
+[30 - Expert]
+Question: Which king of France ordered the assassination of the Duke of Guise in 1588 ?
+A > Henry III *
+B > Louis III
+C > Charles III
+D > Philip III
+Anecdote: He had the Duke of Guise assassinated and the next day with halberds his brother, Cardinal de Guise, considered as dangerous.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wer sang die höfischen Ritterlieder in den Ozeanen des Landes ?
+A > Troubadour *
+B > Barde
+C > Druide
+D > Sherpa
+Anecdote: Ein Troubadour ist ein mittelalterlicher Komponist und Musiker, der seine poetischen Werke von Minnesängern interpretieren ließ.
+
+[2 - Débutant]
+Question: Wer hat im Dezember 1991 sein Amt als Präsident der UdSSR aufgegeben ?
+A > Mikhail Gorbachev *
+B > Andrei Gromyko
+C > Leonid Brezhnev
+D > Yuri Andropov
+Anecdote: Entschlossen reformistisch leitete er die unter dem Namen Perestroika bekannte wirtschaftliche, kulturelle und politische Liberalisierung ein.
+
+[3 - Débutant]
+Question: Aus welchem Fall stammt der Brief « J'accuse » von Émile Zola ?
+A > Dreyfus-Affäre *
+B > Mortara-Koffer
+C > Frank Fall
+D > Montel-Gehäuse
+Anecdote: Die Verurteilung von Kapitän Alfred Dreyfus Ende 1894 war ein Irrtum oder gar eine juristische Verschwörung vor dem Hintergrund der Spionage.
+
+[4 - Débutant]
+Question: Welcher berühmte Seefahrer von Saint-Malo erreichte 1534 Neufundland ?
+A > Jacques Cartier *
+B > Samuel de Champlain
+C > Charles Cuny
+D > Max Douguet
+Anecdote: Jacques Cartier ist der Autor von Karten, die es ermöglicht haben, den Golf von St. Lawrence auf Darstellungen der Welt zu erscheinen.
+
+[5 - Débutant]
+Question: Welcher Präsident wurde 1973 in Chile Opfer eines blutigen Staatsstreichs ?
+A > Salvador Allende *
+B > Augusto Pinochet
+C > Ricardo Lagos
+D > Manuel Bulnes
+Anecdote: Der Putsch vom 11. September 1973 unter Führung von Augusto Pinochet, unterstützt von den Vereinigten Staaten, beendete sein Mandat gewaltsam.
+
+[6 - Débutant]
+Question: Welches Ministerium bekleidete Ségolène Royal in der Regierung Bérégovoy ?
+A > Umgebung *
+B > Verteidigung
+C > Soziales
+D > Gerechtigkeit
+Anecdote: Emmanuel Macron wird dann ihren Botschafter ernennen, der für die internationalen Verhandlungen für die Pole Arktis und Antarktis zuständig ist.
+
+[7 - Débutant]
+Question: Welcher Hurrikan mit hoher Amplitude verwüstete Louisiana im August 2005 ?
+A > Katrina *
+B > Andreas
+C > Mitch
+D > Camille
+Anecdote: Der Schaden wurde auf mehr als 108 Milliarden US-Dollar geschätzt, etwa das Vierfache des von Andrew im Jahr 1992 verursachten Schadens.
+
+[8 - Débutant]
+Question: Wo erklärte Mao die Gründung der Volksrepublik China ?
+A > Tian'anmen *
+B > Xinghai
+C > Hotan
+D > Vom Volk
+Anecdote: Es wird so genannt, weil es sich südlich des Tores des Himmlischen Friedens befindet, das den südlichen Eingang zur Kaiserstadt beherrschte.
+
+[9 - Débutant]
+Question: Welcher berühmte Pariser Bau wurde im Januar 1887 begonnen ?
+A > Eiffelturm *
+B > Louvre-Museum
+C > Bourbon-Palast
+D > Die Geode
+Anecdote: Der Eiffelturm befindet sich am nordwestlichen Ende des Champ-de-Mars-Parks, am Ufer der Seine, im 7. Arrondissement.
+
+[10 - Débutant]
+Question: Welcher Kandidat hat in Frankreich sechsmal für das Präsidentenamt kandidiert ?
+A > Arlette Laguiller *
+B > Dominique Voynet
+C > Ségolène Royal
+D > Christiane Taubira
+Anecdote: Als Sprecherin der Bewegung Lutte Ouvrière ist sie die erste Frau, die für eine französische Präsidentschaftswahl kandidiert.
+
+[11 - Confirmé]
+Question: Welche Zeremonie verwandelte im Mittelalter einen Junggesellen in einen Ritter ?
+A > Zweifel *
+B > Quintaine
+C > Änderung
+D > Helm
+Anecdote: Im 11. Jahrhundert war die Synchronisation zunächst eine weltliche und weltliche Zeremonie, bei der der junge Mann einen Übergangsritus durchlief.
+
+[12 - Confirmé]
+Question: In wessen Namen hat Jacques Cartier Kanada in Besitz genommen ?
+A > Franz I. *
+B > Heinrich IV.
+C > Hugues Capet
+D > Philipp III.
+Anecdote: Er wollte bestimmte Inseln und Länder entdecken, von denen gesagt wird, dass es viel Gold und andere reiche Dinge geben muss.
+
+[13 - Confirmé]
+Question: Welche Stadt wurde 1608 vom Entdecker Samuel de Champlain gegründet ?
+A > Quebec *
+B > Montreal
+C > Laval
+D > Gatineau
+Anecdote: Im Juli 2016 hatte die befestigte Stadt Quebec, Sitz vieler Institutionen, einschließlich des Parlaments, 531.902 Einwohner.
+
+[14 - Confirmé]
+Question: Unter welchem Namen ist Lev Davidovich Bronstein bekannt ?
+A > Leo Trotzki *
+B > Boris Pankine
+C > Dmitri Chepilov
+D > Fjodor Golowin
+Anecdote: Marxistischer Aktivist, mehrmals nach Sibirien deportiert, wurde er während der Russischen Revolution von 1905 Präsident des Petrograder Sowjets.
+
+[15 - Confirmé]
+Question: Mit welchem Verkehrsmittel verließ Léon Gambetta am 7. Oktober 1870 Paris ?
+A > Ballon *
+B > Taxi
+C > Wasserflugzeug
+D > Pferdekutsche
+Anecdote: Léon Gambetta war eine der wichtigsten politischen Persönlichkeiten der ersten Jahre der Dritten Republik.
+
+[16 - Confirmé]
+Question: Welcher König von England sagte 1485, er sei bereit, sein Königreich für ein Pferd zu geben ?
+A > Heinrich IV. *
+B > Richard III.
+C > Edward V.
+D > Karl II.
+Anecdote: Sein Vater, John of Gent, dritter Sohn von Edward III., genoss während der Regierungszeit seines Cousins  ? ?Richard II. beträchtlichen Einfluss.
+
+[17 - Confirmé]
+Question: Wer hat die Präsidentschaftswahlen in Palästina Anfang 2005 gewonnen ?
+A > Mahmoud Abbas *
+B > Nabil Chaath
+C > Ahmed Qoreï
+D > Ismaël Haniyeh
+Anecdote: Unter der Präsidentschaft von Mahmoud Abbas wurde Palästina der Status eines Nichtmitglieds-Beobachterstaates der Vereinten Nationen anerkannt.
+
+[18 - Confirmé]
+Question: Wie nennt man eine Abfolge von Führungskräften derselben Familie ?
+A > Dynastie *
+B > Monarchie
+C > Republik
+D > Souveränität
+Anecdote: Die politische Geschichte wurde von weltlichen Dynastien wie den Karolingern, Kapetern oder Habsburgern geprägt.
+
+[19 - Confirmé]
+Question: Durch welche ritterliche Tätigkeit verlor Heinrich II. 1559 sein Leben ?
+A > Turnier *
+B > Boxen
+C > Nautisches Turnier
+D > Fechten
+Anecdote: Gabriel de Montgommery, Kapitän seiner schottischen Garde, verwundet ihn mit einem Lanzensplitter im Auge.
+
+[20 - Confirmé]
+Question: Welches Edikt ermöglichte es 1598, die Religionskriege in Frankreich zu beenden ?
+A > Edikt von Nantes *
+B > Edikt von Pau
+C > Edikt von Versailles
+D > Edikt von Troyes
+Anecdote: Die erste Fassung des Edikts, wirksam unterzeichnet und versiegelt in Nantes, ist verschollen und nur durch eine Kopie beim BGE bekannt.
+
+[21 - Expert]
+Question: Welcher König bat Bayard, ihn am Tag nach Marignan zum Ritter zu schlagen ?
+A > Franz I. *
+B > Ludwig XII.
+C > Heinrich II.
+D > Karl VII.
+Anecdote: Die 1525 erwähnte Legende wäre erfunden worden, um die kindlichen Bindungen zwischen dem König und seinem verräterischen Untertanen zu vergessen.
+
+[22 - Expert]
+Question: In welcher Stadt wurde Ludwig XVI. auf der Flucht am 21. Juni 1791 festgenommen ?
+A > Varennes *
+B > Versailles
+C > Straßburg
+D > Fontainebleau
+Anecdote: Dieser gescheiterte Austritt wird einen großen Einfluss auf die öffentliche Meinung haben und der Ursprung einer politischen Kluft zwischen den konventionellen Mitgliedern sein.
+
+[23 - Expert]
+Question: Welchen Titel erhielt Caius Octavius im Jahr 27 v. Chr. ?
+A > Augustus *
+B > Caligula
+C > Nero
+D > Titus
+Anecdote: Caius Octavius stammt aus einer alten und wohlhabenden Familie des Ritterordens, deren erster Vertreter er im römischen Senat war.
+
+[24 - Expert]
+Question: Wie hieß Bayard, der furchtlose und tadellose Ritter ?
+A > Pierre Terrail *
+B > Jacques Rambaud
+C > André de Foix
+D > Martin du Bellay
+Anecdote: Dieser edle Dauphinois, der im Piemont starb, hat sich während der Italienkriege (15. und 16. Jahrhundert) als Ritter besonders hervorgetan.
+
+[25 - Expert]
+Question: Auf welche Insel wurde Kapitän Dreyfus nach seiner Verurteilung im Jahr 1895 verlegt ?
+A > Teufelsinsel *
+B > Insel Belair
+C > Caher Island
+D > Insel Lerne
+Anecdote: Während dieser Jahre der Unruhen war ein großer Teil der französischen Meinung zwischen Dreyfusards und Anti-Dreyfusards geteilt.
+
+[26 - Expert]
+Question: Welche Schwester Bonapartes war von 1808 bis 1814 Königin von Neapel ?
+A > Caroline *
+B > Sophie
+C > Beatrice
+D > Dorothy
+Anecdote: Caroline Bonaparte war Großherzogin von Berg, dann Königin von Neapel durch ihre Ehe mit Joachim Murat.
+
+[27 - Expert]
+Question: Welche Karriere plante der junge Leo Trotzki ?
+A > Mathematiker *
+B > Arzt
+C > Rechtsanwalt
+D > Tierarzt
+Anecdote: 1917 war Trotzki neben Lenin der Hauptakteur der Oktoberrevolution, die es den Bolschewiki ermöglichte, an die Macht zu kommen.
+
+[28 - Expert]
+Question: Wen hat Kaiser Augustus in seinem Testament als Nachfolger bestimmt ?
+A > Tiberius *
+B > Domitian
+C > Marc Auréle
+D > Nerva
+Anecdote: Tiberius, ein geschickter und besonnener Politiker, wurde von antiken Historikern wie Tacitus und Suetonius noch scharf kritisiert.
+
+[29 - Expert]
+Question: Wen heiratete König Heinrich IV., sagt der Große, im Jahr 1600 ?
+A > Marie de Medici *
+B > Anna von Österreich
+C > Jeanne d'Frankreich
+D > Isabelle von Aragon
+Anecdote: Henri ist der Sohn von Jeanne d'Albret, Königin von Navarra, und Antoine de Bourbon, dem Oberhaupt des Hauses Bourbon und Nachkomme von Ludwig IX.
+
+[30 - Expert]
+Question: Welcher König von Frankreich ordnete 1588 die Ermordung des Herzogs von Guise an ?
+A > Heinrich III. *
+B > Ludwig III.
+C > Karl III.
+D > Philipp III.
+Anecdote: Er ließ den Herzog von Guise ermorden und hielt am nächsten Tag seinen Bruder, Kardinal de Guise, mit Hellebarden für gefährlich.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Quién cantó los amores cortesanos de los caballeros en los océanos del país ?
+A > Trovador *
+B > Bard
+C > Druida
+D > Sherpa
+Anecdote: Un trovador es un compositor y músico medieval cuyas obras poéticas fueron interpretadas por juglares.
+
+[2 - Débutant]
+Question: ¿Quién dejó su cargo de presidente de la URSS en diciembre de 1991 ?
+A > Mikhail Gorbachev *
+B > Andrei Gromyko
+C > Leonid Brezhnev
+D > Yuri Andropov
+Anecdote: Decididamente reformista, lanzó la liberalización económica, cultural y política conocida con el nombre de perestroika.
+
+[3 - Débutant]
+Question: ¿Qué caso está en el origen de la letra « J'accuse », de Émile Zola ?
+A > Asunto Dreyfus *
+B > Caso Mortara
+C > Caso Frank
+D > Caso Montel
+Anecdote: La condena a fines de 1894 del capitán Alfred Dreyfus fue un error o incluso una conspiración legal en un contexto de espionaje.
+
+[4 - Débutant]
+Question: ¿Qué famoso navegante de Saint-Malo llegó a Terranova en 1534 ?
+A > Jacques Cartier *
+B > Samuel de Champlain
+C > Charles Cuny
+D > Max Douguet
+Anecdote: Jacques Cartier es el autor de mapas que han permitido que el Golfo de San Lorenzo aparezca en representaciones del mundo.
+
+[5 - Débutant]
+Question: ¿Qué presidente fue víctima de un sangriento golpe de Estado en Chile en 1973 ?
+A > Salvador Allende *
+B > Augusto Pinochet
+C > Ricardo Lagos
+D > Manuel Bulnes
+Anecdote: El golpe de Estado del 11 de septiembre de 1973 liderado por Augusto Pinochet, apoyado por Estados Unidos, puso fin a su mandato por la fuerza.
+
+[6 - Débutant]
+Question: ¿Qué ministerio ocupó Ségolène Royal en el gobierno de Bérégovoy ?
+A > Medio ambiente *
+B > Defensa
+C > Asuntos sociales
+D > Justicia
+Anecdote: Emmanuel Macron luego nombrará a su embajador a cargo de las negociaciones internacionales para los polos ártico y antártico.
+
+[7 - Débutant]
+Question: ¿Qué huracán de gran amplitud devastó Luisiana en agosto de 2005 ?
+A > Katrina *
+B > Andrew
+C > Mitch
+D > Camille
+Anecdote: El daño se estimó en más de $ 108 mil millones, aproximadamente cuatro veces el causado por Andrew en 1992.
+
+[8 - Débutant]
+Question: ¿Dónde declaró Mao la fundación de la República Popular China ?
+A > Tian'anmen *
+B > Xinghai
+C > Hotan
+D > Del pueblo
+Anecdote: Se llama así porque se encuentra al sur de la Puerta de la Paz Celestial, que comandaba la entrada sur de la Ciudad Imperial.
+
+[9 - Débutant]
+Question: ¿Qué famosa construcción parisina se inició en enero de 1887 ?
+A > Torre Eiffel *
+B > Museo del Louvre
+C > Palacio de los Borbones
+D > La geoda
+Anecdote: La Torre Eiffel se encuentra en el extremo noroeste del parque Champ-de-Mars, a orillas del Sena, en el distrito 7.
+
+[10 - Débutant]
+Question: ¿Qué candidato se ha presentado a la presidencia seis veces en Francia ?
+A > Arlette Laguiller *
+B > Dominique Voynet
+C > Ségolène Royal
+D > Christiane Taubira
+Anecdote: Portavoz del movimiento Lutte Ouvrière, es la primera mujer que se presenta a las elecciones presidenciales francesas.
+
+[11 - Confirmé]
+Question: En la Edad Media, ¿qué ceremonia transformó a un soltero en un caballero ?
+A > Dudando *
+B > Quintaine
+C > Enmienda
+D > Helm
+Anecdote: En el siglo XI, el doblaje fue primero una ceremonia secular y secular mediante la cual el joven pasaba por un rito de iniciación.
+
+[12 - Confirmé]
+Question: ¿En nombre de quién Jacques Cartier tomó posesión de Canadá ?
+A > Francis I *
+B > Enrique IV
+C > Hugues Capet
+D > Felipe III
+Anecdote: Quería descubrir ciertas islas y países donde se dice que debe haber una gran cantidad de oro y otras cosas ricas.
+
+[13 - Confirmé]
+Question: ¿Qué ciudad fue fundada por el explorador Samuel de Champlain en 1608 ?
+A > Quebec *
+B > Montreal
+C > Laval
+D > Gatineau
+Anecdote: En julio de 2016, la ciudad fortificada de Quebec, sede de muchas instituciones, incluido el Parlamento, tenía 531,902 habitantes.
+
+[14 - Confirmé]
+Question: ¿Con qué nombre es bien conocido Lev Davidovich Bronstein ?
+A > Leon Trotsky *
+B > Boris Pankine
+C > Dmitri Chepilov
+D > Fyodor Golovin
+Anecdote: Activista marxista, deportado varias veces a Siberia, se convirtió en presidente del Soviet de Petrogrado durante la Revolución Rusa de 1905.
+
+[15 - Confirmé]
+Question: ¿Con qué medio de transporte salió Léon Gambetta de París el 7 de octubre de 1870 ?
+A > Globo *
+B > Taxi
+C > Hidroavión
+D > Coche de caballos
+Anecdote: Léon Gambetta fue una de las figuras políticas más importantes de los primeros años de la Tercera República.
+
+[16 - Confirmé]
+Question: En 1485, ¿qué rey de Inglaterra dijo que estaba dispuesto a dar su reino por un caballo ?
+A > Enrique IV *
+B > Richard III
+C > Edward V
+D > Charles II
+Anecdote: Su padre, Juan de Gante, tercer hijo de Eduardo III, disfrutó de una influencia considerable durante el reinado de su primo Ricardo II.
+
+[17 - Confirmé]
+Question: ¿Quién ganó las elecciones presidenciales en Palestina en los primeros días de 2005 ?
+A > Mahmoud Abbas *
+B > Nabil Chaath
+C > Ahmed Qoreï
+D > Ismaël Haniyeh
+Anecdote: Fue bajo la presidencia de Mahmoud Abbas que se reconoció a Palestina la condición de estado observador no miembro de las Naciones Unidas.
+
+[18 - Confirmé]
+Question: ¿Cómo llamas a una sucesión de líderes de la misma familia ?
+A > Dinastía *
+B > Monarquía
+C > República
+D > Soberanía
+Anecdote: La historia política ha sido moldeada por dinastías seculares como los carolingios, los Capetos o los Habsburgo.
+
+[19 - Confirmé]
+Question: ¿En la práctica de qué actividad caballeresca perdió la vida Enrique II en 1559 ?
+A > Torneo *
+B > Boxeo ","Boxe
+C > Justa náutica
+D > Esgrima
+Anecdote: Gabriel de Montgommery, capitán de su guardia escocesa, lo hiere con un fragmento de lanza en el ojo.
+
+[20 - Confirmé]
+Question: ¿Qué edicto hizo posible poner fin a las guerras de religión en Francia en 1598 ?
+A > Edicto de Nantes *
+B > Edicto de Pau
+C > Edicto de Versalles
+D > Edicto de Troyes
+Anecdote: La primera versión del edicto, efectivamente firmada y sellada en Nantes, se pierde y ya no se conoce excepto a través de una copia en el BGE.
+
+[21 - Expert]
+Question: ¿Qué rey le pidió a Bayard que lo nombrara caballero el día después de Marignan ?
+A > Francis I *
+B > Louis XII
+C > Enrique II
+D > Carlos VII
+Anecdote: La leyenda mencionada en 1525 habría sido inventada para olvidar los lazos filiales que unían al rey y su súbdito traidor.
+
+[22 - Expert]
+Question: Intentando huir, ¿en qué ciudad fue arrestado Luis XVI el 21 de junio de 1791 ?
+A > Varennes *
+B > Versalles
+C > Estrasburgo
+D > Fontainebleau
+Anecdote: Esta salida fallida tendrá un gran impacto en la opinión pública y estará en el origen de una división política entre los miembros convencionales.
+
+[23 - Expert]
+Question: ¿Qué título se le dio a Cayo Octavio en el 27 a. C. ?
+A > Augustus *
+B > Calígula
+C > Nero
+D > Titus
+Anecdote: Cayo Octavio proviene de una antigua y acomodada familia de la orden ecuestre, de la que fue el primer representante en el senado romano.
+
+[24 - Expert]
+Question: ¿Cómo se llamaba Bayard, el intrépido e intachable caballero ?
+A > Pierre Terrail *
+B > Jacques Rambaud
+C > André de Foix
+D > Martin du Bellay
+Anecdote: Este noble Dauphinois, que murió en Piamonte, se distinguió en particular como caballero durante las guerras italianas (siglos XV y XVI).
+
+[25 - Expert]
+Question: ¿A qué isla fue trasladado el capitán Dreyfus después de su condena en 1895 ?
+A > Isla del Diablo *
+B > Isla Belair
+C > Isla Caher
+D > Isla de Lerne
+Anecdote: Durante estos años de problemas, una gran parte de la opinión francesa se dividió entre Dreyfusards y anti-Dreyfusards.
+
+[26 - Expert]
+Question: ¿Cuál de las hermanas de Bonaparte fue reina de Nápoles desde 1808 hasta 1814 ?
+A > Caroline *
+B > Sophie
+C > Beatrice
+D > Dorothy
+Anecdote: Caroline Bonaparte fue Gran Duquesa Consorte de Berg y luego Reina Consorte de Nápoles a través de su matrimonio con Joachim Murat.
+
+[27 - Expert]
+Question: ¿Qué carrera planeaba seguir el joven León Trotsky ?
+A > Matemático *
+B > Doctor
+C > Abogado ","Avocat
+D > Veterinario
+Anecdote: En 1917, Trotsky fue el actor principal, junto con Lenin, en la Revolución de Octubre que permitió a los bolcheviques llegar al poder.
+
+[28 - Expert]
+Question: ¿A quién designó el emperador Augusto en su testamento para sucederlo ?
+A > Tiberius *
+B > Domiciano
+C > Marc Aurèle
+D > Nerva
+Anecdote: Tiberio, un político hábil y prudente, ha sido duramente criticado por historiadores antiguos como Tácito y Suetonio.
+
+[29 - Expert]
+Question: ¿Con quién se casó el rey Enrique IV, dice el Grande, en 1600 ?
+A > Marie de Medici *
+B > Ana de Austria
+C > Juana de Francia
+D > Isabel de Aragón
+Anecdote: Henri es hijo de Jeanne d'Albret, reina de Navarra, y Antoine de Bourbon, cabeza de la casa de Borbón y descendiente de Luis IX.
+
+[30 - Expert]
+Question: ¿Qué rey de Francia ordenó el asesinato del duque de Guisa en 1588 ?
+A > Enrique III *
+B > Louis III
+C > Charles III
+D > Felipe III
+Anecdote: Hizo que asesinaran al duque de Guisa y al día siguiente con alabardas a su hermano, el cardenal de Guisa, lo consideró peligroso.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Chi ha cantato gli amori cortesi dei cavalieri negli oceani del paese ?
+A > Trovatore *
+B > Bardo
+C > Druido
+D > Sherpa
+Anecdote: Un trovatore è un compositore e musicista medievale che faceva interpretare le sue opere poetiche dai menestrelli.
+
+[2 - Débutant]
+Question: Chi ha lasciato il suo posto di presidente dell'URSS nel dicembre 1991 ?
+A > Mikhail Gorbachev *
+B > Andrei Gromyko
+C > Leonid Brezhnev
+D > Yuri Andropov
+Anecdote: Risolutamente riformista, ha lanciato la liberalizzazione economica, culturale e politica conosciuta sotto il nome di perestrojka.
+
+[3 - Débutant]
+Question: Quale caso c'è all'origine della lettera « J'accuse » di Émile Zola ?
+A > Affare Dreyfus *
+B > Caso Mortara
+C > Caso Frank
+D > Caso Montel
+Anecdote: La condanna alla fine del 1894 del capitano Alfred Dreyfus fu un errore o addirittura una cospirazione legale in un contesto di spionaggio.
+
+[4 - Débutant]
+Question: Quale famoso navigatore di Saint-Malo raggiunse Terranova nel 1534 ?
+A > Jacques Cartier *
+B > Samuel de Champlain
+C > Charles Cuny
+D > Max Douguet
+Anecdote: Jacques Cartier è l'autore di mappe che hanno permesso al Golfo di San Lorenzo di apparire sulle rappresentazioni del globo.
+
+[5 - Débutant]
+Question: Quale presidente è stato vittima di un sanguinoso colpo di stato in Cile nel 1973 ?
+A > Salvador Allende *
+B > Augusto Pinochet
+C > Ricardo Lagos
+D > Manuel Bulnes
+Anecdote: Il colpo di stato dell'11 settembre 1973 guidato da Augusto Pinochet, appoggiato dagli Stati Uniti, pose fine al suo mandato con la forza.
+
+[6 - Débutant]
+Question: Quale ministero occupò Ségolène Royal nel governo di Bérégovoy ?
+A > Ambiente *
+B > Difesa
+C > Affari sociali
+D > Giustizia
+Anecdote: Emmanuel Macron nominerà poi il suo ambasciatore incaricato dei negoziati internazionali per i poli artico e antartico.
+
+[7 - Débutant]
+Question: Quale uragano di grande ampiezza ha devastato la Louisiana nell'agosto 2005 ?
+A > Katrina *
+B > Andrea
+C > Mitch
+D > Camille
+Anecdote: Il danno è stato stimato in oltre 108 miliardi di dollari, circa quattro volte quello causato da Andrew nel 1992.
+
+[8 - Débutant]
+Question: Dove Mao dichiarò la fondazione della Repubblica Popolare Cinese ?
+A > Tienanmen *
+B > Xinghai
+C > Hotan
+D > del popolo
+Anecdote: È così chiamato perché si trova a sud della Porta della Pace Celeste, che comandava l'ingresso meridionale della Città Imperiale.
+
+[9 - Débutant]
+Question: Quale famosa costruzione parigina fu iniziata nel gennaio 1887 ?
+A > Torre Eiffel *
+B > Museo del Louvre
+C > Palazzo Borbonico
+D > Il Geode
+Anecdote: La Torre Eiffel si trova all'estremità nord-occidentale del parco Champ-de-Mars, sulle rive della Senna, nel 7° arrondissement.
+
+[10 - Débutant]
+Question: Quale candidato si è candidato alla presidenza sei volte in Francia ?
+A > Arlette Laguiller *
+B > Dominique Voynet
+C > Ségolène Royal
+D > Christiane Taubira
+Anecdote: Portavoce del movimento Lutte Ouvrière, è la prima donna a candidarsi alle elezioni presidenziali francesi.
+
+[11 - Confirmé]
+Question: Nel Medioevo, quale cerimonia trasformava uno scapolo in cavaliere ?
+A > Dubitare *
+B > Quintaino
+C > Modifica
+D > Elmo
+Anecdote: Nell'XI secolo, il doppiaggio era dapprima una cerimonia laica e laica mediante la quale il giovane compiva un rito di passaggio.
+
+[12 - Confirmé]
+Question: In nome di chi Jacques Cartier ha preso possesso del Canada ?
+A > Francesco I *
+B > Enrico IV
+C > Ugo Capeto
+D > Filippo III
+Anecdote: Voleva scoprire alcune isole e paesi dove si dice che ci deve essere una grande quantità di oro e altre cose ricche.
+
+[13 - Confirmé]
+Question: Quale città fu fondata dall'esploratore Samuel de Champlain nel 1608 ?
+A > Québec *
+B > Montreal
+C > Laval
+D > Gatineau
+Anecdote: A luglio 2016, la città fortificata del Quebec, sede di molte istituzioni tra cui il Parlamento, contava 531.902 abitanti.
+
+[14 - Confirmé]
+Question: Con quale nome è famoso Lev Davidovich Bronstein ?
+A > Leon Trotsky *
+B > Boris Pankine
+C > Dmitri Chepilov
+D > Fëdor Golovin
+Anecdote: Attivista marxista, più volte deportato in Siberia, divenne presidente del Soviet di Pietrogrado durante la rivoluzione russa del 1905.
+
+[15 - Confirmé]
+Question: Con quale mezzo di trasporto Léon Gambetta lasciò Parigi il 7 ottobre 1870 ?
+A > Palloncino *
+B > Taxi
+C > Idrovolante
+D > Carrozza trainata da cavalli
+Anecdote: Léon Gambetta fu una delle figure politiche più importanti dei primi anni della Terza Repubblica.
+
+[16 - Confirmé]
+Question: Nel 1485, quale re d'Inghilterra si disse pronto a dare il suo regno per un cavallo ?
+A > Enrico IV *
+B > Riccardo III
+C > Edoardo V
+D > Carlo II
+Anecdote: Suo padre, Giovanni di Gand, terzo figlio di Edoardo III, godette di una notevole influenza durante il regno di suo cugino Riccardo II.
+
+[17 - Confirmé]
+Question: Chi ha vinto le elezioni presidenziali in Palestina nei primi giorni del 2005 ?
+A > Mahmoud Abbas *
+B > Nabil Chaath
+C > Ahmed Qoreï
+D > Ismael Haniyeh
+Anecdote: Fu sotto la presidenza di Mahmoud Abbas che alla Palestina fu riconosciuto lo status di Stato non membro osservatore delle Nazioni Unite.
+
+[18 - Confirmé]
+Question: Come si chiama una successione di leader della stessa famiglia ?
+A > Dinastia *
+B > monarchia
+C > Repubblica
+D > Sovranità
+Anecdote: La storia politica è stata plasmata da dinastie secolari come i Carolingi, i Capetingi o gli Asburgo.
+
+[19 - Confirmé]
+Question: Nella pratica di quale attività cavalleresca perse la vita Enrico II nel 1559 ?
+A > Torneo *
+B > Boxe
+C > Giostra nautica
+D > Scherma
+Anecdote: Gabriel de Montgommery, capitano della sua guardia scozzese, lo ferisce con una scheggia di lancia nell'occhio.
+
+[20 - Confirmé]
+Question: Quale editto ha permesso di porre fine alle guerre di religione in Francia nel 1598 ?
+A > Editto di Nantes *
+B > Editto di Pau
+C > Editto di Versailles
+D > Editto di Troyes
+Anecdote: La prima versione dell'editto, di fatto firmata e sigillata a Nantes, è andata perduta e non è più conosciuta se non attraverso una copia presso il BGE.
+
+[21 - Expert]
+Question: Quale re chiese a Bayard di nominarlo cavaliere il giorno dopo Marignan ?
+A > Francesco I *
+B > Luigi XII
+C > Enrico II
+D > Carlo VII
+Anecdote: La leggenda citata nel 1525 sarebbe stata inventata per dimenticare i legami filiali che legavano il re e il suo suddito traditore.
+
+[22 - Expert]
+Question: Cercando di fuggire, in quale città fu arrestato Luigi XVI il 21 giugno 1791 ?
+A > Varennes *
+B > Versailles
+C > Strasburgo
+D > Fontainebleau
+Anecdote: Questa mancata partenza avrà un forte impatto sull'opinione pubblica e sarà all'origine di un divario politico tra i membri convenzionali.
+
+[23 - Expert]
+Question: Quale titolo fu dato a Caio Ottavio nel 27 a.C. ?
+A > Augusto *
+B > Caligola
+C > Nero
+D > Tito
+Anecdote: Caio Ottavio discende da un'antica e benestante famiglia dell'ordine equestre, di cui fu il primo rappresentante nel senato romano.
+
+[24 - Expert]
+Question: Qual era il nome di Bayard, il cavaliere senza paura e irreprensibile ?
+A > Pierre Terrail *
+B > Jacques Rambaud
+C > André de Foix
+D > Martin du Bellay
+Anecdote: Questo nobile delfino, morto in Piemonte, si distinse in particolare come cavaliere durante le guerre italiane (XV e XVI secolo).
+
+[25 - Expert]
+Question: In quale isola fu trasferito il capitano Dreyfus dopo la sua condanna nel 1895 ?
+A > Isola del Diavolo *
+B > Isola di Belair
+C > Isola di Caher
+D > Isola di Lerne
+Anecdote: Durante questi anni di difficoltà, gran parte dell'opinione pubblica francese era divisa tra dreyfusardi e antidreyfusardi.
+
+[26 - Expert]
+Question: Quale delle sorelle di Bonaparte fu regina di Napoli dal 1808 al 1814 ?
+A > Carolina *
+B > Sofia
+C > Beatrice
+D > Dorothy
+Anecdote: Carolina Bonaparte fu Granduchessa Consorte di Berg e poi Regina Consorte di Napoli per il suo matrimonio con Gioacchino Murat.
+
+[27 - Expert]
+Question: Quale carriera aveva intenzione di seguire il giovane Leon Trotsky ?
+A > Matematico *
+B > dottore
+C > Avvocato
+D > Veterinario
+Anecdote: Nel 1917, Trotsky fu l'attore principale, insieme a Lenin, nella Rivoluzione d'Ottobre che permise ai bolscevichi di salire al potere.
+
+[28 - Expert]
+Question: Chi ha designato l'imperatore Augusto nel suo testamento per succedergli ?
+A > Tiberio *
+B > Domiziano
+C > Marc Aurele
+D > Nerva
+Anecdote: Tiberio, uomo politico abile e prudente, è stato ancora duramente criticato da storici antichi come Tacito e Svetonio.
+
+[29 - Expert]
+Question: Chi sposò il re Enrico IV, dice il Grande, nel 1600 ?
+A > Maria de' Medici *
+B > Anna d'Austria
+C > Giovanna di Francia
+D > Isabella d'Aragona
+Anecdote: Henri è il figlio di Jeanne d'Albret, regina di Navarra, e Antoine de Bourbon, capo della casa di Borbone e discendente di Luigi IX.
+
+[30 - Expert]
+Question: Quale re di Francia ordinò l'assassinio del duca di Guisa nel 1588 ?
+A > Enrico III *
+B > Luigi III
+C > Carlo III
+D > Filippo III
+Anecdote: Fece assassinare il duca di Guisa e il giorno dopo con alabarde suo fratello, il cardinale di Guisa, ritenuto pericoloso.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wie zong de hoofse liefdes van de ridders in de oceanen van het land ?
+A > troubadour *
+B > bard
+C > Druïde
+D > Sherpa
+Anecdote: Een troubadour is een middeleeuwse componist en muzikant die zijn poëtische werken liet vertolken door minstrelen.
+
+[2 - Débutant]
+Question: Wie verliet zijn post als president van de USSR in december 1991 ?
+A > Mikhail Gorbachev *
+B > Andrei Gromyko
+C > Leonid Brezhnev
+D > Joeri Andropov
+Anecdote: Resoluut hervormingsgezind lanceerde hij de economische, culturele en politieke liberalisering die bekend staat onder de naam perestrojka.
+
+[3 - Débutant]
+Question: Welk geval is de oorsprong van de brief « J'accuse », door Émile Zola ?
+A > Dreyfus-affaire *
+B > Mortara koffer
+C > Frank zaak
+D > Montel geval
+Anecdote: De veroordeling eind 1894 van kapitein Alfred Dreyfus was een vergissing of zelfs een juridische samenzwering tegen een achtergrond van spionage.
+
+[4 - Débutant]
+Question: Welke beroemde Saint-Malo-navigator bereikte Newfoundland in 1534 ?
+A > Jacques Cartier *
+B > Samuel de Champlain
+C > Charles Cuny
+D > Max Douguet
+Anecdote: Jacques Cartier is de auteur van kaarten waarmee de Golf van St. Lawrence op afbeeldingen van de wereld kon verschijnen.
+
+[5 - Débutant]
+Question: Welke president werd in 1973 het slachtoffer van een bloedige staatsgreep in Chili ?
+A > Salvador Allende *
+B > Augusto Pinochet
+C > Ricardo Lagos
+D > Manuel Bulnes
+Anecdote: De staatsgreep van 11 september 1973 onder leiding van Augusto Pinochet, gesteund door de Verenigde Staten, maakte een einde aan zijn mandaat met geweld.
+
+[6 - Débutant]
+Question: Welk ministerie bekleedde Ségolène Royal in de regering van Bérégovoy ?
+A > Omgeving *
+B > Verdediging
+C > Sociale zaken
+D > Justitie
+Anecdote: Emmanuel Macron zal dan haar ambassadeur aanstellen die verantwoordelijk is voor de internationale onderhandelingen voor de Arctische en Antarctische polen.
+
+[7 - Débutant]
+Question: Welke orkaan met grote amplitude verwoestte Louisiana in augustus 2005 ?
+A > Katrina *
+B > Andreas
+C > Mitch
+D > Camille
+Anecdote: De schade werd geschat op meer dan 108 miljard dollar, ongeveer vier keer de schade die Andrew in 1992 aanrichtte.
+
+[8 - Débutant]
+Question: Waar verklaarde Mao de oprichting van de Volksrepubliek China ?
+A > Tian'anmen *
+B > Xinghai
+C > Hotan
+D > Van het volk
+Anecdote: Het wordt zo genoemd omdat het ten zuiden van de Poort van de Hemelse Vrede ligt, die de zuidelijke ingang van de keizerlijke stad beval.
+
+[9 - Débutant]
+Question: Met welke beroemde Parijse bouw werd in januari 1887 begonnen ?
+A > Eiffeltoren *
+B > Louvremuseum
+C > Bourbon-paleis
+D > De Geode
+Anecdote: De Eiffeltoren bevindt zich aan de noordwestkant van het Champ-de-Mars-park, aan de oevers van de Seine, in het 7e arrondissement.
+
+[10 - Débutant]
+Question: Welke kandidaat heeft zich zes keer kandidaat gesteld voor het presidentschap in Frankrijk ?
+A > Arlette Laguiller *
+B > Dominique Voynet
+C > Segolène Royal
+D > Christiane Taubira
+Anecdote: Als woordvoerster van de Lutte Ouvrière-beweging is ze de eerste vrouw die zich kandidaat stelt voor een Franse presidentsverkiezing.
+
+[11 - Confirmé]
+Question: Welke ceremonie veranderde in de middeleeuwen een vrijgezel in een ridder ?
+A > Twijfelen *
+B > Quintaine
+C > Wijziging
+D > Roer
+Anecdote: In de elfde eeuw was nasynchronisatie eerst een seculiere en seculiere ceremonie waarbij de jongeman een overgangsritueel doormaakte.
+
+[12 - Confirmé]
+Question: In wiens naam nam Jacques Cartier Canada in bezit ?
+A > Franciscus I *
+B > Hendrik IV
+C > Hugues Capet
+D > Filips III
+Anecdote: Hij wilde bepaalde eilanden en landen ontdekken waarvan men zegt dat er veel goud en andere rijke dingen moeten zijn.
+
+[13 - Confirmé]
+Question: Welke stad werd in 1608 gesticht door ontdekkingsreiziger Samuel de Champlain ?
+A > Québec *
+B > Montréal
+C > Laval
+D > Gatineau
+Anecdote: In juli 2016 telde de versterkte stad Quebec, zetel van vele instellingen, waaronder het parlement, 531.902 inwoners.
+
+[14 - Confirmé]
+Question: Onder welke naam is Lev Davidovich Bronstein bekend ?
+A > Leon Trotski *
+B > Boris Pankine
+C > Dmitri Chepilov
+D > Fjodor Golovin
+Anecdote: Marxistische activist, meerdere malen gedeporteerd naar Siberië, werd hij president van de Petrogradse Sovjet tijdens de Russische Revolutie van 1905.
+
+[15 - Confirmé]
+Question: Met welk vervoermiddel verliet Léon Gambetta Parijs op 7 oktober 1870 ?
+A > Ballon *
+B > Taxi
+C > Watervliegtuig
+D > Paardenkoets
+Anecdote: Léon Gambetta was een van de belangrijkste politieke figuren van de eerste jaren van de Derde Republiek.
+
+[16 - Confirmé]
+Question: Welke koning van Engeland zei in 1485 dat hij klaar was om zijn koninkrijk te geven voor een paard ?
+A > Hendrik IV *
+B > Richard III
+C > Edward V
+D > Karel II
+Anecdote: Zijn vader, Jan van Gent, de derde zoon van Edward III, genoot grote invloed tijdens het bewind van zijn neef Richard II.
+
+[17 - Confirmé]
+Question: Wie won de presidentsverkiezingen in Palestina in de begindagen van 2005 ?
+A > Mahmoud Abbas *
+B > Nabil Chaath
+C > Ahmed Qoreï
+D > Ismaël Haniyeh
+Anecdote: Het was onder het voorzitterschap van Mahmoud Abbas dat de status van waarnemersstaat die geen lid is van de Verenigde Naties, voor Palestina werd erkend.
+
+[18 - Confirmé]
+Question: Hoe noem je een opeenvolging van leiders uit dezelfde familie ?
+A > dynastie *
+B > monarchie
+C > Republiek
+D > soevereiniteit
+Anecdote: De politieke geschiedenis is gevormd door seculiere dynastieën zoals de Karolingers, Capetianen of Habsburgers.
+
+[19 - Confirmé]
+Question: In de praktijk van welke ridderlijke activiteit verloor Hendrik II zijn leven in 1559 ?
+A > Toernooi *
+B > Boksen
+C > Nautisch steekspel
+D > Schermen
+Anecdote: Gabriel de Montgommery, kapitein van zijn Schotse garde, verwondt hem met een scherf van een lans in het oog.
+
+[20 - Confirmé]
+Question: Welk edict maakte het mogelijk om in 1598 een einde te maken aan de godsdienstoorlogen in Frankrijk ?
+A > Edict van Nantes *
+B > Edict van Pau
+C > Edict van Versailles
+D > Edict van Troyes
+Anecdote: De eerste versie van het edict, effectief ondertekend en verzegeld in Nantes, is verloren gegaan en is niet meer bekend, behalve door middel van een kopie bij het BGE.
+
+[21 - Expert]
+Question: Welke koning vroeg Bayard hem de dag na Marignan te ridderen ?
+A > Franciscus I *
+B > Lodewijk XII
+C > Hendrik II
+D > Karel VII
+Anecdote: De legende genoemd in 1525 zou zijn uitgevonden om de kinderlijke banden te vergeten die de koning en zijn verraderlijke onderdaan bond.
+
+[22 - Expert]
+Question: Proberen te vluchten, in welke stad werd Lodewijk XVI gearresteerd op 21 juni 1791 ?
+A > Varennes *
+B > Versailles
+C > Straatsburg
+D > Fontainebleau
+Anecdote: Dit mislukte vertrek zal een grote impact hebben op de publieke opinie en zal de oorzaak zijn van een politieke kloof tussen conventionele leden.
+
+[23 - Expert]
+Question: Welke titel kreeg Caius Octavius in 27 voor Christus ?
+A > Augustus *
+B > Caligula
+C > Nero
+D > Titus
+Anecdote: Caius Octavius komt uit een oude en rijke familie van de hippische orde, waarvan hij de eerste vertegenwoordiger in de Romeinse senaat was.
+
+[24 - Expert]
+Question: Wat was de naam van Bayard, de onverschrokken en onberispelijke ridder ?
+A > Pierre Terrail *
+B > Jacques Rambaud
+C > André de Foix
+D > Martin du Bellay
+Anecdote: Deze nobele Dauphinois, gesneuveld in Piemonte, onderscheidde zich vooral als ridder tijdens de Italiaanse oorlogen (15e en 16e eeuw).
+
+[25 - Expert]
+Question: Naar welk eiland werd kapitein Dreyfus overgebracht na zijn veroordeling in 1895 ?
+A > Duivelseiland *
+B > Belair-eiland
+C > Caher eiland
+D > Eiland Lerne
+Anecdote: Tijdens deze jaren van moeilijkheden was een groot deel van de Franse opinie verdeeld tussen Dreyfusards en anti-Dreyfusards.
+
+[26 - Expert]
+Question: Wie van Bonaparte's zussen was koningin van Napels van 1808 tot 1814 ?
+A > Caroline *
+B > Sophie
+C > Beatrice
+D > Dorothy
+Anecdote: Caroline Bonaparte was groothertogin-gemalin van Berg en vervolgens koningin-gemalin van Napels door haar huwelijk met Joachim Murat.
+
+[27 - Expert]
+Question: Welke carrière was de jonge Leon Trotski van plan te volgen ?
+A > Wiskundige *
+B > Dokter
+C > advocaat
+D > Dierenarts
+Anecdote: In 1917 was Trotski, samen met Lenin, de hoofdrolspeler in de Oktoberrevolutie, waardoor de bolsjewieken aan de macht konden komen.
+
+[28 - Expert]
+Question: Wie wees keizer Augustus in zijn testament aan om hem op te volgen ?
+A > Tiberius *
+B > Domitianus
+C > Marc Aurèle
+D > zenuw
+Anecdote: Tiberius, een bekwame en voorzichtige politicus, is tot nu toe hard bekritiseerd door oude historici zoals Tacitus en Suetonius.
+
+[29 - Expert]
+Question: Met wie trouwde koning Hendrik IV, zegt de Grote, in 1600 ?
+A > Marie de Medici *
+B > Anna van Oostenrijk
+C > Joan van Frankrijk
+D > Isabelle van Aragon
+Anecdote: Henri is de zoon van Jeanne d'Albret, koningin van Navarra, en Antoine de Bourbon, hoofd van het huis van Bourbon en afstammeling van Lodewijk IX.
+
+[30 - Expert]
+Question: Welke koning van Frankrijk gaf opdracht tot de moord op de hertog van Guise in 1588 ?
+A > Hendrik III *
+B > Lodewijk III
+C > Karel III
+D > Filips III
+Anecdote: Hij liet de hertog van Guise vermoorden en de volgende dag met hellebaarden werd zijn broer, kardinaal de Guise, als gevaarlijk beschouwd.
+
+* = Bonne réponse

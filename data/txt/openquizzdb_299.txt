@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Rugby à XV
+** [ Variante la plus pratiquée du rugby ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Combien de joueurs composent chacune des deux équipes de rugby à XV sur le terrain ?
+A > Quinze *
+B > Douze
+C > Onze
+D > Dix
+Anecdote: L'objectif du rugby à XV est de marquer plus de points que l'adversaire par des essais donnant droit à des transformations.
+
+[2 - Débutant]
+Question: En rugby à XV, combien de points vaut un essai, s'il est transformé ?
+A > Sept *
+B > Cinq
+C > Six
+D > Quatre
+Anecdote: Il n'est pas possible à la défense de marquer sur transformation, à l'inverse de ce que permet le football américain.
+
+[3 - Débutant]
+Question: Quelle fédération internationale gouverne depuis 2014 le rugby à XV ?
+A > World Rugby *
+B > Rugby Europe
+C > Central Rugby
+D > Rugby Passion
+Anecdote: Elle définit notamment les règles du jeu et organise les principaux tournois, dont la Coupe du monde de rugby à XV depuis 1987.
+
+[4 - Débutant]
+Question: Quel surnom est donné à l'équipe d'Afrique du Sud de rugby à XV ?
+A > Springboks *
+B > Chardon
+C > Diables rouges
+D > All Blacks
+Anecdote: La rivalité entre les All Blacks et les Springboks commença en 1921, suite à une tournée des Springboks en Nouvelle-Zélande.
+
+[5 - Débutant]
+Question: Que marque un joueur lorsqu'il effectue un touché à terre dans l'en-but ?
+A > Essai *
+B > But
+C > Drop
+D > Transformation
+Anecdote: Si un joueur s'intercale entre le ballon et l'en-but au moment où le ballon est aplati, l'essai n'est pas accordé.
+
+[6 - Débutant]
+Question: De nos jours, quelle est la forme du ballon utilisé en rugby à XV ?
+A > Ovale *
+B > Sphérique
+C > Rond
+D > Rectangulaire
+Anecdote: De section elliptique, le ballon de rugby peut être lancé à la main, frappé au pied ou porté par les joueurs.
+
+[7 - Débutant]
+Question: Quelle action sanctionne des fautes mineures ou des remises en jeu incorrectes ?
+A > Mêlée *
+B > Essai
+C > Transformation
+D > Drop
+Anecdote: La mêlée se forme à l'endroit de la faute ou de l'arrêt de jeu, ou aussi près que possible de ce point dans le champ de jeu.
+
+[8 - Débutant]
+Question: Quelle est la durée des deux mi-temps d'un match de rugby à XV ?
+A > 40 minutes *
+B > 35 minutes
+C > 30 minutes
+D > 45 minutes
+Anecdote: Dans certaines compétitions, il peut toutefois y avoir une prolongation de deux fois dix minutes en cas de match nul.
+
+[9 - Débutant]
+Question: Que doit faire un joueur de rugby à XV qui saigne sur le terrain ?
+A > Être remplacé *
+B > Attendre la mort
+C > Ne plus bouger
+D > Plonger au sol
+Anecdote: Le joueur pourra ensuite reprendre sa place, si la durée pour se faire soigner n'excède pas quinze minutes.
+
+[10 - Débutant]
+Question: Quel joueur reste souvent en retrait pour réceptionner les ballons frappés ?
+A > Arrière *
+B > Aillier
+C > Centre
+D > Demi de mêlée
+Anecdote: Lorsqu'il est employé au pluriel, le mot arrières désigne également l'ensemble des joueurs des lignes arrière.
+
+[11 - Confirmé]
+Question: Quelle est la longueur du terrain gazonné sur lequel se joue le rugby à XV ?
+A > 100 mètres *
+B > 80 mètres
+C > 60 mètres
+D > 120 mètres
+Anecdote: Au milieu de chaque ligne de but sont implantés des poteaux de huit mètres de haut, distants l'un de l'autre de 5,60 m.
+
+[12 - Confirmé]
+Question: De nos jours, combien de points vaut un drop au rugby à XV ?
+A > Trois *
+B > Deux
+C > Quatre
+D > Cinq
+Anecdote: L'action du drop consiste à lâcher le ballon des mains et à le frapper du pied juste après son rebond au sol.
+
+[13 - Confirmé]
+Question: Que dit-on lorsque le ballon passe entre les poteaux, au-dessus de la barre transversale ?
+A > But *
+B > Drop
+C > Transformation
+D > Essai
+Anecdote: Sauf pour la transformation réussie après qu'un essai ait été marqué, au rgby à XV, les buts rapportent trois points.
+
+[14 - Confirmé]
+Question: S'il n'y a pas anti-jeu, par quoi peut être pénalisé un en-avant ?
+A > Mêlée *
+B > Essai
+C > Transformation
+D > Drop
+Anecdote: En cas de faute ou d'arrêt de jeu dans un en-but, la mêlée se forme à cinq mètres de la ligne de but.
+
+[15 - Confirmé]
+Question: Quel pays reste le maître incontesté du milieu du rugby à XV ?
+A > Nouvelle-Zélande *
+B > Japon
+C > Pays de Galles
+D > France
+Anecdote: Depuis maintenant près de cent ans, les Néo-Zélandais sont fiers, à juste titre, des performances de leur équipe de rugby à XV.
+
+[16 - Confirmé]
+Question: Quelle est la hauteur de la barre transversale située entre les poteaux ?
+A > 3 mètres *
+B > 2 mètres
+C > 4 mètres
+D > 5 mètres
+Anecdote: Il est possible de jouer au rugby sur de la neige, à condition que la neige et la surface sous la neige ne soient pas dangereuses.
+
+[17 - Confirmé]
+Question: De quel pays est originaire le rugby à XV que nous connaissons aujourd'hui ?
+A > Angleterre *
+B > Afrique du Sud
+C > Australie
+D > Nouvelle-Zélande
+Anecdote: Le rugby à XV s'est développé dans les pays anglo-saxons (Royaume-Uni, Afrique du Sud, Australie, Nouvelle-Zélande) et en France.
+
+[18 - Confirmé]
+Question: Quel accessoire synthétique maintient le ballon pour un coup de pied placé ?
+A > Tee *
+B > Bee
+C > Glee
+D > Bree
+Anecdote: Auparavant, les botteurs avaient l'habitude de creuser des trous dans le gazon, avec leur talon, pour placer le ballon.
+
+[19 - Confirmé]
+Question: Pour quelle durée un joueur ayant reçu une carte jaune est-il temporairement exclu ?
+A > Dix minutes *
+B > Cinq minutes
+C > Quinze minutes
+D > Vingt minutes
+Anecdote: Une faute volontaire d'anti-jeu ou une faute mettant en danger la sécurité d'un joueur peut entraîner une exclusion.
+
+[20 - Confirmé]
+Question: Quelle est la hauteur des poteaux implantés au milieu de chaque ligne de but ?
+A > 8 mètres *
+B > 7 mètres
+C > 6 mètres
+D > 5 mètres
+Anecdote: Les en-buts, zones dans lesquelles le ballon doit être aplati, doivent mesurer entre 10 mètres et 22 mètres de long.
+
+[21 - Expert]
+Question: Qu'indique l'arbitre par un bras cassé à angle droit, l'avant-bras vers le haut ?
+A > Coup franc *
+B > Essai
+C > But
+D > Drop
+Anecdote: Le coup franc ne donne pas droit à une tentative de but, une touche trouvée ne bénéficiant pas de règles privilégiées.
+
+[22 - Expert]
+Question: Quel protocole a été mis en place après qu'un joueur ait subi un choc violent ?
+A > Commotion *
+B > Expulsion
+C > Réanimation
+D > Destruction
+Anecdote: Il consiste à autoriser le remplacement temporaire d'un joueur afin de vérifier si ce dernier sera ensuite apte à revenir sur le terrain.
+
+[23 - Expert]
+Question: Quel poste tiennent généralement les joueurs numérotés 1 et 3 ?
+A > Pilier *
+B > Talonneur
+C > Deuxième ligne
+D > Troisième ligne
+Anecdote: Leur rôle reste essentiel au sein des mêlées où leur compétences techniques sont aussi déterminantes que leur force.
+
+[24 - Expert]
+Question: Quel joueur est chargé de remettre le ballon en jeu lors des touches ?
+A > Talonneur *
+B > Pilier
+C > Ailier
+D > Arrière
+Anecdote: Le poste de talonneur constitue l'un des postes clés, il fait partie de la colonne vertébrale d'une équipe de rugby.
+
+[25 - Expert]
+Question: Quel cordonnier a donné son nom à une entreprise éponyme d'équipements de rugby ?
+A > William Guilbert *
+B > René Lacoste
+C > Joseph Umbro
+D > Robert Dunlop
+Anecdote: William Guilbert a conçu un ballon de forme ovoïde, à partir d'une vessie de porc, alors bien plus gros que le ballon actuel.
+
+[26 - Expert]
+Question: Quelle action consiste à pousser du pied le ballon vers l'arrière ?
+A > Talonnage *
+B > Repassage
+C > Décalage
+D > Cabotage
+Anecdote: Dans le jeu au pied, le talonnage consiste à pousser du pied le ballon vers l'arrière, et ce, généralement dans les mêlées.
+
+[27 - Expert]
+Question: Quels joueurs sont souvent les plus grands en taille dans une équipe de rugby à XV ?
+A > Deuxième ligne *
+B > Troisième ligne
+C > Première ligne
+D > Centres
+Anecdote: À l'origine, ils servaient à sauter en touche mais désormais, il est aussi autorisé de porter son partenaire lors des touches.
+
+[28 - Expert]
+Question: Quel est le numéro de maillot souvent porté par le demi d'ouverture ?
+A > 10 *
+B > 8
+C > 6
+D > 12
+Anecdote: Ses qualités de jeu au pied sont reconnues mais ce n'est cependant pas systématiquement lui qui tape les pénalités.
+
+[29 - Expert]
+Question: Lequel de ces pays ne faisait pas partie de l'ancien Tournoi des Cinq Nations ?
+A > Australie *
+B > Angleterre
+C > Écosse
+D > France
+Anecdote: Le Tournoi des Six Nations est une compétition de rugby à XV, disputée chaque année en février et mars.
+
+[30 - Expert]
+Question: Quand se déroula la première édition de la Coupe du monde féminine de rugby à XV ?
+A > 1991 *
+B > 1994
+C > 1997
+D > 2000
+Anecdote: Les États-Unis sont ainsi devenus la première nation championne du monde, suivie par l'Angleterre en 1994.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: How many players are in each of the two rugby union teams on the field ?
+A > Fifteen *
+B > Twelve
+C > Eleven
+D > Ten
+Anecdote: The objective of rugby union is to score more points than the opponent through tries giving the right to transformations.
+
+[2 - Débutant]
+Question: In rugby union, how many points is a try worth if it is converted ?
+A > Seven *
+B > Five
+C > Six
+D > Four
+Anecdote: It is not possible for the defense to score on conversion, unlike what American football allows.
+
+[3 - Débutant]
+Question: Which international federation has governed rugby union since 2014 ?
+A > World Rugby *
+B > Rugby Europe
+C > Central Rugby
+D > Rugby Passion
+Anecdote: In particular, it defines the rules of the game and organizes the main tournaments, including the Rugby Union World Cup since 1987.
+
+[4 - Débutant]
+Question: What nickname is the South Africa rugby union team given ?
+A > Springboks *
+B > Thistle
+C > Red devils
+D > All Blacks
+Anecdote: The rivalry between the All Blacks and the Springboks began in 1921, following a Springbok tour of New Zealand.
+
+[5 - Débutant]
+Question: What does a player score when they make a touchdown in the in-goal ?
+A > Test *
+B > Goal
+C > Drop
+D > Transformation
+Anecdote: If a player gets between the ball and the in-goal when the ball is flattened, the try is not granted.
+
+[6 - Débutant]
+Question: What is the shape of the ball used in rugby today ?
+A > Oval *
+B > Spherical
+C > Round
+D > Rectangular
+Anecdote: With an elliptical section, the rugby ball can be thrown by hand, kicked or carried by players.
+
+[7 - Débutant]
+Question: What action punishes minor fouls or incorrect throw-in ?
+A > Melee *
+B > Test
+C > Transformation
+D > Drop
+Anecdote: The scrum takes place at the place of the foul or stoppage of play, or as close as possible to that point in the field of play.
+
+[8 - Débutant]
+Question: How long are the two halves of a rugby union match ?
+A > 40 minutes *
+B > 35 minutes
+C > 30 minutes
+D > 45 minutes
+Anecdote: In some competitions, however, there may be an extension of two times ten minutes in the event of a draw.
+
+[9 - Débutant]
+Question: What should a bleeding rugby player do on the pitch ?
+A > To be replaced *
+B > Wait for death
+C > Do not move any more
+D > Dive to the ground
+Anecdote: The player can then return to his seat, if the time to seek treatment does not exceed fifteen minutes.
+
+[10 - Débutant]
+Question: Which player often stays behind to receive batted balls ?
+A > Rear *
+B > Aillier
+C > Center
+D > Scrum half
+Anecdote: When used in the plural, the word rear also designates all the players on the back lines.
+
+[11 - Confirmé]
+Question: How long is the grassy field on which rugby union is played ?
+A > 100 meters *
+B > 80 meters
+C > 60 meters
+D > 120 meters
+Anecdote: In the middle of each goal line are posts eight meters high, separated from each other by 5.60 m.
+
+[12 - Confirmé]
+Question: How many points is worth a drop in rugby union today ?
+A > Three *
+B > Two
+C > Four
+D > Five
+Anecdote: The action of the drop consists of releasing the ball from the hands and kicking the foot just after its rebound on the ground.
+
+[13 - Confirmé]
+Question: What do we say when the ball passes between the posts, over the crossbar ?
+A > Goal *
+B > Drop
+C > Transformation
+D > Test
+Anecdote: Except for the successful transformation after a try has been scored, in rgby XV goals are worth three points.
+
+[14 - Confirmé]
+Question: If there is no anti-play, what can be penalized for a forward ?
+A > Melee *
+B > Test
+C > Transformation
+D > Drop
+Anecdote: In the event of a fault or stoppage of play in an in-goal, the scrum takes place five meters from the goal line.
+
+[15 - Confirmé]
+Question: Which country remains the undisputed master of the rugby union world ?
+A > New Zealand *
+B > Japan
+C > Wales
+D > France
+Anecdote: For almost a hundred years now, New Zealanders have been rightly proud of the performance of their rugby union team.
+
+[16 - Confirmé]
+Question: What is the height of the crossbar between the posts ?
+A > 3 meters *
+B > 2 meters
+C > 4 meters
+D > 5 meters
+Anecdote: It is possible to play rugby on snow, provided that the snow and the surface under the snow are not dangerous.
+
+[17 - Confirmé]
+Question: What country does the rugby union we know today originate from ?
+A > England *
+B > South Africa
+C > Australia
+D > New Zealand
+Anecdote: Rugby union has developed in Anglo-Saxon countries (United Kingdom, South Africa, Australia, New Zealand) and in France.
+
+[18 - Confirmé]
+Question: Which synthetic accessory will hold the ball in place for a set kick ?
+A > Tee *
+B > Bee
+C > Glee
+D > Bree
+Anecdote: Previously, kickers used to dig holes in the grass, with their heels, to place the ball.
+
+[19 - Confirmé]
+Question: For how long is a player who has received a yellow card temporarily excluded from the game ?
+A > Ten minutes *
+B > Five minutes
+C > Fifteen minutes
+D > Twenty minutes
+Anecdote: A willful foul of anti-play or a foul endangering the safety of a player may result in exclusion.
+
+[20 - Confirmé]
+Question: What is the height of the posts set up in the middle of each goal line ?
+A > 8 meters *
+B > 7 meters
+C > 6 meters
+D > 5 meters
+Anecdote: The in-goals, areas in which the ball must be flattened, must be between 10 meters and 22 meters long.
+
+[21 - Expert]
+Question: What does the referee indicate by a broken arm at a right angle, forearm up ?
+A > Free kick *
+B > Test
+C > Goal
+D > Drop
+Anecdote: The free kick does not give the right to a goal attempt, a touch found not benefiting from privileged rules.
+
+[22 - Expert]
+Question: What protocol was put in place after a player suffered a severe shock ?
+A > Concussion *
+B > Expulsion
+C > Resuscitation
+D > Destruction
+Anecdote: It consists of authorizing the temporary replacement of a player in order to check if the latter will then be able to return to the field.
+
+[23 - Expert]
+Question: What position do players numbered 1 and 3 generally hold ?
+A > Pillar *
+B > Hooker
+C > Second line
+D > Third line
+Anecdote: Their role remains essential in the scrums where their technical skills are as decisive as their strength.
+
+[24 - Expert]
+Question: Which player is responsible for putting the ball back into play during the touches ?
+A > Hooker *
+B > Pillar
+C > Winger
+D > Rear
+Anecdote: The hooker position is one of the key positions, it is part of the backbone of a rugby team.
+
+[25 - Expert]
+Question: Which shoemaker gave his name to an eponymous rugby equipment company ?
+A > William Guilbert *
+B > René Lacoste
+C > Joseph Umbro
+D > Robert Dunlop
+Anecdote: William Guilbert designed an ovoid-shaped balloon, from a pig's bladder, then much larger than the current balloon.
+
+[26 - Expert]
+Question: What action is to kick the ball back ?
+A > Tailoring *
+B > Ironing
+C > Offset
+D > Cabotage
+Anecdote: In kicking, tailgating involves pushing the ball backward with your foot, usually in scrum.
+
+[27 - Expert]
+Question: Which players are often the tallest in size on a rugby union team ?
+A > Second line *
+B > Third line
+C > First line
+D > Centers
+Anecdote: Originally, they were used to jump into touch but now it is also allowed to carry your partner during touches.
+
+[28 - Expert]
+Question: What is the jersey number often worn by the opening half ?
+A > 10 *
+B > 8
+C > 6
+D > 12
+Anecdote: His kicking skills are recognized but it is not however systematically he who hits the penalties.
+
+[29 - Expert]
+Question: Which of these countries was not part of the former Five Nations Tournament ?
+A > Australia *
+B > England
+C > Scotland
+D > France
+Anecdote: The Six Nations Tournament is a rugby union competition, played every year in February and March.
+
+[30 - Expert]
+Question: In which year did the first edition of the Women's Rugby Union World Cup take place ?
+A > 1991 *
+B > 1994
+C > 1997
+D > 2000
+Anecdote: The United States thus became the first world champion nation, followed by England in 1994.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wie viele Spieler sind in jedem der beiden Rugby-Union-Teams auf dem Feld ?
+A > Fünfzehn *
+B > Zwölf
+C > Elf
+D > Zehn
+Anecdote: Das Ziel von Rugby Union ist es, durch Versuche, die das Recht auf Verwandlungen geben, mehr Punkte als der Gegner zu erzielen.
+
+[2 - Débutant]
+Question: Wie viele Punkte ist beim Rugby Union ein Versuch wert, wenn er umgewandelt wird ?
+A > Sieben *
+B > Fünf
+C > Sechs
+D > Vier
+Anecdote: Es ist der Verteidigung nicht möglich, bei einer Konversion ein Tor zu erzielen, im Gegensatz zu dem, was der American Football zulässt.
+
+[3 - Débutant]
+Question: Welcher internationale Verband regiert die Rugby Union seit 2014 ?
+A > Welt-Rugby *
+B > Rugby Europa
+C > Zentrales Rugby
+D > Rugby-Leidenschaft
+Anecdote: Sie legt insbesondere die Spielregeln fest und organisiert die wichtigsten Turniere, darunter seit 1987 die Rugby-Union-Weltmeisterschaft.
+
+[4 - Débutant]
+Question: Welchen Spitznamen hat das südafrikanische Rugby-Union-Team ?
+A > Springböcke *
+B > Distel
+C > Rote Teufel
+D > Alle Schwarzen
+Anecdote: Die Rivalität zwischen den All Blacks und den Springboks begann 1921 nach einer Springbok-Tour durch Neuseeland.
+
+[5 - Débutant]
+Question: Was erzielt ein Spieler bei einem Touchdown im Innentor ?
+A > Test *
+B > Ziel
+C > Tropfen
+D > Transformation
+Anecdote: Wenn ein Spieler zwischen Ball und Innentor gerät, wenn der Ball plattgedrückt wird, wird der Versuch nicht gewährt.
+
+[6 - Débutant]
+Question: Welche Form hat der Ball, der heute im Rugby verwendet wird ?
+A > Oval *
+B > Kugelförmig
+C > Rund
+D > Rechteckig
+Anecdote: Mit einem elliptischen Abschnitt kann der Rugbyball mit der Hand geworfen, getreten oder von Spielern getragen werden.
+
+[7 - Débutant]
+Question: Welche Aktion bestraft kleinere Fouls oder falschen Einwurf ?
+A > Nahkampf *
+B > Test
+C > Transformation
+D > Tropfen
+Anecdote: Das Gedränge findet am Ort des Fouls oder der Spielunterbrechung oder so nah wie möglich an diesem Punkt im Spielfeld statt.
+
+[8 - Débutant]
+Question: Wie lange dauern die beiden Hälften eines Rugby-Union-Spiels ?
+A > 40 Minuten *
+B > 35 Minuten
+C > 30 Minuten
+D > 45 Minuten
+Anecdote: Bei einigen Wettbewerben kann es jedoch bei Unentschieden zu einer Verlängerung von zweimal zehn Minuten kommen.
+
+[9 - Débutant]
+Question: Was sollte ein blutender Rugbyspieler auf dem Platz tun ?
+A > zu ersetzen *
+B > Warte auf den Tod
+C > Beweg dich nicht mehr
+D > Tauche auf den Boden
+Anecdote: Der Spieler kann dann zu seinem Platz zurückkehren, wenn die Behandlungsdauer nicht länger als fünfzehn Minuten beträgt.
+
+[10 - Débutant]
+Question: Welcher Spieler bleibt oft zurück, um geschlagene Bälle zu erhalten ?
+A > Hinten *
+B > Aillier
+C > Zentrum
+D > Scrum-Hälfte
+Anecdote: Wenn es im Plural verwendet wird, bezeichnet das Wort hinten auch alle Spieler auf den hinteren Reihen.
+
+[11 - Confirmé]
+Question: Wie lang ist der Rasen, auf dem Rugby Union gespielt wird ?
+A > 100 Meter *
+B > 80 Meter
+C > 60 Meter
+D > 120 Meter
+Anecdote: In der Mitte jeder Torlinie befinden sich acht Meter hohe Pfosten, die 5,60 m voneinander entfernt sind.
+
+[12 - Confirmé]
+Question: Wie viele Punkte sind heute beim Rugby Union einen Tropfen wert ?
+A > Drei *
+B > Zwei
+C > Vier
+D > Fünf
+Anecdote: Die Aktion des Drops besteht darin, den Ball aus den Händen zu lösen und den Fuß kurz nach seinem Abprall auf den Boden zu treten.
+
+[13 - Confirmé]
+Question: Was sagen wir, wenn der Ball zwischen den Pfosten über die Latte geht ?
+A > Ziel *
+B > Tropfen
+C > Transformation
+D > Test
+Anecdote: Abgesehen von der erfolgreichen Transformation nach einem erzielten Versuch sind Tore im rgby XV drei Punkte wert.
+
+[14 - Confirmé]
+Question: Was kann ein Stürmer bestraft werden, wenn es kein Anti-Play gibt ?
+A > Nahkampf *
+B > Test
+C > Transformation
+D > Tropfen
+Anecdote: Im Falle eines Fehlers oder einer Spielunterbrechung bei einem Innentor findet das Gedränge fünf Meter vor der Torlinie statt.
+
+[15 - Confirmé]
+Question: Welches Land bleibt der unangefochtene Meister der Rugby-Union-Welt ?
+A > Neuseeland *
+B > Japan
+C > Wales
+D > Frankreich
+Anecdote: Seit fast hundert Jahren sind die Neuseeländer zu Recht stolz auf die Leistung ihres Rugby-Union-Teams.
+
+[16 - Confirmé]
+Question: Wie hoch ist die Querstange zwischen den Pfosten ?
+A > 3 Meter *
+B > 2 Meter
+C > 4 Meter
+D > 5 Meter
+Anecdote: Es ist möglich, Rugby auf Schnee zu spielen, vorausgesetzt, der Schnee und die Oberfläche unter dem Schnee sind nicht gefährlich.
+
+[17 - Confirmé]
+Question: Aus welchem Land stammt die Rugby Union, die wir heute kennen ?
+A > England *
+B > Südafrika
+C > Australien
+D > Neuseeland
+Anecdote: Rugby Union hat sich in angelsächsischen Ländern (Großbritannien, Südafrika, Australien, Neuseeland) und in Frankreich entwickelt.
+
+[18 - Confirmé]
+Question: Welches synthetische Zubehör hält den Ball für einen Satzstoß an Ort und Stelle ?
+A > T-Stück *
+B > Biene
+C > Freude
+D > Bree
+Anecdote: Früher gruben Kicker mit den Fersen Löcher ins Gras, um den Ball zu platzieren.
+
+[19 - Confirmé]
+Question: Wie lange ist ein Spieler, der eine gelbe Karte erhalten hat, vorübergehend vom Spiel ausgeschlossen ?
+A > Zehn Minuten *
+B > Fünf Minuten
+C > Fünfzehn Minuten
+D > Zwanzig Minuten
+Anecdote: Ein vorsätzliches Anti-Play-Foul oder ein Foul, das die Sicherheit eines Spielers gefährdet, kann zum Ausschluss führen.
+
+[20 - Confirmé]
+Question: Wie hoch sind die Pfosten in der Mitte jeder Torlinie ?
+A > 8 Meter *
+B > 7 Meter
+C > 6 Meter
+D > 5 Meter
+Anecdote: Die Innentore, also Bereiche, in denen der Ball plattgedrückt werden muss, müssen zwischen 10 Meter und 22 Meter lang sein.
+
+[21 - Expert]
+Question: Was zeigt der Schiedsrichter durch einen gebrochenen Arm im rechten Winkel, Unterarm nach oben ?
+A > Freistoß *
+B > Test
+C > Ziel
+D > Tropfen
+Anecdote: Der Freistoß berechtigt nicht zu einem Torversuch, eine Berührung, die nicht von privilegierten Regeln profitiert.
+
+[22 - Expert]
+Question: Welches Protokoll wurde eingeführt, nachdem ein Spieler einen schweren Schock erlitten hatte ?
+A > Gehirnerschütterung *
+B > Ausweisung
+C > Reanimation
+D > Zerstörung
+Anecdote: Es besteht darin, die vorübergehende Auswechslung eines Spielers zu genehmigen, um zu prüfen, ob dieser dann auf das Spielfeld zurückkehren kann.
+
+[23 - Expert]
+Question: Welche Position haben die Spieler mit den Nummern 1 und 3 im Allgemeinen ?
+A > Säule *
+B > Nutte
+C > Zweite Zeile
+D > Dritte Zeile
+Anecdote: Ihre Rolle bleibt in den Scrums unverzichtbar, in denen ihre technischen Fähigkeiten ebenso entscheidend sind wie ihre Stärke.
+
+[24 - Expert]
+Question: Welcher Spieler ist dafür verantwortlich, den Ball während der Berührungen wieder ins Spiel zu bringen ?
+A > Nutte *
+B > Säule
+C > Flügelspieler
+D > Hinten
+Anecdote: Die Nuttenposition ist eine der Schlüsselpositionen, sie ist Teil des Rückgrats eines Rugby-Teams.
+
+[25 - Expert]
+Question: Welcher Schuhmacher hat einem gleichnamigen Rugby-Ausrüster seinen Namen gegeben ?
+A > William Guilbert *
+B > René Lacoste
+C > Joseph Umbro
+D > Robert Dunlop
+Anecdote: William Guilbert entwarf einen eiförmigen Ballon aus einer Schweineblase, der damals viel größer war als der aktuelle Ballon.
+
+[26 - Expert]
+Question: Welche Aktion besteht darin, den Ball zurückzuschlagen ?
+A > Schneiderei *
+B > Bügeln
+C > Versatz
+D > Kabotage
+Anecdote: Beim Kicken bedeutet Tailgating, den Ball mit dem Fuß nach hinten zu drücken, normalerweise im Gedränge.
+
+[27 - Expert]
+Question: Welche Spieler sind oft die größten in einem Rugby-Union-Team ?
+A > Zweite Zeile *
+B > Dritte Zeile
+C > Erste Zeile
+D > Zentren
+Anecdote: Ursprünglich wurden sie verwendet, um in Berührung zu springen, aber jetzt ist es auch erlaubt, Ihren Partner bei Berührungen zu tragen.
+
+[28 - Expert]
+Question: Wie lautet die Trikotnummer, die oft in der ersten Hälfte getragen wird ?
+A > 10 *
+B > 8
+C > 6
+D > 12
+Anecdote: Seine Trittkünste werden anerkannt, aber er ist es nicht systematisch, der die Elfmeter trifft.
+
+[29 - Expert]
+Question: Welches dieser Länder war nicht Teil des früheren Fünf-Nationen-Turniers ?
+A > Australien *
+B > England
+C > Schottland
+D > Frankreich
+Anecdote: Das Six Nations Tournament ist ein Rugby-Union-Wettbewerb, der jedes Jahr im Februar und März ausgetragen wird.
+
+[30 - Expert]
+Question: In welchem Jahr fand die erste Ausgabe der Rugby-Union-Weltmeisterschaft der Frauen statt ?
+A > 1991 *
+B > 1994
+C > 1997
+D > 2000
+Anecdote: Damit wurden die USA die erste Weltmeisternation, gefolgt von England im Jahr 1994.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Cuántos jugadores hay en cada uno de los dos equipos de rugby en el campo ?
+A > Quince *
+B > Doce
+C > Once
+D > Diez
+Anecdote: El objetivo del rugby union es sumar más puntos que el oponente a través de intentos dando derecho a transformaciones.
+
+[2 - Débutant]
+Question: En rugby union, ¿cuántos puntos vale un try si se convierte ?
+A > Siete *
+B > Cinco
+C > Seis
+D > Cuatro
+Anecdote: No es posible que la defensa anote en la conversión, a diferencia de lo que permite el fútbol americano.
+
+[3 - Débutant]
+Question: ¿Qué federación internacional ha gobernado el rugby union desde 2014 ?
+A > World Rugby *
+B > Rugby Europa
+C > Rugby central
+D > Pasión por el rugby
+Anecdote: En particular, define las reglas del juego y organiza los principales torneos, incluida la Copa Mundial de Rugby desde 1987.
+
+[4 - Débutant]
+Question: ¿Qué apodo se le da al equipo de rugby de Sudáfrica ?
+A > Springboks *
+B > Thistle
+C > Diablos rojos
+D > Todos los negros
+Anecdote: La rivalidad entre los All Blacks y los Springboks comenzó en 1921, luego de una gira de Springbok por Nueva Zelanda.
+
+[5 - Débutant]
+Question: ¿Qué anota un jugador cuando hace un touchdown en el in-goal ?
+A > Prueba *
+B > Objetivo
+C > Gota
+D > Transformación
+Anecdote: Si un jugador se interpone entre la pelota y el in-goal cuando la pelota está aplanada, no se concede el try.
+
+[6 - Débutant]
+Question: ¿Cuál es la forma de la pelota que se usa hoy en el rugby ?
+A > Oval *
+B > Esférico
+C > Ronda
+D > Rectangular
+Anecdote: Con una sección elíptica, la pelota de rugby puede ser lanzada con la mano, pateada o llevada por los jugadores.
+
+[7 - Débutant]
+Question: ¿Qué acción castiga las faltas leves o los saques de banda incorrectos ?
+A > Cuerpo a cuerpo *
+B > Prueba
+C > Transformación
+D > Gota
+Anecdote: El scrum tiene lugar en el lugar de la falta o la interrupción del juego, o lo más cerca posible de ese punto en el campo de juego.
+
+[8 - Débutant]
+Question: ¿Cuánto duran las dos mitades de un partido de rugby union ?
+A > 40 minutos *
+B > 35 minutos
+C > 30 minutos
+D > 45 minutos
+Anecdote: En algunas competiciones, sin embargo, puede haber una extensión de dos veces diez minutos en caso de empate.
+
+[9 - Débutant]
+Question: ¿Qué debe hacer un jugador de rugby ensangrentado en el campo ?
+A > Para ser reemplazado *
+B > Espera la muerte
+C > No te muevas más
+D > Zambullirse al suelo
+Anecdote: El jugador puede entonces regresar a su asiento, si el tiempo para buscar tratamiento no excede los quince minutos.
+
+[10 - Débutant]
+Question: ¿Qué jugador suele quedarse atrás para recibir bolas bateadas ?
+A > Trasero *
+B > Aillier
+C > Centro
+D > Medio scrum
+Anecdote: Cuando se usa en plural, la palabra trasera también designa a todos los jugadores en las líneas de fondo.
+
+[11 - Confirmé]
+Question: ¿Cuánto mide el césped en el que se juega el rugby union ?
+A > 100 metros *
+B > 80 metros
+C > 60 metros
+D > 120 metros
+Anecdote: En el medio de cada línea de meta hay postes de ocho metros de altura, separados entre sí por 5,60 m.
+
+[12 - Confirmé]
+Question: ¿Cuántos puntos vale una gota en el rugby union hoy ?
+A > Tres *
+B > Dos
+C > Cuatro
+D > Cinco
+Anecdote: La acción del drop consiste en soltar el balón de las manos y patear con el pie justo después de su rebote en el suelo.
+
+[13 - Confirmé]
+Question: ¿Qué decimos cuando el balón pasa entre los postes, por encima del travesaño ?
+A > Objetivo *
+B > Gota
+C > Transformación
+D > Prueba
+Anecdote: Excepto por la transformación exitosa después de que se haya marcado un try, en rgby XV los goles valen tres puntos.
+
+[14 - Confirmé]
+Question: Si no hay anti-play, ¿qué se puede sancionar a un delantero ?
+A > Cuerpo a cuerpo *
+B > Prueba
+C > Transformación
+D > Gota
+Anecdote: En caso de falta o interrupción del juego en un in-goal, el scrum se realiza a cinco metros de la línea de goal.
+
+[15 - Confirmé]
+Question: ¿Qué país sigue siendo el amo indiscutible del mundo del rugby ?
+A > Nueva Zelanda *
+B > Japón
+C > Gales
+D > Francia
+Anecdote: Durante casi cien años, los neozelandeses se han sentido orgullosos del desempeño de su equipo de rugby.
+
+[16 - Confirmé]
+Question: ¿Cuál es la altura de la barra transversal entre los postes ?
+A > 3 metros *
+B > 2 metros
+C > 4 metros
+D > 5 metros
+Anecdote: Es posible jugar al rugby en la nieve, siempre que la nieve y la superficie debajo de la nieve no sean peligrosas.
+
+[17 - Confirmé]
+Question: ¿De qué país se origina la unión de rugby que conocemos hoy ?
+A > Inglaterra *
+B > Sudáfrica
+C > Australia
+D > Nueva Zelanda
+Anecdote: La unión de rugby se ha desarrollado en países anglosajones (Reino Unido, Sudáfrica, Australia, Nueva Zelanda) y en Francia.
+
+[18 - Confirmé]
+Question: ¿Qué accesorio sintético mantendrá la pelota en su lugar para una patada fija ?
+A > Tee *
+B > Abeja
+C > Glee
+D > Bree
+Anecdote: Anteriormente, los pateadores solían cavar hoyos en la hierba, con los talones, para colocar la pelota.
+
+[19 - Confirmé]
+Question: ¿Durante cuánto tiempo está excluido temporalmente del juego un jugador que ha recibido una tarjeta amarilla ?
+A > Diez minutos *
+B > Cinco minutos
+C > Quince minutos
+D > Veinte minutos
+Anecdote: Una falta deliberada de anti-juego o una falta que ponga en peligro la seguridad de un jugador puede resultar en la exclusión.
+
+[20 - Confirmé]
+Question: ¿Cuál es la altura de los postes colocados en el medio de cada línea de gol ?
+A > 8 metros *
+B > 7 metros
+C > 6 metros
+D > 5 metros
+Anecdote: Los in-goal, áreas en las que se debe aplanar el balón, deben tener entre 10 y 22 metros de largo.
+
+[21 - Expert]
+Question: ¿Qué indica el árbitro con un brazo roto en ángulo recto, antebrazo levantado ?
+A > Tiro libre *
+B > Prueba
+C > Objetivo
+D > Gota
+Anecdote: El tiro libre no da derecho a un intento de gol, un toque que no se beneficia de reglas privilegiadas.
+
+[22 - Expert]
+Question: ¿Qué protocolo se implementó después de que un jugador sufrió una fuerte conmoción ?
+A > Conmoción cerebral *
+B > Expulsión
+C > Reanimación
+D > Destrucción
+Anecdote: Consiste en autorizar la sustitución temporal de un jugador para comprobar si este último podrá volver al campo.
+
+[23 - Expert]
+Question: ¿Qué posición ocupan generalmente los jugadores numerados 1 y 3 ?
+A > Pilar *
+B > Puta
+C > Segunda línea
+D > Tercera línea
+Anecdote: Su papel sigue siendo fundamental en los scrums donde sus habilidades técnicas son tan decisivas como su fuerza.
+
+[24 - Expert]
+Question: ¿Qué jugador es responsable de volver a poner el balón en juego durante los toques ?
+A > Puta *
+B > Pilar
+C > Extremo
+D > Trasero
+Anecdote: La posición de prostituta es una de las posiciones clave, es parte de la columna vertebral de un equipo de rugby.
+
+[25 - Expert]
+Question: ¿Qué zapatero dio su nombre a una empresa de equipos de rugby del mismo nombre ?
+A > William Guilbert *
+B > René Lacoste
+C > Joseph Umbro
+D > Robert Dunlop
+Anecdote: William Guilbert diseñó un globo de forma ovoide, de la vejiga de un cerdo, entonces mucho más grande que el globo actual.
+
+[26 - Expert]
+Question: ¿Qué acción es patear la pelota hacia atrás ?
+A > Sastrería *
+B > Planchado ","Repassage
+C > Desplazamiento
+D > Cabotaje
+Anecdote: Al patear, chupar rueda implica empujar la pelota hacia atrás con el pie, generalmente en scrum.
+
+[27 - Expert]
+Question: ¿Qué jugadores suelen ser los más altos en tamaño en un equipo de rugby union ?
+A > Segunda línea *
+B > Tercera línea
+C > Primera línea
+D > Centros
+Anecdote: Originalmente, se usaban para saltar al tacto, pero ahora también está permitido llevar a tu pareja durante los toques.
+
+[28 - Expert]
+Question: ¿Cuál es el número de camiseta que se usa a menudo en la primera mitad ?
+A > 10 *
+B > 8
+C > 6
+D > 12
+Anecdote: Se reconocen sus habilidades para patear, pero no es sistemáticamente él quien lanza los penaltis.
+
+[29 - Expert]
+Question: ¿Cuál de estos países no formó parte del antiguo Torneo de las Cinco Naciones ?
+A > Australia *
+B > Inglaterra
+C > Escocia
+D > Francia
+Anecdote: El Torneo de las Seis Naciones es una competición de rugby que se juega todos los años en febrero y marzo.
+
+[30 - Expert]
+Question: ¿En qué año se llevó a cabo la primera edición de la Copa del Mundo de Rugby Union Femenino ?
+A > 1991 *
+B > 1994
+C > 1997
+D > 2000
+Anecdote: Estados Unidos se convirtió así en la primera nación campeona del mundo, seguida de Inglaterra en 1994.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quanti giocatori ci sono in ciascuna delle due squadre di rugby in campo ?
+A > Quindici *
+B > Dodici
+C > Undici
+D > Dieci
+Anecdote: L'obiettivo del rugby union è quello di fare più punti dell'avversario attraverso mete che danno diritto alle trasformazioni.
+
+[2 - Débutant]
+Question: Nel rugby, quanti punti vale una meta se viene convertita ?
+A > Sette *
+B > Cinque
+C > Sei
+D > Quattro
+Anecdote: Non è possibile per la difesa segnare in trasformazione, a differenza di quanto permette il football americano.
+
+[3 - Débutant]
+Question: Quale federazione internazionale governa il rugby union dal 2014 ?
+A > Rugby mondiale *
+B > Rugby Europa
+C > Rugby centrale
+D > Passione Rugby
+Anecdote: In particolare, definisce le regole del gioco e organizza i principali tornei, tra cui la Rugby Union World Cup dal 1987.
+
+[4 - Débutant]
+Question: Quale soprannome è dato alla squadra di rugby del Sudafrica ?
+A > Springboks *
+B > Cardo
+C > Diavoli rossi
+D > All Blacks
+Anecdote: La rivalità tra All Blacks e Springboks iniziò nel 1921, a seguito di un tour degli Springbok in Nuova Zelanda.
+
+[5 - Débutant]
+Question: Cosa segna un giocatore quando fa un touchdown in area di meta ?
+A > Prova *
+B > Obiettivo
+C > Goccia
+D > Trasformazione
+Anecdote: Se un giocatore si mette tra la palla e l'area di meta quando la palla è appiattita, la meta non è concessa.
+
+[6 - Débutant]
+Question: Qual è la forma della palla usata oggi nel rugby ?
+A > ovale *
+B > Sferico
+C > Rotondo
+D > Rettangolare
+Anecdote: Con una sezione ellittica, il pallone da rugby può essere lanciato a mano, calciato o portato dai giocatori.
+
+[7 - Débutant]
+Question: Quale azione punisce i falli minori o una rimessa in gioco scorretta ?
+A > Mischia *
+B > Prova
+C > Trasformazione
+D > Goccia
+Anecdote: La mischia ha luogo nel luogo del fallo o dell'interruzione del gioco, o il più vicino possibile a quel punto del campo di gioco.
+
+[8 - Débutant]
+Question: Quanto durano i due tempi di una partita di rugby union ?
+A > 40 minuti *
+B > 35 minuti
+C > 30 minuti
+D > 45 minuti
+Anecdote: In alcune competizioni, però, potrebbe esserci un allungamento di due volte dieci minuti in caso di parità.
+
+[9 - Débutant]
+Question: Cosa dovrebbe fare in campo un giocatore di rugby sanguinante ?
+A > Da sostituire *
+B > Aspetta la morte
+C > Non ti muovere più
+D > Tuffati a terra
+Anecdote: Il giocatore può quindi tornare al suo posto, se il tempo per farsi curare non supera i quindici minuti.
+
+[10 - Débutant]
+Question: Quale giocatore rimane spesso indietro per ricevere le palle battute ?
+A > Posteriore *
+B > Alllier
+C > Centro
+D > Mediano di mischia
+Anecdote: Se usata al plurale, la parola retro designa anche tutti i giocatori delle retrovie.
+
+[11 - Confirmé]
+Question: Quanto è lungo il campo erboso su cui si gioca il rugby ?
+A > 100 metri *
+B > 80 metri
+C > 60 metri
+D > 120 metri
+Anecdote: Al centro di ogni linea di porta ci sono pali alti otto metri, separati l'uno dall'altro da 5,60 m.
+
+[12 - Confirmé]
+Question: Quanti punti vale un calo nel rugby union oggi ?
+A > Tre *
+B > Due
+C > Quattro
+D > Cinque
+Anecdote: L'azione del drop consiste nel rilasciare la palla dalle mani e calciare il piede subito dopo il suo rimbalzo a terra.
+
+[13 - Confirmé]
+Question: Cosa si dice quando la palla passa tra i pali, sopra la traversa ?
+A > Obiettivo *
+B > Goccia
+C > Trasformazione
+D > Prova
+Anecdote: Fatta eccezione per la trasformazione riuscita dopo che è stata segnata una meta, nel rgby XV i gol valgono tre punti.
+
+[14 - Confirmé]
+Question: Se non c'è anti-gioco, cosa può essere penalizzato per un attaccante ?
+A > Mischia *
+B > Prova
+C > Trasformazione
+D > Goccia
+Anecdote: In caso di fallo o interruzione del gioco in area di meta, la mischia si svolge a cinque metri dalla linea di meta.
+
+[15 - Confirmé]
+Question: Quale paese rimane il padrone indiscusso del mondo del rugby union ?
+A > Nuova Zelanda *
+B > Giappone
+C > Galles
+D > Francia
+Anecdote: Da quasi cento anni ormai, i neozelandesi sono giustamente orgogliosi delle prestazioni della loro squadra di rugby.
+
+[16 - Confirmé]
+Question: Qual è l'altezza della traversa tra i montanti ?
+A > 3 metri *
+B > 2 metri
+C > 4 metri
+D > 5 metri
+Anecdote: È possibile giocare a rugby sulla neve, a condizione che la neve e la superficie sotto la neve non siano pericolose.
+
+[17 - Confirmé]
+Question: Da quale paese ha origine l'unione di rugby che conosciamo oggi ?
+A > Inghilterra *
+B > Sudafrica
+C > Australia
+D > Nuova Zelanda
+Anecdote: Il rugby si è sviluppato nei paesi anglosassoni (Regno Unito, Sud Africa, Australia, Nuova Zelanda) e in Francia.
+
+[18 - Confirmé]
+Question: Quale accessorio sintetico manterrà la palla in posizione per un calcio piazzato ?
+A > Maglietta *
+B > Ape
+C > Glee
+D > Bree
+Anecdote: In precedenza, i calciatori erano soliti scavare buche nell'erba, con i talloni, per posizionare la palla.
+
+[19 - Confirmé]
+Question: Per quanto tempo un giocatore che ha ricevuto un cartellino giallo viene temporaneamente escluso dal gioco ?
+A > Dieci minuti *
+B > Cinque minuti
+C > Quindici minuti
+D > Venti minuti
+Anecdote: Un fallo intenzionale di anti-gioco o un fallo che mette in pericolo la sicurezza di un giocatore può comportare l'esclusione.
+
+[20 - Confirmé]
+Question: Qual è l'altezza dei pali posizionati al centro di ogni linea di porta ?
+A > 8 metri *
+B > 7 metri
+C > 6 metri
+D > 5 metri
+Anecdote: Le aree di meta, aree in cui la palla deve essere appiattita, devono essere lunghe tra 10 metri e 22 metri.
+
+[21 - Expert]
+Question: Cosa indica l'arbitro con un braccio rotto ad angolo retto, avambraccio in alto ?
+A > Calcio di punizione *
+B > Prova
+C > Obiettivo
+D > Goccia
+Anecdote: Il calcio di punizione non dà diritto al tentativo di gol, tocco trovato non beneficiando di regole privilegiate.
+
+[22 - Expert]
+Question: Quale protocollo è stato messo in atto dopo che un giocatore ha subito un grave shock ?
+A > Commozione cerebrale *
+B > Espulsione
+C > Rianimazione
+D > Distruzione
+Anecdote: Consiste nell'autorizzare la sostituzione temporanea di un giocatore al fine di verificare se quest'ultimo potrà poi tornare in campo.
+
+[23 - Expert]
+Question: Quale posizione occupano generalmente i giocatori numerati 1 e 3 ?
+A > Pilastro *
+B > Prostituta
+C > Seconda riga
+D > Terza riga
+Anecdote: Il loro ruolo rimane essenziale nelle mischie dove le loro capacità tecniche sono decisive quanto la loro forza.
+
+[24 - Expert]
+Question: Quale giocatore è responsabile di rimettere in gioco la palla durante i tocchi ?
+A > Prostituta *
+B > Pilastro
+C > Ala
+D > Posteriore
+Anecdote: La posizione del tallonatore è una delle posizioni chiave, fa parte della spina dorsale di una squadra di rugby.
+
+[25 - Expert]
+Question: Quale calzolaio ha dato il suo nome a un'omonima azienda di attrezzature per il rugby ?
+A > William Guilbert *
+B > René Lacoste
+C > Giuseppe Umbro
+D > Robert Dunlop
+Anecdote: William Guilbert progettò un pallone a forma ovoidale, da una vescica di maiale, allora molto più grande dell'attuale pallone.
+
+[26 - Expert]
+Question: Quale azione è restituire il pallone ?
+A > Sartoria *
+B > Stiro
+C > Compensazione
+D > Cabotaggio
+Anecdote: Nel calciare, il tailgating consiste nel spingere la palla all'indietro con il piede, di solito nella mischia.
+
+[27 - Expert]
+Question: Quali giocatori sono spesso le dimensioni più alte in una squadra di rugby ?
+A > Seconda riga *
+B > Terza riga
+C > Prima riga
+D > Centri
+Anecdote: In origine, erano usati per saltare in contatto, ma ora è anche permesso portare il tuo partner durante i tocchi.
+
+[28 - Expert]
+Question: Qual è il numero di maglia spesso indossato dal primo tempo ?
+A > 10 *
+B > 8
+C > 6
+D > 12
+Anecdote: Le sue doti calcistiche sono riconosciute ma non è comunque sistematicamente lui a centrare i rigori.
+
+[29 - Expert]
+Question: Quale di questi paesi non faceva parte dell'ex Torneo Cinque Nazioni ?
+A > Australia *
+B > Inghilterra
+C > Scozia
+D > Francia
+Anecdote: Il Torneo Sei Nazioni è una competizione di rugby a 15, giocata ogni anno a febbraio e marzo.
+
+[30 - Expert]
+Question: In quale anno si è svolta la prima edizione della Coppa del mondo di rugby femminile ?
+A > 1991 *
+B > 1994
+C > 1997
+D > 2000
+Anecdote: Gli Stati Uniti divennero così la prima nazione campione del mondo, seguiti dall'Inghilterra nel 1994.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Hoeveel spelers zitten er in elk van de twee rugbyteams op het veld ?
+A > vijftien *
+B > twaalf
+C > elf
+D > tien
+Anecdote: Het doel van rugby union is om meer punten te scoren dan de tegenstander door middel van pogingen die het recht geven op transformaties.
+
+[2 - Débutant]
+Question: In rugby union, hoeveel punten is een try waard als het wordt omgezet ?
+A > zeven *
+B > vijf
+C > Zes
+D > Vier
+Anecdote: Het is niet mogelijk voor de verdediging om te scoren op conversie, in tegenstelling tot wat American football toestaat.
+
+[3 - Débutant]
+Question: Welke internationale federatie bestuurt de rugbyunie sinds 2014 ?
+A > Wereld Rugby *
+B > Rugby Europa
+C > Centraal rugby
+D > Rugby Passie
+Anecdote: Het definieert met name de spelregels en organiseert de belangrijkste toernooien, waaronder de Rugby Union World Cup sinds 1987.
+
+[4 - Débutant]
+Question: Welke bijnaam krijgt het Zuid-Afrikaanse rugbyteam ?
+A > Springbokken *
+B > Distel
+C > Rode duivels
+D > Alle zwarten
+Anecdote: De rivaliteit tussen de All Blacks en de Springboks begon in 1921, na een Springbok-tour door Nieuw-Zeeland.
+
+[5 - Débutant]
+Question: Wat scoort een speler als hij een touchdown maakt in het doelgebied ?
+A > Test *
+B > Doel
+C > Laat vallen
+D > Transformatie
+Anecdote: Als een speler tussen de bal en het doelgebied komt wanneer de bal wordt platgedrukt, wordt de try niet toegestaan.
+
+[6 - Débutant]
+Question: Wat is de vorm van de bal die tegenwoordig in rugby wordt gebruikt ?
+A > Ovaal *
+B > Bolvormig
+C > Rond
+D > Rechthoekig
+Anecdote: Met een elliptisch gedeelte kan de rugbybal met de hand worden gegooid, geschopt of gedragen door spelers.
+
+[7 - Débutant]
+Question: Welke actie bestraft kleine overtredingen of een verkeerde inworp ?
+A > Melee *
+B > Test
+C > Transformatie
+D > Laat vallen
+Anecdote: De scrum vindt plaats op de plaats van de fout of spelonderbreking, of zo dicht mogelijk bij dat punt in het speelveld.
+
+[8 - Débutant]
+Question: Hoe lang duren de twee helften van een rugby union-wedstrijd ?
+A > 40 minuten *
+B > 35 minuten
+C > 30 minuten
+D > 45 minuten
+Anecdote: In sommige competities kan er echter een verlenging van twee keer tien minuten zijn bij een gelijkspel.
+
+[9 - Débutant]
+Question: Wat moet een bloedende rugbyspeler doen op het veld ?
+A > Te vervangen *
+B > Wacht op de dood
+C > Niet meer bewegen
+D > Duik naar de grond
+Anecdote: De speler kan dan terugkeren naar zijn zitplaats, als de tijd om zich te laten behandelen niet meer dan vijftien minuten bedraagt.
+
+[10 - Débutant]
+Question: Welke speler blijft vaak achter om geslagen ballen te ontvangen ?
+A > achter *
+B > Aillier
+C > Centrum
+D > Scrumhalf
+Anecdote: Wanneer gebruikt in het meervoud, duidt het woord achter ook alle spelers op de achterste lijnen aan.
+
+[11 - Confirmé]
+Question: Hoe lang is het grasveld waarop rugby union wordt gespeeld ?
+A > 100 meter *
+B > 80 meter
+C > 60 meter
+D > 120 meter
+Anecdote: In het midden van elke doellijn staan palen van acht meter hoog, 5,60 m van elkaar verwijderd.
+
+[12 - Confirmé]
+Question: Hoeveel punten is een daling waard in rugby union vandaag ?
+A > drie *
+B > Twee
+C > Vier
+D > vijf
+Anecdote: De actie van de drop bestaat uit het loslaten van de bal uit de handen en het schoppen van de voet net nadat deze op de grond is teruggekaatst.
+
+[13 - Confirmé]
+Question: Wat zeggen we als de bal tussen de palen, over de lat gaat ?
+A > Doel *
+B > Laat vallen
+C > Transformatie
+D > Test
+Anecdote: Behalve de succesvolle transformatie nadat een try is gescoord, zijn goals in rgby XV drie punten waard.
+
+[14 - Confirmé]
+Question: Als er geen anti-spel is, wat kan dan worden bestraft voor een aanvaller ?
+A > Melee *
+B > Test
+C > Transformatie
+D > Laat vallen
+Anecdote: In het geval van een fout of spelonderbreking in een doelgebied, vindt de scrum plaats op vijf meter van de doellijn.
+
+[15 - Confirmé]
+Question: Welk land blijft de onbetwiste meester van de rugbyuniewereld ?
+A > Nieuw-Zeeland *
+B > Japan
+C > Wales
+D > Frankrijk
+Anecdote: Al bijna honderd jaar zijn Nieuw-Zeelanders terecht trots op de prestaties van hun rugbyteam.
+
+[16 - Confirmé]
+Question: Wat is de hoogte van de dwarsbalk tussen de palen ?
+A > 3 meter *
+B > 2 meter
+C > 4 meter
+D > 5 meter
+Anecdote: Het is mogelijk om rugby op sneeuw te spelen, op voorwaarde dat de sneeuw en het oppervlak onder de sneeuw niet gevaarlijk zijn.
+
+[17 - Confirmé]
+Question: Uit welk land komt de rugbybond die we nu kennen ?
+A > Engeland *
+B > Zuid-Afrika
+C > Australië
+D > Nieuw-Zeeland
+Anecdote: Rugby union heeft zich ontwikkeld in Angelsaksische landen (Verenigd Koninkrijk, Zuid-Afrika, Australië, Nieuw-Zeeland) en in Frankrijk.
+
+[18 - Confirmé]
+Question: Welk kunststof accessoire houdt de bal op zijn plaats voor een vaste trap ?
+A > T-stuk *
+B > Bij
+C > vrolijkheid
+D > Bree
+Anecdote: Vroeger groeven kickers met hun hielen gaten in het gras om de bal te plaatsen.
+
+[19 - Confirmé]
+Question: Hoe lang is een speler die een gele kaart heeft gekregen tijdelijk uitgesloten van deelname aan het spel ?
+A > Tien minuten *
+B > Vijf minuten
+C > Vijftien minuten
+D > Twintig minuten
+Anecdote: Een opzettelijke overtreding van anti-play of een overtreding die de veiligheid van een speler in gevaar brengt, kan uitsluiting tot gevolg hebben.
+
+[20 - Confirmé]
+Question: Wat is de hoogte van de palen die in het midden van elke doellijn zijn opgesteld ?
+A > 8 meter *
+B > 7 meter
+C > 6 meter
+D > 5 meter
+Anecdote: De in-goals, gebieden waar de bal moet worden platgedrukt, moeten tussen de 10 meter en 22 meter lang zijn.
+
+[21 - Expert]
+Question: Wat geeft de scheidsrechter aan met een gebroken arm in een rechte hoek, onderarm omhoog ?
+A > Vrije trap *
+B > Test
+C > Doel
+D > Laat vallen
+Anecdote: De vrije schop geeft geen recht op een doelpoging, een aanraking die niet profiteert van bevoorrechte regels.
+
+[22 - Expert]
+Question: Welk protocol werd ingevoerd nadat een speler een ernstige schok had opgelopen ?
+A > hersenschudding *
+B > Uitzetting
+C > Reanimatie
+D > Vernietiging
+Anecdote: Het bestaat uit het autoriseren van de tijdelijke vervanging van een speler om te controleren of deze daarna weer op het veld kan komen.
+
+[23 - Expert]
+Question: Welke positie hebben spelers met nummer 1 en 3 over het algemeen ?
+A > Pijler *
+B > Hoer
+C > Tweede regel
+D > Derde regel
+Anecdote: Hun rol blijft essentieel in de scrums waar hun technische vaardigheden net zo bepalend zijn als hun kracht.
+
+[24 - Expert]
+Question: Welke speler is verantwoordelijk voor het terug in het spel brengen van de bal tijdens de aanrakingen ?
+A > Hoer *
+B > Pijler
+C > Vleugelspeler
+D > achter
+Anecdote: De hoerpositie is een van de sleutelposities, het maakt deel uit van de ruggengraat van een rugbyteam.
+
+[25 - Expert]
+Question: Welke schoenmaker gaf zijn naam aan een gelijknamig bedrijf in rugbyapparatuur ?
+A > William Guilbert *
+B > René Lacoste
+C > Joseph Umbro
+D > Robert Dunlop
+Anecdote: William Guilbert ontwierp een eivormige ballon, uit een varkensblaas, toen veel groter dan de huidige ballon.
+
+[26 - Expert]
+Question: Wat is de actie om de bal terug te trappen ?
+A > Maatwerk *
+B > Strijken
+C > Verschuiving
+D > Cabotage
+Anecdote: Bij trappen houdt bumperkleven in dat je de bal met je voet naar achteren duwt, meestal in scrum.
+
+[27 - Expert]
+Question: Welke spelers zijn vaak het langst in een rugbyteam ?
+A > Tweede regel *
+B > Derde regel
+C > Eerste regel
+D > Centra
+Anecdote: Oorspronkelijk werden ze gebruikt om in aanraking te komen maar nu is het ook toegestaan om je partner te dragen tijdens aanrakingen.
+
+[28 - Expert]
+Question: Wat is het rugnummer dat vaak gedragen wordt door de openingshelft ?
+A > 10 *
+B > 8
+C > 6
+D > 12
+Anecdote: Zijn trapkunsten worden erkend, maar het is niet systematisch hij die de penalty's neemt.
+
+[29 - Expert]
+Question: Welke van deze landen maakte geen deel uit van het voormalige Five Nations Tournament ?
+A > Australië *
+B > Engeland
+C > Schotland
+D > Frankrijk
+Anecdote: Het Six Nations Tournament is een rugbywedstrijd die elk jaar in februari en maart wordt gespeeld.
+
+[30 - Expert]
+Question: In welk jaar vond de eerste editie van de Women's Rugby Union World Cup plaats ?
+A > 1991 *
+B > 1994
+C > 1997
+D > 2000
+Anecdote: De Verenigde Staten werden daarmee het eerste wereldkampioensland, gevolgd door Engeland in 1994.
+
+* = Bonne réponse

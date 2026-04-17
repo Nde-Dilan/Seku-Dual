@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Luc Besson
+** [ La Cité du cinéma, c'est lui ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel film de Luc Besson sorti en 1985 a été récompensé par trois Césars ?
+A > « Subway » *
+B > « Le Grand Bleu »
+C > « Atlantis »
+D > « Léon »
+Anecdote: Le couple incarné dans le film par Christophe Lambert et Isabelle Adjani devait être interprété par Sting et Charlotte Rampling.
+
+[2 - Débutant]
+Question: Quel est le premier film de Luc Besson intégralement tourné en anglais ?
+A > « Le Grand Bleu » *
+B > « Subway »
+C > « Nikita »
+D > « Léon »
+Anecdote: Ce choix, justifié par l'importance du budget du film, fut adopté alors qu'initialement prévu en français et en anglais.
+
+[3 - Débutant]
+Question: Quel film représente la première incursion de Luc Besson dans le film d'action ?
+A > « Nikita » *
+B > « Angel-A »
+C > « The Lady »
+D > « Malavita »
+Anecdote: L'acteur Jean Bouise mourra des suites d'un cancer du poumon quatre jours avant la fin du tournage de « Nikita ».
+
+[4 - Débutant]
+Question: Dans quel film peut-on entendre la célèbre réplique « Police, menottes, prison » ?
+A > « Subway » *
+B > « Nikita »
+C > « Léon »
+D > « Angel-A »
+Anecdote: Cette célèbre réplique dite lors de l'arrestation de l'homme en roller sera reprise dans le film « Polisse » de Maïwenn.
+
+[5 - Débutant]
+Question: Quel film de Luc Besson est intitulé « Le Professionnel » au Québec ?
+A > « Léon » *
+B > « The Lady »
+C > « Yamakasi »
+D > « Nikita »
+Anecdote: Ce film marque la première apparition à l'écran de Natalie Portman, alors âgée de douze ans, dans le rôle de Mathilda.
+
+[6 - Débutant]
+Question: Quel film sans acteurs n'a de décors que les fonds sous-marins ?
+A > « Atlantis » *
+B > « Le Grand Bleu »
+C > « The Lady »
+D > « Malavita »
+Anecdote: Après le succès colossal du « Grand Bleu », Luc Besson a sillonné les mers et les océans du monde entier en quête d'images.
+
+[7 - Débutant]
+Question: Quel film de science-fiction avec Scarlett Johansson fut un énorme succès commercial ?
+A > « Lucy » *
+B > « The Lady »
+C > « Angel-A »
+D > « Malavita »
+Anecdote: Pour réaliser les 1000 plans d'effets spéciaux, la production a fait appel aux meilleurs experts en la matière.
+
+[8 - Débutant]
+Question: Quel pôle cinématographique situé en France est porté par le réalisateur Luc Besson ?
+A > Cité du cinéma *
+B > Kinepolis
+C > Dream City
+D > French Cine
+Anecdote: La Cité du cinéma est l'équivalent français de Cinecittà à Rome, de Pinewood à Londres ou de Babelsberg à Berlin.
+
+[9 - Débutant]
+Question: Quel film mal reçu au Festival de Cannes 1988 sera pourtant un énorme succès ?
+A > « Le Grand Bleu » *
+B > « The Lady »
+C > « Malavita »
+D > « Kamikaze »
+Anecdote: Le film est librement inspiré des vies de Jacques Mayol et Enzo Maiorca, célèbres champions de plongée en apnée.
+
+[10 - Débutant]
+Question: Pour quel titre d'Isabelle Adjani Luc Besson a-t-il réalisé le clip en 1984 ?
+A > « Pull marine » *
+B > « Le Mal intérieur »
+C > « Ohio »
+D > « Je t'aime idiot »
+Anecdote: Isabelle Adjani avait déjà chanté un texte de Gainsbourg, « Rocking chair », lors du « Distel show » des Carpentier en 1974.
+
+[11 - Confirmé]
+Question: Qui a composé la musique de la version américaine du film « Le Grand Bleu » ?
+A > Bill Conti *
+B > Éric Serra
+C > James Horner
+D > John Williams
+Anecdote: La bande originale d'Eric Serra a remporté une Victoire et le César de la meilleure musique écrite pour un film en 1989.
+
+[12 - Confirmé]
+Question: Qui est la mère de Shanna, prénom d'une des filles du réalisateur Luc Besson ?
+A > Maïwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Virginie Silla
+Anecdote: En 1991, alors âgée de quinze ans, Maïwenn a fait la connaissance de Luc Besson lors de la cérémonie des Césars.
+
+[13 - Confirmé]
+Question: Quel film expérimental en noir et blanc a pour acteur principal Jamel Debbouze ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Malavita »
+D > « Subway »
+Anecdote: Luc Besson expliquera que le film ne pouvait pas être en couleur, le choix du noir et blanc rejoignant celui de la musique.
+
+[14 - Confirmé]
+Question: Quel personnage est incarné par Bruce Willis dans « Le Cinquième Élément » ?
+A > Korben Dallas *
+B > Vito Cornelius
+C > Ruby Rhod
+D > Gemini Crocket
+Anecdote: Pour le rôle de Leeloo, 8 000 actrices se présentent aux auditions: Luc Besson n'en rencontrera qu'entre 200 et 300.
+
+[15 - Confirmé]
+Question: Quel film biographique traite de la femme politique birmane Aung San Suu Kyi ?
+A > « The Lady » *
+B > « Angel-A »
+C > « Lucy »
+D > « Malavita »
+Anecdote: En 2011, Michelle Yeoh s'est brusquement vue expulsée d'un aéroport birman, expliquant qu'elle est désormais sur sa liste noire.
+
+[16 - Confirmé]
+Question: Quel est le nom de la seconde maison de production de Luc Besson créée en 1992 ?
+A > Leeloo *
+B > Kassandre
+C > Starfix
+D > Brazil
+Anecdote: En 1990, il crée sa première maison de production Les Films du Dauphin, puis une deuxième en 1992, nommée Leeloo.
+
+[17 - Confirmé]
+Question: Dans quelle adaptation de roman Luc Besson a-t-il dirigé Robert de Niro ?
+A > « Malavita » *
+B > « The Lady »
+C > « Angel-A »
+D > « Nikita »
+Anecdote: Le scénario, écrit par Luc Besson et Michael Caleo, est adapté du roman « Malavita » de Tonino Benacquista, publié en 2004.
+
+[18 - Confirmé]
+Question: Qui a choisi Luc Besson pour réaliser le clip de son single « Love Profusion » ?
+A > Madonna *
+B > Kim Wilde
+C > Cyndi Lauper
+D > Whitney Houston
+Anecdote: Luc Besson réalise également le clip du parfum « Beyond Paradise » dans lequel on peut entendre « Love Profusion ».
+
+[19 - Confirmé]
+Question: Dans quel film Michel Galabru incarne-t-il un scientifique misanthrope ?
+A > « Kamikaze » *
+B > « Yamakasi »
+C > « Wasabi »
+D > « Bandidas »
+Anecdote: Le film réalisé par Didier Grousset, sorti en 1986, a été produit par Luc Besson, Louis Duchesne et Laurent Pétin.
+
+[20 - Confirmé]
+Question: À qui Luc Besson a-t-il donné le rôle de la diva dans « Le Cinquième Élément » ?
+A > Maïwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Scarlett Johansson
+Anecdote: Nommé huit fois aux César et aux Oscars, le film a obtenu trois récompenses dont le César du meilleur réalisateur.
+
+[21 - Expert]
+Question: Avec qui Luc Besson a-t-il coécrit son premier film, « Le Dernier combat » ?
+A > Pierre Jolivet *
+B > Max Joly
+C > Sylvain Joubert
+D > Roland Joffé
+Anecdote: Pierre Jolivet est le fils d'Arlette Thomas, connue pour être la voix de Titi et de Calimero, et le frève de l'humoriste Marc Jolivet.
+
+[22 - Expert]
+Question: Quel est le premier film de Luc Besson pour lequel Éric Serra n'a pas composé la musique ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Lucy »
+D > « Wasabi »
+Anecdote: Ce que plusieurs médias ont défini comme un échec commercial, l'un des premiers de Besson, ne pénalisera pas EuropaCorp.
+
+[23 - Expert]
+Question: De combien d'années Maïwenn était-elle la cadette de Besson lors de son mariage ?
+A > 17 ans *
+B > 13 ans
+C > 9 ans
+D > 5 ans
+Anecdote: À l'époque, le mariage pour les mineurs de plus de 15 ans était autorisé en France avec l'accord des parents.
+
+[24 - Expert]
+Question: Quel fut le premier film à être tourné dans les studios de la Cité du cinéma ?
+A > « Les Schtroumpfs 2 » *
+B > « Jackie »
+C > « Taken 2 »
+D > « Lucy »
+Anecdote: En décembre 2013, le Parquet de Paris a ouvert une enquête préliminaire sur le financement public de la Cité du cinéma.
+
+[25 - Expert]
+Question: Avec qui Éric Serra a-t-il enregistré un duo pour le film « Atlantis » ?
+A > Vanessa Paradis *
+B > Jennifer
+C > Nolwenn Leroy
+D > Lorie Pester
+Anecdote: Luc Besson a collaboré avec le compositeur Éric Serra dès le court métrage « L'Avant-dernier » en 1981.
+
+[26 - Expert]
+Question: Qui a-t-il rencontré sur le tournage du film « Les Bidasses aux grandes manoeuvres » ?
+A > Jean Reno *
+B > Jean-Hugues Anglade
+C > Christophe Lambert
+D > Richard Bohringer
+Anecdote: Il a tourné cinq films avec lui : Le Dernier Combat (1983), Subway (1985), Le Grand Bleu (1988), Nikita (1990) et Léon (1994).
+
+[27 - Expert]
+Question: Quelle jeune inconnue a fait de la figuration dans le film « Le Dernier Combat » ?
+A > Mylène Farmer *
+B > Karen Cheryl
+C > Guesch Patti
+D > Pauline Ester
+Anecdote: 23 ans plus tard, en 2006, Mylène Farmer prêtera sa voix à la princesse Sélénia pour « Arthur et les Minimoys ».
+
+[28 - Expert]
+Question: Pour quelle marque a-t-il réalisé le film publicitaire « Underwear » avec Anne Parillaud ?
+A > Dim *
+B > L'Oréal
+C > Club Internet
+D > Chanel
+Anecdote: Luc Besson a réalisé de nombreux films publicitaires pour L'Oréal Paris, Orange, Chanel, Club Internet et Dim.
+
+[29 - Expert]
+Question: Quel rôle très bref a tenu Luc Besson dans le film « Subway » ?
+A > Conducteur du RER *
+B > Ingénieur du son
+C > Chef d'orchestre
+D > Barman
+Anecdote: C'est un quai de la gare ferroviaire française Auber (Paris 9ème), sur la ligne A du RER, a servi pour le tournage du film.
+
+[30 - Expert]
+Question: Le 19 mai 2018, quelle actrice a porté plainte à 27 ans contre Luc Besson pour viol ?
+A > Sand Van Roy *
+B > Hanna Verboom
+C > Ellen Vogel
+D > Herma Vos
+Anecdote: Pratiquant le stand-up, Sand Van Roy a réalisé des premières parties pour Mathieu Madénian et Gad Elmaleh.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which Luc Besson film released in 1985 was awarded three Césars ?
+A > « Subway » *
+B > « Le Grand Bleu »
+C > « Atlantis »
+D > « Leon »
+Anecdote: The couple embodied in the film by Christophe Lambert and Isabelle Adjani was to be played by Sting and Charlotte Rampling.
+
+[2 - Débutant]
+Question: What is Luc Besson's first film shot entirely in English ?
+A > « Le Grand Bleu » *
+B > « Subway »
+C > « Nikita »
+D > « Leon »
+Anecdote: This choice, justified by the importance of the film's budget, was adopted while initially planned in French and English.
+
+[3 - Débutant]
+Question: Which film represents Luc Besson's first foray into action film ?
+A > « Nikita » *
+B > « Angel-A »
+C > « The Lady »
+D > « Malavita »
+Anecdote: Actor Jean Bouise will die of lung cancer four days before the end of the shooting of « Nikita ».
+
+[4 - Débutant]
+Question: In which film can we hear the famous line « Police, handcuffs, prison » ?
+A > « Subway » *
+B > « Nikita »
+C > « Leon »
+D > « Angel-A »
+Anecdote: This famous line said during the arrest of the rollerblading man will be used in Maïwenn's film « Polisse ».
+
+[5 - Débutant]
+Question: Which film by Luc Besson is entitled « Le Professionnel » in Quebec ?
+A > « Leon » *
+B > « The Lady »
+C > « Yamakasi »
+D > « Nikita »
+Anecdote: This film marks the first screen appearance of 12-year-old Natalie Portman as Mathilda.
+
+[6 - Débutant]
+Question: What film without actors has only the backdrop of the seabed ?
+A > « Atlantis » *
+B > « Le Grand Bleu »
+C > « The Lady »
+D > « Malavita »
+Anecdote: After the colossal success of the « Grand Bleu », Luc Besson crisscrossed the seas and oceans of the whole world in search of images.
+
+[7 - Débutant]
+Question: Which sci-fi movie starring Scarlett Johansson was a huge commercial success ?
+A > « Lucy » *
+B > « The Lady »
+C > « Angel-A »
+D > « Malavita »
+Anecdote: To realize the 1000 special effects shots, the production called on the best experts in the field.
+
+[8 - Débutant]
+Question: Which cinematographic pole is carried by the French Luc Besson ?
+A > City of cinema *
+B > Kinepolis
+C > Dream City
+D > French Cine
+Anecdote: La Cité du Cinéma is the French equivalent of Cinecittà in Rome, Pinewood in London or Babelsberg in Berlin.
+
+[9 - Débutant]
+Question: What film poorly received at the 1988 Cannes Film Festival will be a huge success ?
+A > « Le Grand Bleu » *
+B > « The Lady »
+C > « Malavita »
+D > « Kamikaze »
+Anecdote: The film is loosely based on the lives of Jacques Mayol and Enzo Maiorca, famous freediving champions.
+
+[10 - Débutant]
+Question: For which title of Isabelle Adjani Luc Besson he directed the clip in 1984 ?
+A > « Navy sweater » *
+B > « The Evil Within »
+C > « Ohio »
+D > « I love you idiot »
+Anecdote: Isabelle Adjani had already sung a text by Gainsbourg, « Rocking chair », during the « Distel show » of the Carpentiers in 1974.
+
+[11 - Confirmé]
+Question: Who composed the music for the American version of the film « Le Grand Bleu » ?
+A > Bill Conti *
+B > Eric Serra
+C > James Horner
+D > John Williams
+Anecdote: Eric Serra's soundtrack won a Victory and César Award for Best Music Written for a Motion Picture in 1989.
+
+[12 - Confirmé]
+Question: Who is the mother of Shanna, one of the daughters of director Luc Besson ?
+A > Maïwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Virginie Silla
+Anecdote: In 1991, then aged fifteen, Maïwenn met Luc Besson during the Césars ceremony.
+
+[13 - Confirmé]
+Question: Which black and white experimental film has Jamel Debbouze as its main actor ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Malavita »
+D > « Subway »
+Anecdote: Luc Besson will explain that the film could not be in color, the choice of black and white joining that of music.
+
+[14 - Confirmé]
+Question: Which character does Bruce Willis play in « The Fifth Element » ?
+A > Korben Dallas *
+B > Vito Cornelius
+C > Ruby Rhod
+D > Gemini Crocket
+Anecdote: For the role of Leeloo, 8,000 actresses presented themselves for the auditions: Luc Besson only met between 200 and 300.
+
+[15 - Confirmé]
+Question: What biopic is about Burmese politician Aung San Suu Kyi ?
+A > « The Lady » *
+B > « Angel-A »
+C > « Lucy »
+D > « Malavita »
+Anecdote: In 2011, Michelle Yeoh was abruptly expelled from a Burmese airport, explaining that she is now on its blacklist.
+
+[16 - Confirmé]
+Question: What is the name of Luc Besson's second production house created in 1992 ?
+A > leeloo *
+B > Kassandra
+C > Starfix
+D > Brazilian
+Anecdote: In 1990, he created his first production company Les Films du Dauphin, then a second in 1992, called Leeloo.
+
+[17 - Confirmé]
+Question: In which novel adaptation did Luc Besson direct Robert de Niro ?
+A > « Malavita » *
+B > « The Lady »
+C > « Angel-A »
+D > « Nikita »
+Anecdote: The screenplay, written by Luc Besson and Michael Caleo, is adapted from the novel « Malavita » by Tonino Benacquista, published in 2004.
+
+[18 - Confirmé]
+Question: Who chose Luc Besson to direct the video for his single « Love Profusion » ?
+A > madonna *
+B > Kim Wilde
+C > Cyndi Lauper
+D > Whitney Houston
+Anecdote: Luc Besson also directs the music video for the perfume « Beyond Paradise » in which you can hear « Love Profusion ».
+
+[19 - Confirmé]
+Question: In which film does Michel Galabru play a misanthropic scientist ?
+A > « Kamikaze » *
+B > « Yamakasi »
+C > « Wasabi »
+D > « Bandidas »
+Anecdote: The film directed by Didier Grousset, released in 1986, was produced by Luc Besson, Louis Duchesne and Laurent Pétin.
+
+[20 - Confirmé]
+Question: Who did Luc Besson cast as the diva in « The Fifth Element » ?
+A > maiwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Scarlett Johansson
+Anecdote: Nominated eight times for the César and the Oscars, the film won three awards, including the César for best director.
+
+[21 - Expert]
+Question: With whom did Luc Besson co-write his first film, « Le Dernier combat » ?
+A > Pierre Jolivet *
+B > Max Joly
+C > Sylvain Joubert
+D > Roland Joffe
+Anecdote: Pierre Jolivet is the son of Arlette Thomas, known for being the voice of Titi and Calimero, and the brother of comedian Marc Jolivet.
+
+[22 - Expert]
+Question: What is the first Luc Besson film for which Éric Serra did not compose the music ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Lucy »
+D > « Wasabi »
+Anecdote: What several media have defined as a commercial failure, one of Besson's first, will not penalize EuropaCorp.
+
+[23 - Expert]
+Question: How many years was Maïwenn Besson's junior when she married ?
+A > 17 years old *
+B > 13 years old
+C > 9 years
+D > 5 years
+Anecdote: At the time, marriage for minors over the age of 15 was authorized in France with parental consent.
+
+[24 - Expert]
+Question: What was the first film to be shot in the studios of the Cité du Cinéma ?
+A > « The Smurfs 2 » *
+B > « Jackie »
+C > « Taken 2 »
+D > « Lucy »
+Anecdote: In December 2013, the Paris Public Prosecutor's Office opened a preliminary investigation into the public funding of the Cité du Cinéma.
+
+[25 - Expert]
+Question: With whom did Éric Serra record a duet for the film « Atlantis » ?
+A > Vanessa Paradis *
+B > Jennifer
+C > Nolwenn Leroy
+D > Lorie Pester
+Anecdote: Luc Besson collaborated with the composer Éric Serra from the short film « L'Avant-dernier » in 1981.
+
+[26 - Expert]
+Question: Who did he meet on the set of the film « Les Bidasses aux grandes manoeuvres » ?
+A > John Reno *
+B > Jean-Hugues Anglade
+C > Christopher Lambert
+D > Richard Bohringer
+Anecdote: He made five films with him : Le Dernier Combat (1983), Subway (1985), Le Grand Bleu (1988), Nikita (1990) and Léon (1994).
+
+[27 - Expert]
+Question: Which young stranger did an extra role in the movie « The Last Fight » ?
+A > Mylene Farmer *
+B > Karen Cheryl
+C > Guesch Patti
+D > Pauline Ester
+Anecdote: 23 years later, in 2006, Mylène Farmer will lend her voice to Princess Sélénia for « Arthur et les Minimoys ».
+
+[28 - Expert]
+Question: For which brand did he make the advertising film « Underwear » with Anne Parillaud ?
+A > Sun *
+B > L'Oreal
+C > Internet club
+D > Chanel
+Anecdote: Luc Besson has made numerous commercials for L'Oréal Paris, Orange, Chanel, Club Internet and Dim.
+
+[29 - Expert]
+Question: What very brief role did Luc Besson play in the movie « Subway » ?
+A > RER driver *
+B > Sound engineer
+C > Conductor
+D > Bartender
+Anecdote: It is a platform of the French railway station Auber (Paris 9th), on line A of the RER, was used for the filming of the film.
+
+[30 - Expert]
+Question: On May 19, 2018, which actress filed a complaint at 27 against Luc Besson for rape ?
+A > Sand Van Roy *
+B > Hanna Verboom
+C > Ellen Vogel
+D > Herma Vos
+Anecdote: Practicing stand-up, Sand Van Roy performed opening acts for Mathieu Madénian and Gad Elmaleh.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher Luc Besson-Film aus dem Jahr 1985 wurde mit drei Césars ausgezeichnet ?
+A > « U-Bahn » *
+B > « Le Grand Bleu »
+C > « Atlantis »
+D > « Leon »
+Anecdote: Das im Film verkörperte Paar von Christophe Lambert und Isabelle Adjani sollte von Sting und Charlotte Rampling gespielt werden.
+
+[2 - Débutant]
+Question: Was ist Luc Bessons erster komplett auf Englisch gedrehter Film ?
+A > « Le Grand Bleu » *
+B > « Subway »
+C > « Nikita »
+D > « Leon »
+Anecdote: Diese Wahl, begründet durch die Bedeutung des Filmbudgets, wurde ursprünglich auf Französisch und Englisch geplant.
+
+[3 - Débutant]
+Question: Welcher Film repräsentiert Luc Bessons ersten Ausflug in den Actionfilm ?
+A > « Nikita » *
+B > « Engel-A »
+C > « Die Dame »
+D > « Malavita »
+Anecdote: Schauspieler Jean Bouise wird vier Tage vor dem Ende der Dreharbeiten zu « Nikita » an Lungenkrebs sterben.
+
+[4 - Débutant]
+Question: In welchem Film können wir die berühmte Zeile « Polizei, Handschellen, Gefängnis » hören ?
+A > « U-Bahn » *
+B > « Nikita »
+C > « Leon »
+D > « Engel-A »
+Anecdote: Diese berühmte Zeile, die während der Festnahme des Inlineskating-Mannes gesagt wurde, wird in Maïwenns Film « Polisse » verwendet.
+
+[5 - Débutant]
+Question: Welcher Film von Luc Besson trägt in Quebec den Titel « Le Professionnel » ?
+A > « Leon » *
+B > « Die Dame »
+C > « Yamakasi »
+D > « Nikita »
+Anecdote: Dieser Film markiert den ersten Filmauftritt der 12-jährigen Natalie Portman als Mathilda.
+
+[6 - Débutant]
+Question: Welcher Film ohne Schauspieler hat nur die Kulisse des Meeresbodens ?
+A > « Atlantis » *
+B > « Le Grand Bleu »
+C > « Die Dame »
+D > « Malavita »
+Anecdote: Nach dem kolossalen Erfolg des « Grand Bleu » durchquerte Luc Besson auf der Suche nach Bildern die Meere und Ozeane der ganzen Welt.
+
+[7 - Débutant]
+Question: Welcher Science-Fiction-Film mit Scarlett Johansson war ein großer kommerzieller Erfolg ?
+A > « Lucy » *
+B > « Die Dame »
+C > « Engel-A »
+D > « Malavita »
+Anecdote: Um die 1000 Special-Effects-Aufnahmen zu realisieren, holte sich die Produktion die besten Experten auf diesem Gebiet.
+
+[8 - Débutant]
+Question: Welchen kinematografischen Pol trägt der Franzose Luc Besson ?
+A > Stadt des Kinos *
+B > Kinepolis
+C > Traumstadt
+D > Französisches Kino
+Anecdote: La Cité du Cinéma ist das französische Pendant zu Cinecittà in Rom, Pinewood in London oder Babelsberg in Berlin.
+
+[9 - Débutant]
+Question: Welcher Film, der bei den Filmfestspielen von Cannes 1988 schlecht aufgenommen wurde, wird ein großer Erfolg ?
+A > « Le Grand Bleu » *
+B > « Die Dame »
+C > « Malavita »
+D > « Kamikaze »
+Anecdote: Der Film basiert lose auf dem Leben von Jacques Mayol und Enzo Maiorca, berühmten Freitauchmeistern.
+
+[10 - Débutant]
+Question: Für welchen Titel von Isabelle Adjani Luc Besson hat er 1984 bei dem Clip Regie geführt ?
+A > « Marineblauer Pullover » *
+B > « Das Böse im Inneren »
+C > « Ohio »
+D > « Ich liebe dich Idiot »
+Anecdote: Isabelle Adjani hatte bereits 1974 während der « Distel-Show » der Carpentiers einen Text von Gainsbourg gesungen, « Schaukelstuhl ».
+
+[11 - Confirmé]
+Question: Wer komponierte die Musik für die amerikanische Version des Films « Le Grand Bleu » ?
+A > Bill Conti *
+B > Eric Serra
+C > James Horner
+D > John Williams
+Anecdote: Der Soundtrack von Eric Serra gewann 1989 einen Victory and César Award für die beste Musik für einen Film.
+
+[12 - Confirmé]
+Question: Wer ist die Mutter von Shanna, einer der Töchter des Regisseurs Luc Besson ?
+A > Maiwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Virginie Silla
+Anecdote: 1991, damals 15 Jahre alt, lernte Maïwenn Luc Besson während der Césars-Zeremonie kennen.
+
+[13 - Confirmé]
+Question: In welchem Schwarzweiß-Experimentalfilm spielt Jamel Debbouze als Hauptdarsteller ?
+A > « Engel-A » *
+B > « Die Dame »
+C > « Malavita »
+D > « U-Bahn »
+Anecdote: Luc Besson wird erklären, dass der Film nicht in Farbe sein kann, die Wahl zwischen Schwarz und Weiß und Musik.
+
+[14 - Confirmé]
+Question: Welchen Charakter spielt Bruce Willis in « The Fifth Element » ?
+A > Korben Dallas *
+B > Vito Cornelius
+C > Rubin Rhod
+D > Zwillinge Crocket
+Anecdote: Für die Rolle der Leeloo stellten sich 8.000 Schauspielerinnen zu den Castings: Luc Besson traf nur zwischen 200 und 300.
+
+[15 - Confirmé]
+Question: Welches Biopic handelt von der burmesischen Politikerin Aung San Suu Kyi ?
+A > « The Lady » *
+B > « Angel-A »
+C > « Lucy »
+D > « Malavita »
+Anecdote: Im Jahr 2011 wurde Michelle Yeoh abrupt von einem burmesischen Flughafen ausgewiesen und erklärte, dass sie jetzt auf seiner schwarzen Liste stehe.
+
+[16 - Confirmé]
+Question: Wie heißt das zweite Produktionshaus von Luc Besson, das 1992 gegründet wurde ?
+A > Leeloo *
+B > Kassandra
+C > Sternenfix
+D > Brasilianisch
+Anecdote: 1990 gründete er seine erste Produktionsfirma Les Films du Dauphin, 1992 eine zweite namens Leeloo.
+
+[17 - Confirmé]
+Question: In welcher Romanverfilmung führte Luc Besson Regie bei Robert de Niro ?
+A > « Malavita » *
+B > « The Lady »
+C > « Angel-A »
+D > « Nikita »
+Anecdote: Das Drehbuch, geschrieben von Luc Besson und Michael Caleo, ist eine Adaption des 2004 erschienenen Romans « Malavita » von Tonino Benacquista.
+
+[18 - Confirmé]
+Question: Wer hat Luc Besson als Regisseur für das Video zu seiner Single « Love Profusion » ausgewählt ?
+A > Madonna *
+B > Kim Wilde
+C > Cyndi Lauper
+D > Whitney Houston
+Anecdote: Luc Besson führt auch Regie beim Musikvideo zum Parfum « Beyond Paradise », in dem Sie « Love Profusion » hören können.
+
+[19 - Confirmé]
+Question: In welchem Film spielt Michel Galabru einen menschenfeindlichen Wissenschaftler ?
+A > « Kamikaze » *
+B > « Yamakasi »
+C > « Wasabi »
+D > « Bandidas »
+Anecdote: Der 1986 erschienene Film unter der Regie von Didier Grousset wurde von Luc Besson, Louis Duchesne und Laurent Pétin produziert.
+
+[20 - Confirmé]
+Question: Wen besetzte Luc Besson als Diva in « Das fünfte Element » ?
+A > Mai wenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Scarlett Johansson
+Anecdote: Der Film wurde achtmal für den César und die Oscars nominiert und gewann drei Preise, darunter den César für die beste Regie.
+
+[21 - Expert]
+Question: Mit wem hat Luc Besson seinen ersten Film « Le Dernier combat » gemeinsam geschrieben ?
+A > Pierre Jolivet *
+B > Max Joly
+C > Sylvain Joubert
+D > Roland Joffe
+Anecdote: Pierre Jolivet ist der Sohn von Arlette Thomas, bekannt als die Stimme von Titi und Calimero, und der Bruder des Komikers Marc Jolivet.
+
+[22 - Expert]
+Question: Was ist der erste Film von Luc Besson, für den Éric Serra nicht die Musik komponiert hat ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Lucy »
+D > « Wasabi »
+Anecdote: Was mehrere Medien als kommerziellen Misserfolg definiert haben, einer von Bessons ersten, wird EuropaCorp nicht bestrafen.
+
+[23 - Expert]
+Question: Wie viele Jahre war Maïwenn Besson jünger, als sie heiratete ?
+A > 17 Jahre *
+B > 13 Jahre alt
+C > 9 Jahre
+D > 5 Jahre
+Anecdote: Zu dieser Zeit war die Ehe für Minderjährige über 15 Jahren in Frankreich mit Zustimmung der Eltern erlaubt.
+
+[24 - Expert]
+Question: Was war der erste Film, der in den Studios der Cité du Cinéma gedreht wurde ?
+A > « Die Schlümpfe 2 » *
+B > « Jackie »
+C > « Taken 2 »
+D > « Lucy »
+Anecdote: Im Dezember 2013 leitete die Pariser Staatsanwaltschaft ein Vorverfahren zur öffentlichen Finanzierung der Cité du Cinéma ein.
+
+[25 - Expert]
+Question: Mit wem hat Éric Serra ein Duett für den Film « Atlantis » aufgenommen ?
+A > Vanessa Paradis *
+B > Jennifer
+C > Nolwenn Leroy
+D > Lorie Pester
+Anecdote: Luc Besson arbeitete 1981 mit dem Komponisten Éric Serra aus dem Kurzfilm « L'Avant-dernier » zusammen.
+
+[26 - Expert]
+Question: Wen traf er am Set des Films « Les Bidasses aux grandes manoeuvres » ?
+A > John Reno *
+B > Jean-Hugues Anglade
+C > Christoph Lambert
+D > Richard Bohringer
+Anecdote: Mit ihm drehte er fünf Filme : Le Dernier Combat (1983), Subway (1985), Le Grand Bleu (1988), Nikita (1990) und Léon (1994).
+
+[27 - Expert]
+Question: Welcher junge Fremde spielte eine Nebenrolle im Film « The Last Fight » ?
+A > Mylene Farmer *
+B > Karen Cheryl
+C > Guesch Patti
+D > Pauline Ester
+Anecdote: 23 Jahre später, 2006, wird Mylène Farmer Prinzessin Sélénia für « Arthur et les Minimoys » ihre Stimme leihen.
+
+[28 - Expert]
+Question: Für welche Marke hat er den Werbefilm « Underwear » mit Anne Parillaud gedreht ?
+A > Sonne *
+B > L'Oréal
+C > Internetclub
+D > Chanel
+Anecdote: Luc Besson hat zahlreiche Werbespots für L'Oréal Paris, Orange, Chanel, Club Internet und Dim gedreht.
+
+[29 - Expert]
+Question: Welche sehr kurze Rolle spielte Luc Besson im Film « Subway » ?
+A > RER-Fahrer *
+B > Tontechniker
+C > Dirigent
+D > Barkeeper
+Anecdote: Es ist ein Bahnsteig des französischen Bahnhofs Auber (Paris 9), an der Linie A der RER, der für die Dreharbeiten des Films genutzt wurde.
+
+[30 - Expert]
+Question: Welche Schauspielerin reichte am 19. Mai 2018 im Alter von 27 Jahren eine Anzeige gegen Luc Besson wegen Vergewaltigung ein ?
+A > Sand Van Roy *
+B > Hanna Verboom
+C > Ellen Vogel
+D > Herma Vos
+Anecdote: Sand Van Roy übte sich im Stehen und spielte Vorbands für Mathieu Madénian und Gad Elmaleh.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué película de Luc Besson estrenada en 1985 recibió tres César ?
+A > « Metro » *
+B > « Le Grand Bleu »
+C > « Atlántida »
+D > « León »
+Anecdote: La pareja encarnada en la película por Christophe Lambert e Isabelle Adjani iba a ser interpretada por Sting y Charlotte Rampling.
+
+[2 - Débutant]
+Question: ¿Cuál es la primera película de Luc Besson rodada íntegramente en inglés ?
+A > « Le Grand Bleu » *
+B > « Subway »
+C > « Nikita »
+D > « León »
+Anecdote: Esta elección, justificada por la importancia del presupuesto de la película, se adoptó aunque inicialmente estaba prevista en francés e inglés.
+
+[3 - Débutant]
+Question: ¿Qué película representa la primera incursión de Luc Besson en el cine de acción ?
+A > « Nikita » *
+B > « Ángel-A »
+C > « La Dama »
+D > « Malavita »
+Anecdote: El actor Jean Bouise morirá de cáncer de pulmón cuatro días antes del final del rodaje de « Nikita ».
+
+[4 - Débutant]
+Question: ¿En qué película podemos escuchar la famosa línea « Policía, esposas, prisión » ?
+A > « Metro » *
+B > « Nikita\u003c/I\u003e
+C > « León »
+D > « Ángel-A »
+Anecdote: Esta famosa frase dicha durante el arresto del patinador se utilizará en la película « Polisse » de Maïwenn.
+
+[5 - Débutant]
+Question: ¿Qué película de Luc Besson se titula « Le Professionnel » en Quebec ?
+A > « León » *
+B > « La Dama »
+C > « Yamakasi\u003c/I\u003e
+D > « Nikita\u003c/I\u003e
+Anecdote: Esta película marca la primera aparición en pantalla de Natalie Portman, de 12 años, como Mathilda.
+
+[6 - Débutant]
+Question: ¿Qué película sin actores sólo tiene como telón de fondo el fondo del mar ?
+A > « Atlántida » *
+B > « Le Grand Bleu »
+C > « La Dama »
+D > « Malavita »
+Anecdote: Tras el colosal éxito del « Grand Bleu », Luc Besson surcó los mares y océanos del mundo entero en busca de imágenes.
+
+[7 - Débutant]
+Question: ¿Qué película de ciencia ficción protagonizada por Scarlett Johansson fue un gran éxito comercial ?
+A > « Lucía » *
+B > « La Dama »
+C > « Ángel-A »
+D > « Malavita\u003c/I\u003e
+Anecdote: Para realizar las 1000 tomas de efectos especiales, la producción recurrió a los mejores expertos en la materia.
+
+[8 - Débutant]
+Question: ¿Qué polo cinematográfico se lleva el francés Luc Besson ?
+A > Ciudad del cine *
+B > Kinépolis
+C > Ciudad de ensueño
+D > cine francés
+Anecdote: La Cité du Cinéma es el equivalente francés de Cinecittà en Roma, Pinewood en Londres o Babelsberg en Berlín.
+
+[9 - Débutant]
+Question: ¿Qué película mal recibida en el Festival de Cine de Cannes de 1988 será un gran éxito ?
+A > « Le Grand Bleu » *
+B > « La Dama »
+C > « Malavita »
+D > « Kamikaze »
+Anecdote: La película se basa libremente en las vidas de Jacques Mayol y Enzo Maiorca, famosos campeones de apnea.
+
+[10 - Débutant]
+Question: ¿Para qué título de Isabelle Adjani Luc Besson dirigió el clip en 1984 ?
+A > « Jersey azul marino » *
+B > « El mal interior »
+C > « Ohio »
+D > « Te amo idiota »
+Anecdote: Isabelle Adjani ya había cantado un texto de Gainsbourg, « Rocking chair », durante el « espectáculo Distel » de los Carpentier en 1974.
+
+[11 - Confirmé]
+Question: ¿Quién compuso la música de la versión estadounidense de la película « Le Grand Bleu » ?
+A > Bill Conti *
+B > Éric Serra
+C > James Horner
+D > Juan Williams
+Anecdote: La banda sonora de Eric Serra ganó un premio Victory and César a la mejor música escrita para una película en 1989.
+
+[12 - Confirmé]
+Question: ¿Quién es la madre de Shanna, una de las hijas del director Luc Besson ?
+A > Maiwenn *
+B > Ana Parillaud
+C > Milla Jovovich
+D > virginia silla
+Anecdote: En 1991, cuando tenía quince años, Maïwenn conoció a Luc Besson durante la ceremonia de los César.
+
+[13 - Confirmé]
+Question: ¿Qué es una película experimental en blanco y negro protagonizada por Jamel Debbouze ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Malavita »
+D > « Subway »
+Anecdote: Luc Besson explicará que la película no puede ser en color, la elección del blanco y negro se suma a la de la música.
+
+[14 - Confirmé]
+Question: ¿Qué personaje interpreta Bruce Willis en « El quinto elemento » ?
+A > Korben Dallas *
+B > Vito Cornelio
+C > rubí rodio
+D > Crocket de Géminis
+Anecdote: Para el papel de Leeloo, 8.000 actrices se presentaron a las audiciones: Luc Besson solo reunió entre 200 y 300.
+
+[15 - Confirmé]
+Question: ¿Qué película biográfica trata sobre la política birmana Aung San Suu Kyi ?
+A > « The Lady » *
+B > « Angel-A »
+C > « Lucy »
+D > « Malavita »
+Anecdote: En 2011, Michelle Yeoh fue expulsada abruptamente de un aeropuerto birmano, explicando que ahora está en su lista negra.
+
+[16 - Confirmé]
+Question: ¿Cómo se llama la segunda casa productora de Luc Besson creada en 1992 ?
+A > leelooo *
+B > Casandra
+C > Fijación de estrellas
+D > brasileño
+Anecdote: En 1990, creó su primera productora Les Films du Dauphin, luego una segunda en 1992, llamada Leeloo.
+
+[17 - Confirmé]
+Question: ¿En qué adaptación de novela dirigió Luc Besson a Robert de Niro ?
+A > « Malavita » *
+B > « The Lady »
+C > « Angel-A »
+D > « Nikita »
+Anecdote: El guión, escrito por Luc Besson y Michael Caleo, es una adaptación de la novela « Malavita » de Tonino Benacquista, publicada en 2004.
+
+[18 - Confirmé]
+Question: ¿Quién eligió a Luc Besson para dirigir el video de su single « Love Profusion » ?
+A > virgen *
+B > kim wilde
+C > Cyndi Lauper
+D > whitney houston
+Anecdote: Luc Besson también dirige el videoclip del perfume « Beyond Paradise » en el que se puede escuchar « Love Profusion ».
+
+[19 - Confirmé]
+Question: ¿En qué película Michel Galabru interpreta a un científico misántropo ?
+A > « Kamikaze » *
+B > « Yamakasi »
+C > « Wasabi »
+D > « Bandidas »
+Anecdote: La película dirigida por Didier Grousset, estrenada en 1986, fue producida por Luc Besson, Louis Duchesne y Laurent Pétin.
+
+[20 - Confirmé]
+Question: ¿A quién eligió Luc Besson como la diva en « El quinto elemento » ?
+A > maiwenn *
+B > Ana Parillaud
+C > Milla Jovovich
+D > Scarlett Johansson
+Anecdote: Nominada en ocho ocasiones a los César y los Oscar, la película ganó tres premios, incluido el César a la mejor dirección.
+
+[21 - Expert]
+Question: ¿Con quién coescribió Luc Besson su primera película, « Le Dernier combat » ?
+A > Pedro Jolivet *
+B > Max Joly
+C > Sylvain Joubert
+D > Roland Joffe
+Anecdote: Pierre Jolivet es hijo de Arlette Thomas, conocida por ser la voz de Titi y Calimero, y hermano del comediante Marc Jolivet.
+
+[22 - Expert]
+Question: ¿Cuál es la primera película de Luc Besson para la que Éric Serra no compuso la música ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Lucy »
+D > « Wasabi »
+Anecdote: Lo que varios medios han definido como un fracaso comercial, uno de los primeros de Besson, no penalizará a EuropaCorp.
+
+[23 - Expert]
+Question: ¿Cuántos años era menor que Maïwenn Besson cuando se casó ?
+A > 17 años *
+B > 13 años
+C > 9 años
+D > 5 años
+Anecdote: En ese momento, el matrimonio de menores mayores de 15 años estaba autorizado en Francia con el consentimiento de los padres.
+
+[24 - Expert]
+Question: ¿Cuál fue la primera película rodada en los estudios de la Cité du Cinéma ?
+A > « Los Pitufos 2 » *
+B > « Jackie »
+C > « Taken 2 »
+D > « Lucy »
+Anecdote: En diciembre de 2013, la Fiscalía de París abrió una investigación preliminar sobre la financiación pública de la Cité du Cinéma.
+
+[25 - Expert]
+Question: ¿Con quién grabó Éric Serra a dúo para la película « Atlantis » ?
+A > Vanessa Paradis *
+B > Jennifer
+C > Nolwenn Leroy
+D > Lorie Pester
+Anecdote: Luc Besson colaboró con el compositor Éric Serra del cortometraje « L'Avant-dernier » en 1981.
+
+[26 - Expert]
+Question: ¿A quién conoció en el plató de la película « Les Bidasses aux grandes manoeuvres » ?
+A > Juan Reno *
+B > Jean-Hugues Anglade
+C > Cristóbal Lambert
+D > Richard Bohringer
+Anecdote: Hizo cinco películas con él : Le Dernier Combat (1983), Subway (1985), Le Grand Bleu (1988), Nikita (1990) y Léon (1994).
+
+[27 - Expert]
+Question: ¿Qué joven extraño hizo un papel extra en la película « The Last Fight » ?
+A > Mylene Farmer *
+B > Karen Cheryl
+C > Guesch Patti
+D > Pauline Ester
+Anecdote: 23 años después, en 2006, Mylène Farmer prestará su voz a la Princesa Sélénia para « Arthur et les Minimoys ».
+
+[28 - Expert]
+Question: ¿Para qué marca realizó la película publicitaria « Underwear » con Anne Parillaud ?
+A > sol *
+B > L'Oreal
+C > club de Internet
+D > Chanel
+Anecdote: Luc Besson ha realizado numerosos comerciales para L'Oréal Paris, Orange, Chanel, Club Internet y Dim.
+
+[29 - Expert]
+Question: ¿Qué brevísimo papel interpretó Luc Besson en la película « Subway » ?
+A > Conductor RER *
+B > Ingeniero de sonido
+C > Director de orquesta
+D > Camarero
+Anecdote: Se trata de un andén de la estación de tren francesa Auber (París 9), de la línea A del RER, que se utilizó para el rodaje de la película.
+
+[30 - Expert]
+Question: El 19 de mayo de 2018, ¿qué actriz presentó una denuncia a los 27 contra Luc Besson por violación ?
+A > Arena Van Roy *
+B > Hanna Verboom
+C > Elena Vogel
+D > Herma Vos
+Anecdote: Practicando stand-up, Sand Van Roy realizó actos de apertura para Mathieu Madénian y Gad Elmaleh.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale film di Luc Besson uscito nel 1985 ha ricevuto tre César ?
+A > « Metropolitana » *
+B > « Le Grand Bleu »
+C > « Atlantide »
+D > « Leone »
+Anecdote: La coppia incarnata nel film da Christophe Lambert e Isabelle Adjani doveva essere interpretata da Sting e Charlotte Rampling.
+
+[2 - Débutant]
+Question: Qual è il primo film di Luc Besson girato interamente in inglese ?
+A > « Le Grand Bleu » *
+B > « Subway »
+C > « Nikita »
+D > « Leone »
+Anecdote: Questa scelta, giustificata dall'importanza del budget del film, è stata adottata mentre inizialmente era prevista in francese e inglese.
+
+[3 - Débutant]
+Question: Quale film rappresenta la prima incursione di Luc Besson nel cinema d'azione ?
+A > « Nikita » *
+B > « Angelo-A »
+C > « La Signora »
+D > « Malavita »
+Anecdote: L'attore Jean Bouise morirà di cancro ai polmoni quattro giorni prima della fine delle riprese di « Nikita ».
+
+[4 - Débutant]
+Question: In quale film possiamo sentire la famosa battuta « Polizia, manette, prigione » ?
+A > « Metropolitana » *
+B > « Nikita »
+C > « Leone »
+D > « Angelo-A »
+Anecdote: Questa famosa frase detta durante l'arresto dell'uomo sui pattini sarà usata nel film di Maïwenn « Polisse ».
+
+[5 - Débutant]
+Question: Quale film di Luc Besson si intitola « Le Professionnel » in Quebec ?
+A > « Leone » *
+B > « La Signora »
+C > « Yamakasi »
+D > « Nikita »
+Anecdote: Questo film segna la prima apparizione sullo schermo della dodicenne Natalie Portman nei panni di Mathilda.
+
+[6 - Débutant]
+Question: Quale film senza attori ha solo lo sfondo del fondale ?
+A > « Atlantide » *
+B > « Le Grand Bleu »
+C > « La Signora »
+D > « Malavita »
+Anecdote: Dopo il colossale successo del « Grand Bleu », Luc Besson ha attraversato i mari e gli oceani di tutto il mondo in cerca di immagini.
+
+[7 - Débutant]
+Question: Quale film di fantascienza con protagonista Scarlett Johansson è stato un enorme successo commerciale ?
+A > « Lucy » *
+B > « La Signora »
+C > « Angelo-A »
+D > « Malavita »
+Anecdote: Per realizzare le 1000 riprese con effetti speciali, la produzione si è rivolta ai migliori esperti del settore.
+
+[8 - Débutant]
+Question: Quale polo cinematografico porta il francese Luc Besson ?
+A > Città del cinema *
+B > Cinepoli
+C > Città dei sogni
+D > Cinema francese
+Anecdote: La Cité du Cinéma è l'equivalente francese di Cinecittà a Roma, Pinewood a Londra o Babelsberg a Berlino.
+
+[9 - Débutant]
+Question: Quale film mal accolto al Festival di Cannes del 1988 avrà un enorme successo ?
+A > « Le Grand Bleu » *
+B > « La Signora »
+C > « Malavita »
+D > « Kamikaze »
+Anecdote: Il film è liberamente ispirato alle vite di Jacques Mayol ed Enzo Maiorca, famosi campioni di apnea.
+
+[10 - Débutant]
+Question: Per quale titolo di Isabelle Adjani Luc Besson ha diretto la clip nel 1984 ?
+A > « Maglia blu scuro » *
+B > « Il male interiore »
+C > « Ohio »
+D > « Ti amo idiota »
+Anecdote: Isabelle Adjani aveva già cantato un testo di Gainsbourg, « Sedia a dondolo », durante lo « spettacolo Distel » dei Carpentieri nel 1974.
+
+[11 - Confirmé]
+Question: Chi ha composto la musica per la versione americana del film « Le Grand Bleu » ?
+A > Bill Conti *
+B > Eric Serra
+C > James Horner
+D > John Williams
+Anecdote: La colonna sonora di Eric Serra ha vinto un Victory e un César Award per la migliore musica scritta per un film nel 1989.
+
+[12 - Confirmé]
+Question: Chi è la madre di Shanna, una delle figlie del regista Luc Besson ?
+A > Maiwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Virginie Silla
+Anecdote: Nel 1991, all'età di quindici anni, Maïwenn incontra Luc Besson durante la cerimonia dei Césars.
+
+[13 - Confirmé]
+Question: Quale film sperimentale in bianco e nero ha Jamel Debbouze come attore principale ?
+A > « Angelo-A » *
+B > « La Signora »
+C > « Malavita »
+D > « Metropolitana »
+Anecdote: Luc Besson spiegherà che il film non poteva essere a colori, la scelta del bianco e nero si univa a quella della musica.
+
+[14 - Confirmé]
+Question: Quale personaggio interpreta Bruce Willis in « Il quinto elemento » ?
+A > Korben Dallas *
+B > Vito Cornelio
+C > Rubino Rhod
+D > Gemelli Crochet
+Anecdote: Per il ruolo di Leeloo si sono presentate alle audizioni 8.000 attrici: Luc Besson ne ha incontrate solo tra le 200 e le 300.
+
+[15 - Confirmé]
+Question: Quale film biografico riguarda la politica birmana Aung San Suu Kyi ?
+A > « The Lady » *
+B > « Angel-A »
+C > « Lucy »
+D > « Malavita »
+Anecdote: Nel 2011, Michelle Yeoh è stata espulsa bruscamente da un aeroporto birmano, spiegando che ora è nella sua lista nera.
+
+[16 - Confirmé]
+Question: Come si chiama la seconda casa di produzione di Luc Besson creata nel 1992 ?
+A > leelo *
+B > Cassandra
+C > Starfix
+D > brasiliano
+Anecdote: Nel 1990 ha creato la sua prima società di produzione Les Films du Dauphin, poi una seconda nel 1992, chiamata Leeloo.
+
+[17 - Confirmé]
+Question: In quale adattamento del romanzo Luc Besson ha diretto Robert de Niro ?
+A > « Malavita » *
+B > « The Lady »
+C > « Angel-A »
+D > « Nikita »
+Anecdote: La sceneggiatura, scritta da Luc Besson e Michael Caleo, è tratta dal romanzo « Malavita » di Tonino Benacquista, pubblicato nel 2004.
+
+[18 - Confirmé]
+Question: Chi ha scelto Luc Besson per dirigere il video del suo singolo « Love Profusion » ?
+A > madonna *
+B > Kim Wilde
+C > Cyndi Lauper
+D > Whitney Houston
+Anecdote: Luc Besson dirige anche il video musicale del profumo « Beyond Paradise » in cui puoi ascoltare « Love Profusion ».
+
+[19 - Confirmé]
+Question: In quale film Michel Galabru interpreta uno scienziato misantropo ?
+A > « Kamikaze » *
+B > « Yamakasi »
+C > « Wasabi »
+D > « Bandidas »
+Anecdote: Il film diretto da Didier Grousset, uscito nel 1986, è stato prodotto da Luc Besson, Louis Duchesne e Laurent Pétin.
+
+[20 - Confirmé]
+Question: Chi ha scelto Luc Besson per interpretare la diva in « Il quinto elemento » ?
+A > maiwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Scarlett Johansson
+Anecdote: Nominato otto volte per il César e l'Oscar, il film ha vinto tre premi, tra cui il César come miglior regista.
+
+[21 - Expert]
+Question: Con chi ha scritto Luc Besson il suo primo film, « Le Dernier combat » ?
+A > Pierre Jolivet *
+B > Max Joly
+C > Sylvain Joubert
+D > Roland Joffe
+Anecdote: Pierre Jolivet è il figlio di Arlette Thomas, nota per essere la voce di Titi e Calimero, e fratello del comico Marc Jolivet.
+
+[22 - Expert]
+Question: Qual è il primo film di Luc Besson per il quale Éric Serra non ha composto la musica ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Lucy »
+D > « Wasabi »
+Anecdote: Quello che diversi media hanno definito un fallimento commerciale, uno dei primi di Besson, non penalizzerà EuropaCorp.
+
+[23 - Expert]
+Question: Quanti anni aveva Maïwenn Besson quando si è sposata ?
+A > 17 anni *
+B > 13 anni
+C > 9 anni
+D > 5 anni
+Anecdote: All'epoca, il matrimonio per minori di età superiore ai 15 anni era autorizzato in Francia con il consenso dei genitori.
+
+[24 - Expert]
+Question: Qual è stato il primo film girato negli studi della Cité du Cinéma ?
+A > « I Puffi 2 » *
+B > « Jackie »
+C > « Taken 2 »
+D > « Lucy »
+Anecdote: Nel dicembre 2013 la Procura di Parigi ha aperto un'indagine preliminare sul finanziamento pubblico della Cité du Cinéma.
+
+[25 - Expert]
+Question: Con chi Éric Serra ha registrato un duetto per il film « Atlantis » ?
+A > Vanessa Paradis *
+B > Jennifer
+C > Nolwenn Leroy
+D > Lorie Pester
+Anecdote: Luc Besson ha collaborato con il compositore Éric Serra nel cortometraggio « L'Avant-dernier » nel 1981.
+
+[26 - Expert]
+Question: Chi ha incontrato sul set del film « Les Bidasses aux grandes manoeuvres » ?
+A > Giovanni Reno *
+B > Jean Hugues Anglade
+C > Cristoforo Lambert
+D > Richard Bohringer
+Anecdote: Con lui ha girato cinque film : Le Dernier Combat (1983), Subway (1985), Le Grand Bleu (1988), Nikita (1990) e Léon (1994).
+
+[27 - Expert]
+Question: Quale giovane sconosciuto ha avuto un ruolo extra nel film « L'ultimo combattimento » ?
+A > Mylene Farmer *
+B > Karen Cheryl
+C > Guesch Patti
+D > Pauline Ester
+Anecdote: 23 anni dopo, nel 2006, Mylène Farmer presterà la sua voce alla Principessa Sélénia per « Arthur et les Minimoys ».
+
+[28 - Expert]
+Question: Per quale brand ha realizzato il film pubblicitario « Underwear » con Anne Parillaud ?
+A > sole *
+B > L'Oreal
+C > Internet club
+D > Chanel
+Anecdote: Luc Besson ha realizzato numerosi spot pubblicitari per L'Oréal Paris, Orange, Chanel, Club Internet e Dim.
+
+[29 - Expert]
+Question: Quale ruolo molto breve ha interpretato Luc Besson nel film « Subway » ?
+A > Autista RER *
+B > Ingegnere del suono
+C > Conduttore
+D > barista
+Anecdote: Si tratta di un binario della stazione ferroviaria francese Auber (Parigi 9), sulla linea A della RER, utilizzato per le riprese del film.
+
+[30 - Expert]
+Question: Il 19 maggio 2018, quale attrice ha sporto denuncia a 27 anni contro Luc Besson per stupro ?
+A > Sand Van Roy *
+B > Hanna Verboom
+C > Ellen Vogel
+D > Erma Vos
+Anecdote: Esercitandosi in stand-up, Sand Van Roy si è esibito in atti di apertura per Mathieu Madénian e Gad Elmaleh.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke Luc Besson-film uit 1985 werd bekroond met drie Césars ?
+A > « Metro » *
+B > « Le Grand Bleu »
+C > « Atlantis »
+D > « Leon »
+Anecdote: Het paar belichaamd in de film van Christophe Lambert en Isabelle Adjani zou worden gespeeld door Sting en Charlotte Rampling.
+
+[2 - Débutant]
+Question: Wat is Luc Bessons eerste film die volledig in het Engels is opgenomen ?
+A > « Le Grand Bleu » *
+B > « Subway »
+C > « Nikita »
+D > « Leon »
+Anecdote: Deze keuze, gerechtvaardigd door het belang van het budget van de film, werd aangenomen terwijl het aanvankelijk in het Frans en het Engels was gepland.
+
+[3 - Débutant]
+Question: Welke film representeert Luc Bessons eerste uitstapje naar actiefilm ?
+A > « Nikita » *
+B > « Engel-A »
+C > « De Dame »
+D > « Malavita »
+Anecdote: Acteur Jean Bouise sterft vier dagen voor het einde van de opnames van « Nikita » aan longkanker.
+
+[4 - Débutant]
+Question: In welke film kunnen we de beroemde regel « Police, handcuffs, prison » horen ?
+A > « Metro » *
+B > « Nikita »
+C > « Leon »
+D > « Engel-A »
+Anecdote: Deze beroemde zin die tijdens de arrestatie van de skater werd gezegd, zal worden gebruikt in de film van Maïwenn « Polisse ».
+
+[5 - Débutant]
+Question: Welke film van Luc Besson heeft als titel « Le Professionnel » in Quebec ?
+A > « Leon » *
+B > « De Dame »
+C > « Yamakasi »
+D > « Nikita »
+Anecdote: Deze film markeert het eerste schermverschijning van de 12-jarige Natalie Portman als Mathilda.
+
+[6 - Débutant]
+Question: Welke film zonder acteurs heeft alleen de achtergrond van de zeebodem ?
+A > « Atlantis » *
+B > « Le Grand Bleu »
+C > « De Dame »
+D > « Malavita »
+Anecdote: Na het kolossale succes van de « Grand Bleu », doorkruiste Luc Besson de zeeën en oceanen van de hele wereld op zoek naar beelden.
+
+[7 - Débutant]
+Question: Welke sciencefictionfilm met Scarlett Johansson in de hoofdrol was een enorm commercieel succes ?
+A > « Lucy » *
+B > « De Dame »
+C > « Engel-A »
+D > « Malavita »
+Anecdote: Om de 1000 special effects shots te realiseren deed de productie een beroep op de beste experts in het veld.
+
+[8 - Débutant]
+Question: Welke cinematografische paal wordt gedragen door de Fransman Luc Besson ?
+A > Stad van de bioscoop *
+B > Kinepolis
+C > Droomstad
+D > Franse cine
+Anecdote: La Cité du Cinéma is het Franse equivalent van Cinecittà in Rome, Pinewood in Londen of Babelsberg in Berlijn.
+
+[9 - Débutant]
+Question: Welke film die slecht werd ontvangen op het filmfestival van Cannes in 1988 zal een enorm succes worden ?
+A > « Le Grand Bleu » *
+B > « De Dame »
+C > « Malavita »
+D > « Kamikaze »
+Anecdote: De film is losjes gebaseerd op het leven van Jacques Mayol en Enzo Maiorca, beroemde freediving-kampioenen.
+
+[10 - Débutant]
+Question: Voor welke titel van Isabelle Adjani Luc Besson regisseerde hij de clip in 1984 ?
+A > « Marineblauwe trui » *
+B > « Het kwaad van binnen »
+C > « Ohio »
+D > « Ik hou van je idioot »
+Anecdote: Isabelle Adjani had al een tekst van Gainsbourg gezongen, « Rocking chair », tijdens de « show Distel » van de Carpentiers in 1974.
+
+[11 - Confirmé]
+Question: Wie componeerde de muziek voor de Amerikaanse versie van de film « Le Grand Bleu » ?
+A > Bill Conti *
+B > Eric Serra
+C > James Horner
+D > John Williams
+Anecdote: De soundtrack van Eric Serra won in 1989 een Victory and César Award voor Best Music Written for a Motion Picture.
+
+[12 - Confirmé]
+Question: Wie is de moeder van Shanna, een van de dochters van regisseur Luc Besson ?
+A > Maïwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Virginie Silla
+Anecdote: In 1991, toen vijftien jaar oud, ontmoette Maïwenn Luc Besson tijdens de Césars-ceremonie.
+
+[13 - Confirmé]
+Question: Welke experimentele zwart-witfilm heeft Jamel Debbouze als hoofdrolspeler ?
+A > « Engel-A » *
+B > « De Dame »
+C > « Malavita »
+D > « Metro »
+Anecdote: Luc Besson zal uitleggen dat de film niet in kleur kon zijn, de keuze voor zwart-wit en die van muziek.
+
+[14 - Confirmé]
+Question: Welk personage speelt Bruce Willis in « The Fifth Element » ?
+A > Korben Dallas *
+B > Vito Cornelius
+C > Ruby Rhod
+D > Tweelingen Crocket
+Anecdote: Voor de rol van Leeloo presenteerden 8.000 actrices zich voor de audities: Luc Besson ontmoette elkaar slechts tussen de 200 en 300.
+
+[15 - Confirmé]
+Question: Welke biopic gaat over de Birmese politica Aung San Suu Kyi ?
+A > « The Lady » *
+B > « Angel-A »
+C > « Lucy »
+D > « Malavita »
+Anecdote: In 2011 werd Michelle Yeoh abrupt van een Birmese luchthaven gestuurd, met de mededeling dat ze nu op de zwarte lijst staat.
+
+[16 - Confirmé]
+Question: Hoe heet het tweede productiehuis van Luc Besson, opgericht in 1992 ?
+A > leeloo *
+B > Cassandra
+C > Starfix
+D > Braziliaans
+Anecdote: In 1990 richtte hij zijn eerste productiebedrijf Les Films du Dauphin op, en in 1992 een tweede, genaamd Leeloo.
+
+[17 - Confirmé]
+Question: In welke romanbewerking regisseerde Luc Besson Robert de Niro ?
+A > « Malavita » *
+B > « The Lady »
+C > « Angel-A »
+D > « Nikita »
+Anecdote: Het scenario, geschreven door Luc Besson en Michael Caleo, is een bewerking van de roman « Malavita » van Tonino Benacquista, gepubliceerd in 2004.
+
+[18 - Confirmé]
+Question: Wie koos Luc Besson uit om de video voor zijn single « Love Profusion » te regisseren ?
+A > madonna *
+B > Kim Wilde
+C > Cyndi Lauper
+D > Whitney Houston
+Anecdote: Luc Besson regisseert ook de videoclip voor het parfum « Beyond Paradise » waarin je « Love Profusion » kunt horen.
+
+[19 - Confirmé]
+Question: In welke film speelt Michel Galabru een misantropische wetenschapper ?
+A > « Kamikaze » *
+B > « Yamakasi »
+C > « Wasabi »
+D > « Bandidas »
+Anecdote: De film geregisseerd door Didier Grousset, uitgebracht in 1986, werd geproduceerd door Luc Besson, Louis Duchesne en Laurent Pétin.
+
+[20 - Confirmé]
+Question: Wie castte Luc Besson als de diva in « The Fifth Element » ?
+A > maiwenn *
+B > Anne Parillaud
+C > Milla Jovovich
+D > Scarlett Johansson
+Anecdote: De film werd acht keer genomineerd voor de César en de Oscars en won drie prijzen, waaronder de César voor beste regisseur.
+
+[21 - Expert]
+Question: Met wie schreef Luc Besson zijn eerste film, « Le Dernier combat » ?
+A > Pierre Jolivet *
+B > Max Joly
+C > Sylvain Joubert
+D > Roland Joffe
+Anecdote: Pierre Jolivet is de zoon van Arlette Thomas, bekend als de stem van Titi en Calimero, en de broer van komiek Marc Jolivet.
+
+[22 - Expert]
+Question: Wat is de eerste Luc Besson-film waarvoor Éric Serra de muziek niet componeerde ?
+A > « Angel-A » *
+B > « The Lady »
+C > « Lucy »
+D > « Wasabi »
+Anecdote: Wat verschillende media hebben gedefinieerd als een commerciële mislukking, een van de eerste van Besson, zal EuropaCorp niet benadelen.
+
+[23 - Expert]
+Question: Hoeveel jaar was Maïwenn Besson's jongste toen ze trouwde ?
+A > 17 jaar oud *
+B > 13 jaar oud
+C > 9 jaar
+D > 5 jaar
+Anecdote: Destijds was het huwelijk voor minderjarigen ouder dan 15 jaar in Frankrijk toegestaan met toestemming van de ouders.
+
+[24 - Expert]
+Question: Wat was de eerste film die werd opgenomen in de studio's van de Cité du Cinéma ?
+A > « De Smurfen 2 » *
+B > « Jackie »
+C > « Taken 2 »
+D > « Lucy »
+Anecdote: In december 2013 opende het openbaar ministerie van Parijs een vooronderzoek naar de overheidsfinanciering van de Cité du Cinéma.
+
+[25 - Expert]
+Question: Met wie nam Éric Serra een duet op voor de film « Atlantis » ?
+A > Vanessa Paradis *
+B > Jennifer
+C > Nolwenn Leroy
+D > Lorie Pester
+Anecdote: Luc Besson werkte in 1981 samen met de componist Éric Serra uit de korte film « L'Avant-dernier ».
+
+[26 - Expert]
+Question: Wie ontmoette hij op de set van de film « Les Bidasses aux grandes manoeuvres » ?
+A > John Reno *
+B > Jean-Hugues Anglade
+C > Christopher Lambert
+D > Richard Bohringer
+Anecdote: Hij maakte vijf films met hem : Le Dernier Combat (1983), Subway (1985), Le Grand Bleu (1988), Nikita (1990) en Léon (1994).
+
+[27 - Expert]
+Question: Welke jonge vreemdeling speelde een extra rol in de film « The Last Fight » ?
+A > Mylene Farmer *
+B > Karen Cheryl
+C > Guesch Patti
+D > Pauline Ester
+Anecdote: 23 jaar later, in 2006, zal Mylène Farmer haar stem lenen aan prinses Sélénia voor « Arthur et les Minimoys ».
+
+[28 - Expert]
+Question: Voor welk merk maakte hij samen met Anne Parillaud de reclamefilm « Underwear » ?
+A > Zon *
+B > L'Oréal
+C > Internetclub
+D > Chanel
+Anecdote: Luc Besson maakte tal van commercials voor L'Oréal Paris, Orange, Chanel, Club Internet en Dim.
+
+[29 - Expert]
+Question: Welke zeer korte rol speelde Luc Besson in de film « Subway » ?
+A > RER-chauffeur *
+B > Geluidstechnicus
+C > Dirigent
+D > Barman
+Anecdote: Het is een perron van het Franse treinstation Auber (Parijs 9e), op lijn A van de RER, die werd gebruikt voor het filmen van de film.
+
+[30 - Expert]
+Question: Welke actrice diende op 19 mei 2018 op 27-jarige leeftijd een klacht in tegen Luc Besson wegens verkrachting ?
+A > Zand Van Roy *
+B > Hanna Verboom
+C > Ellen Vogel
+D > Herma Vos
+Anecdote: Sand Van Roy oefende stand-up en deed openingsacts voor Mathieu Madénian en Gad Elmaleh.
+
+* = Bonne réponse

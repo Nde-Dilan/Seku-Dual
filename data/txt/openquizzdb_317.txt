@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Plantes magiques
+** [ Herbivicus ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 5 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle plante devient magique lorsqu'elle possède au moins quatre feuilles ?
+A > Trèfle *
+B > Herbe à la fièvre
+C > Valériane officinale
+D > Rue vineuse
+Anecdote: Une tradition irlandaise forte veut que saint Patrick se soit servi de la feuille de trèfle pour illustrer le mystère de la Trinité.
+
+[2 - Débutant]
+Question: Quelle plante a traité les traumatismes nerveux des combattants de guerre ?
+A > Valériane officinale *
+B > Barbe de Jupiter
+C > Armoise vulgaire
+D > Basilic
+Anecdote: Autrefois puissant philtre d'amour, l'herbe aux chats est désormais surtout employée dans les tisanes soporifiques.
+
+[3 - Débutant]
+Question: Les graines de quelle plante retrouvé dans nos vêtements seraient diurétiques ?
+A > Lin *
+B > Hamamélis
+C > Ciguë
+D > Coriandre
+Anecdote: C'est Philippe de Girard qui, avec sa machine à filer le lin, a converti le nord de la France en un centre de filature industriel.
+
+[4 - Débutant]
+Question: Quelle plante aromatique est proposée en pharmacie en tant que vermifuge ?
+A > Basilic *
+B > Bryone dioïque
+C > Basilic
+D > Datura
+Anecdote: Le Basilic est largement employé dans la cuisine italienne, d'autres variétés étant répandues dans certaines cuisines asiatiques.
+
+[5 - Débutant]
+Question: Quelle plante toxique était à la base du poison officiel des Athéniens ?
+A > Ciguë *
+B > Benoîte commune
+C > Rue vineuse
+D > Armoise vulgaire
+Anecdote: Socrate est mort après avoir bu de la ciguë alors que Mithridate VI s'en est immunisé en absorbant des doses croissantes.
+
+[6 - Débutant]
+Question: Quelle plante aux propriétés aphrodisiaques est utilisé dans certains pain d'épices ?
+A > Gingembre *
+B > Herbe à la fièvre
+C > Datura
+D > Callune
+Anecdote: Le chapitre 7 du Kâmasûtra évoque son usage dans des pratiques sexuelles : « Le gingembre aide à la nature luxurieuse ».
+
+[7 - Débutant]
+Question: Quelle plante moulue, base des currys, favorise la production de sperme ?
+A > Coriandre *
+B > Jasmin blanc
+C > Lierre terrestre
+D > Ciguë
+Anecdote: L'huile essentielle de coriandre est employée dans l'industrie pharmaceutique pour masquer l'amertume des médicaments.
+
+[8 - Débutant]
+Question: Quelle plante est évoquée dans la chanson « Purple Haze » de Jimi Hendrix ?
+A > Chanvre cultivé *
+B > Belladone
+C > Callune
+D > Genêt
+Anecdote: Originaire d'Asie centrale, cette plante est parfois utilisée en médecine mais surtout pour fabriquer des textiles et des cordages.
+
+[9 - Débutant]
+Question: Quelle plante était associée à la claire vision dans la Grèce antique ?
+A > Fenouil sauvage *
+B > Amarante caudée
+C > Chanvre cultivé
+D > Gingembre
+Anecdote: La culture du fenouil commun était recommandée dans les domaines royaux par Charlemagne dans le capitulaire De Villis.
+
+[10 - Débutant]
+Question: Quel est le phytomédicament aujourd'hui prescrit contre la dépression nerveuse ?
+A > Millepertuis perforé *
+B > Trèfle
+C > Lin
+D > Arum tacheté
+Anecdote: L'usage médicinal du millepertuis remonte à au moins 2 400 ans, date où Dioscoride le préconisait dans ses ordonnances.
+
+[11 - Confirmé]
+Question: Malgré son rouge carmin, repérable de loin, quelle plante rendrait invisible ?
+A > Amarante caudée *
+B > Millepertuis perforé
+C > Arum tacheté
+D > Sarriette
+Anecdote: Elle est aussi nommée Kiwicha, de son nom en langue quechua au Pérou, où elle est cultivée à des fins alimentaires.
+
+[12 - Confirmé]
+Question: Quelle plante a servi à préserver la bière avant l'utilisation du houblon ?
+A > Lierre terrestre *
+B > Arum tacheté
+C > Jasmin blanc
+D > Lin
+Anecdote: Placée sous la couche des jeunes mères, le lierre avait la vertu de leur redonner des forces après le travail de l'enfantement.
+
+[13 - Confirmé]
+Question: Quel arbuste à feuillage caduc permet de soigner les varices et les hémorroïdes ?
+A > Hamamélis *
+B > Gingembre
+C > Ail des ours
+D > Trèfle
+Anecdote: L'Hamamélis soignerait aussi les contusions, les entorses, les plaies mineures, les inflammations de la peau et des muqueuses.
+
+[14 - Confirmé]
+Question: Quel arbuste séché a longtemps été utilisé pour en faire des balais ?
+A > Genêt *
+B > Sarriette
+C > Barbe de Jupiter
+D > Valériane officinale
+Anecdote: Traditionnellement on utilisait la fleur du Genêt à balais comme diurétique et pour le traitement des troubles circulatoires.
+
+[15 - Confirmé]
+Question: Quelle plante de choix est utilisée contre les infections respiratoires ?
+A > Sarriette *
+B > Chanvre cultivé
+C > Amarante caudée
+D > Ivraie enivrante
+Anecdote: Les feuilles sont utilisées comme condiment depuis l'Antiquité, à la fois pour relever les grillades, les sauces et les légumes.
+
+[16 - Confirmé]
+Question: Quel fleur du Pakistan se retrouve dans « Absolutely Irrésistible » de Givenchy ?
+A > Jasmin blanc *
+B > Ciguë
+C > Ivraie enivrante
+D > Bryone dioïque
+Anecdote: Les fleurs de jasmin officinal sont utilisées en médecine chinoise pour refroidir le sang et restaurer l'équilibre des énergies.
+
+[17 - Confirmé]
+Question: Quelle plante toxique présente en France mûrit en même temps que le blé ?
+A > Ivraie enivrante *
+B > Datura
+C > Belladone
+D > Mandragore
+Anecdote: Absorbée accidentellement dans le pain, l'ivraie enivrante faisait tituber le sujet qui se comportait comme un homme ivre.
+
+[18 - Confirmé]
+Question: Quelle plante à l'apparence vaguement humaine aurait des vertus magiques ?
+A > Mandragore *
+B > Coriandre
+C > Hamamélis
+D > Benoîte commune
+Anecdote: La racine de mandragore traite les maladies de peau et la goutte, les feuilles sont quant à elles efficaces pour soigner les blessures.
+
+[19 - Confirmé]
+Question: Quelle herbacée est réputée comme plante médicinale des pathologies cardiaques ?
+A > Digitale jaune *
+B > Fenouil sauvage
+C > Bryone dioïque
+D > Genêt
+Anecdote: Aujourd'hui protégée, la Digitale jaune est moins prisée que la Digitale pourpre car elle contient moins de principes actifs.
+
+[20 - Confirmé]
+Question: Quelle plante toxique aux baies noires contient de l'atropine ?
+A > Belladone *
+B > Ivraie enivrante
+C > Mandragore
+D > Digitale jaune
+Anecdote: Il est dangereux pour l'homme de manger ou de boire de la belle dame, car elle frappe son esprit et en quelque sorte le tue.
+
+[21 - Expert]
+Question: Quelle plante herbacée vivace par sa racine augmenterait la tolérance à l'alcool ?
+A > Bryone dioïque *
+B > Armoise vulgaire
+C > Sarriette
+D > Hamamélis
+Anecdote: C'est une plante grimpante des haies, aux baies rouges et noires, dont la racine charnue est amylacée et fortement purgative.
+
+[22 - Expert]
+Question: Quel nom est également donné à l'angélique des bois ou angélique sylvestre ?
+A > Herbe à la fièvre *
+B > Herbe aux chats
+C > Herbe blanche
+D > Herbe des dieux
+Anecdote: Selon la légende, l'angélique protégerait les enfants, combattrait la peste et guérirait des morsures des bêtes enragées.
+
+[23 - Expert]
+Question: Quelle plante régularise le cycle des menstruations à la ménopause ?
+A > Armoise vulgaire *
+B > Rue vineuse
+C > Benoîte commune
+D > Ail des ours
+Anecdote: Mise dans les chaussures, l'Armoise commune aurait également comme vertu de diminuer la fatigue pendant la marche.
+
+[24 - Expert]
+Question: Quelle plante autrefois médicinale est utilisée pour parfumer l'eau-de-vie ?
+A > Rue vineuse *
+B > Digitale jaune
+C > Millepertuis perforé
+D > Barbe de Jupiter
+Anecdote: Toxique à forte dose, une rumeur veut que la fille de Titus serait morte après en avoir consommé lors d'un avortement forcé.
+
+[25 - Expert]
+Question: De quelle herbe employait-on la racine desséchée pour remplacer le clou de girofle ?
+A > Benoîte commune *
+B > Basilic
+C > Hamamélis
+D > Chanvre cultivé
+Anecdote: Au Moyen Âge, l'Herbe du bon soldat était l'alliée des moines exorcistes qui utilisaient la benoîte pour chasser le diable.
+
+[26 - Expert]
+Question: Quelle plante riche en vitamine C possède des propriétés amaigrissantes ?
+A > Ail des ours *
+B > Lin
+C > Trèfle
+D > Amarante caudée
+Anecdote: Selon une légende, après l'hibernation des ours, ces mammifères se mettraient en quête de ses feuilles pour se purger.
+
+[27 - Expert]
+Question: Quelle plante toxique, utilisée en cataplasme, permet de soigner les verrues ?
+A > Arum tacheté *
+B > Lierre terrestre
+C > Fenouil sauvage
+D > Jasmin blanc
+Anecdote: Les tubercules contiennent des cristaux d'oxalate de calcium qui les rendent impropres à la consommation sans préparation.
+
+[28 - Expert]
+Question: Quelle plante fixée sur le toit des chaumières protégerait contre la foudre ?
+A > Barbe de Jupiter *
+B > Poil de Zeus
+C > Sourcil de Junon
+D > Bouc de Néron
+Anecdote: En France, la Joubarbe des toits se rencontre surtout dans le Jura, les Alpes, le Massif Central et les Pyrénées.
+
+[29 - Expert]
+Question: Quelle plante jugée protectrice est la fleur nationale de la Norvège ?
+A > Callune *
+B > Genêt
+C > Digitale jaune
+D > Herbe à la fièvre
+Anecdote: En Écosse, si une jeune fille trouve un brin de bruyère blanche (calluna vulgaris), elle est sûre de se marier dans l'année.
+
+[30 - Expert]
+Question: Quelle plante a été surnommée l'herbe aux fous suite à ses effets délétères ?
+A > Datura *
+B > Callune
+C > Coriandre
+D > Fenouil sauvage
+Anecdote: La pomme épineuse en onguent, en philtre ou en fumée provoque la déconnexion du réel, hallucinations et sommeil.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which plant becomes magical when it has at least four leaves ?
+A > Clover *
+B > Fever Grass
+C > Valerian officinalis
+D > Vine Street
+Anecdote: A strong Irish tradition has it that Saint Patrick used the cloverleaf to illustrate the mystery of the Trinity.
+
+[2 - Débutant]
+Question: Which plant treated nerve trauma in war fighters ?
+A > Valerian officinalis *
+B > Jupiter's Beard
+C > mugwort
+D > Basil
+Anecdote: Once a powerful love potion, catnip is now mainly used in soporific herbal teas.
+
+[3 - Débutant]
+Question: The seeds of which plant found in our clothes would be diuretic ?
+A > Linen *
+B > witch hazel
+C > hemlock
+D > Coriander
+Anecdote: It was Philippe de Girard who, with his linen spinning machine, converted the north of France into an industrial spinning centre.
+
+[4 - Débutant]
+Question: Which aromatic plant is offered in pharmacies as a dewormer ?
+A > Basil *
+B > Dioecious Bryony
+C > Basil
+D > Dature
+Anecdote: Basil is widely used in Italian cuisine, with other varieties common in some Asian cuisines.
+
+[5 - Débutant]
+Question: What poisonous plant was the basis of the official poison of the Athenians ?
+A > hemlock *
+B > common avens
+C > Vine Street
+D > mugwort
+Anecdote: Socrates died after drinking hemlock while Mithridates VI became immune to it by taking increasing doses.
+
+[6 - Débutant]
+Question: Which plant with aphrodisiac properties is used in some gingerbread ?
+A > Ginger *
+B > Fever Grass
+C > Dature
+D > calluna
+Anecdote: Chapter 7 of the Kamasutra discusses its use in sexual practices : « Ginger aids in the lustful nature ».
+
+[7 - Débutant]
+Question: Which ground plant, the basis of curries, promotes sperm production ?
+A > Coriander *
+B > White Jasmine
+C > Ground ivy
+D > hemlock
+Anecdote: Coriander essential oil is used in the pharmaceutical industry to mask the bitterness of certain drugs.
+
+[8 - Débutant]
+Question: What plant is mentioned in the song « Purple Haze » by Jimi Hendrix ?
+A > Cultivated hemp *
+B > belladonna
+C > calluna
+D > Broom
+Anecdote: Originally from Central Asia, this plant is sometimes used in medicine but especially to make textiles and ropes.
+
+[9 - Débutant]
+Question: What plant was associated with clairvoyance in ancient Greece ?
+A > Wild fennel *
+B > Caudate amaranth
+C > Cultivated hemp
+D > Ginger
+Anecdote: The cultivation of common fennel was recommended in the royal domains by Charlemagne in the De Villis capitulary.
+
+[10 - Débutant]
+Question: What is the phytomedicine prescribed today against nervous breakdown ?
+A > Perforated St. John's Wort *
+B > Clover
+C > Linen
+D > Spotted Arum
+Anecdote: The medicinal use of St. John's wort dates back at least 2,400 years, when Dioscorides recommended it in his prescriptions.
+
+[11 - Confirmé]
+Question: Despite its crimson red, visible from afar, what plant would make you invisible ?
+A > Caudate amaranth *
+B > Perforated St. John's Wort
+C > Spotted Arum
+D > Savory
+Anecdote: It is also called Kiwicha, from its name in the Quechua language in Peru, where it is cultivated for food purposes.
+
+[12 - Confirmé]
+Question: What plant was used to preserve beer before the use of hops ?
+A > Ground ivy *
+B > Spotted Arum
+C > White Jasmine
+D > Linen
+Anecdote: Placed under the bed of young mothers, ivy had the virtue of giving them strength after the labor of childbirth.
+
+[13 - Confirmé]
+Question: Which deciduous shrub can cure varicose veins and hemorrhoids ?
+A > witch hazel *
+B > Ginger
+C > wild garlic
+D > Clover
+Anecdote: Witch hazel would also treat bruises, sprains, minor wounds, inflammation of the skin and mucous membranes.
+
+[14 - Confirmé]
+Question: What dried shrub has long been used to make brooms ?
+A > Broom *
+B > Savory
+C > Jupiter's Beard
+D > Valerian officinalis
+Anecdote: Traditionally, Scotch Broom flower was used as a diuretic and for the treatment of circulatory disorders.
+
+[15 - Confirmé]
+Question: Which plant of choice is used against respiratory infections ?
+A > Savory *
+B > Cultivated hemp
+C > Caudate amaranth
+D > Intoxicating Tares
+Anecdote: The leaves have been used as a condiment since ancient times, both to season grilled meats, sauces and vegetables.
+
+[16 - Confirmé]
+Question: What flower from Pakistan is found in Givenchy's « Absolutely Irrésistible » ?
+A > White Jasmine *
+B > hemlock
+C > Intoxicating Tares
+D > Dioecious Bryony
+Anecdote: Jasmine flowers are used in Chinese medicine to cool the blood and restore the balance of energies.
+
+[17 - Confirmé]
+Question: What flower from Pakistan is found in Givenchy's « Absolutely Irrésistible » ?
+A > White Jasmine *
+B > hemlock
+C > Intoxicating Tares
+D > Dioecious Bryony
+Anecdote: Jasmine flowers are used in Chinese medicine to cool the blood and restore the balance of energies.
+
+[18 - Confirmé]
+Question: What plant with a vaguely human appearance would have magical virtues ?
+A > mandrake *
+B > Coriander
+C > witch hazel
+D > common avens
+Anecdote: Mandrake root treats skin diseases and gout, while the leaves are effective in healing wounds.
+
+[19 - Confirmé]
+Question: Which herb is reputed to be the medicinal plant for cardiac pathologies ?
+A > Yellow foxglove *
+B > Wild fennel
+C > Dioecious Bryony
+D > Broom
+Anecdote: Now protected, Digitalis yellow is less popular than Digitalis purple because it contains fewer active ingredients.
+
+[20 - Confirmé]
+Question: Which poisonous black berry plant contains atropine ?
+A > belladonna *
+B > Intoxicating Tares
+C > mandrake
+D > Yellow foxglove
+Anecdote: It is dangerous for the man to eat or drink from the beautiful lady, because she strikes his spirit and somehow kills him.
+
+[21 - Expert]
+Question: Which herbaceous perennial by its root would increase alcohol tolerance ?
+A > Dioecious Bryony *
+B > mugwort
+C > Savory
+D > witch hazel
+Anecdote: It is a climbing hedge plant, with red and black berries, whose fleshy root is starchy and strongly purgative.
+
+[22 - Expert]
+Question: What name is also given to the angelica of the woods or angelica sylvester ?
+A > Fever Grass *
+B > Catnip
+C > White Grass
+D > Grass of the Gods
+Anecdote: According to legend, angelica would protect children, fight the plague and heal from the bites of rabid beasts.
+
+[23 - Expert]
+Question: Which plant regulates the cycle of menstruation at menopause ?
+A > mugwort *
+B > Vine Street
+C > common avens
+D > wild garlic
+Anecdote: Put in shoes, Mugwort would also have the virtue of reducing fatigue while walking.
+
+[24 - Expert]
+Question: Which once medicinal plant is used to flavor brandy ?
+A > Vine Street *
+B > Yellow foxglove
+C > Perforated St. John's Wort
+D > Jupiter's Beard
+Anecdote: Toxic in high doses, a rumor has it that Titus' daughter died after consuming it during a forced abortion.
+
+[25 - Expert]
+Question: Of what herb was the dried root used to replace the clove ?
+A > common avens *
+B > Basil
+C > witch hazel
+D > Cultivated hemp
+Anecdote: In the Middle Ages, the Herb of the good soldier was the ally of exorcist monks who used avens to chase away the devil.
+
+[26 - Expert]
+Question: Which plant rich in vitamin C has weight loss properties ?
+A > wild garlic *
+B > Linen
+C > Clover
+D > Caudate amaranth
+Anecdote: According to a legend, after the bears hibernate, these mammals would go in search of its leaves to purge themselves.
+
+[27 - Expert]
+Question: Which poisonous plant, used as a poultice, can cure warts ?
+A > Spotted Arum *
+B > Ground ivy
+C > Wild fennel
+D > White Jasmine
+Anecdote: The tubers contain crystals of calcium oxalate which make them unsuitable for consumption without preparation.
+
+[28 - Expert]
+Question: What plant attached to the roof of cottages would protect against lightning ?
+A > Jupiter's Beard *
+B > Hair of Zeus
+C > Eyebrow of Juno
+D > Nero's Goat
+Anecdote: In France, the Houseleek of the roofs is found especially in the Jura, the Alps, the Massif Central and the Pyrenees.
+
+[29 - Expert]
+Question: Which protective plant is Norway's national flower ?
+A > calluna *
+B > Broom
+C > Yellow foxglove
+D > Fever Grass
+Anecdote: In Scotland, if a young girl finds a sprig of white heather (calluna vulgaris), she is sure to be married within a year.
+
+[30 - Expert]
+Question: What plant has been dubbed mad grass due to its deleterious effects ?
+A > Dature *
+B > calluna
+C > Coriander
+D > Wild fennel
+Anecdote: The thorny apple in ointment, potion or smoke causes disconnection from reality, hallucinations and sleep.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Pflanze wird magisch, wenn sie mindestens vier Blätter hat ?
+A > Klee *
+B > Fiebergras
+C > Baldrian officinalis
+D > Weinstraße
+Anecdote: Eine starke irische Tradition besagt, dass der Heilige Patrick das Kleeblatt benutzte, um das Mysterium der Dreifaltigkeit zu veranschaulichen.
+
+[2 - Débutant]
+Question: Welche Pflanze behandelte Nervenverletzungen bei Kriegskämpfern ?
+A > Baldrian officinalis *
+B > Jupiters Bart
+C > Beifuß
+D > Basilikum
+Anecdote: Einst ein starker Liebestrank, wird Katzenminze heute hauptsächlich in einschläfernden Kräutertees verwendet.
+
+[3 - Débutant]
+Question: Die Samen welcher Pflanze in unserer Kleidung wären harntreibend ?
+A > Leinen *
+B > Hamamelis
+C > Schierling
+D > Koriander
+Anecdote: Es war Philippe de Girard, der mit seiner Flachsspinnmaschine den Norden Frankreichs in ein industrielles Spinnzentrum verwandelte.
+
+[4 - Débutant]
+Question: Welche Gewürzpflanze wird in Apotheken als Entwurmungsmittel angeboten ?
+A > Basilikum *
+B > Zweihäusige Zaunrübe
+C > Basilikum
+D > Datum
+Anecdote: Basilikum ist in der italienischen Küche weit verbreitet, andere Sorten sind in einigen asiatischen Küchen verbreitet.
+
+[5 - Débutant]
+Question: Welche Giftpflanze war die Grundlage des offiziellen Giftes der Athener ?
+A > Schierling *
+B > Nelkenwurz
+C > Weinstraße
+D > Beifuß
+Anecdote: Sokrates starb, nachdem er Hemlock getrunken hatte, während Mithridates VI durch die Einnahme zunehmender Dosen dagegen immun wurde.
+
+[6 - Débutant]
+Question: Welche Pflanze mit aphrodisischen Eigenschaften wird in einigen Lebkuchen verwendet ?
+A > Ingwer *
+B > Fiebergras
+C > Datum
+D > Kallu
+Anecdote: Kapitel 7 des Kamasutra diskutiert seine Verwendung in sexuellen Praktiken : « Ingwer unterstützt die lustvolle Natur ».
+
+[7 - Débutant]
+Question: Welche Bodenpflanze, die Basis von Currys, fördert die Spermienproduktion ?
+A > Koriander *
+B > Weißer Jasmin
+C > Gundermann
+D > Schierling
+Anecdote: Ätherisches Korianderöl wird in der pharmazeutischen Industrie verwendet, um die Bitterkeit bestimmter Medikamente zu überdecken.
+
+[8 - Débutant]
+Question: Welche Pflanze wird im Song « Purple Haze » von Jimi Hendrix erwähnt ?
+A > Kulturhanf *
+B > Belladonna
+C > Kallu
+D > Besen
+Anecdote: Diese ursprünglich aus Zentralasien stammende Pflanze wird manchmal in der Medizin, aber insbesondere zur Herstellung von Textilien und Seilen verwendet.
+
+[9 - Débutant]
+Question: Welche Pflanze wurde im antiken Griechenland mit Hellsehen in Verbindung gebracht ?
+A > Wilder Fenchel *
+B > Caudatus-Amaranth
+C > Kulturhanf
+D > Ingwer
+Anecdote: Der Anbau von gemeinem Fenchel wurde in den königlichen Domänen von Karl dem Großen im Kapitel De Villis empfohlen.
+
+[10 - Débutant]
+Question: Was ist die heute verschriebene Phytomedizin gegen Nervenzusammenbruch ?
+A > Perforiertes Johanniskraut *
+B > Klee
+C > Leinen
+D > Gefleckter Aronstab
+Anecdote: Die medizinische Verwendung von Johanniskraut reicht mindestens 2.400 Jahre zurück, als Dioskurides es in seinen Rezepten empfahl.
+
+[11 - Confirmé]
+Question: Welche Pflanze würde Sie trotz ihres weithin sichtbaren Purpurrots unsichtbar machen ?
+A > Caudatus-Amaranth *
+B > Perforiertes Johanniskraut
+C > Gefleckter Aronstab
+D > Herzhaft
+Anecdote: Es wird auch Kiwicha genannt, von seinem Namen in der Quechua-Sprache in Peru, wo es für Lebensmittelzwecke angebaut wird.
+
+[12 - Confirmé]
+Question: Welche Pflanze wurde verwendet, um Bier vor der Verwendung von Hopfen haltbar zu machen ?
+A > Gundermann *
+B > Gefleckter Aronstab
+C > Weißer Jasmin
+D > Leinen
+Anecdote: Unter dem Bett junger Mütter platziert, hatte Efeu die Tugend, ihnen Kraft nach der Geburt zu geben.
+
+[13 - Confirmé]
+Question: Welcher Laubstrauch kann Krampfadern und Hämorrhoiden heilen ?
+A > Hamamelis *
+B > Ingwer
+C > Bärlauch
+D > Klee
+Anecdote: Zaubernuss würde auch Prellungen, Verstauchungen, kleinere Wunden, Entzündungen der Haut und der Schleimhäute behandeln.
+
+[14 - Confirmé]
+Question: Welcher getrocknete Strauch wird seit langem zur Herstellung von Besen verwendet ?
+A > Besen *
+B > Herzhaft
+C > Jupiters Bart
+D > Baldrian officinalis
+Anecdote: Traditionell wurde die Ginsterblüte als Diuretikum und zur Behandlung von Durchblutungsstörungen eingesetzt.
+
+[15 - Confirmé]
+Question: Welche Pflanze der Wahl wird gegen Atemwegsinfektionen eingesetzt ?
+A > Herzhaft *
+B > Kulturhanf
+C > Caudatus-Amaranth
+D > Berauschendes Unkraut
+Anecdote: Die Blätter werden seit der Antike als Gewürz verwendet, sowohl zum Würzen von gegrilltem Fleisch, Saucen als auch von Gemüse.
+
+[16 - Confirmé]
+Question: Welche Blume aus Pakistan ist in Givenchys « Absolutely Irrésistible » zu finden ?
+A > Weißer Jasmin *
+B > Schierling
+C > Berauschendes Unkraut
+D > Zweihäusige Zaunrübe
+Anecdote: Jasminblüten werden in der chinesischen Medizin verwendet, um das Blut zu kühlen und das Gleichgewicht der Energien wiederherzustellen.
+
+[17 - Confirmé]
+Question: Welche Blume aus Pakistan ist in Givenchys « Absolutely Irrésistible » zu finden ?
+A > Weißer Jasmin *
+B > Schierling
+C > Berauschendes Unkraut
+D > Zweihäusige Zaunrübe
+Anecdote: Jasminblüten werden in der chinesischen Medizin verwendet, um das Blut zu kühlen und das Gleichgewicht der Energien wiederherzustellen.
+
+[18 - Confirmé]
+Question: Welche Pflanze mit einem vage menschlichen Aussehen hätte magische Tugenden ?
+A > Alraune *
+B > Koriander
+C > Hamamelis
+D > Nelkenwurz
+Anecdote: Alraunenwurzel behandelt Hautkrankheiten und Gicht, während die Blätter bei der Heilung von Wunden wirksam sind.
+
+[19 - Confirmé]
+Question: Welches Kraut gilt als Heilpflanze bei Herzerkrankungen ?
+A > Gelber Fingerhut *
+B > Wilder Fenchel
+C > Zweihäusige Zaunrübe
+D > Besen
+Anecdote: Jetzt geschützt, ist Digitalis gelb weniger beliebt als Digitalis lila, weil es weniger Wirkstoffe enthält.
+
+[20 - Confirmé]
+Question: Welche giftige Brombeerpflanze enthält Atropin ?
+A > Belladonna *
+B > Berauschendes Unkraut
+C > Alraune
+D > Gelber Fingerhut
+Anecdote: Es ist gefährlich für den Mann, von der schönen Dame zu essen oder zu trinken, weil sie seinen Geist trifft und ihn irgendwie tötet.
+
+[21 - Expert]
+Question: Welche Staude würde durch ihre Wurzel die Alkoholtoleranz erhöhen ?
+A > Zweihäusige Zaunrübe *
+B > Beifuß
+C > Herzhaft
+D > Hamamelis
+Anecdote: Es ist eine Kletterheckenpflanze mit roten und schwarzen Beeren, deren fleischige Wurzel stärkehaltig und stark abführend ist.
+
+[22 - Expert]
+Question: Wie wird die Engelwurz des Waldes oder die Sylvester-Engelwurz auch genannt ?
+A > Fiebergras *
+B > Katzenminze
+C > Weißes Gras
+D > Gras der Götter
+Anecdote: Der Legende nach schützte Engelwurz Kinder, bekämpfte die Pest und heilte von den Bissen tollwütiger Bestien.
+
+[23 - Expert]
+Question: Welche Pflanze reguliert den Menstruationszyklus in den Wechseljahren ?
+A > Beifuß *
+B > Weinstraße
+C > Nelkenwurz
+D > Bärlauch
+Anecdote: In Schuhe gesteckt, hätte Beifuß auch die Eigenschaft, die Ermüdung beim Gehen zu reduzieren.
+
+[24 - Expert]
+Question: Welche einstige Heilpflanze wird zum Würzen von Weinbrand verwendet ?
+A > Weinstraße *
+B > Gelber Fingerhut
+C > Perforiertes Johanniskraut
+D > Jupiters Bart
+Anecdote: In hohen Dosen giftig, geht ein Gerücht um, dass die Tochter von Titus starb, nachdem sie es während einer erzwungenen Abtreibung konsumiert hatte.
+
+[25 - Expert]
+Question: Von welchem Kraut wurde die getrocknete Wurzel verwendet, um die Gewürznelke zu ersetzen ?
+A > Nelkenwurz *
+B > Basilikum
+C > Hamamelis
+D > Kulturhanf
+Anecdote: Im Mittelalter war das Kraut des guten Soldaten der Verbündete exorzistischer Mönche, die mit der Nelkenwurz den Teufel verjagten.
+
+[26 - Expert]
+Question: Welche Pflanze, die reich an Vitamin C ist, hat Eigenschaften zum Abnehmen ?
+A > Bärlauch *
+B > Leinen
+C > Klee
+D > Caudatus-Amaranth
+Anecdote: Einer Legende nach machten sich diese Säugetiere nach dem Winterschlaf auf die Suche nach den Blättern, um sich zu reinigen.
+
+[27 - Expert]
+Question: Welche giftige Pflanze, die als Umschlag verwendet wird, kann Warzen heilen ?
+A > Gefleckter Aronstab *
+B > Gundermann
+C > Wilder Fenchel
+D > Weißer Jasmin
+Anecdote: Die Knollen enthalten Kristalle von Calciumoxalat, die sie für den Verzehr ohne Zubereitung ungeeignet machen.
+
+[28 - Expert]
+Question: Welche Pflanze auf dem Dach von Hütten würde vor Blitzschlag schützen ?
+A > Jupiters Bart *
+B > Haare des Zeus
+C > Augenbraue von Juno
+D > Neros Ziege
+Anecdote: In Frankreich kommt die Hauswurz der Dächer vor allem im Jura, den Alpen, dem Zentralmassiv und den Pyrenäen vor.
+
+[29 - Expert]
+Question: Welche Schutzpflanze ist Norwegens Nationalblume ?
+A > Kallu *
+B > Besen
+C > Gelber Fingerhut
+D > Fiebergras
+Anecdote: Wenn ein junges Mädchen in Schottland einen Zweig weißes Heidekraut (Calluna vulgaris) findet, ist es sicher, dass es innerhalb eines Jahres verheiratet ist.
+
+[30 - Expert]
+Question: Welche Pflanze wurde aufgrund ihrer schädlichen Wirkung als Tollwurz bezeichnet ?
+A > Datum *
+B > Kallu
+C > Koriander
+D > Wilder Fenchel
+Anecdote: Der Dornapfel in Salbe, Trank oder Rauch verursacht Realitätsverlust, Halluzinationen und Schlaf.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué planta se vuelve mágica cuando tiene al menos cuatro hojas ?
+A > trébol *
+B > hierba de la fiebre
+C > Valeriana officinalis
+D > Calle de la vid
+Anecdote: Una fuerte tradición irlandesa dice que San Patricio usó la hoja de trébol para ilustrar el misterio de la Trinidad.
+
+[2 - Débutant]
+Question: ¿Qué planta trató el trauma nervioso en los combatientes de guerra ?
+A > Valeriana officinalis *
+B > Barba de Júpiter
+C > artemisa
+D > Albahaca
+Anecdote: Una vez que fue una poderosa poción de amor, la hierba gatera ahora se usa principalmente en tés de hierbas soporíferos.
+
+[3 - Débutant]
+Question: ¿Las semillas de qué planta que encontramos en nuestra ropa serían diuréticas ?
+A > Lino *
+B > hamamelis
+C > cicuta
+D > Cilantro
+Anecdote: Fue Philippe de Girard quien, con su máquina de hilar lino, convirtió el norte de Francia en un centro industrial de hilados.
+
+[4 - Débutant]
+Question: ¿Qué planta aromática se ofrece en las farmacias como antiparasitario ?
+A > Albahaca *
+B > Bryonia dioica
+C > Albahaca
+D > Fecha
+Anecdote: La albahaca se usa ampliamente en la cocina italiana, con otras variedades comunes en algunas cocinas asiáticas.
+
+[5 - Débutant]
+Question: ¿Qué planta venenosa fue la base del veneno oficial de los atenienses ?
+A > cicuta *
+B > avens comunes
+C > Calle de la vid
+D > artemisa
+Anecdote: Sócrates murió después de beber cicuta, mientras que Mitrídates VI se volvió inmune tomando dosis crecientes.
+
+[6 - Débutant]
+Question: ¿Qué planta con propiedades afrodisíacas se usa en algunos panes de jengibre ?
+A > jengibre *
+B > hierba de la fiebre
+C > Fecha
+D > calluna
+Anecdote: El capítulo 7 del Kamasutra analiza su uso en las prácticas sexuales : « El jengibre ayuda en la naturaleza lujuriosa ».
+
+[7 - Débutant]
+Question: ¿Qué planta molida, la base del curry, promueve la producción de esperma ?
+A > Cilantro *
+B > Jazmín blanco
+C > Hiedra terrestre
+D > cicuta
+Anecdote: El aceite esencial de cilantro se usa en la industria farmacéutica para enmascarar el amargor de ciertos medicamentos.
+
+[8 - Débutant]
+Question: ¿Qué planta se menciona en la canción « Purple Haze » de Jimi Hendrix ?
+A > Cáñamo cultivado *
+B > belladona
+C > calluna
+D > Escoba
+Anecdote: Originaria de Asia Central, esta planta se usa a veces en medicina, pero especialmente para hacer textiles y cuerdas.
+
+[9 - Débutant]
+Question: ¿Qué planta estaba asociada con la clarividencia en la antigua Grecia ?
+A > Hinojo silvestre *
+B > amaranto caudado
+C > Cáñamo cultivado
+D > jengibre
+Anecdote: El cultivo del hinojo común fue recomendado en los dominios reales por Carlomagno en el capítulo De Villis.
+
+[10 - Débutant]
+Question: ¿Cuál es el fitomedicamento prescrito hoy contra la crisis nerviosa ?
+A > Hierba de San Juan perforada *
+B > trébol
+C > Lino
+D > Arum manchado
+Anecdote: El uso medicinal de la hierba de San Juan se remonta al menos a 2.400 años, cuando Dioscórides la recomendaba en sus recetas.
+
+[11 - Confirmé]
+Question: A pesar de su rojo carmesí, visible desde lejos, ¿qué planta te haría invisible ?
+A > amaranto caudado *
+B > Hierba de San Juan perforada
+C > Arum manchado
+D > Salado
+Anecdote: También se le llama Kiwicha, por su nombre en lengua quechua en Perú, donde se cultiva con fines alimentarios.
+
+[12 - Confirmé]
+Question: ¿Qué planta se usaba para conservar la cerveza antes del uso del lúpulo ?
+A > Hiedra terrestre *
+B > Arum manchado
+C > Jazmín blanco
+D > Lino
+Anecdote: Colocada debajo de la cama de las madres jóvenes, la hiedra tenía la virtud de darles fuerza después del parto.
+
+[13 - Confirmé]
+Question: ¿Qué arbusto de hoja caduca puede curar las venas varicosas y las hemorroides ?
+A > hamamelis *
+B > jengibre
+C > ajo silvestre
+D > trébol
+Anecdote: El hamamelis también trataría contusiones, esguinces, heridas menores, inflamación de la piel y las membranas mucosas.
+
+[14 - Confirmé]
+Question: ¿Qué arbusto seco se ha usado durante mucho tiempo para hacer escobas ?
+A > Escoba *
+B > Salado
+C > Barba de Júpiter
+D > Valeriana officinalis
+Anecdote: Tradicionalmente, la flor de Scotch Broom se usaba como diurético y para el tratamiento de trastornos circulatorios.
+
+[15 - Confirmé]
+Question: ¿Qué planta de elección se utiliza contra las infecciones respiratorias ?
+A > Salado *
+B > Cáñamo cultivado
+C > amaranto caudado
+D > La cizaña embriagadora
+Anecdote: Las hojas se han utilizado como condimento desde la antigüedad, tanto para sazonar carnes a la brasa, salsas y verduras.
+
+[16 - Confirmé]
+Question: ¿Qué flor de Pakistán se encuentra en « Absolutely Irrésistible » de Givenchy ?
+A > Jazmín blanco *
+B > cicuta
+C > La cizaña embriagadora
+D > Bryonia dioica
+Anecdote: Las flores de jazmín se utilizan en la medicina china para refrescar la sangre y restablecer el equilibrio de las energías.
+
+[17 - Confirmé]
+Question: ¿Qué flor de Pakistán se encuentra en « Absolutely Irrésistible » de Givenchy ?
+A > Jazmín blanco *
+B > cicuta
+C > La cizaña embriagadora
+D > Bryonia dioica
+Anecdote: Las flores de jazmín se utilizan en la medicina china para refrescar la sangre y restablecer el equilibrio de las energías.
+
+[18 - Confirmé]
+Question: ¿Qué planta de apariencia vagamente humana tendría virtudes mágicas ?
+A > mandrágora *
+B > Cilantro
+C > hamamelis
+D > avens comunes
+Anecdote: La raíz de mandrágora trata las enfermedades de la piel y la gota, mientras que las hojas son eficaces para curar heridas.
+
+[19 - Confirmé]
+Question: ¿Qué hierba tiene fama de ser la planta medicinal para las patologías cardíacas ?
+A > Dedalera amarilla *
+B > Hinojo silvestre
+C > Bryonia dioica
+D > Escoba
+Anecdote: Ahora protegido, Digitalis yellow es menos popular que Digitalis purple porque contiene menos ingredientes activos.
+
+[20 - Confirmé]
+Question: ¿Qué planta venenosa de bayas negras contiene atropina ?
+A > belladona *
+B > La cizaña embriagadora
+C > mandrágora
+D > Dedalera amarilla
+Anecdote: Es peligroso para el hombre comer o beber de la bella dama, porque ella golpea su espíritu y de alguna manera lo mata.
+
+[21 - Expert]
+Question: ¿Qué herbácea perenne por su raíz aumentaría la tolerancia al alcohol ?
+A > Bryonia dioica *
+B > artemisa
+C > Salado
+D > hamamelis
+Anecdote: Es una planta de seto trepador, con bayas rojas y negras, cuya raíz carnosa es almidonosa y fuertemente purgante.
+
+[22 - Expert]
+Question: ¿Qué nombre se le da también a la angélica del bosque o angélica sylvester ?
+A > hierba de la fiebre *
+B > hierba gatera
+C > hierba blanca
+D > Hierba de los Dioses
+Anecdote: Según la leyenda, angélica protegería a los niños, combatiría la peste y se curaría de las mordeduras de las bestias rabiosas.
+
+[23 - Expert]
+Question: ¿Qué planta regula el ciclo de la menstruación en la menopausia ?
+A > artemisa *
+B > Calle de la vid
+C > avens comunes
+D > ajo silvestre
+Anecdote: Ponerse en los zapatos, Artemisa también tendría la virtud de reducir la fatiga al caminar.
+
+[24 - Expert]
+Question: ¿Qué antigua planta medicinal se utiliza para aromatizar el brandy ?
+A > Calle de la vid *
+B > Dedalera amarilla
+C > Hierba de San Juan perforada
+D > Barba de Júpiter
+Anecdote: Tóxico en altas dosis, corre el rumor de que la hija de Titus murió tras consumirlo durante un aborto forzado.
+
+[25 - Expert]
+Question: ¿De qué hierba se usó la raíz seca para reemplazar el clavo ?
+A > avens comunes *
+B > Albahaca
+C > hamamelis
+D > Cáñamo cultivado
+Anecdote: En la Edad Media, la hierba del buen soldado era la aliada de los monjes exorcistas que usaban avens para ahuyentar al diablo.
+
+[26 - Expert]
+Question: ¿Qué planta rica en vitamina C tiene propiedades para adelgazar ?
+A > ajo silvestre *
+B > Lino
+C > trébol
+D > amaranto caudado
+Anecdote: Según una leyenda, después de que los osos hibernan, estos mamíferos irían en busca de sus hojas para purgarse.
+
+[27 - Expert]
+Question: ¿Qué planta venenosa, utilizada como cataplasma, puede curar las verrugas ?
+A > Arum manchado *
+B > Hiedra terrestre
+C > Hinojo silvestre
+D > Jazmín blanco
+Anecdote: Los tubérculos contienen cristales de oxalato de calcio que los hacen inadecuados para el consumo sin preparación.
+
+[28 - Expert]
+Question: ¿Qué planta adherida al techo de las cabañas protegería contra los rayos ?
+A > Barba de Júpiter *
+B > Cabello de Zeus
+C > Ceja de Juno
+D > Cabra de Nerón
+Anecdote: En Francia, la Houseleek de los tejados se encuentra especialmente en el Jura, los Alpes, el Macizo Central y los Pirineos.
+
+[29 - Expert]
+Question: ¿Qué planta protectora es la flor nacional de Noruega ?
+A > calluna *
+B > Escoba
+C > Dedalera amarilla
+D > hierba de la fiebre
+Anecdote: En Escocia, si una joven encuentra una ramita de brezo blanco (calluna vulgaris), seguramente se casará dentro de un año.
+
+[30 - Expert]
+Question: ¿Qué planta ha sido apodada hierba loca debido a sus efectos nocivos ?
+A > Fecha *
+B > calluna
+C > Cilantro
+D > Hinojo silvestre
+Anecdote: La manzana espinosa en pomada, poción o humo provoca desconexión de la realidad, alucinaciones y sueño.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale pianta diventa magica quando ha almeno quattro foglie ?
+A > trifoglio *
+B > Febbre Erba
+C > Valeriana officinalis
+D > Via della vite
+Anecdote: Una forte tradizione irlandese vuole che San Patrizio usasse il quadrifoglio per illustrare il mistero della Trinità.
+
+[2 - Débutant]
+Question: Quale pianta ha curato il trauma nervoso nei combattenti di guerra ?
+A > Valeriana officinalis *
+B > Barba di Giove
+C > artemisia
+D > Basilio
+Anecdote: Un tempo potente pozione d'amore, l'erba gatta è ora usata principalmente nelle tisane soporifere.
+
+[3 - Débutant]
+Question: I semi di quale pianta trovata nei nostri vestiti sarebbero diuretici ?
+A > Lino *
+B > amamelide
+C > cicuta
+D > coriandolo
+Anecdote: Fu Philippe de Girard che, con il suo filatoio di lino, trasformò il nord della Francia in un centro di filatura industriale.
+
+[4 - Débutant]
+Question: Quale pianta aromatica viene offerta in farmacia come vermifugo ?
+A > Basilio *
+B > Dioico Bryony
+C > Basilio
+D > Datura
+Anecdote: Il basilico è ampiamente utilizzato nella cucina italiana, con altre varietà comuni in alcune cucine asiatiche.
+
+[5 - Débutant]
+Question: Quale pianta velenosa era alla base del veleno ufficiale degli Ateniesi ?
+A > cicuta *
+B > aven comuni
+C > Via della vite
+D > artemisia
+Anecdote: Socrate morì dopo aver bevuto la cicuta mentre Mitridate VI ne divenne immune assumendo dosi crescenti.
+
+[6 - Débutant]
+Question: Quale pianta dalle proprietà afrodisiache viene utilizzata in alcuni pan di zenzero ?
+A > zenzero *
+B > Febbre Erba
+C > Datura
+D > calluna
+Anecdote: Il capitolo 7 del Kamasutra ne discute l'uso nelle pratiche sessuali : « Lo zenzero aiuta nella natura lussuriosa ».
+
+[7 - Débutant]
+Question: Quale pianta macinata, alla base del curry, favorisce la produzione di sperma ?
+A > coriandolo *
+B > Gelsomino bianco
+C > Edera terrestre
+D > cicuta
+Anecdote: L'olio essenziale di coriandolo viene utilizzato nell'industria farmaceutica per mascherare l'amaro di alcuni farmaci.
+
+[8 - Débutant]
+Question: Quale pianta è menzionata nella canzone « Purple Haze » di Jimi Hendrix ?
+A > Canapa coltivata *
+B > belladonna
+C > calluna
+D > scopa
+Anecdote: Originaria dell'Asia centrale, questa pianta è talvolta usata in medicina ma soprattutto per realizzare tessuti e corde.
+
+[9 - Débutant]
+Question: Quale pianta era associata alla chiaroveggenza nell'antica Grecia ?
+A > Finocchietto selvatico *
+B > amaranto caudato
+C > Canapa coltivata
+D > zenzero
+Anecdote: La coltivazione del finocchio comune fu raccomandata nei domini reali da Carlo Magno nel capitolo De Villis.
+
+[10 - Débutant]
+Question: Qual è la fitomedicina oggi prescritta contro l'esaurimento nervoso ?
+A > Erba di San Giovanni perforata *
+B > trifoglio
+C > Lino
+D > Arum maculato
+Anecdote: L'uso medicinale dell'erba di San Giovanni risale ad almeno 2400 anni fa, quando Dioscoride la raccomandava nelle sue prescrizioni.
+
+[11 - Confirmé]
+Question: Nonostante il suo rosso cremisi, visibile da lontano, quale pianta ti renderebbe invisibile ?
+A > amaranto caudato *
+B > Erba di San Giovanni perforata
+C > Arum maculato
+D > salato
+Anecdote: Viene anche chiamato Kiwicha, dal suo nome in lingua quechua in Perù, dove viene coltivato a scopo alimentare.
+
+[12 - Confirmé]
+Question: Quale pianta veniva utilizzata per conservare la birra prima dell'uso del luppolo ?
+A > Edera terrestre *
+B > Arum maculato
+C > Gelsomino bianco
+D > Lino
+Anecdote: Posta sotto il letto delle giovani madri, l'edera aveva la virtù di dar loro forza dopo il travaglio del parto.
+
+[13 - Confirmé]
+Question: Quale arbusto deciduo può curare le vene varicose e le emorroidi ?
+A > amamelide *
+B > zenzero
+C > aglio selvatico
+D > trifoglio
+Anecdote: Amamelide curerebbe anche lividi, distorsioni, ferite minori, infiammazioni della pelle e delle mucose.
+
+[14 - Confirmé]
+Question: Quale arbusto essiccato è stato a lungo utilizzato per fare le scope ?
+A > scopa *
+B > salato
+C > Barba di Giove
+D > Valeriana officinalis
+Anecdote: Tradizionalmente, il fiore di Scotch Broom era usato come diuretico e per il trattamento dei disturbi circolatori.
+
+[15 - Confirmé]
+Question: Quale pianta preferita viene utilizzata contro le infezioni respiratorie ?
+A > salato *
+B > Canapa coltivata
+C > amaranto caudato
+D > Tares inebrianti
+Anecdote: Le foglie sono state usate come condimento fin dall'antichità, sia per condire carni alla griglia, salse e verdure.
+
+[16 - Confirmé]
+Question: Quale fiore del Pakistan si trova in « Absolutely Irrésistible » di Givenchy ?
+A > Gelsomino bianco *
+B > cicuta
+C > Tares inebrianti
+D > Dioico Bryony
+Anecdote: I fiori di gelsomino sono usati nella medicina cinese per raffreddare il sangue e ripristinare l'equilibrio delle energie.
+
+[17 - Confirmé]
+Question: Quale fiore del Pakistan si trova in « Absolutely Irrésistible » di Givenchy ?
+A > Gelsomino bianco *
+B > cicuta
+C > Tares inebrianti
+D > Dioico Bryony
+Anecdote: I fiori di gelsomino sono usati nella medicina cinese per raffreddare il sangue e ripristinare l'equilibrio delle energie.
+
+[18 - Confirmé]
+Question: Quale pianta dall'aspetto vagamente umano avrebbe virtù magiche ?
+A > mandragora *
+B > coriandolo
+C > amamelide
+D > aven comuni
+Anecdote: La radice di mandragora cura le malattie della pelle e la gotta, mentre le foglie sono efficaci nella guarigione delle ferite.
+
+[19 - Confirmé]
+Question: Quale erba è considerata la pianta medicinale per le patologie cardiache ?
+A > Digitale gialla *
+B > Finocchietto selvatico
+C > Dioico Bryony
+D > scopa
+Anecdote: Ora protetto, il giallo digitale è meno popolare del viola digitale perché contiene meno principi attivi.
+
+[20 - Confirmé]
+Question: Quale pianta velenosa di bacche nere contiene atropina ?
+A > belladonna *
+B > Tares inebrianti
+C > mandragora
+D > Digitale gialla
+Anecdote: È pericoloso per l'uomo mangiare o bere dalla bella signora, perché colpisce il suo spirito e in qualche modo lo uccide.
+
+[21 - Expert]
+Question: Quale erbacea perenne per radice aumenterebbe la tolleranza all'alcol ?
+A > Dioico Bryony *
+B > artemisia
+C > salato
+D > amamelide
+Anecdote: Si tratta di una pianta rampicante da siepe, con bacche rosse e nere, la cui radice carnosa è amidacea e fortemente purgativa.
+
+[22 - Expert]
+Question: Quale nome viene dato anche all'angelica dei boschi o angelica sylvester ?
+A > Febbre Erba *
+B > erba gatta
+C > Erba bianca
+D > Erba degli Dei
+Anecdote: Secondo la leggenda, l'angelica avrebbe protetto i bambini, combattuto la peste e guarito dai morsi delle bestie rabbiose.
+
+[23 - Expert]
+Question: Quale pianta regola il ciclo mestruale in menopausa ?
+A > artemisia *
+B > Via della vite
+C > aven comuni
+D > aglio selvatico
+Anecdote: Messa nelle scarpe, l'Artemisia avrebbe anche il pregio di ridurre la fatica mentre si cammina.
+
+[24 - Expert]
+Question: Quale pianta un tempo medicinale viene usata per aromatizzare il brandy ?
+A > Via della vite *
+B > Digitale gialla
+C > Erba di San Giovanni perforata
+D > Barba di Giove
+Anecdote: Tossico ad alte dosi, si dice che la figlia di Titus sia morta dopo averla consumata durante un aborto forzato.
+
+[25 - Expert]
+Question: Di quale erba veniva usata la radice essiccata per sostituire il chiodo di garofano ?
+A > aven comuni *
+B > Basilio
+C > amamelide
+D > Canapa coltivata
+Anecdote: Nel medioevo l'erba del buon soldato era alleata dei monaci esorcisti che usavano gli aven per scacciare il diavolo.
+
+[26 - Expert]
+Question: Quale pianta ricca di vitamina C ha proprietà dimagranti ?
+A > aglio selvatico *
+B > Lino
+C > trifoglio
+D > amaranto caudato
+Anecdote: Secondo una leggenda, dopo il letargo degli orsi, questi mammiferi sarebbero andati alla ricerca delle sue foglie per purificarsi.
+
+[27 - Expert]
+Question: Quale pianta velenosa, usata come cataplasma, può curare le verruche ?
+A > Arum maculato *
+B > Edera terrestre
+C > Finocchietto selvatico
+D > Gelsomino bianco
+Anecdote: I tuberi contengono cristalli di ossalato di calcio che li rendono inadatti al consumo senza preparazione.
+
+[28 - Expert]
+Question: Quale pianta attaccata al tetto dei cottage proteggerebbe dai fulmini ?
+A > Barba di Giove *
+B > Capelli di Zeus
+C > Sopracciglio di Giunone
+D > Capra di Nerone
+Anecdote: In Francia il Semprevivo dei tetti si trova soprattutto nel Giura, nelle Alpi, nel Massiccio Centrale e nei Pirenei.
+
+[29 - Expert]
+Question: Quale pianta protettiva è il fiore nazionale della Norvegia ?
+A > calluna *
+B > scopa
+C > Digitale gialla
+D > Febbre Erba
+Anecdote: In Scozia, se una ragazza trova un rametto di erica bianca (calluna vulgaris), si sposerà sicuramente entro un anno.
+
+[30 - Expert]
+Question: Quale pianta è stata soprannominata erba pazza a causa dei suoi effetti deleteri ?
+A > Datura *
+B > calluna
+C > coriandolo
+D > Finocchietto selvatico
+Anecdote: La mela spinosa in unguento, pozione o fumo provoca la disconnessione dalla realtà, allucinazioni e sonno.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke plant wordt magisch als hij minstens vier bladeren heeft ?
+A > Klaver *
+B > Koorts Gras
+C > Valeriaan officinalis
+D > Wijnstokstraat
+Anecdote: Volgens een sterke Ierse traditie gebruikte Saint Patrick het klaverblad om het mysterie van de Drie-eenheid te illustreren.
+
+[2 - Débutant]
+Question: Welke plant behandelde zenuwtrauma bij oorlogsjagers ?
+A > Valeriaan officinalis *
+B > Jupiters baard
+C > bijvoet
+D > Basilicum
+Anecdote: Eens een krachtig liefdesdrankje, wordt kattenkruid nu voornamelijk gebruikt in slaapverwekkende kruidenthee.
+
+[3 - Débutant]
+Question: De zaden van welke plant in onze kleding zouden diuretisch zijn ?
+A > Linnen *
+B > toverhazelaar
+C > hemlock
+D > Koriander
+Anecdote: Het was Philippe de Girard die met zijn vlasspinmachine het noorden van Frankrijk ombouwde tot een industrieel spinnerijcentrum.
+
+[4 - Débutant]
+Question: Welke aromatische plant wordt in de apotheek aangeboden als ontwormingsmiddel ?
+A > Basilicum *
+B > Tweehuizige Bryony
+C > Basilicum
+D > Datum
+Anecdote: Basilicum wordt veel gebruikt in de Italiaanse keuken, met andere variëteiten die in sommige Aziatische keukens voorkomen.
+
+[5 - Débutant]
+Question: Welke giftige plant was de basis van het officiële gif van de Atheners ?
+A > hemlock *
+B > gemeenschappelijke avens
+C > Wijnstokstraat
+D > bijvoet
+Anecdote: Socrates stierf na het drinken van hemlock, terwijl Mithridates VI er immuun voor werd door toenemende doses te nemen.
+
+[6 - Débutant]
+Question: Welke plant met lustopwekkende eigenschappen wordt in sommige peperkoek gebruikt ?
+A > Gember *
+B > Koorts Gras
+C > Datum
+D > calluna
+Anecdote: Hoofdstuk 7 van de Kamasutra bespreekt het gebruik ervan in seksuele praktijken : « Gember helpt bij de wellustige aard ».
+
+[7 - Débutant]
+Question: Welke grondplant, de basis van curry's, bevordert de spermaproductie ?
+A > Koriander *
+B > Witte Jasmijn
+C > Gemalen klimop
+D > hemlock
+Anecdote: Essentiële olie van koriander wordt in de farmaceutische industrie gebruikt om de bitterheid van bepaalde medicijnen te maskeren.
+
+[8 - Débutant]
+Question: Welke plant wordt genoemd in het nummer « Purple Haze » van Jimi Hendrix ?
+A > Gekweekte hennep *
+B > belladonna
+C > calluna
+D > Bezem
+Anecdote: Oorspronkelijk uit Centraal-Azië, wordt deze plant soms gebruikt in de geneeskunde maar vooral om textiel en touwen te maken.
+
+[9 - Débutant]
+Question: Welke plant werd in het oude Griekenland geassocieerd met helderziendheid ?
+A > Wilde venkel *
+B > Caudate amarant
+C > Gekweekte hennep
+D > Gember
+Anecdote: De teelt van gewone venkel werd in de koninklijke domeinen aanbevolen door Karel de Grote in het hoofdstuk De Villis.
+
+[10 - Débutant]
+Question: Wat is het fytomedicijn dat tegenwoordig wordt voorgeschreven tegen zenuwinzinking ?
+A > Geperforeerd sint-janskruid *
+B > Klaver
+C > Linnen
+D > Gevlekte Aronskelk
+Anecdote: Het medicinale gebruik van sint-janskruid dateert van minstens 2.400 jaar, toen Dioscorides het in zijn voorschriften aanbeval.
+
+[11 - Confirmé]
+Question: Welke plant zou je onzichtbaar maken, ondanks zijn karmozijnrode, van verre zichtbare kleur ?
+A > Caudate amarant *
+B > Geperforeerd sint-janskruid
+C > Gevlekte Aronskelk
+D > Hartig
+Anecdote: Het wordt ook Kiwicha genoemd, van zijn naam in de Quechua-taal in Peru, waar het wordt gekweekt voor voedseldoeleinden.
+
+[12 - Confirmé]
+Question: Welke plant werd gebruikt om bier te bewaren vóór het gebruik van hop ?
+A > Gemalen klimop *
+B > Gevlekte Aronskelk
+C > Witte Jasmijn
+D > Linnen
+Anecdote: Geplaatst onder het bed van jonge moeders, had klimop de deugd hen kracht te geven na de bevalling.
+
+[13 - Confirmé]
+Question: Welke bladverliezende struik kan spataderen en aambeien genezen ?
+A > toverhazelaar *
+B > Gember
+C > wilde knoflook
+D > Klaver
+Anecdote: Toverhazelaar zou ook kneuzingen, verstuikingen, kleine wonden, ontstekingen van de huid en slijmvliezen behandelen.
+
+[14 - Confirmé]
+Question: Welke gedroogde struik wordt al lang gebruikt om bezems te maken ?
+A > Bezem *
+B > Hartig
+C > Jupiters baard
+D > Valeriaan officinalis
+Anecdote: Traditioneel werd Scotch Broom-bloem gebruikt als diureticum en voor de behandeling van stoornissen in de bloedsomloop.
+
+[15 - Confirmé]
+Question: Welke plant naar keuze wordt gebruikt tegen luchtweginfecties ?
+A > Hartig *
+B > Gekweekte hennep
+C > Caudate amarant
+D > Bedwelmend onkruid
+Anecdote: De bladeren worden al sinds de oudheid als smaakmaker gebruikt, zowel om gegrild vlees, sauzen als groenten op smaak te brengen.
+
+[16 - Confirmé]
+Question: Welke bloem uit Pakistan wordt gevonden in « Absolutely Irrésistible » van Givenchy ?
+A > Witte Jasmijn *
+B > hemlock
+C > Bedwelmend onkruid
+D > Tweehuizige Bryony
+Anecdote: Jasmijnbloemen worden in de Chinese geneeskunde gebruikt om het bloed te koelen en de energiebalans te herstellen.
+
+[17 - Confirmé]
+Question: Welke bloem uit Pakistan wordt gevonden in « Absolutely Irrésistible » van Givenchy ?
+A > Witte Jasmijn *
+B > hemlock
+C > Bedwelmend onkruid
+D > Tweehuizige Bryony
+Anecdote: Jasmijnbloemen worden in de Chinese geneeskunde gebruikt om het bloed te koelen en de energiebalans te herstellen.
+
+[18 - Confirmé]
+Question: Welke plant met een vaag menselijk uiterlijk zou magische deugden hebben ?
+A > mandrake *
+B > Koriander
+C > toverhazelaar
+D > gemeenschappelijke avens
+Anecdote: Mandrakewortel behandelt huidziekten en jicht, terwijl de bladeren effectief zijn bij het genezen van wonden.
+
+[19 - Confirmé]
+Question: Welk kruid staat bekend als de medicinale plant voor hartpathologieën ?
+A > Geel vingerhoedskruid *
+B > Wilde venkel
+C > Tweehuizige Bryony
+D > Bezem
+Anecdote: Nu beschermd, is Digitalis-geel minder populair dan Digitalis-paars omdat het minder actieve ingrediënten bevat.
+
+[20 - Confirmé]
+Question: Welke giftige zwarte bessenplant bevat atropine ?
+A > belladonna *
+B > Bedwelmend onkruid
+C > mandrake
+D > Geel vingerhoedskruid
+Anecdote: Het is gevaarlijk voor de man om van de mooie dame te eten of te drinken, omdat ze zijn geest slaat en hem op de een of andere manier doodt.
+
+[21 - Expert]
+Question: Welke kruidachtige vaste plant zou bij zijn wortel de alcoholtolerantie verhogen ?
+A > Tweehuizige Bryony *
+B > bijvoet
+C > Hartig
+D > toverhazelaar
+Anecdote: Het is een klimhaagplant, met rode en zwarte bessen, waarvan de vlezige wortel zetmeelrijk en sterk zuiverend is.
+
+[22 - Expert]
+Question: Welke naam wordt ook gegeven aan de engelwortel van het bos of engelwortel sylvester ?
+A > Koorts Gras *
+B > Kattenkruid
+C > Wit gras
+D > Gras van de Goden
+Anecdote: Volgens de legende zou engelwortel kinderen beschermen, de pest bestrijden en genezen van de beten van hondsdolle beesten.
+
+[23 - Expert]
+Question: Welke plant reguleert de menstruatiecyclus tijdens de menopauze ?
+A > bijvoet *
+B > Wijnstokstraat
+C > gemeenschappelijke avens
+D > wilde knoflook
+Anecdote: In schoenen gedaan, zou Bijvoet ook de verdienste hebben om vermoeidheid tijdens het lopen te verminderen.
+
+[24 - Expert]
+Question: Welke eens medicinale plant wordt gebruikt om brandewijn op smaak te brengen ?
+A > Wijnstokstraat *
+B > Geel vingerhoedskruid
+C > Geperforeerd sint-janskruid
+D > Jupiters baard
+Anecdote: Giftig in hoge doses, het gerucht gaat dat de dochter van Titus stierf na het consumeren ervan tijdens een gedwongen abortus.
+
+[25 - Expert]
+Question: Van welk kruid werd de gedroogde wortel gebruikt om de kruidnagel te vervangen ?
+A > gemeenschappelijke avens *
+B > Basilicum
+C > toverhazelaar
+D > Gekweekte hennep
+Anecdote: In de Middeleeuwen was het kruid van de goede soldaat de bondgenoot van exorcistische monniken die avens gebruikten om de duivel te verjagen.
+
+[26 - Expert]
+Question: Welke plant rijk aan vitamine C heeft eigenschappen om af te vallen ?
+A > wilde knoflook *
+B > Linnen
+C > Klaver
+D > Caudate amarant
+Anecdote: Volgens een legende zouden deze zoogdieren, nadat de beren hun winterslaap hadden gehouden, op zoek gaan naar de bladeren om zichzelf te zuiveren.
+
+[27 - Expert]
+Question: Welke giftige plant, gebruikt als kompres, kan wratten genezen ?
+A > Gevlekte Aronskelk *
+B > Gemalen klimop
+C > Wilde venkel
+D > Witte Jasmijn
+Anecdote: De knollen bevatten kristallen van calciumoxalaat waardoor ze ongeschikt zijn voor consumptie zonder voorbereiding.
+
+[28 - Expert]
+Question: Welke plant op het dak van huisjes zou beschermen tegen bliksem ?
+A > Jupiters baard *
+B > Haar van Zeus
+C > Wenkbrauw van Juno
+D > Nero's Geit
+Anecdote: In Frankrijk komt de Huislook van de daken vooral voor in de Jura, de Alpen, het Centraal Massief en de Pyreneeën.
+
+[29 - Expert]
+Question: Welke beschermende plant is de nationale bloem van Noorwegen ?
+A > calluna *
+B > Bezem
+C > Geel vingerhoedskruid
+D > Koorts Gras
+Anecdote: Als een jong meisje in Schotland een takje witte heide (calluna vulgaris) vindt, zal ze zeker binnen een jaar trouwen.
+
+[30 - Expert]
+Question: Welke plant wordt gek gras genoemd vanwege de schadelijke effecten ?
+A > Datum *
+B > calluna
+C > Koriander
+D > Wilde venkel
+Anecdote: De doornige appel in zalf, drankje of rook zorgt voor loskoppeling van de werkelijkheid, hallucinaties en slaap.
+
+* = Bonne réponse

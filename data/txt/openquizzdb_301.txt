@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Couleur bleue
+** [ Isabelle a les yeux bleus ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle couleur est depuis 1930 associée aux bébés de sexe masculin ?
+A > Bleu ciel *
+B > Bleu maya
+C > Bleu azur
+D > Bleu turquin
+Anecdote: Ce bleu clair et lumineux se réfère à la couleur du ciel, causée par la diffusion de la lumière, en fait très variable.
+
+[2 - Débutant]
+Question: Que dénote invariablement le bleu dans les images thermographiques ?
+A > Froid *
+B > Chaud
+C > Humide
+D > Sec
+Anecdote: De la même manière, sur la robinetterie domestique de nos salles de bain, la pastille bleue indique l'évacuation de l'eau froide.
+
+[3 - Débutant]
+Question: De quelle matière est fait le pantalon de travail Blue Jeans créé en 1873 ?
+A > Denim *
+B > Bazin
+C > Organdi
+D > Madras
+Anecdote: Le terme est dérivé de serge de Nîmes, tissu français étant à l'origine un mélange de laine et de soie provenant des Cévennes.
+
+[4 - Débutant]
+Question: Quelle expression appliquée à la cuisine désigne aujourd'hui un grand chef cuisinier ?
+A > Cordon bleu *
+B > Lacet bleu
+C > Ficelle bleue
+D > Toque bleue
+Anecdote: Autrefois, des porteurs du ruban bleu de l'ordre du Saint-Esprit se réunissaient régulièrement autour d'un succulent déjeuner.
+
+[5 - Débutant]
+Question: En électricité, à quoi correspond un fil de couleur bleue ?
+A > Neutre *
+B > Positif
+C > Négatif
+D > Terre
+Anecdote: Un système de courant (ou tension) triphasé est constitué de trois courants (ou tensions) sinusoïdaux de même fréquence.
+
+[6 - Débutant]
+Question: Quel système d'exploitation proposait un écran bleu en cas de plantage ?
+A > Windows *
+B > iOS
+C > Android
+D > Palm OS
+Anecdote: Les utilisateurs surnommèrent écran bleu de la mort (BSOD : Blue Screen Of Death) l'écran bleu survenant en cas de plantage.
+
+[7 - Débutant]
+Question: Lequel de ces pays possède un drapeau contenant du bleu ?
+A > Argentine *
+B > Canada
+C > Italie
+D > Mexique
+Anecdote: Il est constitué de deux bandes bleu ciel horizontales séparées par une bande blanche, avec en son centre un soleil doré.
+
+[8 - Débutant]
+Question: Quelle marque allemande a pour symbole un point bleu sérigraphié ?
+A > Blaupunkt *
+B > Siemens
+C > Bosch
+D > Grundig
+Anecdote: La marque est née car le point bleu était estampillé sur les appareils déclarés en ordre pour la commercialisation.
+
+[9 - Débutant]
+Question: Quelles petites pilules bleues font le bonheur des couples d'un certain âge ?
+A > Viagra *
+B > Rescriptor
+C > Champix
+D > Xanax
+Anecdote: Le citrate de sildénafil est un médicament de la classe des inhibiteurs développé par la firme pharmaceutique Pfizer.
+
+[10 - Débutant]
+Question: En France, quel type de lait est vendu dans une bouteille au bouchon bleu ?
+A > Demi-écrémé *
+B > Entier
+C > Écrémé
+D > Pasteurisé
+Anecdote: L'humain utilise le lait produit par certains mammifères domestiques, principalement celui de la vache, comme un aliment.
+
+[11 - Confirmé]
+Question: Quel bleu portent les marins de la Royal Navy depuis 1748 déjà ?
+A > Bleu marine *
+B > Bleu pétrole
+C > Bleu dragée
+D > Bleu acier
+Anecdote: Le gros bleu désigne aussi le tissu teint dans la couleur d'uniforme, dans lequel étaient taillées les tenues.
+
+[12 - Confirmé]
+Question: Le bleu se constitue par la superposition du cyan et de quelle autre couleur ?
+A > Magenta *
+B > Rouge
+C > Jaune
+D > Marron
+Anecdote: Dans les arts visuels, les bleus se situent sur le cercle chromatique entre les verts et les rouges, à l'opposé des jaunes.
+
+[13 - Confirmé]
+Question: Quel bleu était utilisé sur les sarcophages, sculptures, papyrus et peintures murales ?
+A > Bleu égyptien *
+B > Bleu cobalt
+C > Bleu pervenche
+D > Bleu pastel
+Anecdote: La teinte obtenue variait selon la température de fonte et les impuretés qui affectent les minéraux utilisés dans la préparation.
+
+[14 - Confirmé]
+Question: Quelle couleur est souvent qualifiée de septième couleur de l'arc-en-ciel ?
+A > Indigo *
+B > Canard
+C > Outremer
+D > Persan
+Anecdote: Newton distingua, dans le dégradé continu des couleurs de la lumière blanche décomposée par le prisme, sept couleurs.
+
+[15 - Confirmé]
+Question: Quel état de mélancolie a donné naissance à un genre musical ?
+A > Blues *
+B > Gospel
+C > Funk
+D > Folk
+Anecdote: Le terme blues vient de l'abréviation de l'expression anglaise blue devils (diables bleus) qui signifie idées noires.
+
+[16 - Confirmé]
+Question: Quel terme est utilisé pour désigner une encre ou un tissu bleu très foncé ?
+A > Bleu nuit *
+B > Bleu barbeau
+C > Bleu minéral
+D > Bleu céleste
+Anecdote: L'assimilation de la nuit à la couleur bleue est une référence naïve à ce que les savants appellent l'effet Purkinje.
+
+[17 - Confirmé]
+Question: Le bleu est la couleur conventionnelle du manteau de quelle célèbre mère ?
+A > Vierge Marie *
+B > Mère Theresa
+C > Mère Michel
+D > Mère Poulard
+Anecdote: Dans l'Église catholique, Marie est l'objet d'un culte particulier, supérieur au simple culte rendu aux saints et aux anges.
+
+[18 - Confirmé]
+Question: Quel géant du milieu informatique se fait appeler Big Blue ?
+A > IBM *
+B > Microsoft
+C > Dell
+D > HP
+Anecdote: Née le 16 juin 1911, on prête au géant IBM le surnom de Big Blue en référence au bleu sombre, couleur longtemps associée à l'entreprise.
+
+[19 - Confirmé]
+Question: Quel bleu soutenu était la couleur principale de l'uniforme de la Garde française ?
+A > Bleu roi *
+B > Bleu smalt
+C > Bleu fumée
+D > Bleu charrette
+Anecdote: À la Révolution française, la couleur de l'uniforme bleu de roi des Gardes françaises devint celui de la Garde nationale.
+
+[20 - Confirmé]
+Question: Quel peuple du Sahara est connu par le surnom d'hommes bleus ?
+A > Touaregs *
+B > Sengos
+C > Gologs
+D > Doulats
+Anecdote: Beaucoup ont abandonné le nomadisme pour se fixer dans les grandes villes en bordure du Sahara, comme Tamanrasset.
+
+[21 - Expert]
+Question: Quel bleu est obtenu par broyage de la pierre fine de lapis-lazuli ?
+A > Outremer *
+B > Persan
+C > Saphir
+D > Canard
+Anecdote: Le bleu outremer ne peut servir, en peinture, que pour certains usages : il doit en effet coexister avec d'autres bleus.
+
+[22 - Expert]
+Question: Quel procédé ajoute une petite quantité de colorant bleu à une surface blanche ?
+A > Azurage *
+B > Cuivrage
+C > Thermopliage
+D > Enluminage
+Anecdote: L'indigo destiné à cet usage se vendait au début du XIXe siècle comme bleu céleste, bleu anglais ou boules de bleu.
+
+[23 - Expert]
+Question: À partir de quels cristaux le premier pigment bleu fut-il obtenu par les Égyptiens ?
+A > Azurite *
+B > Sidérite
+C > Otavite
+D > Micrite
+Anecdote: L'azurite se présente sous forme de cristaux prismatiques ou tabulaires dont la couleur peut varier du bleu azur au bleu de Prusse.
+
+[24 - Expert]
+Question: Comment est aussi appelé le bleu de Prusse, en raison de sa ville de découverte ?
+A > Bleu de Berlin *
+B > Bleu de Munich
+C > Bleu de Cologne
+D > Bleu de Maastricht
+Anecdote: Le bleu de Prusse fut découvert accidentellement par le fabricant de couleurs Johann Jacob Diesbach, dans son labo en 1706.
+
+[25 - Expert]
+Question: Résistant aux solvants, quel bleu sert de couche de marquage en chaudronnerie ?
+A > Bleu de Prusse *
+B > Bleu de Berlin
+C > Bleu de cobalt
+D > Bleu de France
+Anecdote: Le bleu de Prusse fait partie de la liste des médicaments essentiels de l'Organisation mondiale de la santé (OMS).
+
+[26 - Expert]
+Question: Comment aiment parfois à se désigner les chasseur alpins ?
+A > Diables bleus *
+B > Sauveurs bleus
+C > Géants bleus
+D > Héros bleus
+Anecdote: Les chasseurs alpins sont des fantassins de l'Armée de terre française spécialisés dans le combat en milieu montagneux.
+
+[27 - Expert]
+Question: Quel pigment extrêmement cher était admiré de Vincent van Gogh ?
+A > Bleu de cobalt *
+B > Bleu de titane
+C > Bleu de cadmium
+D > Bleu de nickel
+Anecdote: Les bleus de cobalt ont l'inconvénient de perdre leur éclat de la lumière du jour quand on les éclaire à la lumière incandescente.
+
+[28 - Expert]
+Question: Quel bleu bon marché est chimiquement identique au bleu outremer véritable ?
+A > Bleu Guimet *
+B > Bleu Grimaux
+C > Bleu Girard
+D > Bleu Gautier
+Anecdote: Le bleu Guimet est utilisé pour la peinture et pour l'azurage en teinturerie, en blanchisserie et dans l'industrie de la pâte à papier.
+
+[29 - Expert]
+Question: Quel bleu a été à la mode pour les costumes masculins au début du XIXe siècle ?
+A > Bleu barbeau *
+B > Bleu céleste
+C > Bleu minéral
+D > Bleu ciel
+Anecdote: À l'époque, on pouvait porter un superbe habit bleu barbeau, une culotte de casimir noisette, des bottes à revers et un long gilet blanc.
+
+[30 - Expert]
+Question: Quelle expression désigne péjorativement une femme lettrée et cultivée ?
+A > Bas-bleu *
+B > Sous-bleu
+C > Faux-bleu
+D > Petit-bleu
+Anecdote: En France, le terme connut le même sort que celui de précieuse au XVIIe siècle pour devenir une critique.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What color has been associated with male babies since 1930 ?
+A > Sky blue *
+B > Mayan blue
+C > Azure blue
+D > Turquin blue
+Anecdote: This light and bright blue refers to the color of the sky, caused by the scattering of light, in fact very variable.
+
+[2 - Débutant]
+Question: What does blue invariably denote in thermographic images ?
+A > Cold *
+B > Hot
+C > Wet
+D > Dry
+Anecdote: Likewise, on the domestic taps in our bathrooms, the blue dot indicates the evacuation of cold water.
+
+[3 - Débutant]
+Question: What material are the Blue Jeans work pants created in 1873 made of ?
+A > Denim *
+B > Bazin
+C > Organdi
+D > Madras
+Anecdote: The term is derived from serge de Nîmes, a French fabric that was originally a blend of wool and silk from the Cévennes.
+
+[4 - Débutant]
+Question: What expression applied to cooking today designates a great chef ?
+A > Blue cord *
+B > Blue lace
+C > Blue string
+D > Blue strap
+Anecdote: In the past, holders of the blue ribbon of the Order of the Holy Spirit gathered regularly around a delicious lunch.
+
+[5 - Débutant]
+Question: In electricity, what is a blue wire ?
+A > Neutral *
+B > Positive
+C > Negative
+D > Earth
+Anecdote: A three-phase current (or voltage) system is made up of three sinusoidal currents (or voltages) of the same frequency.
+
+[6 - Débutant]
+Question: Which operating system offered a blue screen in the event of a crash ?
+A > Windows *
+B > iOS
+C > Android
+D > Palm OS
+Anecdote: Users nicknamed Blue Screen Of Death (BSOD) the blue screen that occurs when a crash occurs.
+
+[7 - Débutant]
+Question: Which of these countries has a flag containing blue ?
+A > Argentina *
+B > Canada
+C > Italy
+D > Mexico
+Anecdote: It consists of two horizontal sky blue bands separated by a white band, with a golden sun in its center.
+
+[8 - Débutant]
+Question: Which German brand has a silkscreened blue dot as its symbol ?
+A > Blaupunkt *
+B > Siemens
+C > Bosch
+D > Grundig
+Anecdote: The brand was born because the blue dot was stamped on devices declared in order for marketing.
+
+[9 - Débutant]
+Question: What little blue pills are popular with older couples ?
+A > Viagra *
+B > Rescriptor
+C > Champix
+D > Xanax
+Anecdote: Sildenafil citrate is a drug from the inhibitor class developed by the pharmaceutical company Pfizer.
+
+[10 - Débutant]
+Question: In France, what type of milk is sold in a bottle with a blue cap ?
+A > Semi-skimmed *
+B > Whole
+C > Skimmed
+D > Pasteurized
+Anecdote: Humans use the milk produced by certain domestic mammals, mainly that of cows, as food.
+
+[11 - Confirmé]
+Question: What blue have sailors in the Royal Navy been wearing since 1748 ?
+A > Navy blue *
+B > Petrol blue
+C > Blue dragee
+D > Steel blue
+Anecdote: The big blue also designates the fabric dyed in the color of the uniform, from which the outfits were cut.
+
+[12 - Confirmé]
+Question: Blue is formed by the superposition of cyan and what other color ?
+A > Magenta *
+B > Red
+C > Yellow
+D > Brown
+Anecdote: In the visual arts, blues are located on the chromatic circle between greens and reds, as opposed to yellows.
+
+[13 - Confirmé]
+Question: What blue was used on sarcophagi, sculptures, papyri and wall paintings ?
+A > Egyptian blue *
+B > Cobalt blue
+C > Periwinkle blue
+D > Pastel blue
+Anecdote: The color obtained varied according to the melting temperature and the impurities that affect the minerals used in the preparation.
+
+[14 - Confirmé]
+Question: What color is often referred to as the seventh color of the rainbow ?
+A > Indigo *
+B > Duck
+C > Overseas
+D > Persian
+Anecdote: Newton distinguished, in the continuous gradient of the colors of the white light decomposed by the prism, seven colors.
+
+[15 - Confirmé]
+Question: What state of melancholy gave birth to a musical genre ?
+A > Blues *
+B > Gospel
+C > Funk
+D > Folk
+Anecdote: The term blues comes from the abbreviation of the English expression blue devils (blue devils) which means black ideas.
+
+[16 - Confirmé]
+Question: What term is used to refer to a very dark blue ink or fabric ?
+A > Midnight blue *
+B > Cornflower blue
+C > Mineral blue
+D > Celestial blue
+Anecdote: The assimilation of night to the color blue is a naive reference to what scholars call the Purkinje effect.
+
+[17 - Confirmé]
+Question: Blue is the conventional color of what famous mother's coat ?
+A > Virgin Mary *
+B > Mother Theresa
+C > Mother Michel
+D > Mother Poulard
+Anecdote: In the Catholic Church, Mary is the object of a particular worship, superior to the simple worship rendered to saints and angels.
+
+[18 - Confirmé]
+Question: Which IT giant calls itself Big Blue ?
+A > IBM *
+B > Microsoft
+C > Dell
+D > HP
+Anecdote: Born on June 16, 1911, she is given the nickname Big Blue in reference to dark blue, a color long associated with the company.
+
+[19 - Confirmé]
+Question: What deep blue was the main color of the uniform of the French Guard ?
+A > Royal blue *
+B > Smalt blue
+C > Smoke blue
+D > Blue cart
+Anecdote: During the French Revolution, the color of the royal blue uniform of the French Guards became that of the National Guard.
+
+[20 - Confirmé]
+Question: Which people of the Sahara are known by the nickname of blue men ?
+A > Tuaregs *
+B > Sengos
+C > Gologs
+D > Doulats
+Anecdote: Many have abandoned nomadism to settle in large cities on the edge of the Sahara, such as Tamanrasset.
+
+[21 - Expert]
+Question: What blue is obtained by grinding fine lapis lazuli stone ?
+A > Overseas *
+B > Persian
+C > Sapphire
+D > Duck
+Anecdote: Ultramarine blue can only be used in painting for certain uses : it must indeed coexist with other blues.
+
+[22 - Expert]
+Question: What process adds a small amount of blue dye to a white surface ?
+A > Azure *
+B > Copper plating
+C > Thermofolding
+D > Illumination
+Anecdote: Indigo intended for this use was sold at the beginning of the 19th century as celestial blue, English blue or balls of blue.
+
+[23 - Expert]
+Question: From which crystals was the first blue pigment obtained by the Egyptians ?
+A > Azurite *
+B > Siderite
+C > Otavite
+D > Micrite
+Anecdote: Azurite occurs as prismatic or tabular crystals, the color of which can vary from azure blue to Prussian blue.
+
+[24 - Expert]
+Question: What is Prussian blue also called, due to its city of discovery ?
+A > Berlin Blue *
+B > Munich Blue
+C > Cologne Blue
+D > Maastricht Blue
+Anecdote: Prussian blue was accidentally discovered by color maker Johann Jacob Diesbach in his lab in 1706.
+
+[25 - Expert]
+Question: Resistant to solvents, which blue is used as a marking layer in boiler making ?
+A > Prussian Blue *
+B > Berlin Blue
+C > Cobalt blue
+D > Bleu de France
+Anecdote: Prussian blue is on the World Health Organization (WHO) list of essential drugs.
+
+[26 - Expert]
+Question: How do alpine hunters sometimes like to refer to themselves ?
+A > Blue devils *
+B > Blue Saviors
+C > Blue giants
+D > Blue heroes
+Anecdote: The alpine hunters are infantrymen of the French Army specialized in combat in mountainous environments.
+
+[27 - Expert]
+Question: What extremely expensive pigment was Vincent van Gogh admired ?
+A > Cobalt blue *
+B > Titanium blue
+C > Cadmium blue
+D > Nickel blue
+Anecdote: Cobalt blues have the disadvantage of losing their daylight glow when illuminated with incandescent light.
+
+[28 - Expert]
+Question: What inexpensive blue is chemically identical to true ultramarine blue ?
+A > Guimet Blue *
+B > Blue Grimaux
+C > Girard Blue
+D > Gautier Blue
+Anecdote: Guimet blue is used for painting and for brightening in dyeing, laundry and in the pulp industry.
+
+[29 - Expert]
+Question: What blue was fashionable for men's suits in the early 19th century ?
+A > Cornflower blue *
+B > Celestial blue
+C > Mineral blue
+D > Sky blue
+Anecdote: He wore a superb barbel blue coat, hazelnut casimir breeches, cuffed boots and a long white waistcoat.
+
+[30 - Expert]
+Question: What expression pejoratively designates a literate and cultured woman ?
+A > Bas-blue *
+B > Under-blue
+C > Faux-blue
+D > Small-blue
+Anecdote: In France, the term met the same fate as that of precious in the seventeenth century to become a criticism.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Farbe wird seit 1930 mit männlichen Babys in Verbindung gebracht ?
+A > Himmelblau *
+B > Mayablau
+C > Azurblau
+D > Türkisblau
+Anecdote: Dieses helle und helle Blau bezieht sich auf die Farbe des Himmels, die durch die Streuung des Lichts verursacht wird und tatsächlich sehr variabel ist.
+
+[2 - Débutant]
+Question: Was bedeutet Blau in Thermografiebildern ausnahmslos ?
+A > Kälte *
+B > Heiß
+C > Nass
+D > Trocken
+Anecdote: Auch an den Haushaltshähnen in unseren Bädern weist der blaue Punkt auf die Ableitung von Kaltwasser hin.
+
+[3 - Débutant]
+Question: Aus welchem Material besteht die Blue Jeans Arbeitshose aus dem Jahr 1873 ?
+A > Jeans *
+B > Bazin
+C > Organdi
+D > Madras
+Anecdote: Der Begriff leitet sich von Serge de Nîmes ab, einem französischen Stoff, der ursprünglich eine Mischung aus Wolle und Seide aus den Cevennen war.
+
+[4 - Débutant]
+Question: Welcher Ausdruck, der heute beim Kochen verwendet wird, bezeichnet einen großen Koch ?
+A > Blaue Kordel *
+B > Blaue Spitze
+C > Blaue Schnur
+D > Blaues Armband
+Anecdote: In der Vergangenheit versammelten sich regelmäßig Träger des blauen Bandes des Heiligen Geistes um ein leckeres Mittagessen.
+
+[5 - Débutant]
+Question: Was ist in der Elektrizität ein blaues Kabel ?
+A > Neutral *
+B > Positiv
+C > Negativ
+D > Erde
+Anecdote: Ein dreiphasiges Strom- (oder Spannungs-)System besteht aus drei sinusförmigen Strömen (oder Spannungen) gleicher Frequenz.
+
+[6 - Débutant]
+Question: Welches Betriebssystem bot bei einem Absturz einen Bluescreen ?
+A > Windows *
+B > iOS
+C > Android
+D > Palm OS
+Anecdote: Benutzer nannten Blue Screen Of Death (BSOD) den blauen Bildschirm, der auftritt, wenn ein Absturz auftritt.
+
+[7 - Débutant]
+Question: Welches dieser Länder hat eine blaue Flagge ?
+A > Argentinien *
+B > Kanada
+C > Italien
+D > Mexiko
+Anecdote: Es besteht aus zwei horizontalen himmelblauen Bändern, die durch ein weißes Band getrennt sind, mit einer goldenen Sonne in der Mitte.
+
+[8 - Débutant]
+Question: Welche deutsche Marke hat einen siebgedruckten blauen Punkt als Symbol ?
+A > Blaupunkt *
+B > Siemens
+C > Bosch
+D > Grundig
+Anecdote: Die Marke wurde geboren, weil der blaue Punkt auf Geräten gestempelt wurde, die für die Vermarktung deklariert wurden.
+
+[9 - Débutant]
+Question: Welche kleinen blauen Pillen sind bei älteren Paaren beliebt ?
+A > Viagra *
+B > Reskriptor
+C > Champix
+D > Xanax
+Anecdote: Sildenafilcitrat ist ein Medikament aus der Inhibitorklasse, das vom Pharmaunternehmen Pfizer entwickelt wurde.
+
+[10 - Débutant]
+Question: Welche Milch wird in Frankreich in einer Flasche mit blauem Verschluss verkauft ?
+A > teilentrahmt *
+B > Ganze
+C > Abgeschöpft
+D > Pasteurisiert
+Anecdote: Der Mensch verwendet die Milch bestimmter Haussäugetiere, vor allem der Kühe, als Nahrung.
+
+[11 - Confirmé]
+Question: Welches Blau haben Matrosen der Royal Navy seit 1748 getragen ?
+A > Marineblau *
+B > Petrolblau
+C > Blaues Dragee
+D > Stahlblau
+Anecdote: Das große Blau bezeichnet auch den in der Farbe der Uniform gefärbten Stoff, aus dem die Outfits geschnitten wurden.
+
+[12 - Confirmé]
+Question: Blau entsteht durch die Überlagerung von Cyan und welcher anderen Farbe ?
+A > Magenta *
+B > Rot
+C > Gelb
+D > Braun
+Anecdote: In der bildenden Kunst liegt Blau im Gegensatz zu Gelb auf dem Farbkreis zwischen Grün und Rot.
+
+[13 - Confirmé]
+Question: Welches Blau wurde auf Sarkophagen, Skulpturen, Papyri und Wandmalereien verwendet ?
+A > Ägyptisch blau *
+B > Kobaltblau
+C > Immergrün blau
+D > Pastellblau
+Anecdote: Die erhaltene Farbe variiert je nach Schmelztemperatur und den Verunreinigungen, die die in der Zubereitung verwendeten Mineralien beeinträchtigen.
+
+[14 - Confirmé]
+Question: Welche Farbe wird oft als siebte Farbe des Regenbogens bezeichnet ?
+A > Indigo *
+B > Ente
+C > Übersee
+D > Persisch
+Anecdote: Newton unterschied im kontinuierlichen Farbverlauf des durch das Prisma zerlegten weißen Lichts sieben Farben.
+
+[15 - Confirmé]
+Question: Welcher Zustand der Melancholie hat ein Musikgenre geboren ?
+A > Blues *
+B > Evangelium
+C > Funk
+D > Volk
+Anecdote: Der Begriff Blues leitet sich von der Abkürzung des englischen Ausdrucks blue devils (blue devils) ab, was soviel wie schwarze Ideen bedeutet.
+
+[16 - Confirmé]
+Question: Welcher Begriff wird verwendet, um eine sehr dunkelblaue Tinte oder einen Stoff zu bezeichnen ?
+A > Mitternachtsblau *
+B > Kornblumenblau
+C > Mineralblau
+D > Himmlisches Blau
+Anecdote: Die Angleichung der Nacht an die Farbe Blau ist ein naiver Hinweis auf das, was Gelehrte den Purkinje-Effekt nennen.
+
+[17 - Confirmé]
+Question: Blau ist die konventionelle Farbe des Mantels welcher berühmten Mutter ?
+A > Jungfrau Maria *
+B > Mutter Theresa
+C > Mutter Michel
+D > Mutter Poularde
+Anecdote: In der katholischen Kirche ist Maria Gegenstand einer besonderen Anbetung, die der einfachen Anbetung von Heiligen und Engeln überlegen ist.
+
+[18 - Confirmé]
+Question: Welcher IT-Riese nennt sich Big Blue ?
+A > IBM *
+B > Microsoft
+C > Dell
+D > PS
+Anecdote: Sie wurde am 16. Juni 1911 geboren und erhält den Spitznamen Big Blue in Anlehnung an das Dunkelblau, eine Farbe, die seit langem mit dem Unternehmen verbunden ist.
+
+[19 - Confirmé]
+Question: Welches Tiefblau war die Hauptfarbe der Uniform der französischen Garde ?
+A > Königsblau *
+B > Blau
+C > Rauchblau
+D > Blauer Wagen
+Anecdote: Während der Französischen Revolution wurde die Farbe der königsblauen Uniform der französischen Garde die der Nationalgarde.
+
+[20 - Confirmé]
+Question: Welche Menschen in der Sahara sind unter dem Spitznamen blaue Männer bekannt ?
+A > Tuareg *
+B > Sengos
+C > Gologs
+D > Doulat
+Anecdote: Viele haben das Nomadentum aufgegeben und sich in großen Städten am Rande der Sahara wie Tamanrasset niedergelassen.
+
+[21 - Expert]
+Question: Welches Blau erhält man durch das Schleifen von feinem Lapislazuli-Stein ?
+A > Übersee *
+B > Persisch
+C > Saphir
+D > Ente
+Anecdote: Ultramarinblau kann nur für bestimmte Zwecke in der Malerei verwendet werden : Es muss tatsächlich mit anderen Blautönen koexistieren.
+
+[22 - Expert]
+Question: Welches Verfahren fügt einer weißen Oberfläche eine kleine Menge blauen Farbstoffs hinzu ?
+A > Azur *
+B > Verkupfern
+C > Thermofaltung
+D > Beleuchtung
+Anecdote: Indigo zu diesem Zweck wurde im frühen neunzehnten Jahrhundert als himmlische blaue, englische blaue oder blaue Kugeln verkauft.
+
+[23 - Expert]
+Question: Aus welchen Kristallen wurde das erste blaue Pigment der Ägypter gewonnen ?
+A > Azurit *
+B > Siderit
+C > Otavit
+D > Mikrit
+Anecdote: Azurit kommt in Form von prismatischen oder tafelförmigen Kristallen vor, deren Farbe von Azurblau bis Preußischblau variieren kann.
+
+[24 - Expert]
+Question: Wie wird Preußischblau wegen seiner Entdeckungsstadt auch genannt ?
+A > Berliner Blau *
+B > München Blau
+C > Köln Blau
+D > Maastricht Blau
+Anecdote: Das Preußische Blau wurde 1706 zufällig vom Farbmacher Johann Jacob Diesbach in seinem Labor entdeckt.
+
+[25 - Expert]
+Question: Beständig gegen Lösungsmittel, welches Blau wird als Markierungsschicht im Kesselbau verwendet ?
+A > Preußischblau *
+B > Berliner Blau
+C > Kobaltblau
+D > Bleu de France
+Anecdote: Preußisch Blau steht auf der Liste der unentbehrlichen Medikamente der Weltgesundheitsorganisation (WHO).
+
+[26 - Expert]
+Question: Wie bezeichnen sich Alpenjäger manchmal gerne selbst ?
+A > Blaue Teufel *
+B > Blaue Retter
+C > Blaue Riesen
+D > Blaue Helden
+Anecdote: Die Alpenjäger sind Infanteristen der französischen Armee, die auf den Kampf in bergiger Umgebung spezialisiert sind.
+
+[27 - Expert]
+Question: Welches extrem teure Pigment wurde von Vincent van Gogh bewundert ?
+A > Kobaltblau *
+B > Titanblau
+C > Cadmiumblau
+D > Nickelblau
+Anecdote: Kobaltblaue haben den Nachteil, dass sie bei Beleuchtung mit Glühlampen ihr Tageslicht verlieren.
+
+[28 - Expert]
+Question: Welches billige Blau ist chemisch mit echtem Ultramarinblau identisch ?
+A > Guimet Blau *
+B > Blauer Grimaux
+C > Girard Blau
+D > Gautier Blau
+Anecdote: Guimet Blau wird zum Lackieren und Aufhellen in der Färberei, Wäscherei und in der Zellstoffindustrie verwendet.
+
+[29 - Expert]
+Question: Welches Blau war im frühen 19. Jahrhundert für Herrenanzüge in Mode ?
+A > Kornblumenblau *
+B > Himmlisches Blau
+C > Mineralblau
+D > Himmelblau
+Anecdote: Er trug einen prächtigen, barbenblauen Mantel, eine haselnussbraune Kasimir-Reithose, Stiefel mit Manschetten und eine lange weiße Weste.
+
+[30 - Expert]
+Question: Welcher Ausdruck bezeichnet abwertend eine gebildete und gebildete Frau ?
+A > Bas-blau *
+B > Unterblau
+C > Kunstblau
+D > Klein-blau
+Anecdote: In Frankreich traf der Begriff das gleiche Schicksal wie das von kostbar im siebzehnten Jahrhundert, um ein Kritiker zu werden.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué color se ha asociado con los bebés varones desde 1930 ?
+A > Azul cielo *
+B > Azul maya
+C > Azul celeste
+D > Azul turquín
+Anecdote: Este azul claro y brillante hace referencia al color del cielo, provocado por la dispersión de la luz, de hecho muy variable.
+
+[2 - Débutant]
+Question: ¿Qué denota invariablemente el azul en las imágenes termográficas ?
+A > Frío *
+B > Caliente
+C > Mojado
+D > Seco
+Anecdote: Asimismo, en la grifería doméstica de nuestros baños, el punto azul indica la evacuación del agua fría.
+
+[3 - Débutant]
+Question: ¿De qué material están hechos los pantalones de trabajo Blue Jeans creados en 1873 ?
+A > Denim *
+B > Bazin
+C > Organdi
+D > Madras
+Anecdote: El término se deriva de serge de Nîmes, una tela francesa que originalmente era una mezcla de lana y seda de las Cevenas.
+
+[4 - Débutant]
+Question: ¿Qué expresión aplicada a la cocina actual designa a un gran chef ?
+A > Cordón azul *
+B > Encaje azul
+C > Cadena azul
+D > Correa azul
+Anecdote: En el pasado, los poseedores de la cinta azul de la Orden del Espíritu Santo se reunían regularmente en torno a un delicioso almuerzo.
+
+[5 - Débutant]
+Question: En electricidad, ¿qué es un cable azul ?
+A > Neutral *
+B > Positivo
+C > Negativo
+D > Tierra
+Anecdote: Un sistema de corriente (o voltaje) trifásico se compone de tres corrientes (o voltajes) sinusoidales de la misma frecuencia.
+
+[6 - Débutant]
+Question: ¿Qué sistema operativo ofrecía una pantalla azul en caso de bloqueo ?
+A > Windows *
+B > iOS
+C > Android
+D > Palm OS
+Anecdote: Los usuarios apodaron Blue Screen Of Death (BSOD) la pantalla azul que ocurre cuando ocurre un accidente.
+
+[7 - Débutant]
+Question: ¿Cuál de estos países tiene una bandera que contiene azul ?
+A > Argentina *
+B > Canadá
+C > Italia ","Italie
+D > México
+Anecdote: Consiste en dos bandas horizontales de color azul cielo separadas por una banda blanca, con un sol dorado en su centro.
+
+[8 - Débutant]
+Question: ¿Qué marca alemana tiene un punto azul serigrafiado como símbolo ?
+A > Blaupunkt *
+B > Siemens
+C > Bosch
+D > Grundig
+Anecdote: La marca nació porque el punto azul estaba estampado en los dispositivos declarados para su comercialización.
+
+[9 - Débutant]
+Question: ¿Qué pequeñas píldoras azules son populares entre las parejas mayores ?
+A > Viagra *
+B > Rescriptor
+C > Champix
+D > Xanax
+Anecdote: El citrato de sildenafil es un fármaco de la clase de inhibidores desarrollado por la compañía farmacéutica Pfizer.
+
+[10 - Débutant]
+Question: En Francia, ¿qué tipo de leche se vende en una botella con tapón azul ?
+A > Semidesnatada *
+B > Entero
+C > Desnatado
+D > Pasteurizado
+Anecdote: Los seres humanos utilizan la leche producida por determinados mamíferos domésticos, principalmente la de las vacas, como alimento.
+
+[11 - Confirmé]
+Question: ¿Qué azul llevan los marineros de la Royal Navy desde 1748 ?
+A > Azul marino *
+B > Azul petróleo
+C > Gragea azul
+D > Azul acero
+Anecdote: El azul grande también designa la tela teñida del color del uniforme, de la cual se cortaron los conjuntos.
+
+[12 - Confirmé]
+Question: El azul está formado por la superposición de cian y ¿de qué otro color ?
+A > Magenta *
+B > Rojo
+C > Amarillo
+D > Marrón
+Anecdote: En las artes visuales, los azules se ubican en el círculo cromático entre verdes y rojos, a diferencia de los amarillos.
+
+[13 - Confirmé]
+Question: ¿Qué azul se utilizó en sarcófagos, esculturas, papiros y pinturas murales ?
+A > Azul egipcio *
+B > Azul cobalto
+C > Azul bígaro
+D > Azul pastel
+Anecdote: El color obtenido varió según la temperatura de fusión y las impurezas que afectan a los minerales utilizados en la preparación.
+
+[14 - Confirmé]
+Question: ¿Qué color se conoce a menudo como el séptimo color del arco iris ?
+A > Indigo *
+B > Pato
+C > En el extranjero
+D > Persa
+Anecdote: Newton distinguió, en el degradado continuo de los colores de la luz blanca descompuesta por el prisma, siete colores.
+
+[15 - Confirmé]
+Question: ¿Qué estado de melancolía dio origen a un género musical ?
+A > Blues *
+B > Evangelio
+C > Funk
+D > Folk
+Anecdote: El término blues proviene de la abreviatura de la expresión inglesa blue devils (diablos azules) que significa ideas negras.
+
+[16 - Confirmé]
+Question: ¿Qué término se utiliza para referirse a una tinta o tela de color azul muy oscuro ?
+A > Azul medianoche *
+B > Azul aciano
+C > Azul mineral
+D > Azul celeste
+Anecdote: La asimilación de la noche al color azul es una referencia ingenua a lo que los estudiosos llaman el efecto Purkinje.
+
+[17 - Confirmé]
+Question: ¿El azul es el color convencional del abrigo de qué famosa madre ?
+A > Virgen María *
+B > Madre Teresa
+C > Madre Michel
+D > Madre Poulard
+Anecdote: En la Iglesia Católica, María es objeto de un culto particular, superior al simple culto que se rinde a los santos y ángeles.
+
+[18 - Confirmé]
+Question: ¿Qué gigante de TI se llama a sí mismo Big Blue ?
+A > IBM *
+B > Microsoft
+C > Dell
+D > HP
+Anecdote: Nacida el 16 de junio de 1911, recibe el sobrenombre de Big Blue en referencia al azul oscuro, un color asociado durante mucho tiempo a la empresa.
+
+[19 - Confirmé]
+Question: ¿Qué azul profundo era el color principal del uniforme de la Guardia francesa ?
+A > Azul real *
+B > Azul esmeralda
+C > Azul humo
+D > Carro azul
+Anecdote: Durante la Revolución Francesa, el color del uniforme azul real de la Guardia Francesa se convirtió en el de la Guardia Nacional.
+
+[20 - Confirmé]
+Question: ¿Qué pueblo del Sahara se conoce con el sobrenombre de hombres azules ?
+A > Tuaregs *
+B > Sengos
+C > Gologs
+D > Doulats
+Anecdote: Muchos han abandonado el nomadismo para asentarse en grandes ciudades al borde del Sahara, como Tamanrasset.
+
+[21 - Expert]
+Question: ¿Qué azul se obtiene al moler la piedra fina de lapislázuli ?
+A > en el extranjero *
+B > persa
+C > Zafiro
+D > Pato
+Anecdote: El azul ultramar solo se puede utilizar en pintura para ciertos usos : de hecho, debe coexistir con otros azules.
+
+[22 - Expert]
+Question: ¿Qué proceso agrega una pequeña cantidad de tinte azul a una superficie blanca ?
+A > azur *
+B > Recubrimiento de cobre
+C > Termoplegado
+D > Iluminación
+Anecdote: El índigo destinado a este uso se vendía a principios del siglo XIX como azul celeste, azul inglés o balls of blue.
+
+[23 - Expert]
+Question: ¿De qué cristales obtuvieron los egipcios el primer pigmento azul ?
+A > Azurita *
+B > Siderita
+C > Otavita
+D > Micrita
+Anecdote: La azurita se presenta en forma de cristales prismáticos o tabulares, cuyo color puede variar del azul celeste al azul de Prusia.
+
+[24 - Expert]
+Question: ¿Cómo se llama también al azul de Prusia, por su ciudad de descubrimiento ?
+A > Azul Berlín *
+B > Azul de Múnich
+C > Colonia Azul
+D > Azul de Maastricht
+Anecdote: El azul de Prusia fue descubierto accidentalmente por el fabricante de colores Johann Jacob Diesbach en su laboratorio en 1706.
+
+[25 - Expert]
+Question: Resistente a los disolventes, ¿qué azul se utiliza como capa de marcaje en la calderería ?
+A > Azul de Prusia *
+B > Azul Berlín
+C > Azul cobalto
+D > Azul de Francia
+Anecdote: El azul de Prusia está en la lista de medicamentos esenciales de la Organización Mundial de la Salud (OMS).
+
+[26 - Expert]
+Question: ¿Cómo les gusta referirse a sí mismos a los cazadores alpinos ?
+A > diablos azules *
+B > Salvadores azules
+C > Gigantes azules
+D > Héroes azules
+Anecdote: Los cazadores alpinos son soldados de infantería del ejército francés especializados en el combate en entornos montañosos.
+
+[27 - Expert]
+Question: ¿Qué pigmento extremadamente caro admiraba Vincent van Gogh ?
+A > Azul cobalto *
+B > Azul titanio
+C > Azul de cadmio
+D > Níquel azul
+Anecdote: Los azules cobalto tienen la desventaja de perder su brillo diurno cuando se iluminan con luz incandescente.
+
+[28 - Expert]
+Question: ¿Qué azul económico es químicamente idéntico al verdadero azul ultramar ?
+A > Guimet Azul *
+B > Grimaux azules
+C > Girard Azul
+D > Azul Gautier
+Anecdote: El azul de Guimet se utiliza para pintar y dar brillo en tintorería, lavandería y en la industria de la pulpa.
+
+[29 - Expert]
+Question: ¿Qué azul estaba de moda para los trajes de hombre a principios del siglo XIX ?
+A > azul aciano *
+B > azul celeste
+C > Azul mineral
+D > azul cielo
+Anecdote: Llevaba un soberbio abrigo azul barbo, calzones casimir color avellana, botas con puños y un chaleco largo blanco.
+
+[30 - Expert]
+Question: ¿Qué expresión designa peyorativamente a una mujer alfabetizada y culta ?
+A > Bas-azul *
+B > bajo azul
+C > Falso-azul
+D > Pequeño-azul
+Anecdote: En Francia, el término corrió la misma suerte que el de precioso en el siglo XVII para convertirse en una crítica.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Che colore è stato associato ai bambini maschi dal 1930 ?
+A > Azzurro *
+B > Blu Maya
+C > Azzurro
+D > Blu turchese
+Anecdote: Questo azzurro chiaro e brillante si riferisce al colore del cielo, causato dalla dispersione della luce, infatti molto variabile.
+
+[2 - Débutant]
+Question: Cosa denota invariabilmente il blu nelle immagini termografiche ?
+A > Freddo *
+B > Caldo
+C > bagnato
+D > Secco
+Anecdote: Allo stesso modo, sui rubinetti domestici dei nostri bagni, il punto blu indica l'evacuazione dell'acqua fredda.
+
+[3 - Débutant]
+Question: Di che materiale sono fatti i pantaloni da lavoro Blue Jeans creati nel 1873 ?
+A > Jeans *
+B > Bazin
+C > Organdi
+D > Madras
+Anecdote: Il termine deriva da serge de Nîmes, un tessuto francese che originariamente era una miscela di lana e seta delle Cevenne.
+
+[4 - Débutant]
+Question: Quale espressione applicata alla cucina oggi designa un grande chef ?
+A > Cavo blu *
+B > Pizzo blu
+C > Corda blu
+D > Cinturino blu
+Anecdote: In passato, i detentori del nastro azzurro dell'Ordine dello Spirito Santo si riunivano regolarmente attorno a un delizioso pranzo.
+
+[5 - Débutant]
+Question: In elettricità, cos'è un filo blu ?
+A > Neutro *
+B > Positivo
+C > Negativo
+D > Terra
+Anecdote: Un sistema di corrente (o tensione) trifase è costituito da tre correnti (o tensioni) sinusoidali della stessa frequenza.
+
+[6 - Débutant]
+Question: Quale sistema operativo offriva una schermata blu in caso di crash ?
+A > Windows *
+B > iOS
+C > Android
+D > Palm OS
+Anecdote: Gli utenti hanno soprannominato Blue Screen Of Death (BSOD) la schermata blu che si verifica quando si verifica un arresto anomalo.
+
+[7 - Débutant]
+Question: Quale di questi paesi ha una bandiera contenente il blu ?
+A > Argentina *
+B > Canada
+C > Italia
+D > Messico
+Anecdote: Consiste di due bande orizzontali azzurre separate da una banda bianca, con un sole dorato al centro.
+
+[8 - Débutant]
+Question: Quale marchio tedesco ha come simbolo un punto blu serigrafato ?
+A > Blaupunkt *
+B > Siemens
+C > Bosch
+D > Grundig
+Anecdote: Il marchio è nato perché il punto blu era stampigliato sui dispositivi dichiarati in regola per la commercializzazione.
+
+[9 - Débutant]
+Question: Quali piccole pillole blu sono popolari tra le coppie anziane ?
+A > Viagra *
+B > Rescrittore
+C > Champix
+D > Xanax
+Anecdote: Il citrato di sildenafil è un farmaco della classe degli inibitori sviluppato dalla società farmaceutica Pfizer.
+
+[10 - Débutant]
+Question: In Francia, che tipo di latte viene venduto in una bottiglia con tappo blu ?
+A > Parzialmente scremato *
+B > Intero
+C > Scremato
+D > pastorizzato
+Anecdote: Gli esseri umani utilizzano il latte prodotto da alcuni mammiferi domestici, principalmente quello delle mucche, come cibo.
+
+[11 - Confirmé]
+Question: Che blu indossano i marinai della Royal Navy dal 1748 ?
+A > Blu navy *
+B > Blu petrolio
+C > Confetto blu
+D > Blu acciaio
+Anecdote: Il grande blu designa anche il tessuto tinto nel colore dell'uniforme, da cui sono stati tagliati gli abiti.
+
+[12 - Confirmé]
+Question: Il blu è formato dalla sovrapposizione del ciano e di quale altro colore ?
+A > Magenta *
+B > Rosso
+C > Giallo
+D > Marrone
+Anecdote: Nelle arti visive, i blu si trovano sul cerchio cromatico tra verdi e rossi, al contrario dei gialli.
+
+[13 - Confirmé]
+Question: Quale blu veniva usato su sarcofagi, sculture, papiri e pitture murali ?
+A > Blu egiziano *
+B > Blu cobalto
+C > Blu pervinca
+D > Blu pastello
+Anecdote: Il colore ottenuto variava in base alla temperatura di fusione e alle impurità che interessano i minerali utilizzati nella preparazione.
+
+[14 - Confirmé]
+Question: Quale colore viene spesso definito il settimo colore dell'arcobaleno ?
+A > Indaco *
+B > Anatra
+C > All'estero
+D > persiano
+Anecdote: Newton distinse, nel gradiente continuo dei colori della luce bianca scomposta dal prisma, sette colori.
+
+[15 - Confirmé]
+Question: Quale stato di malinconia ha fatto nascere un genere musicale ?
+A > Blues *
+B > Vangelo
+C > Funk
+D > Popolare
+Anecdote: Il termine blues deriva dall'abbreviazione dell'espressione inglese blue devils (diavoli blu) che significa idee nere.
+
+[16 - Confirmé]
+Question: Quale termine viene usato per riferirsi a un inchiostro o un tessuto blu molto scuro ?
+A > Blu notte *
+B > Fiordaliso
+C > Blu minerale
+D > Celeste blu
+Anecdote: L'assimilazione della notte al colore blu è un ingenuo riferimento a quello che gli studiosi chiamano effetto Purkinje.
+
+[17 - Confirmé]
+Question: Il blu è il colore convenzionale di quale famoso cappotto della madre ?
+A > Vergine Maria *
+B > Madre Teresa
+C > Madre Michel
+D > Madre Poulard
+Anecdote: Nella Chiesa cattolica Maria è oggetto di un culto particolare, superiore al semplice culto reso ai santi e agli angeli.
+
+[18 - Confirmé]
+Question: Quale gigante IT si definisce Big Blue ?
+A > IBM *
+B > Microsoft
+C > Dell
+D > HP
+Anecdote: Nata il 16 giugno 1911, le viene dato il soprannome di Big Blue in riferimento al blu scuro, un colore a lungo associato all'azienda.
+
+[19 - Confirmé]
+Question: Quale blu intenso era il colore principale dell'uniforme della Guardia francese ?
+A > Blu reale *
+B > Azzurro
+C > Fumo blu
+D > Carrello blu
+Anecdote: Durante la Rivoluzione francese, il colore dell'uniforme blu reale delle Guardie francesi divenne quello della Guardia nazionale.
+
+[20 - Confirmé]
+Question: Quale popolo del Sahara è conosciuto con il soprannome di uomini blu ?
+A > Tuareg *
+B > Sengos
+C > Golog
+D > Doulat
+Anecdote: Molti hanno abbandonato il nomadismo per stabilirsi nelle grandi città ai margini del Sahara, come Tamanrasset.
+
+[21 - Expert]
+Question: Quale blu si ottiene macinando fine pietra di lapislazzuli ?
+A > Oltremare *
+B > persiano
+C > Zaffiro
+D > Anatra
+Anecdote: Il blu oltremare può essere utilizzato in pittura solo per determinati usi : deve infatti coesistere con altri blu.
+
+[22 - Expert]
+Question: Quale processo aggiunge una piccola quantità di colorante blu a una superficie bianca ?
+A > Azzurro *
+B > ramatura
+C > Termopiegatura
+D > Illuminazione
+Anecdote: L'indaco destinato a questo uso fu venduto all'inizio del XIX secolo come blu celeste, blu inglese o palline di blu.
+
+[23 - Expert]
+Question: Da quali cristalli si ottenne il primo pigmento blu dagli egiziani ?
+A > azzurrite *
+B > siderite
+C > Otavite
+D > Micrita
+Anecdote: L'azzurrite si presenta sotto forma di cristalli prismatici o tabulari, il cui colore può variare dal blu azzurro al blu di Prussia.
+
+[24 - Expert]
+Question: Come viene chiamato anche il blu di Prussia, per via della sua città di scoperta ?
+A > Blu Berlino *
+B > Blu di Monaco
+C > Blu di Colonia
+D > Blu Maastricht
+Anecdote: Il blu di Prussia fu scoperto casualmente dal colorista Johann Jacob Diesbach nel suo laboratorio nel 1706.
+
+[25 - Expert]
+Question: Resistente ai solventi, quale blu viene utilizzato come strato di marcatura nella produzione di caldaie ?
+A > Blu di Prussia *
+B > Blu Berlino
+C > Blu cobalto
+D > Blu di Francia
+Anecdote: Il blu di Prussia è nell'elenco dei farmaci essenziali dell'Organizzazione mondiale della sanità (OMS).
+
+[26 - Expert]
+Question: In che modo i cacciatori alpini a volte amano riferirsi a se stessi ?
+A > diavoli blu *
+B > Salvatori blu
+C > Giganti blu
+D > Eroi blu
+Anecdote: I cacciatori alpini sono fanti dell'esercito francese specializzati nel combattimento in ambienti montuosi.
+
+[27 - Expert]
+Question: Quale pigmento estremamente costoso era ammirato da Vincent van Gogh ?
+A > Blu cobalto *
+B > Blu titanio
+C > Blu cadmio
+D > Nichel blu
+Anecdote: Il blu cobalto ha lo svantaggio di perdere il bagliore diurno se illuminato con luce a incandescenza.
+
+[28 - Expert]
+Question: Quale blu poco costoso è chimicamente identico al vero blu oltremare ?
+A > Guimet Blu *
+B > Grimaux blu
+C > Girard blu
+D > Blu Gautier
+Anecdote: Il blu Guimet è utilizzato per la verniciatura e per la ravvivatura in tintoria, bucato e nell'industria della pasta di legno.
+
+[29 - Expert]
+Question: Quale blu era di moda per gli abiti da uomo all'inizio del XIX secolo ?
+A > Blu fiordaliso *
+B > Azzurro celeste
+C > Blu minerale
+D > Azzurro cielo
+Anecdote: Indossava un superbo cappotto blu barbo, calzoni casimir nocciola, stivali con risvolto e un lungo panciotto bianco.
+
+[30 - Expert]
+Question: Quale espressione designa in senso peggiorativo una donna colta e colta ?
+A > Bas-blu *
+B > Under-blu
+C > Finto blu
+D > Piccolo-blu
+Anecdote: In Francia il termine subì la stessa sorte di quello di prezioso nel XVII secolo fino a diventare una critica.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke kleur wordt sinds 1930 in verband gebracht met mannelijke baby's ?
+A > Hemelsblauw *
+B > Maya blauw
+C > Azuurblauw
+D > Turquin blauw
+Anecdote: Dit lichte en heldere blauw verwijst naar de kleur van de lucht, veroorzaakt door de verstrooiing van licht, in feite zeer variabel.
+
+[2 - Débutant]
+Question: Wat betekent blauw steevast in thermografische afbeeldingen ?
+A > Koud *
+B > Heet
+C > Nat
+D > Droog
+Anecdote: Evenzo geeft de blauwe stip op de huishoudelijke kranen in onze badkamers de afvoer van koud water aan.
+
+[3 - Débutant]
+Question: Van welk materiaal is de Blue Jeans werkbroek gemaakt in 1873 gemaakt ?
+A > Denim *
+B > Bazin
+C > Organdi
+D > Madras
+Anecdote: De term is afgeleid van serge de Nîmes, een Franse stof die oorspronkelijk een mix was van wol en zijde uit de Cevennen.
+
+[4 - Débutant]
+Question: Welke uitdrukking die tegenwoordig op koken wordt toegepast, duidt een geweldige chef-kok aan ?
+A > Blauw koord *
+B > Blauwe kant
+C > Blauwe string
+D > Blauwe band
+Anecdote: Vroeger verzamelden houders van het blauwe lint van de Orde van de Heilige Geest zich regelmatig rond een heerlijke lunch.
+
+[5 - Débutant]
+Question: Wat is een blauwe draad in elektriciteit ?
+A > Neutraal *
+B > Positief
+C > Negatief
+D > Aarde
+Anecdote: Een driefasig stroom- (of spannings) systeem bestaat uit drie sinusvormige stromen (of spanningen) van dezelfde frequentie.
+
+[6 - Débutant]
+Question: Welk besturingssysteem bood een blauw scherm bij een crash ?
+A > Windows *
+B > iOS
+C > Android
+D > Palm OS
+Anecdote: Gebruikers noemden Blue Screen Of Death (BSOD) het blauwe scherm dat optreedt wanneer een crash optreedt.
+
+[7 - Débutant]
+Question: Welke van deze landen heeft een vlag met blauw ?
+A > Argentinië *
+B > Canada
+C > Italië
+D > Mexico
+Anecdote: Het bestaat uit twee horizontale hemelsblauwe banden, gescheiden door een witte band, met een gouden zon in het midden.
+
+[8 - Débutant]
+Question: Welk Duits merk heeft een gezeefdrukte blauwe stip als symbool ?
+A > Blaupunkt *
+B > Siemens
+C > Bosch
+D > Grundig
+Anecdote: Het merk werd geboren omdat de blauwe stip was gestempeld op apparaten die waren aangegeven voor marketing.
+
+[9 - Débutant]
+Question: Welke kleine blauwe pillen zijn populair bij oudere stellen ?
+A > Viagra *
+B > Rescriptor
+C > Champix
+D > Xanax
+Anecdote: Sildenafilcitraat is een medicijn uit de klasse van remmers dat is ontwikkeld door het farmaceutische bedrijf Pfizer.
+
+[10 - Débutant]
+Question: Wat voor soort melk wordt er in Frankrijk verkocht in een fles met een blauwe dop ?
+A > Halfvolle *
+B > Heel
+C > magere
+D > gepasteuriseerd
+Anecdote: Mensen gebruiken de melk die wordt geproduceerd door bepaalde gedomesticeerde zoogdieren, voornamelijk die van koeien, als voedsel.
+
+[11 - Confirmé]
+Question: Welk blauw dragen zeelieden van de Royal Navy sinds 1748 ?
+A > Marineblauw *
+B > Benzine blauw
+C > Blauwe dragee
+D > Staalblauw
+Anecdote: Het grote blauw duidt ook de stof aan die is geverfd in de kleur van het uniform, waaruit de outfits zijn gesneden.
+
+[12 - Confirmé]
+Question: Blauw wordt gevormd door de superpositie van cyaan en welke andere kleur ?
+A > Magenta *
+B > Rood
+C > Geel
+D > Bruin
+Anecdote: In de beeldende kunst bevindt blauw zich op de chromatische cirkel tussen groen en rood, in tegenstelling tot geel.
+
+[13 - Confirmé]
+Question: Welk blauw werd gebruikt op sarcofagen, sculpturen, papyri en muurschilderingen ?
+A > Egyptisch blauw *
+B > Kobaltblauw
+C > Maagdenpalm blauw
+D > Pastelblauw
+Anecdote: De verkregen kleur varieerde afhankelijk van de smelttemperatuur en de onzuiverheden die de mineralen aantasten die bij het preparaat worden gebruikt.
+
+[14 - Confirmé]
+Question: Welke kleur wordt vaak de zevende kleur van de regenboog genoemd ?
+A > Indigo *
+B > Eend
+C > Overzee
+D > Perzisch
+Anecdote: Newton onderscheidde in de continue gradiënt van de kleuren van het witte licht dat door het prisma wordt afgebroken, zeven kleuren.
+
+[15 - Confirmé]
+Question: Uit welke staat van melancholie is een muzikaal genre voortgekomen ?
+A > Blues *
+B > evangelie
+C > Funk
+D > Volk
+Anecdote: De term blues komt van de afkorting van de Engelse uitdrukking blue devils (blauwe duivels), wat zwarte ideeën betekent.
+
+[16 - Confirmé]
+Question: Welke term wordt gebruikt om te verwijzen naar een zeer donkerblauwe inkt of stof ?
+A > Middernachtblauw *
+B > Korenbloemblauw
+C > Mineraal blauw
+D > Hemelsblauw
+Anecdote: De assimilatie van de nacht met de kleur blauw is een naïeve verwijzing naar wat geleerden het Purkinje-effect noemen.
+
+[17 - Confirmé]
+Question: Blauw is de conventionele kleur van welke beroemde moeders jas ?
+A > Maagd Maria *
+B > Moeder Theresa
+C > Moeder Michel
+D > Moeder Poulard
+Anecdote: In de katholieke kerk is Maria het voorwerp van een bijzondere aanbidding, superieur aan de eenvoudige aanbidding van heiligen en engelen.
+
+[18 - Confirmé]
+Question: Welke IT-gigant noemt zichzelf Big Blue ?
+A > IBM *
+B > Microsoft
+C > Dell
+D > HP
+Anecdote: Ze werd geboren op 16 juni 1911 en kreeg de bijnaam Big Blue als verwijzing naar donkerblauw, een kleur die al lang met het bedrijf wordt geassocieerd.
+
+[19 - Confirmé]
+Question: Welk diepblauw was de hoofdkleur van het uniform van de Franse Garde ?
+A > Koningsblauw *
+B > Smalblauw
+C > Rookblauw
+D > Blauwe kar
+Anecdote: Tijdens de Franse Revolutie werd de kleur van het koningsblauwe uniform van de Franse Garde die van de Nationale Garde.
+
+[20 - Confirmé]
+Question: Welke mensen in de Sahara staan bekend onder de bijnaam blauwe mannen ?
+A > Toearegs *
+B > Sengos
+C > Gologs
+D > Doulats
+Anecdote: Velen hebben het nomadisme verlaten om zich te vestigen in grote steden aan de rand van de Sahara, zoals Tamanrasset.
+
+[21 - Expert]
+Question: Welk blauw wordt verkregen door fijne lapis lazuli-steen te slijpen ?
+A > Overzee *
+B > Perzisch
+C > Saffier
+D > Eend
+Anecdote: Ultramarijnblauw kan alleen voor bepaalde toepassingen in de schilderkunst worden gebruikt : het moet inderdaad naast andere blauwsoorten bestaan.
+
+[22 - Expert]
+Question: Welk proces voegt een kleine hoeveelheid blauwe kleurstof toe aan een wit oppervlak ?
+A > Azure *
+B > Koperen beplating
+C > Thermovouwen
+D > Verlichting
+Anecdote: Indigo bedoeld voor dit gebruik werd aan het begin van de 19e eeuw verkocht als hemelsblauw, Engels blauw of ballen van blauw.
+
+[23 - Expert]
+Question: Van welke kristallen werd het eerste blauwe pigment door de Egyptenaren verkregen ?
+A > Azuriet *
+B > Sideriet
+C > Otavite
+D > Micriet
+Anecdote: Azuriet komt voor in de vorm van prismatische of tabulaire kristallen, waarvan de kleur kan variëren van azuurblauw tot Pruisisch blauw.
+
+[24 - Expert]
+Question: Hoe wordt Pruisisch blauw ook wel genoemd vanwege zijn ontdekkingsstad ?
+A > Berlijns Blauw *
+B > München Blauw
+C > Keulen Blauw
+D > Maastricht Blauw
+Anecdote: Pruisisch blauw werd in 1706 bij toeval ontdekt door kleurmaker Johann Jacob Diesbach in zijn laboratorium.
+
+[25 - Expert]
+Question: Bestand tegen oplosmiddelen, welk blauw wordt gebruikt als markeringslaag bij de ketelbouw ?
+A > Pruisisch blauw *
+B > Berlijns Blauw
+C > Kobaltblauw
+D > Bleu de France
+Anecdote: Pruisisch blauw staat op de lijst van essentiële medicijnen van de Wereldgezondheidsorganisatie (WHO).
+
+[26 - Expert]
+Question: Hoe noemen bergjagers zichzelf soms graag ?
+A > Blauwe duivels *
+B > Blauwe Verlossers
+C > Blauwe reuzen
+D > Blauwe helden
+Anecdote: De alpenjagers zijn infanteristen van het Franse leger die gespecialiseerd zijn in gevechten in bergachtige omgevingen.
+
+[27 - Expert]
+Question: Welk extreem duur pigment bewonderde Vincent van Gogh ?
+A > Kobaltblauw *
+B > Titaanblauw
+C > Cadmiumblauw
+D > Nikkel blauw
+Anecdote: Kobaltblauw heeft het nadeel dat ze hun daglichtglans verliezen wanneer ze worden verlicht met gloeilampen.
+
+[28 - Expert]
+Question: Welk goedkoop blauw is chemisch identiek aan echt ultramarijnblauw ?
+A > Guimet Blauw *
+B > Blauwe Grimaux
+C > Girard Blauw
+D > Gautier Blauw
+Anecdote: Guimet blauw wordt gebruikt om te verven en op te fleuren in het verven, wassen en in de pulpindustrie.
+
+[29 - Expert]
+Question: Welk blauw was in het begin van de 19e eeuw in de mode voor herenpakken ?
+A > Korenbloemblauw *
+B > Hemelsblauw
+C > Mineraal blauw
+D > Hemelsblauw
+Anecdote: Hij droeg een prachtige barbeelblauwe jas, hazelnootkleurige casimirbroek, laarzen met manchetten en een lang wit vest.
+
+[30 - Expert]
+Question: Welke uitdrukking duidt pejoratief een geletterde en beschaafde vrouw aan ?
+A > Bas-blauw *
+B > Onderblauw
+C > Imitatieblauw
+D > Klein-blauw
+Anecdote: In Frankrijk ontmoette de term hetzelfde lot als die van kostbaar in de zeventiende eeuw om een kritiekpunt te worden.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Action-Aventure
+** [ Les classiques du jeu vidéo ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Jaubert
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Dans la série des « Splinter Cell », à quelle organisation secrète appartient Sam Fisher ?
+A > Echelon 3 *
+B > Echelon 2
+C > Echelon 1
+D > Echelon 0
+Anecdote: Le nom de la série se découpe en deux parties : Tom Clancy, romancier américain et scénariste, et Splinter Cell, cellule dissidente.
+
+[2 - Débutant]
+Question: Dans « Cyberpunk 2077 », par quoi est sauvé(e) V lorsque Dex tente d'attenter à sa vie ?
+A > Engramme *
+B > Bouclier
+C > Casque
+D > Édriseur
+Anecdote: « Cyberpunk 2077 » est un jeu vidéo d'action-RPG développé par CD Projekt RED, inspiré du jeu de rôle sur table « Cyberpunk 2020 ».
+
+[3 - Débutant]
+Question: Dans « World of Warcraft », quelle classe peut se transformer en ours et en félin ?
+A > Druide *
+B > Chaman
+C > Chasseur
+D > Paladin
+Anecdote: WoW prend place en Azeroth, près de quatre ans après les événements de la fin du jeu précédent, « The Frozen Throne ».
+
+[4 - Débutant]
+Question: Dans « Minecraft », combien de blocs de laine vaut la tonte d'un mouton avec des cisailles ?
+A > Deux *
+B > Trois
+C > Quatre
+D > Cinq
+Anecdote: Ce jeu vidéo de type aventure bac à sable fut développé par le Suédois Markus Persson, alias Notch, puis par Mojang Studios.
+
+[5 - Débutant]
+Question: Quelle est le nom de la première relique recherchée dans le premier « Tomb Raider » ?
+A > Scion des Atlantes *
+B > Masque de Tornarsuk
+C > Main de Rathmore
+D > Dague de Xian
+Anecdote: La série fut initialement développée par Core Design qui produit six épisodes, avant d'être reprise en 2003 par Crystal Dynamics.
+
+[6 - Débutant]
+Question: Lequel de ces Golem ne peut-on retrouver dans le jeu « Diablo III » ?
+A > Golem de foudre *
+B > Golem de feu
+C > Golem de sang
+D > Golem d'argile
+Anecdote: Dans un univers imaginaire médiéval-fantastique, le joueur peut devenir sorcier, barbare, féticheur, chasseur de démon ou moine.
+
+[7 - Débutant]
+Question: Dans la série des « Crash Bandicoot », quel est le nom du créateur de Crash ?
+A > Neo Cortex *
+B > Ripper Roo
+C > Aku Aku
+D > N. Tropy
+Anecdote: Crash Bandicoot est une série de jeux vidéo de plates-formes créée par Andy Gavin et Jason Rubin, débutée en 1996 sur PlayStation.
+
+[8 - Débutant]
+Question: Dans « Left 4 Dead 2 », quel infecté peut s'accrocher aux survivants pour les diriger ?
+A > Le Jockey *
+B > Le Smoke
+C > Le Hunter
+D > La Witch
+Anecdote: Abrégé L4D2, « Left 4 Dead 2 » est un jeu de tir à la première personne développé par Valve Corporation et sorti en novembre 2009.
+
+[9 - Débutant]
+Question: Dans la série des « Hitman », quelle est l'arme favorite de l'agent 47 ?
+A > Corde à piano *
+B > Colt 1911
+C > SC-20K
+D > Poignard
+Anecdote: Le jeu met en scène l'agent 47, un assassin génétiquement modifié travaillant pour l'Agence, envoyé partout à travers le monde.
+
+[10 - Débutant]
+Question: Dans « Life is Strange », qui était l'amie de Chloé lorsque Maxine était à Seattle ?
+A > Rachel *
+B > Joyce
+C > Warren
+D > Mark
+Anecdote: « Life Is Strange » est une série de cinq jeux vidéo épisodiques d'aventure graphique en vue objective, proche du film interactif.
+
+[11 - Confirmé]
+Question: Lors d'un speedrun de « Super Mario 64 », quel glitch faut-il savoir exploiter ?
+A > BLJ *
+B > BFG
+C > LMB
+D > BMG
+Anecdote: « Super Mario 64 » est le premier jeu de la série entièrement en 3D temps réel et propose à ce titre une liberté totale de mouvement.
+
+[12 - Confirmé]
+Question: Dans « The Legend of Zelda: Breath of the Wild », quel glitch se joue sur une créature activée ?
+A > Moon Jump *
+B > Huge Jump
+C > Infinity Jump
+D > Space Jump
+Anecdote: « Breath of the Wild » propose d'incarner Link, amnésique, réveillé après un sommeil d'une centaine d'années par une mystérieuse voix.
+
+[13 - Confirmé]
+Question: Dans « Rainbow Six: Siege », qui se relève de lui-même sans aucun points de vie ?
+A > Zofia *
+B > Doc
+C > Rook
+D > Montagne
+Anecdote: Dans ce jeu de tir tactique, le joueur incarne différents agents de plusieurs unités de forces spéciales et de groupes d'interventions.
+
+[14 - Confirmé]
+Question: Dans le jeu « Starcraft 2 » sont présentes Terrans, Protoss et quelle autre race ?
+A > Zerg *
+B > Zarx
+C > Zyphs
+D > Zotrich
+Anecdote: « StarCraft 2 » est divisé en trois parties : le jeu de base ainsi que deux extensions appelées « Heart of the Swarm » et « Legacy of the Void ».
+
+[15 - Confirmé]
+Question: Dans « Grand Theft Auto V », quelle est la race de Chop, le chien de Franklin ?
+A > Rottweiler *
+B > Doberman
+C > Pitbull
+D > American Bully
+Anecdote: Cet épisode se déroule dans l'État fictif de San Andreas en Californie du Sud, dont l'histoire solo suit trois différents protagonistes.
+
+[16 - Confirmé]
+Question: Dans « Borderlands 2 », de Gearbox Software, dans quelle ville se situe le bar de Moxxi ?
+A > Sanctuary *
+B > Three Horns
+C > The Dust
+D > Lynchwood
+Anecdote: Dans « Borderlands », Sanctuary est la dernière ville libre de Pandore et la capitale du mouvement de résistance des Pillards Écarlates.
+
+[17 - Confirmé]
+Question: Quel est le premier boss rencontré dans le jeu d'action-RPG « Elden Ring » ?
+A > Rejeton Greffé *
+B > Chimère Léonine
+C > Margit Déchu
+D > Godrick Cendré
+Anecdote: Le jeu a reçu un excellent accueil critique et commercial, remportant plusieurs récompenses de jeu vidéo de l'année 2022.
+
+[18 - Confirmé]
+Question: Quelle est la couleur de Dominus Ghaul dans le jeu « Destiny 2 » ?
+A > Blanche *
+B > Bleue
+C > Rouge
+D > Noire
+Anecdote: Les actions des joueurs ont un impact, allant jusqu'à créer des événements que même les développeurs n'avaient pas planifiés.
+
+[19 - Confirmé]
+Question: Quel est le premier boss rencontré dans « Metal Gear Solid 2: Sons of Liberty » ?
+A > Olga *
+B > Vamp
+C > Fortune
+D > Meryl
+Anecdote: « Sons of Liberty » (2001) a connu un succès public et critique, avec plus de sept millions d'exemplaires de jeu vendu à travers le monde.
+
+[20 - Confirmé]
+Question: Dans « Unreal Tournament 3 », quel est le tir secondaire du Shock Rifle ?
+A > Boule de plasma *
+B > Rayon laser
+C > Missile téléguidé
+D > Mine de proximité
+Anecdote: Bien que la partie solo fasse l'objet d'une attention particulière des développeurs, l'intérêt principal réside dans les parties en ligne.
+
+[21 - Expert]
+Question: Quel type de bug de jeu vidéo peut laisser votre personnage traverser un mur ?
+A > Collision *
+B > Texture
+C > Ragdoll
+D > Hitbox
+Anecdote: Les collisions sont un aspect fondamental de tout jeu d'action ou d'animation en général, dont la gestion s'appuie sur des fonctions.
+
+[22 - Expert]
+Question: De quoi sont composées les surfaces affichées par rastérisation par un moteur graphique ?
+A > Triangles *
+B > Vertex
+C > Carrés
+D > Sprites
+Anecdote: La carte graphique fait dans ce cas subir aux triangles différentes transformations géométriques afin de les projeter sur l'écran.
+
+[23 - Expert]
+Question: Dans « Gamedec », quel est le nom du second jeu vidéo dans lequel vous devez enquêter ?
+A > Harvest Time *
+B > Twisted and Perverted
+C > Paradise Beach
+D > Axis Mundi
+Anecdote: Explorez un autre monde virtuel de « Gamedec », l'un des mondes virtuels disponibles dans ce RPG adaptatif sur le cyberpunk.
+
+[24 - Expert]
+Question: Lequel de ces noms n'est pas celui d'un personnage de « Quake III Arena » ?
+A > Blast *
+B > Hunter
+C > Doom
+D > Angel
+Anecdote: « Quake III Arena » est un jeu vidéo de tir à la première personne développé par id Software et publié par Activision sur PC en 1999.
+
+[25 - Expert]
+Question: Dans « Red Dead Redemption II », quelle est la bande rivale de Dutch Van Der Linde ?
+A > O'Driscolls *
+B > Anderson Boys
+C > Peuple de la nuit
+D > Bande de Jack Hall
+Anecdote: « Red Dead Redemption II » est le jeu le plus pré-commandé de l'histoire sur le PlayStation Network ainsi que sur le site de la Fnac.
+
+[26 - Expert]
+Question: Qui a fondé la société Rapture Industries, dans la série des « Bioshock » ?
+A > Andrew Ryan *
+B > Frank Fontaine
+C > Sander Cohen
+D > J.S. Steinman
+Anecdote: BioShock est un jeu vidéo de tir en vue à la première personne développé par 2K Boston/2K Australia et conçu par Ken Levine.
+
+[27 - Expert]
+Question: Dans la série des « Tekken », qui pratique le Zui Quan, la boxe de l'homme ivre ?
+A > Lei Wulong *
+B > Leroy-Smith
+C > Katarina Alves
+D > Asuka Kazama
+Anecdote: Apparu en 1994, « Tekken » fut traditionnellement développée par Namco pour borne d'arcade puis adapté sur les consoles de salon.
+
+[28 - Expert]
+Question: Quel est le nom du personnage principal joué dans la série de jeux « Portal » ?
+A > Chell *
+B > Michelle
+C > Shell
+D > Michel
+Anecdote: Le jeu consiste en une succession de parcours que le joueur doit franchir en téléportant son personnage ou des objets via une arme.
+
+[29 - Expert]
+Question: Dans « Oddworld : L'Odyssée d'Abe », quelle phrase les Sligs ne disent jamais ?
+A > Work ! *
+B > Look Out !
+C > Here Boy !
+D > Freeze !
+Anecdote: Le jeu est centré sur l'aventure d'Abe, un esclave Mudokon travaillant à RuptureFarms, abattoir et usine de viande sur Oddworld.
+
+[30 - Expert]
+Question: Dans « Rollerdrome », quand le bouclier d'un Warhead se déclenche-t-il s'il est touché ?
+A > Toujours *
+B > Jamais
+C > La première fois
+D > Une seule fois
+Anecdote: Dans ce jeu, les joueurs prennent le contrôle de Kara Hassan, une participante à un sport mortel que l'on a nommé Rollerdrome.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In the « Splinter Cell » series, which secret organization does Sam Fisher belong to ?
+A > Echelon 3 *
+B > Echelon 2
+C > Echelon 1
+D > Echelon 0
+Anecdote: The name of the series is divided into two parts : Tom Clancy, American novelist and screenwriter, and Splinter Cell, dissident cell.
+
+[2 - Débutant]
+Question: In « Cyberpunk 2077 », what is V saved by when Dex tries to attempt his life ?
+A > Engram *
+B > Shield
+C > Helmet
+D > Hedger
+Anecdote: « Cyberpunk 2077 » is an Action-RPG video game developed by CD Projekt RED, inspired by « Cyberpunk 2020 » tabletop role-playing game.
+
+[3 - Débutant]
+Question: In « World of Warcraft », which class can transform into a bear and a feline ?
+A > Druid *
+B > Shaman
+C > Hunter
+D > paladin
+Anecdote: WoW takes place in Azeroth, nearly four years after the events of the previous ending, « The Frozen Throne ».
+
+[4 - Débutant]
+Question: In « Minecraft », how many blocks of wool is worth shearing a sheep with shears ?
+A > Two *
+B > Three
+C > Four
+D > Five
+Anecdote: This sandbox adventure type video game was developed by Swedish Markus Persson, alias Notch, then by Mojang Studios.
+
+[5 - Débutant]
+Question: What is the name of the first relic sought in the first « Tomb Raider » ?
+A > Scion of the Atlanteans *
+B > Mask of Tornarsuk
+C > Hand of Rathmore
+D > Dagger of Xian
+Anecdote: The series was initially developed by Core Design, which produced six episodes, before being taken over in 2003 by Crystal Dynamics.
+
+[6 - Débutant]
+Question: Which of these Golems can't be found in the game « Diablo III » ?
+A > Lightning Golem *
+B > fire golem
+C > Blood Golem
+D > Clay golem
+Anecdote: In an imaginary medieval-fantasy universe, the player can become a sorcerer, barbarian, witch doctor, demon hunter or monk.
+
+[7 - Débutant]
+Question: In the « Crash Bandicoot » series, what is the name of the creator of Crash ?
+A > neo-cortex *
+B > Ripper Roo
+C > aku aku
+D > N. Tropy
+Anecdote: Crash Bandicoot is a series of platform video games created by Andy Gavin and Jason Rubin, started in 1996 on PlayStation.
+
+[8 - Débutant]
+Question: In « Left 4 Dead 2 », which infected can latch on to survivors to lead them ?
+A > The Jockey *
+B > The Smoker
+C > The Hunter
+D > The Witch
+Anecdote: Abbreviated L4D2, « Left 4 Dead 2 » is a first-person shooter game developed by Valve Corporation and released in November 2009.
+
+[9 - Débutant]
+Question: In the « Hitman » series, what is Agent 47's favorite weapon ?
+A > piano wire *
+B > Colt 1911
+C > SC-20K
+D > Dagger
+Anecdote: The game features Agent 47, a genetically modified assassin working for the Agency, sent all over the world.
+
+[10 - Débutant]
+Question: In « Life is Strange », who was Chloe's friend when Maxine was in Seattle ?
+A > Rachel *
+B > Joyce
+C > warren
+D > Mark
+Anecdote: « Life is Strange » is a series of five episodic graphic adventure video games in objective view, close to the interactive film.
+
+[11 - Confirmé]
+Question: When speedrunning « Super Mario 64 », what glitch do you need to know how to exploit ?
+A > BLJ *
+B > BFG
+C > LMB
+D > BMG
+Anecdote: « Super Mario 64 » is the first game in the series to be fully real-time 3D and as such offers complete freedom of movement.
+
+[12 - Confirmé]
+Question: In « The Legend of Zelda: Breath of the Wild », what glitch plays on an activated creature ?
+A > moonjump *
+B > Huge Jump
+C > Infinity Jump
+D > Space Jump
+Anecdote: « Breath of the Wild » proposes to embody Link, amnesia, awakened after a hundred years of sleep by a mysterious voice.
+
+[13 - Confirmé]
+Question: In « Rainbow Six: Siege », who gets up on their own without any hit points ?
+A > Zofia *
+B > Document
+C > Rook
+D > Mountain
+Anecdote: In this tactical shooting game, the player embodies different agents of several special forces units and intervention groups.
+
+[14 - Confirmé]
+Question: In the game « Starcraft 2 » are present Terrans, Protoss and what other race ?
+A > zerg *
+B > zarx
+C > Zyphs
+D > zotric
+Anecdote: « StarCraft 2 » is divided into three parts : the base game as well as two expansions called « Heart of the Swarm » and « Legacy of the Void ».
+
+[15 - Confirmé]
+Question: In « Grand Theft Auto V », what is the race of Chop, Franklin's dog ?
+A > Rottweiler *
+B > Doberman
+C > pit bull
+D > American Bully
+Anecdote: This episode is set in the fictional state of San Andreas in Southern California, whose single-player story follows three different protagonists.
+
+[16 - Confirmé]
+Question: In « Borderlands 2 », from Gearbox Software, in which city is Moxxi's bar located ?
+A > Sanctuary *
+B > Three Horns
+C > The Dust
+D > Lynchwood
+Anecdote: In « Borderlands », Sanctuary is Pandora's last free city and the capital of the Scarlet Raider resistance movement.
+
+[17 - Confirmé]
+Question: What is the first boss encountered in the action-RPG game « Elden Ring » ?
+A > Offspring Grafted *
+B > Leonine Chimera
+C > Fallen Margit
+D > Godrick Ash
+Anecdote: The game received excellent critical and commercial reception, winning multiple Video Game of the Year 2022 awards.
+
+[18 - Confirmé]
+Question: What color is Dominus Ghaul in « Destiny 2 » game ?
+A > White *
+B > Blue
+C > Red
+D > Black
+Anecdote: Player actions have an impact, even creating events that even the developers hadn't planned.
+
+[19 - Confirmé]
+Question: What is the first boss encountered in « Metal Gear Solid 2: Sons of Liberty » ?
+A > Olga *
+B > vampire
+C > Wealth
+D > mary
+Anecdote: « Sons of Liberty » (2001) was a critical and public success, with over seven million game copies sold worldwide.
+
+[20 - Confirmé]
+Question: In « Unreal Tournament 3 », what is the secondary fire of the Shock Rifle ?
+A > Plasma ball *
+B > Laser beam
+C > Guided missile
+D > Proximity mine
+Anecdote: Although the single-player game is the subject of special attention from the developers, the main interest lies in the online games.
+
+[21 - Expert]
+Question: What type of video game bug can let your character walk through a wall ?
+A > Collision *
+B > Texture
+C > ragdoll
+D > Hitboxes
+Anecdote: Collisions are a fundamental aspect of any action or animation game in general, whose management is based on functions.
+
+[22 - Expert]
+Question: What are the surfaces displayed by rasterization by a graphics engine made of ?
+A > Triangles *
+B > vertex
+C > Squares
+D > Sprites
+Anecdote: In this case, the graphics card causes the triangles to undergo various geometric transformations in order to project them on the screen.
+
+[23 - Expert]
+Question: In « Gamedec », what is the name of the second video game in which you must investigate ?
+A > Harvest Time *
+B > Twisted and Perverted
+C > Paradise Beach
+D > Axis Mundi
+Anecdote: Explore another virtual world of « Gamedec », one of the virtual worlds available in this adaptive cyberpunk RPG.
+
+[24 - Expert]
+Question: Which of these names is not that of a character from « Quake III Arena » ?
+A > blast *
+B > Hunter
+C > Doom
+D > Angel
+Anecdote: « Quake III Arena » is a first-person shooter video game developed by id Software and published by Activision for PC in 1999.
+
+[25 - Expert]
+Question: In « Red Dead Redemption II », what is Dutch Van Der Linde's rival gang ?
+A > O'Driscolls *
+B > Anderson Boys
+C > People of the night
+D > Jack Hall Band
+Anecdote: « Red Dead Redemption II » is the most pre-ordered game in history on the PlayStation Network as well as on the Fnac website.
+
+[26 - Expert]
+Question: Who founded Rapture Industries, in the « Bioshock » series ?
+A > andrew ryan *
+B > Frank Fontaine
+C > Sander Cohen
+D > J.S. Steinman
+Anecdote: BioShock is a first-person shooter video game developed by 2K Boston/2K Australia and designed by Ken Levine.
+
+[27 - Expert]
+Question: In the « Tekken » series, who practices Zui Quan, drunken man's boxing ?
+A > Lei Wu Long *
+B > Leroy Smith
+C > Katarina Alves
+D > Asuka Kazama
+Anecdote: Appeared in 1994, « Tekken » was traditionally developed by Namco for arcade machines then adapted to home consoles.
+
+[28 - Expert]
+Question: What is the name of the main character played in the « Portal » game series ?
+A > chel *
+B > michelle
+C > Shell
+D > Michael
+Anecdote: The game consists of a succession of courses that the player must cross by teleporting his character or objects via a weapon.
+
+[29 - Expert]
+Question: In « Oddworld : L'Odyssée d'Abe », what phrase do the Sligs never say ?
+A > Work! *
+B > Look Out!
+C > Here Boy!
+D > Freeze!
+Anecdote: The game centers around the adventure of Abe, a Mudokon slave working at RuptureFarms, slaughterhouse and meat factory on Oddworld.
+
+[30 - Expert]
+Question: In « Rollerdrome », when does a Warhead's shield go off if hit ?
+A > Always *
+B > Never
+C > The first time
+D > One time
+Anecdote: In this game, players take control of Kara Hassan, a participant in a deadly sport known as Rollerdrome.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher Geheimorganisation gehört Sam Fisher in der « Splinter Cell »-Reihe an ?
+A > Staffel 3 *
+B > Staffel 2
+C > Staffel 1
+D > Staffel 0
+Anecdote: Der Name der Serie gliedert sich in zwei Teile : Tom Clancy, US-amerikanischer Schriftsteller und Drehbuchautor, und Splinter Cell, Dissidentenzelle.
+
+[2 - Débutant]
+Question: Wodurch wird V in « Cyberpunk 2077 » gerettet, als Dex versucht, ihm das Leben zu nehmen ?
+A > Engramm *
+B > Schild
+C > Helm
+D > Absicherung
+Anecdote: « Cyberpunk 2077 » ist ein von CD Projekt RED entwickeltes Action-RPG-Videospiel, das vom Tabletop-Rollenspiel « Cyberpunk 2020 » inspiriert wurde.
+
+[3 - Débutant]
+Question: Welche Klasse kann sich in « World of Warcraft » in einen Bären und eine Katze verwandeln ?
+A > Druide *
+B > Schamane
+C > Jäger
+D > Paladin
+Anecdote: WoW findet in Azeroth statt, fast vier Jahre nach den Ereignissen des vorherigen Endes, « The Frozen Throne ».
+
+[4 - Débutant]
+Question: Wie viele Wollblöcke sind es wert, in « Minecraft » ein Schaf mit einer Schere zu scheren ?
+A > Zwei *
+B > Drei
+C > Vier
+D > Fünf
+Anecdote: Dieses Sandbox-Abenteuer-Videospiel wurde vom Schweden Markus Persson alias Notch und dann von Mojang Studios entwickelt.
+
+[5 - Débutant]
+Question: Wie heißt das erste Relikt, nach dem im ersten « Tomb Raider » gesucht wurde ?
+A > Spross der Atlanter *
+B > Maske von Tornarsuk
+C > Hand von Rathmore
+D > Dolch von Xian
+Anecdote: Die Serie wurde zunächst von Core Design entwickelt, das sechs Episoden produzierte, bevor sie 2003 von Crystal Dynamics übernommen wurde.
+
+[6 - Débutant]
+Question: Welcher dieser Golems ist im Spiel « Diablo III » nicht zu finden ?
+A > Blitzgolem *
+B > Feuergolem
+C > Blutgolem
+D > Tongolem
+Anecdote: In einem imaginären Mittelalter-Fantasy-Universum kann der Spieler zum Zauberer, Barbaren, Hexendoktor, Dämonenjäger oder Mönch werden.
+
+[7 - Débutant]
+Question: Wie heißt in der « Crash Bandicoot »-Reihe der Schöpfer von Crash ?
+A > Neokortex *
+B > Ripper Roo
+C > aku aku
+D > N. Tropy
+Anecdote: Crash Bandicoot ist eine Reihe von Plattform-Videospielen, die von Andy Gavin und Jason Rubin entwickelt und 1996 auf PlayStation gestartet wurden.
+
+[8 - Débutant]
+Question: Welcher Infizierte kann sich in « Left 4 Dead 2 » an Überlebende klammern, um sie zu führen ?
+A > Der Jockey *
+B > Der Raucher
+C > Der Jäger
+D > Die Hexe
+Anecdote: Abgekürzt L4D2, « Left 4 Dead 2 » ist ein Ego-Shooter-Spiel, das von Valve Corporation entwickelt und im November 2009 veröffentlicht wurde.
+
+[9 - Débutant]
+Question: Was ist in der « Hitman »-Reihe die Lieblingswaffe von Agent 47 ?
+A > Klavierdraht *
+B > Colt 1911
+C > SC-20K
+D > Dolch
+Anecdote: Im Spiel ist Agent 47 zu sehen, ein gentechnisch veränderter Attentäter, der für die Agentur arbeitet und in die ganze Welt geschickt wird.
+
+[10 - Débutant]
+Question: Wer war in « Life is Strange » Chloes Freundin, als Maxine in Seattle war ?
+A > Rachel *
+B > Joyce
+C > warren
+D > Mark
+Anecdote: « Life is Strange » ist eine Serie von fünf episodischen grafischen Abenteuervideospielen in objektiver Sicht, nah am interaktiven Film.
+
+[11 - Confirmé]
+Question: Welchen Fehler müssen Sie beim Speedrunning von « Super Mario 64 » ausnutzen können ?
+A > BLJ *
+B > BFG
+C > LMB
+D > BMG
+Anecdote: « Super Mario 64 » ist das erste Spiel der Serie, das vollständig in Echtzeit in 3D läuft und daher völlige Bewegungsfreiheit bietet.
+
+[12 - Confirmé]
+Question: Welcher Fehler tritt in « The Legend of Zelda: Breath of the Wild » bei einer aktivierten Kreatur auf ?
+A > Mondsprung *
+B > Riesiger Sprung
+C > Unendlichkeitssprung
+D > Weltraumsprung
+Anecdote: « Breath of the Wild » schlägt vor, Link zu verkörpern, Amnesie, der nach hundert Jahren Schlaf von einer mysteriösen Stimme geweckt wird.
+
+[13 - Confirmé]
+Question: Wer steht in « Rainbow Six: Siege » alleine ohne Trefferpunkte auf ?
+A > Zofia *
+B > Dokument
+C > Turm
+D > Berg
+Anecdote: In diesem taktischen Schießspiel verkörpert der Spieler verschiedene Agenten mehrerer Spezialeinheiten und Interventionsgruppen.
+
+[14 - Confirmé]
+Question: Im Spiel « Starcraft 2 » gibt es Terraner, Protoss und welche andere Rasse ?
+A > zerg *
+B > zarx
+C > Zyphen
+D > zotric
+Anecdote: « StarCraft 2 » ist in drei Teile unterteilt : das Basisspiel sowie zwei Erweiterungen namens « Heart of the Swarm » und « Legacy of the Void ».
+
+[15 - Confirmé]
+Question: Welcher Rasse gehört Chop, Franklins Hund, in « Grand Theft Auto V » an ?
+A > Rottweiler *
+B > Dobermann
+C > Pitbull
+D > Amerikanischer Tyrann
+Anecdote: Diese Episode spielt im fiktiven Bundesstaat San Andreas in Südkalifornien, dessen Einzelspieler-Geschichte drei verschiedenen Protagonisten folgt.
+
+[16 - Confirmé]
+Question: In « Borderlands 2 » von Gearbox Software, in welcher Stadt befindet sich Moxxis Bar ?
+A > Heiligtum *
+B > Drei Hörner
+C > Der Staub
+D > Lynchwood
+Anecdote: In « Borderlands » ist Sanctuary Pandoras letzte freie Stadt und die Hauptstadt der Widerstandsbewegung Scarlet Raider.
+
+[17 - Confirmé]
+Question: Was ist der erste Boss, dem man im Action-RPG-Spiel « Elden Ring » begegnet ?
+A > Nachkommen gepfropft *
+B > Leoninische Chimäre
+C > Gefallene Margit
+D > Godrick Ash
+Anecdote: Das Spiel wurde von der Kritik und der Öffentlichkeit hervorragend aufgenommen und mehrfach als Videospiel des Jahres 2022 ausgezeichnet.
+
+[18 - Confirmé]
+Question: Welche Farbe hat Dominus Ghaul im Spiel « Destiny 2 » ?
+A > Weiß *
+B > Blau
+C > Rot
+D > Schwarz
+Anecdote: Spieleraktionen haben Auswirkungen und verursachen sogar Ereignisse, die nicht einmal die Entwickler geplant hatten.
+
+[19 - Confirmé]
+Question: Was ist der erste Boss, dem man in « Metal Gear Solid 2: Sons of Liberty » begegnet ?
+A > Olga *
+B > Vampir
+C > Reichtum
+D > Maria
+Anecdote: « Sons of Liberty » (2001) war ein kritischer und öffentlicher Erfolg, mit weltweit über sieben Millionen verkauften Spielexemplaren.
+
+[20 - Confirmé]
+Question: Was ist in « Unreal Tournament 3 » das Sekundärfeuer des Schockgewehrs ?
+A > Plasmaball *
+B > Laserstrahl
+C > Lenkflugkörper
+D > Näherungsmine
+Anecdote: Obwohl dem Einzelspieler-Spiel besondere Aufmerksamkeit seitens der Entwickler gewidmet wird, liegt das Hauptinteresse bei den Online-Spielen.
+
+[21 - Expert]
+Question: Welche Art von Videospielfehler kann dazu führen, dass Ihr Charakter durch eine Wand läuft ?
+A > Kollision *
+B > Textur
+C > Stoffpuppe
+D > Hitboxen
+Anecdote: Kollisionen sind ein grundlegender Aspekt jedes Action- oder Animationsspiels im Allgemeinen, dessen Management auf Funktionen basiert.
+
+[22 - Expert]
+Question: Woraus bestehen die durch Rasterung durch eine Grafik-Engine angezeigten Flächen ?
+A > Dreiecke *
+B > Scheitelpunkt
+C > Quadrate
+D > Sprites
+Anecdote: In diesem Fall führt die Grafikkarte dazu, dass die Dreiecke verschiedene geometrische Transformationen durchlaufen, um sie auf den Bildschirm zu projizieren.
+
+[23 - Expert]
+Question: Wie heißt in « Gamedec » das zweite Videospiel, in dem Sie Nachforschungen anstellen müssen ?
+A > Erntezeit *
+B > Verdreht und pervers
+C > Paradiesstrand
+D > Axis Mundi
+Anecdote: Entdecken Sie eine weitere virtuelle Welt von « Gamedec », einer der virtuellen Welten, die in diesem adaptiven Cyberpunk-Rollenspiel verfügbar sind.
+
+[24 - Expert]
+Question: Welcher dieser Namen ist nicht der eines Charakters aus « Quake III Arena » ?
+A > Explosion *
+B > Jäger
+C > Untergang
+D > Engel
+Anecdote: « Quake III Arena » ist ein Ego-Shooter-Videospiel, das von id Software entwickelt und 1999 von Activision für PC veröffentlicht wurde.
+
+[25 - Expert]
+Question: Was ist die rivalisierende Bande von Dutch Van Der Linde in « Red Dead Redemption II » ?
+A > O'Driscolls *
+B > Anderson Boys
+C > Menschen der Nacht
+D > Jack Hall Band
+Anecdote: « Red Dead Redemption II » ist das am häufigsten vorbestellte Spiel der Geschichte sowohl im PlayStation Network als auch auf der Fnac-Website.
+
+[26 - Expert]
+Question: Wer hat Rapture Industries in der « Bioshock »-Reihe gegründet ?
+A > Andrew Ryan *
+B > Frank Fontaine
+C > Sander Cohen
+D > J. S. Steinman
+Anecdote: BioShock ist ein Ego-Shooter-Videospiel, das von 2K Boston/2K Australia entwickelt und von Ken Levine entworfen wurde.
+
+[27 - Expert]
+Question: Wer übt in der « Tekken »-Reihe Zui Quan, das Boxen betrunkener Männer ?
+A > Lei Wu Long *
+B > Leroy Smith
+C > Katarina Alves
+D > Asuka Kazama
+Anecdote: « Tekken » erschien 1994 und wurde ursprünglich von Namco für Arcade-Automaten entwickelt und dann an Heimkonsolen angepasst.
+
+[28 - Expert]
+Question: Wie heißt die Hauptfigur der « Portal »-Spieleserie ?
+A > chel *
+B > michelle
+C > Schale
+D > Michael
+Anecdote: Das Spiel besteht aus einer Reihe von Parcours, die der Spieler durchqueren muss, indem er seinen Charakter oder Objekte mit einer Waffe teleportiert.
+
+[29 - Expert]
+Question: Welchen Satz sagen die Sligs in « Oddworld : L'Odyssée d'Abe » nie ?
+A > Arbeiten! *
+B > Achtung!
+C > Hier Junge!
+D > Einfrieren!
+Anecdote: Im Mittelpunkt des Spiels steht das Abenteuer von Abe, einem Mudokon-Sklaven, der bei RuptureFarms, einem Schlachthaus und einer Fleischfabrik auf Oddworld, arbeitet.
+
+[30 - Expert]
+Question: Wann geht in « Rollerdrome » der Schild eines Sprengkopfes hoch, wenn er getroffen wird ?
+A > Immer *
+B > Niemals
+C > Das erste Mal
+D > Einmal
+Anecdote: In diesem Spiel übernehmen die Spieler die Kontrolle über Kara Hassan, eine Teilnehmerin einer tödlichen Sportart namens Rollerdrome.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: En la serie « Splinter Cell », ¿a qué organización secreta pertenece Sam Fisher ?
+A > Escalón 3 *
+B > Escalón 2
+C > Escalón 1
+D > Escalón 0
+Anecdote: El nombre de la serie se divide en dos partes : Tom Clancy, novelista y guionista estadounidense, y Splinter Cell, célula disidente.
+
+[2 - Débutant]
+Question: En « Cyberpunk 2077 », ¿qué salva V cuando Dex intenta atentar contra su vida ?
+A > Engrama *
+B > Escudo
+C > Casco
+D > Cobertura
+Anecdote: « Cyberpunk 2077 » es un videojuego de rol y acción desarrollado por CD Projekt RED, inspirado en el juego de rol de mesa « Cyberpunk 2020 ».
+
+[3 - Débutant]
+Question: En « World of Warcraft », ¿qué clase puede transformarse en un oso y un felino ?
+A > Druida *
+B > Chamán
+C > Cazador
+D > paladín
+Anecdote: WoW tiene lugar en Azeroth, casi cuatro años después de los eventos del final anterior, « The Frozen Throne ».
+
+[4 - Débutant]
+Question: En « Minecraft », ¿cuántos bloques de lana valen para esquilar una oveja con tijeras ?
+A > Dos *
+B > Tres
+C > Cuatro
+D > Cinco
+Anecdote: Este videojuego tipo sandbox de aventura fue desarrollado por el sueco Markus Persson, alias Notch, luego por Mojang Studios.
+
+[5 - Débutant]
+Question: ¿Cómo se llama la primera reliquia buscada en el primer « Tomb Raider » ?
+A > Vástago de los atlantes *
+B > Máscara de Tornarsuk
+C > Mano de Rathmore
+D > Daga de Xian
+Anecdote: La serie fue desarrollada inicialmente por Core Design, que produjo seis episodios, antes de ser adquirida en 2003 por Crystal Dynamics.
+
+[6 - Débutant]
+Question: ¿Cuál de estos Golems no se puede encontrar en el juego « Diablo III » ?
+A > Golem relámpago *
+B > golem de fuego
+C > Golem de sangre
+D > Golem de arcilla
+Anecdote: En un universo imaginario de fantasía medieval, el jugador puede convertirse en hechicero, bárbaro, médico brujo, cazador de demonios o monje.
+
+[7 - Débutant]
+Question: En la serie « Crash Bandicoot », ¿cómo se llama el creador de Crash ?
+A > neo-corteza *
+B > Roo el destripador
+C > aku aku
+D > N. Tropía
+Anecdote: Crash Bandicoot es una serie de videojuegos de plataformas creada por Andy Gavin y Jason Rubin, iniciada en 1996 en PlayStation.
+
+[8 - Débutant]
+Question: En « Left 4 Dead 2 », ¿qué infectado puede agarrarse a los sobrevivientes para guiarlos ?
+A > el jockey *
+B > El fumador
+C > el cazador
+D > la bruja
+Anecdote: Abreviado L4D2, « Left 4 Dead 2 » es un juego de disparos en primera persona desarrollado por Valve Corporation y lanzado en noviembre de 2009.
+
+[9 - Débutant]
+Question: En la serie « Hitman », ¿cuál es el arma favorita del Agente 47 ?
+A > cuerda de piano *
+B > potro 1911
+C > SC-20K
+D > Daga
+Anecdote: El juego presenta al Agente 47, un asesino modificado genéticamente que trabaja para la Agencia, enviado por todo el mundo.
+
+[10 - Débutant]
+Question: En « Life is Strange », ¿quién era amigo de Chloe cuando Maxine estaba en Seattle ?
+A > Raquel *
+B > Joyce
+C > madriguera
+D > marca
+Anecdote: « Life is Strange » es una serie de cinco videojuegos de aventuras gráficas por episodios en una vista objetiva, cercana a la película interactiva.
+
+[11 - Confirmé]
+Question: Al correr « Super Mario 64 », ¿qué falla necesitas saber cómo explotar ?
+A > BLJ *
+B > BFG
+C > LMB
+D > BMG
+Anecdote: « Super Mario 64 » es el primer juego de la serie completamente en 3D en tiempo real y, como tal, ofrece total libertad de movimiento.
+
+[12 - Confirmé]
+Question: En « The Legend of Zelda: Breath of the Wild », ¿qué falla ocurre en una criatura activada ?
+A > salto lunar *
+B > gran salto
+C > Salto infinito
+D > Salto espacial
+Anecdote: « Breath of the Wild » propone encarnar a Link, amnésico, despertado tras cien años de sueño por una voz misteriosa.
+
+[13 - Confirmé]
+Question: En « Rainbow Six: Siege », ¿quién se levanta solo sin puntos de vida ?
+A > Zofia *
+B > Documento
+C > Torre
+D > montaña
+Anecdote: En este juego de disparos tácticos, el jugador encarna a diferentes agentes de varias unidades de fuerzas especiales y grupos de intervención.
+
+[14 - Confirmé]
+Question: En el juego « Starcraft 2 » están presentes Terrans, Protoss y qué otra raza ?
+A > zerg *
+B > zarx
+C > Zifs
+D > zotrico
+Anecdote: « StarCraft 2 » se divide en tres partes : el juego base y dos expansiones llamadas « Heart of the Swarm » y « Legacy of the Void ».
+
+[15 - Confirmé]
+Question: En « Grand Theft Auto V », ¿cuál es la raza de Chop, el perro de Franklin ?
+A > rottweiler *
+B > dóberman
+C > pitbull
+D > matón americano
+Anecdote: Este episodio está ambientado en el estado ficticio de San Andreas en el sur de California, cuya historia para un jugador sigue a tres protagonistas diferentes.
+
+[16 - Confirmé]
+Question: En « Borderlands 2 », de Gearbox Software, ¿en qué ciudad se encuentra el bar de Moxxi ?
+A > Santuario *
+B > Tres Cuernos
+C > el polvo
+D > Lynchwood
+Anecdote: En « Borderlands », Sanctuary es la última ciudad libre de Pandora y la capital del movimiento de resistencia Scarlet Raider.
+
+[17 - Confirmé]
+Question: ¿Cuál es el primer jefe encontrado en el juego RPG de acción « Elden Ring » ?
+A > descendencia injertada *
+B > Quimera leonina
+C > Margarita caída
+D > Ceniza de Godrick
+Anecdote: El juego recibió una excelente recepción crítica y comercial, ganando múltiples premios al Videojuego del año 2022.
+
+[18 - Confirmé]
+Question: ¿De qué color es Dominus Ghaul en el juego « Destiny 2 » ?
+A > Blanco *
+B > azul
+C > rojo
+D > Negro
+Anecdote: Las acciones de los jugadores tienen un impacto, incluso creando eventos que ni siquiera los desarrolladores habían planeado.
+
+[19 - Confirmé]
+Question: ¿Cuál es el primer jefe encontrado en « Metal Gear Solid 2: Sons of Liberty » ?
+A > Olga *
+B > vampiro
+C > Riqueza
+D > maría
+Anecdote: « Sons of Liberty » (2001) fue un éxito de crítica y público, con más de siete millones de copias vendidas en todo el mundo.
+
+[20 - Confirmé]
+Question: En « Unreal Tournament 3 », ¿cuál es el fuego secundario del Shock Rifle ?
+A > bola de plasma *
+B > Rayo láser
+C > Misiles guiados
+D > Mina de proximidad
+Anecdote: Aunque el juego para un solo jugador es objeto de especial atención por parte de los desarrolladores, el principal interés radica en los juegos en línea.
+
+[21 - Expert]
+Question: ¿Qué tipo de error de videojuego puede hacer que tu personaje atraviese una pared ?
+A > Colisión *
+B > Textura
+C > muñeco de trapo
+D > Hitboxes
+Anecdote: Las colisiones son un aspecto fundamental de cualquier juego de acción o animación en general, cuya gestión se basa en funciones.
+
+[22 - Expert]
+Question: ¿De qué están hechas las superficies mostradas por rasterización por un motor gráfico ?
+A > Triángulos *
+B > vértice
+C > Cuadrados
+D > duendes
+Anecdote: En este caso, la tarjeta gráfica hace que los triángulos sufran diversas transformaciones geométricas para poder proyectarlos en la pantalla.
+
+[23 - Expert]
+Question: En « Gamedec », ¿cómo se llama el segundo videojuego en el que debes investigar ?
+A > Tiempo de cosecha *
+B > Retorcido y Pervertido
+C > Playa Paraíso
+D > Eje Mundi
+Anecdote: Explora otro mundo virtual de « Gamedec », uno de los mundos virtuales disponibles en este juego de rol cyberpunk adaptativo.
+
+[24 - Expert]
+Question: ¿Cuál de estos nombres no es el de un personaje de « Quake III Arena » ?
+A > explosión *
+B > Cazador
+C > fatalidad
+D > ángel
+Anecdote: « Quake III Arena » es un videojuego de disparos en primera persona desarrollado por id Software y publicado por Activision para PC en 1999.
+
+[25 - Expert]
+Question: En « Red Dead Redemption II », ¿cuál es la pandilla rival de Dutch Van Der Linde ?
+A > O'Driscolls *
+B > chicos anderson
+C > gente de la noche
+D > Banda de Jack Hall
+Anecdote: « Red Dead Redemption II » es el juego con más pedidos anticipados de la historia en PlayStation Network y en el sitio web de Fnac.
+
+[26 - Expert]
+Question: ¿Quién fundó Rapture Industries, en la serie « Bioshock » ?
+A > andres ryan *
+B > franco fontaine
+C > lijadora cohen
+D > JS Steinman
+Anecdote: BioShock es un videojuego de disparos en primera persona desarrollado por 2K Boston/2K Australia y diseñado por Ken Levine.
+
+[27 - Expert]
+Question: En la serie « Tekken », ¿quién practica Zui Quan, boxeo de borrachos ?
+A > Lei Wu largo *
+B > Leroy Smith
+C > Katarina Alves
+D > Asuka Kazama
+Anecdote: Aparecido en 1994, « Tekken » fue desarrollado tradicionalmente por Namco para máquinas recreativas y luego adaptado a consolas domésticas.
+
+[28 - Expert]
+Question: ¿Cuál es el nombre del personaje principal interpretado en la serie de juegos « Portal » ?
+A > chel *
+B > michelle
+C > Concha
+D > Miguel
+Anecdote: El juego consiste en una sucesión de cursos que el jugador debe cruzar teletransportando a su personaje u objetos a través de un arma.
+
+[29 - Expert]
+Question: En « Oddworld : L'Odyssée d'Abe », ¿qué frase nunca dicen los Sligs ?
+A > ¡Trabajar! *
+B > ¡Estar atento!
+C > ¡Aquí chico!
+D > ¡Congelar!
+Anecdote: El juego se centra en la aventura de Abe, un esclavo Mudokon que trabaja en RuptureFarms, matadero y fábrica de carne en Oddworld.
+
+[30 - Expert]
+Question: En « Rollerdrome », ¿cuándo se dispara el escudo de un ojiva si es golpeado ?
+A > Siempre *
+B > Nunca
+C > La primera vez
+D > Una vez
+Anecdote: En este juego, los jugadores toman el control de Kara Hassan, una participante en un deporte mortal conocido como Rollerdrome.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Nella serie « Splinter Cell », a quale organizzazione segreta appartiene Sam Fisher ?
+A > Scaglione 3 *
+B > Scaglione 2
+C > Scaglione 1
+D > Scaglione 0
+Anecdote: Il nome della serie è diviso in due parti : Tom Clancy, romanziere e sceneggiatore americano, e Splinter Cell, cellula dissidente.
+
+[2 - Débutant]
+Question: In « Cyberpunk 2077 », da cosa viene salvato V quando Dex cerca di attentare alla sua vita ?
+A > Engramma *
+B > Scudo
+C > Casco
+D > Siepe
+Anecdote: « Cyberpunk 2077 » è un videogioco d'azione-RPG sviluppato da CD Projekt RED, ispirato al gioco di ruolo da tavolo « Cyberpunk 2020 ».
+
+[3 - Débutant]
+Question: In « World of Warcraft », quale classe può trasformarsi in un orso e in un felino ?
+A > Druido *
+B > Sciamano
+C > cacciatore
+D > paladino
+Anecdote: WoW si svolge ad Azeroth, quasi quattro anni dopo gli eventi del finale precedente, « The Frozen Throne ».
+
+[4 - Débutant]
+Question: In « Minecraft », quanti blocchi di lana valgono per tosare una pecora con le cesoie ?
+A > Due *
+B > Tre
+C > Quattro
+D > Cinque
+Anecdote: Questo videogioco di tipo avventura sandbox è stato sviluppato dallo svedese Markus Persson, alias Notch, poi da Mojang Studios.
+
+[5 - Débutant]
+Question: Qual è il nome della prima reliquia cercata nel primo « Tomb Raider » ?
+A > Discendente degli Atlantidei *
+B > Maschera di Tornarsuk
+C > Mano di Rathmore
+D > Pugnale di Xian
+Anecdote: La serie è stata inizialmente sviluppata da Core Design, che ha prodotto sei episodi, prima di essere rilevata nel 2003 da Crystal Dynamics.
+
+[6 - Débutant]
+Question: Quale di questi Golem non si trova nel gioco « Diablo III » ?
+A > Golem di fulmini *
+B > golem di fuoco
+C > Golem di sangue
+D > Golem di argilla
+Anecdote: In un immaginario universo fantasy medievale, il giocatore può diventare uno stregone, un barbaro, uno stregone, un cacciatore di demoni o un monaco.
+
+[7 - Débutant]
+Question: Nella serie « Crash Bandicoot », come si chiama il creatore di Crash ?
+A > neo-corteccia *
+B > Squartatore
+C > aku aku
+D > N. Tropia
+Anecdote: Crash Bandicoot è una serie di videogiochi platform creati da Andy Gavin e Jason Rubin, iniziata nel 1996 su PlayStation.
+
+[8 - Débutant]
+Question: In « Left 4 Dead 2 », quali infetti possono attaccarsi ai sopravvissuti per guidarli ?
+A > Il fantino *
+B > Il fumatore
+C > Il cacciatore
+D > La strega
+Anecdote: Abbreviato L4D2, « Left 4 Dead 2 » è un gioco sparatutto in prima persona sviluppato da Valve Corporation e pubblicato nel novembre 2009.
+
+[9 - Débutant]
+Question: Nella serie « Hitman », qual è l'arma preferita dell'Agente 47 ?
+A > filo di pianoforte *
+B > Colt 1911
+C > SC-20K
+D > Pugnale
+Anecdote: Il gioco presenta l'Agente 47, un assassino geneticamente modificato che lavora per l'Agenzia, inviato in tutto il mondo.
+
+[10 - Débutant]
+Question: In « Life is Strange », chi era l'amica di Chloe quando Maxine era a Seattle ?
+A > Rachele *
+B > Gioia
+C > labirinto
+D > Marco
+Anecdote: « Life is Strange » è una serie di cinque videogiochi di avventura grafica a episodi in vista obiettiva, vicini al film interattivo.
+
+[11 - Confirmé]
+Question: Durante lo speedrunning « Super Mario 64 », quale glitch devi sapere come sfruttare ?
+A > BLJ *
+B > GGG
+C > LMB
+D > BMG
+Anecdote: « Super Mario 64 » è il primo gioco della serie ad essere completamente in 3D in tempo reale e come tale offre completa libertà di movimento.
+
+[12 - Confirmé]
+Question: In « The Legend of Zelda: Breath of the Wild », quale glitch si verifica su una creatura attivata ?
+A > salto lunare *
+B > Enorme salto
+C > Salto all'infinito
+D > Salto nello spazio
+Anecdote: « Breath of the Wild » propone di incarnare Link, amnesia, risvegliato dopo cento anni di sonno da una voce misteriosa.
+
+[13 - Confirmé]
+Question: In « Rainbow Six: Siege », chi si alza da solo senza punti ferita ?
+A > Zofia *
+B > Documento
+C > Torre
+D > Montagna
+Anecdote: In questo gioco di tiro tattico, il giocatore incarna diversi agenti di diverse unità di forze speciali e gruppi di intervento.
+
+[14 - Confirmé]
+Question: Nel gioco « Starcraft 2 » sono presenti Terrans, Protoss e quale altra razza ?
+A > zerg *
+B > zax
+C > zifi
+D > zotrico
+Anecdote: « StarCraft 2 » è diviso in tre parti : il gioco base e due espansioni chiamate « Heart of the Swarm » e « Legacy of the Void ».
+
+[15 - Confirmé]
+Question: In « Grand Theft Auto V », qual è la razza di Chop, il cane di Franklin ?
+A > rottweiler *
+B > Dobermann
+C > pitbull
+D > Bullo americano
+Anecdote: Questo episodio è ambientato nello stato immaginario di San Andreas nel sud della California, la cui storia per giocatore singolo segue tre diversi protagonisti.
+
+[16 - Confirmé]
+Question: In « Borderlands 2 », di Gearbox Software, in quale città si trova il bar di Moxxi ?
+A > Santuario *
+B > Tre Corni
+C > La polvere
+D > Lynchwood
+Anecdote: In « Borderlands », Sanctuary è l'ultima città libera di Pandora e la capitale del movimento di resistenza Scarlet Raider.
+
+[17 - Confirmé]
+Question: Qual è il primo boss incontrato nel gioco di ruolo d'azione « Elden Ring » ?
+A > Prole innestata *
+B > Chimera Leonina
+C > Margherita caduta
+D > Godrick cenere
+Anecdote: Il gioco ha ricevuto un'eccellente accoglienza di critica e commerciale, vincendo numerosi premi Videogioco dell'anno 2022.
+
+[18 - Confirmé]
+Question: Di che colore è Dominus Ghaul nel gioco « Destiny 2 » ?
+A > Bianco *
+B > Blu
+C > Rosso
+D > Nero
+Anecdote: Le azioni dei giocatori hanno un impatto, creando anche eventi che nemmeno gli sviluppatori avevano pianificato.
+
+[19 - Confirmé]
+Question: Qual è il primo boss incontrato in « Metal Gear Solid 2: Sons of Liberty » ?
+A > Olga *
+B > vampiro
+C > Ricchezza
+D > maria
+Anecdote: « Sons of Liberty » (2001) è stato un successo di critica e di pubblico, con oltre sette milioni di copie del gioco vendute in tutto il mondo.
+
+[20 - Confirmé]
+Question: In « Unreal Tournament 3 », qual è il fuoco secondario del fucile elettrico ?
+A > Sfera al plasma *
+B > Raggio laser
+C > Missile guidato
+D > Miniera di prossimità
+Anecdote: Sebbene il gioco per giocatore singolo sia oggetto di particolare attenzione da parte degli sviluppatori, l'interesse principale risiede nei giochi online.
+
+[21 - Expert]
+Question: Che tipo di bug del videogioco può far passare il tuo personaggio attraverso un muro ?
+A > Collisione *
+B > Trama
+C > bambola di pezza
+D > Hitbox
+Anecdote: Le collisioni sono un aspetto fondamentale di qualsiasi gioco d'azione o di animazione in generale, la cui gestione si basa sulle funzioni.
+
+[22 - Expert]
+Question: Di cosa sono fatte le superfici visualizzate dalla rasterizzazione da parte di un motore grafico ?
+A > Triangoli *
+B > vertice
+C > Piazze
+D > Sprite
+Anecdote: In questo caso, la scheda grafica fa subire ai triangoli varie trasformazioni geometriche per proiettarli sullo schermo.
+
+[23 - Expert]
+Question: In « Gamedec », qual è il nome del secondo videogioco in cui devi indagare ?
+A > Tempo di raccolta *
+B > Contorto e pervertito
+C > Spiaggia del Paradiso
+D > Asse Mundi
+Anecdote: Esplora un altro mondo virtuale di « Gamedec », uno dei mondi virtuali disponibili in questo gioco di ruolo cyberpunk adattivo.
+
+[24 - Expert]
+Question: Quale di questi nomi non è quello di un personaggio di « Quake III Arena » ?
+A > esplosione *
+B > cacciatore
+C > Destino
+D > Angelo
+Anecdote: « Quake III Arena » è un videogioco sparatutto in prima persona sviluppato da id Software e pubblicato da Activision per PC nel 1999.
+
+[25 - Expert]
+Question: In « Red Dead Redemption II », qual è la banda rivale di Dutch Van Der Linde ?
+A > O'Driscolls *
+B > Anderson ragazzi
+C > Gente della notte
+D > Banda di Jack Hall
+Anecdote: « Red Dead Redemption II » è il gioco più preordinato della storia su PlayStation Network e sul sito web della Fnac.
+
+[26 - Expert]
+Question: Chi ha fondato Rapture Industries, nella serie « Bioshock » ?
+A > andrew ryan *
+B > Franco Fontaine
+C > SanderCohen
+D > JS Steinman
+Anecdote: BioShock è un videogioco sparatutto in prima persona sviluppato da 2K Boston/2K Australia e progettato da Ken Levine.
+
+[27 - Expert]
+Question: Nella serie « Tekken », chi pratica lo Zui Quan, la boxe degli ubriachi ?
+A > Lei Wu lungo *
+B > Leroy Smith
+C > Katarina Alves
+D > Asuka Kazama
+Anecdote: Apparso nel 1994, « Tekken » è stato tradizionalmente sviluppato da Namco per macchine arcade poi adattato alle console domestiche.
+
+[28 - Expert]
+Question: Qual è il nome del personaggio principale interpretato nella serie di giochi « Portal » ?
+A > chel *
+B > michele
+C > Conchiglia
+D > Michele
+Anecdote: Il gioco consiste in una successione di percorsi che il giocatore deve attraversare teletrasportando il proprio personaggio o gli oggetti tramite un'arma.
+
+[29 - Expert]
+Question: In « Oddworld : L'Odyssée d'Abe », quale frase non dicono mai gli Slig ?
+A > Lavoro! *
+B > Attenzione!
+C > Qui ragazzo!
+D > Congelare!
+Anecdote: Il gioco è incentrato sull'avventura di Abe, uno schiavo Mudokon che lavora a RuptureFarms, macello e fabbrica di carne su Oddworld.
+
+[30 - Expert]
+Question: In « Rollerdrome », quando esplode lo scudo di una Warhead se colpito ?
+A > Sempre *
+B > Mai
+C > La prima volta
+D > Una volta
+Anecdote: In questo gioco, i giocatori prendono il controllo di Kara Hassan, una partecipante a uno sport mortale noto come Rollerdrome.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Tot welke geheime organisatie behoort Sam Fisher in de « Splinter Cell »-serie ?
+A > Echelon 3 *
+B > Echelon 2
+C > Echelon 1
+D > Echelon 0
+Anecdote: De naam van de serie is verdeeld in twee delen : Tom Clancy, Amerikaanse romanschrijver en scenarioschrijver, en Splinter Cell, dissidente cel.
+
+[2 - Débutant]
+Question: Waardoor wordt V in « Cyberpunk 2077 » gered als Dex een poging tot leven probeert te wagen ?
+A > Engram *
+B > Schild
+C > Helm
+D > Heggenschaar
+Anecdote: « Cyberpunk 2077 » is een actie-RPG-videogame ontwikkeld door CD Projekt RED, geïnspireerd door « Cyberpunk 2020 » rollenspel op tafel.
+
+[3 - Débutant]
+Question: Welke klasse kan in « World of Warcraft » transformeren in een beer en een katachtige ?
+A > Druïde *
+B > Sjamaan
+C > Jager
+D > paladijn
+Anecdote: WoW speelt zich af in Azeroth, bijna vier jaar na de gebeurtenissen van het vorige einde, « The Frozen Throne ».
+
+[4 - Débutant]
+Question: In « Minecraft », hoeveel blokken wol is het waard om een schaap met een schaar te scheren ?
+A > Twee *
+B > Drie
+C > Vier
+D > Vijf
+Anecdote: Deze videogame van het sandbox-avontuurtype is ontwikkeld door de Zweed Markus Persson, alias Notch, en vervolgens door Mojang Studios.
+
+[5 - Débutant]
+Question: Wat is de naam van het eerste gezochte relikwie in de eerste « Tomb Raider » ?
+A > Telg van de Atlantiërs *
+B > Masker van Tornarsuk
+C > Hand van Rathmore
+D > Dolk van Xian
+Anecdote: De serie is in eerste instantie ontwikkeld door Core Design, dat zes afleveringen produceerde, voordat het in 2003 werd overgenomen door Crystal Dynamics.
+
+[6 - Débutant]
+Question: Welke van deze Golems is niet te vinden in het spel « Diablo III » ?
+A > Bliksemgolem *
+B > vuurgolem
+C > Bloedgolem
+D > Kleigolem
+Anecdote: In een denkbeeldig middeleeuws-fantasie-universum kan de speler een tovenaar, barbaar, toverdokter, demonenjager of monnik worden.
+
+[7 - Débutant]
+Question: Wat is de naam van de maker van Crash in de « Crash Bandicoot »-serie ?
+A > neocortex *
+B > Ripper Roe
+C > aku aku
+D > N. Tropy
+Anecdote: Crash Bandicoot is een serie platformvideogames gemaakt door Andy Gavin en Jason Rubin en begon in 1996 op PlayStation.
+
+[8 - Débutant]
+Question: Welke geïnfecteerden kunnen zich in « Left 4 Dead 2 » vastklampen aan overlevenden om ze te leiden ?
+A > De jockey *
+B > De roker
+C > De Jager
+D > De heks
+Anecdote: « Left 4 Dead 2 », afgekort als L4D2, is een first-person shooter-game ontwikkeld door Valve Corporation en uitgebracht in november 2009.
+
+[9 - Débutant]
+Question: Wat is het favoriete wapen van Agent 47 in de « Hitman »-serie ?
+A > pianosnaar *
+B > Veulen 1911
+C > SC-20K
+D > Dolk
+Anecdote: De game bevat Agent 47, een genetisch gemodificeerde huurmoordenaar die voor de Agency werkt en de hele wereld over is gestuurd.
+
+[10 - Débutant]
+Question: Wie was Chloe's vriendin in « Life is Strange » toen Maxine in Seattle was ?
+A > Rachel *
+B > Joyce
+C > warren
+D > Markeer
+Anecdote: « Life is Strange » is een serie van vijf episodische grafische avontuurlijke videogames in objectieve weergave, dicht bij de interactieve film.
+
+[11 - Confirmé]
+Question: Wanneer je « Super Mario 64 » snel uitvoert, welke storing moet je dan weten te misbruiken ?
+A > BLJ *
+B > GVR
+C > LB
+D > BMG
+Anecdote: « Super Mario 64 » is de eerste game in de serie die volledig real-time 3D is en als zodanig volledige bewegingsvrijheid biedt.
+
+[12 - Confirmé]
+Question: Welke glitch speelt er in « The Legend of Zelda: Breath of the Wild » op een geactiveerd wezen ?
+A > maansprong *
+B > Enorme sprong
+C > Oneindige sprong
+D > Ruimtesprong
+Anecdote: « Breath of the Wild » stelt voor om Link te belichamen, geheugenverlies, na honderd jaar slaap gewekt door een mysterieuze stem.
+
+[13 - Confirmé]
+Question: Wie staat er in « Rainbow Six: Siege » alleen op zonder levenspunten ?
+A > Zofia *
+B > Documenteren
+C > Roek
+D > Berg
+Anecdote: In dit tactische schietspel belichaamt de speler verschillende agenten van verschillende speciale eenheden en interventiegroepen.
+
+[14 - Confirmé]
+Question: In het spel « Starcraft 2 » zijn Terrans, Protoss en welk ander ras aanwezig ?
+A > zerg *
+B > zarx
+C > Zyphs
+D > zotrisch
+Anecdote: « StarCraft 2 » bestaat uit drie delen : het basisspel en twee uitbreidingen genaamd « Heart of the Swarm » en « Legacy of the Void ».
+
+[15 - Confirmé]
+Question: Wat is het ras van Chop, de hond van Franklin in « Grand Theft Auto V » ?
+A > Rottweiler *
+B > Dobermann
+C > pitbull
+D > Amerikaanse pestkop
+Anecdote: Deze aflevering speelt zich af in de fictieve staat San Andreas in Zuid-Californië, wiens verhaal voor één speler drie verschillende hoofdrolspelers volgt.
+
+[16 - Confirmé]
+Question: In « Borderlands 2 », van Gearbox Software, in welke stad bevindt zich Moxxi's bar ?
+A > Heiligdom *
+B > Drie Hoorns
+C > Het stof
+D > Lynchwood
+Anecdote: In « Borderlands » is Sanctuary de laatste vrije stad van Pandora en de hoofdstad van de Scarlet Raider-verzetsbeweging.
+
+[17 - Confirmé]
+Question: Wat is de eerste baas die je tegenkomt in de actie-RPG-game « Elden Ring » ?
+A > Nakomelingen geënt *
+B > Leonine Chimaera
+C > Gevallen Margit
+D > Godrick Ash
+Anecdote: De game werd uitstekend kritisch en commercieel onthaald en won meerdere prijzen voor Videogame van het jaar 2022.
+
+[18 - Confirmé]
+Question: Welke kleur heeft Dominus Ghaul in het spel « Destiny 2 » ?
+A > Wit *
+B > Blauw
+C > rood
+D > Zwart
+Anecdote: Acties van spelers hebben een impact, zelfs het creëren van evenementen die zelfs de ontwikkelaars niet hadden gepland.
+
+[19 - Confirmé]
+Question: Wat is de eerste baas die je tegenkomt in « Metal Gear Solid 2: Sons of Liberty » ?
+A > Olga *
+B > vampier
+C > Rijkdom
+D > maria
+Anecdote: « Sons of Liberty » (2001) was een kritisch en publiek succes, met wereldwijd meer dan zeven miljoen verkochte exemplaren van het spel.
+
+[20 - Confirmé]
+Question: Wat is het secundaire vuur van de Shock Rifle in « Unreal Tournament 3 » ?
+A > Plasmabal *
+B > Laserstraal
+C > Geleide raket
+D > Nabijheid van mij
+Anecdote: Hoewel de game voor één speler het onderwerp is van speciale aandacht van de ontwikkelaars, ligt de belangrijkste interesse in de online games.
+
+[21 - Expert]
+Question: Welk type bug in een videogame kan je personage door een muur laten lopen ?
+A > Botsing *
+B > Textuur
+C > lappenpop
+D > Hitboxen
+Anecdote: Botsingen zijn een fundamenteel aspect van elk actie- of animatiespel in het algemeen, waarvan het beheer is gebaseerd op functies.
+
+[22 - Expert]
+Question: Waar zijn de oppervlakken die worden weergegeven door rastering door een grafische engine van gemaakt ?
+A > Driehoeken *
+B > hoekpunt
+C > Pleinen
+D > Sprietjes
+Anecdote: In dit geval zorgt de grafische kaart ervoor dat de driehoeken verschillende geometrische transformaties ondergaan om ze op het scherm te projecteren.
+
+[23 - Expert]
+Question: Hoe heet in « Gamedec » de tweede videogame waarin je moet onderzoeken ?
+A > Oogsttijd *
+B > Verdraaid en Pervers
+C > Paradijsstrand
+D > Axis Mundi
+Anecdote: Verken een andere virtuele wereld van « Gamedec », een van de virtuele werelden die beschikbaar zijn in deze adaptieve cyberpunk-RPG.
+
+[24 - Expert]
+Question: Welke van deze namen is niet die van een personage uit « Quake III Arena » ?
+A > ontploffing *
+B > Jager
+C > Doom
+D > Engel
+Anecdote: « Quake III Arena » is een first-person shooter-videogame ontwikkeld door id Software en uitgegeven door Activision voor pc in 1999.
+
+[25 - Expert]
+Question: Wat is de rivaliserende bende van de Nederlandse Van Der Linde in « Red Dead Redemption II » ?
+A > O'Driscolls *
+B > Anderson Jongens
+C > Mensen van de Nacht
+D > Jack Hall-band
+Anecdote: « Red Dead Redemption II » is de meest vooruitbestelde game in de geschiedenis op PlayStation Network en op de Fnac-website.
+
+[26 - Expert]
+Question: Wie heeft Rapture Industries opgericht, in de « Bioshock »-serie ?
+A > andre ryan *
+B > Frank Fontaine
+C > Sander Cohe
+D > JS Steinman
+Anecdote: BioShock is een first-person shooter-videogame ontwikkeld door 2K Boston/2K Australia en ontworpen door Ken Levine.
+
+[27 - Expert]
+Question: Wie beoefent in de « Tekken »-serie Zui Quan, dronkenmansboksen ?
+A > Lei Wu Lang *
+B > Leroy Smit
+C > Katarina Alves
+D > Asuka Kazama
+Anecdote: « Tekken » verscheen in 1994 en werd van oudsher ontwikkeld door Namco voor arcade-machines en vervolgens aangepast aan thuisconsoles.
+
+[28 - Expert]
+Question: Wat is de naam van het hoofdpersonage dat wordt gespeeld in de « Portal »-gameserie ?
+A > chel *
+B > michel
+C > Schelp
+D > Michaël
+Anecdote: Het spel bestaat uit een opeenvolging van banen die de speler moet oversteken door zijn personage of objecten via een wapen te teleporteren.
+
+[29 - Expert]
+Question: Welke zin zeggen de Sligs nooit in « Oddworld : L'Odyssée d'Abe » ?
+A > Werk! *
+B > Pas op!
+C > Hier jongen!
+D > Bevriezen!
+Anecdote: De game draait om het avontuur van Abe, een Mudokon-slaaf die werkt bij RuptureFarms, slachthuis en vleesfabriek op Oddworld.
+
+[30 - Expert]
+Question: Wanneer gaat in « Rollerdrome » het schild van een kernkop af als het geraakt wordt ?
+A > Altijd *
+B > Nooit
+C > De eerste keer
+D > Een keer
+Anecdote: In dit spel nemen spelers de controle over Kara Hassan, een deelnemer aan een dodelijke sport die bekend staat als Rollerdrome.
+
+* = Bonne réponse

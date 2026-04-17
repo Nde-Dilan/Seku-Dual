@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Chez McDo
+** [ Chaîne de restauration rapide par excellence ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Par quel homme d'affaires américain la chaîne McDonald's fut-elle créée en 1952 ?
+A > Ray Kroc *
+B > Steve Easterbrook
+C > Richard Linklater
+D > Éric Schlosser
+Anecdote: Auparavant, Ray Kroc achètera les droits à une petite chaîne de hamburgers exploitée depuis 1937 par Richard et Maurice McDonald.
+
+[2 - Débutant]
+Question: Combien de clients la chaîne McDonald's sert-elle chaque jour en moyenne dans le monde ?
+A > 69 millions *
+B > 54 millions
+C > 47 millions
+D > 33 millions
+Anecdote: McDonald's serait de par ces statistiques la plus grande chaîne de restauration rapide au monde en nombre de repas servis.
+
+[3 - Débutant]
+Question: Quel célèbre hamburger, similaire au Big Boy, sera mis en vente dès 1968 chez McDonald's ?
+A > Big Mac *
+B > Big Tasty
+C > Big Fish
+D > Big Chiken
+Anecdote: Cette marque et le sandwich attaché ont été créés par Jim Delligatti, l'un des premiers franchisés de Ray Kroc.
+
+[4 - Débutant]
+Question: Quel menu alimentaire pour enfants est vendu par la chaîne McDonald's depuis 1979 ?
+A > Happy Meal *
+B > Mac Box
+C > Giant Kids
+D > Magic Box
+Anecdote: Le Happy Meal se présente dans une boîte fantaisiste, le plus souvent accompagné d'un jouet thématique en édition limitée.
+
+[5 - Débutant]
+Question: Quel fut le premier produit McDonald's conçu à base de volaille ?
+A > McChicken *
+B > Big Tasty
+C > Happy Meal
+D > Big Mac
+Anecdote: Il ne se vendra pas et sera retiré des menus, avant d'être relancé plus tard, après les Chicken McNuggets, sans faillir.
+
+[6 - Débutant]
+Question: Chez McDonald's, quel service permet d'être servi tout en restant dans sa voiture ?
+A > McDrive *
+B > McCar
+C > McFast
+D > McSpeed
+Anecdote: Initialement proposé dans le cadre de la restauration rapide, ce service est désigné par drive ou drive-in en Belgique et en France.
+
+[7 - Débutant]
+Question: Quelle sauce spécifique retrouve-t-on dans le Big Mac de chez McDonald's ?
+A > Sauce Mac *
+B > Sauce tartare
+C > Sauce Tasty
+D > Sauce McChicken
+Anecdote: Tous les sandwiches sont condimentés de la couronne du pain au talon du pain (partie inférieure), sauf le Big Mac.
+
+[8 - Débutant]
+Question: Quel nom Jim Schindler a-t-il donné au logo McDonald's créé en 1962 ?
+A > Arches dorées *
+B > Big M
+C > Double boucle
+D > McRing
+Anecdote: Il s'inspire des deux arches jaunes de la façade du tout premier restaurant McDonald's réalisé par l'architecte Stanley Meston.
+
+[9 - Débutant]
+Question: Comment se prénomme le personnage habillé en clown de chez McDonald's ?
+A > Ronald *
+B > Diego
+C > Billy
+D > Harold
+Anecdote: Aujourd'hui, avec le Marlboro Man et Géant Vert, Ronald McDonald est l'une des trois icônes publicitaires les plus connues au monde.
+
+[10 - Débutant]
+Question: Que produisaient les machines que vendait initialement Ray Kroc ?
+A > Milk-shakes *
+B > Café
+C > Compotes
+D > Gâteaux
+Anecdote: En prospection pour vendre ses machines, Ray Kroc fut fasciné en apprenant la rentabilité extraordinaire et la popularité des frères.
+
+[11 - Confirmé]
+Question: Dans quel pays fut ouvert le premier McDonald's situé en dehors des États-Unis ?
+A > Canada *
+B > Pays-Bas
+C > Costa Rica
+D > Allemagne
+Anecdote: Le projet d'établissement, pour la chaîne, s'ouvre dans un bâtiment en propre, avec un toit à mansarde et des places à l'intérieur.
+
+[12 - Confirmé]
+Question: Qui fut brûlée au troisième degré en 1992 par un café à emporter acheté chez McDonald's ?
+A > Stella Liebeck *
+B > Sarah Whitten
+C > Alisson Goldwin
+D > Liz Clarke
+Anecdote: Le procès Liebeck contre McDonald's est un procès souvent mentionné dans les débats sur la réforme du droit des délits civils.
+
+[13 - Confirmé]
+Question: Combien de places assises proposait le McDonald's éphémère des JO de Londres ?
+A > 1 500 *
+B > 1 300
+C > 1 100
+D > 900
+Anecdote: Ce restaurant olympique, construit uniquement pour l'occasion, restera en service six semaines avant d'être démonté par la suite.
+
+[14 - Confirmé]
+Question: Dans quel pays s'est ouvert le premier restaurant McDonald's en Europe ?
+A > Pays-Bas *
+B > Allemagne
+C > France
+D > Belgique
+Anecdote: En Europe, le premier restaurant du nom s'est ouvert à Zaandam (Amsterdam) le 20 août 1971 (le premier franchisé étant Ahold).
+
+[15 - Confirmé]
+Question: Quel ratio d'employés américains ont travaillé au moins une fois chez McDonald's ?
+A > Un sur huit *
+B > Un sur dix
+C > Un sur douze
+D > Un sur six
+Anecdote: Dans tous les pays où McDonald's est établi, il dispose du plus grand nombre d'établissements de restauration rapide.
+
+[16 - Confirmé]
+Question: Quelle entreprise est le fournisseur historique de frites chez McDonald's ?
+A > McCain *
+B > Lutosa
+C > Intersnack
+D > Flodor
+Anecdote: La société McCain Foods, entreprise privée au Canada, emploie 20 000 personnes dans ses 55 usines à travers le monde.
+
+[17 - Confirmé]
+Question: Quel mot dérivé de McDonald's est utilisé pour parler des emplois difficiles et mal payés ?
+A > McJob *
+B > McPay
+C > McHard
+D > McMoney
+Anecdote: Le terme s'applique aux emplois peu qualifiés qui ne requièrent pas de formation et où les activités sont strictement régulées.
+
+[18 - Confirmé]
+Question: Combien de repas McDonald's sont servis en moyenne chaque jour en France ?
+A > 1,8 million *
+B > 1,6 million
+C > 1,4 million
+D > 1,2 million
+Anecdote: La France est l'un des marchés les plus dynamiques : en 2003, le chiffre d'affaire de McDonald's France a progressé de 10 %.
+
+[19 - Confirmé]
+Question: Quel militant paysan français a démonté illégalement un établissement McDonald's ?
+A > José Bové *
+B > Yannick Jadot
+C > Pascal Durand
+D > David Cormand
+Anecdote: Il souhaitait alerter l'opinion publique sur les mesures restrictives des États-Unis envers des produits agroalimentaires français.
+
+[20 - Confirmé]
+Question: Quel acteur tient le rôle principal du film « Le Fondateur », sorti en 2016 ?
+A > Michael Keaton *
+B > Robert de Niro
+C > Al Pacino
+D > Will Smith
+Anecdote: Le scénario de Robert Siegel a été classé parmi les meilleurs scénarios de 2014 en attente de production.
+
+[21 - Expert]
+Question: Qui fut en 1953 le premier franchisé par les frères McDonald ?
+A > Neil Fox *
+B > Tim Hortons
+C > Jamie Oliver
+D > Michael Augustin
+Anecdote: Chaque restaurant rapide McDonald's est exploité par un réseau commercial, par un affilié ou par la société elle-même.
+
+[22 - Expert]
+Question: Dans quelle ville l'un des plus imposants McDonald's a-t-il ouvert en 1990 ?
+A > Moscou *
+B > Pékin
+C > Bruxelles
+D > Montréal
+Anecdote: Pour compenser les problèmes d'approvisionnement russes, la société créa sa propre chaîne de production, y compris les fermes.
+
+[23 - Expert]
+Question: Qui a publié « Fast Food Nation »,  un livre critique sur McDonald's en particulier ?
+A > Eric Schlosser *
+B > Robert Parry
+C > Mark Curtis
+D > John Stossel
+Anecdote: Le journaliste d'investigation Eric Schlosser a étudié l'impact local et mondial de l'industrie américaine de la restauration rapide.
+
+[24 - Expert]
+Question: Combien de temps faut-il à McDonald's pour ouvrir un nouveau restaurant ?
+A > 17 semaines *
+B > 13 semaines
+C > 21 semaines
+D > 25 semaines
+Anecdote: Le record est de douze semaines (avenue Alexandre Marqui à Lourdes) entre le début des travaux et l'ouverture du restaurant.
+
+[25 - Expert]
+Question: Dans un documentaire, qui n'a mangé que du McDonald's durant trente jours ?
+A > Morgan Spurlock *
+B > Stephen Evans
+C > Sean Rossman
+D > Edouard Caupeil
+Anecdote: Le film vise à dénoncer les effets néfastes de la restauration rapide, dont l'obésité et des problèmes de foie (Spurlock prendra 11 kilos).
+
+[26 - Expert]
+Question: Quel burger de chez McDonald's est apprécié par les marocains pour ses épices ?
+A > McArabia *
+B > McSpicy
+C > McMoroco
+D > McMorning
+Anecdote: Le McArabia fait 566 Kcal (2370 kJ) répartis dans la manière suivante : 50g de glucide, 30g de lipide et 24g de protéine.
+
+[27 - Expert]
+Question: Quelle entreprise est le fournisseur historique de volailles chez McDonald's ?
+A > Cargill *
+B > Tyson
+C > Hormel
+D > Olymel
+Anecdote: Depuis 2008, Cargill, basée dans le Minnesota, est la plus importante société non cotée des États-Unis devant Koch Industries.
+
+[28 - Expert]
+Question: Qui a tué 21 personnes dans un McDonald's le 18 juillet 1984 ?
+A > James Huberty *
+B > Stephen Paddock
+C > Omar Mateen
+D > Dylann Roof
+Anecdote: Un homme de 41 ans, James Huberty, entra dans un établissement McDonald's à San Ysidro, Californie, avec une arme à feu.
+
+[29 - Expert]
+Question: Quel additif alimentaire fut ajouté à la viande chez McDonald's jusqu'en 2015 ?
+A > Pink slime *
+B > Broméline
+C > Tylosine
+D > Polysorbate
+Anecdote: Le pink slime se compose de morceaux de boeuf haché finement déchiquetés, de tendons, de graisse et de tissus conjonctifs.
+
+[30 - Expert]
+Question: En quelle année fut créée la Fondation Ronald McDonald ?
+A > 1994 *
+B > 1984
+C > 2004
+D > 2014
+Anecdote: Sous l'égide de la Fondation de France, cette fondation agit pour le bien-être des enfants hospitalisés et de leur famille.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: By which businessman was the McDonald's chain created in 1952 ?
+A > Ray Kroc *
+B > Steve Easterbrook
+C > Richard Linklater
+D > Eric Schlosser
+Anecdote: Previously, Ray Kroc would buy the rights to a small hamburger chain operated since 1937 by Richard and Maurice McDonald.
+
+[2 - Débutant]
+Question: How many customers does the McDonald's chain serve on average each day around the world ?
+A > 69 million *
+B > 54 million
+C > 47 million
+D > 33 million
+Anecdote: According to these statistics, McDonald's would be the largest fast food chain in the world in terms of the number of meals served.
+
+[3 - Débutant]
+Question: Which famous hamburger, similar to the Big Boy, will be on sale in 1968 at McDonald's ?
+A > Big Mac *
+B > Big Tasty
+C > Big Fish
+D > Big Chiken
+Anecdote: This brand and the attached sandwich were created by Jim Delligatti, one of Ray Kroc's first franchisees.
+
+[4 - Débutant]
+Question: What children's food menu has been sold by the McDonald's chain since 1979 ?
+A > Happy Meal *
+B > Mac Box
+C > Giant Kids
+D > Magic Box
+Anecdote: The Happy Meal comes in a whimsical box, usually accompanied by a limited edition themed toy.
+
+[5 - Débutant]
+Question: What was the first McDonald's product made from poultry ?
+A > McChicken *
+B > Big Tasty
+C > Happy Meal
+D > Big Mac
+Anecdote: It will not sell and will be taken off the menus, before being relaunched later, after the Chicken McNuggets, without fail.
+
+[6 - Débutant]
+Question: At McDonald's, what service allows you to be served while remaining in your car ?
+A > McDrive *
+B > McCar
+C > McFast
+D > McSpeed
+Anecdote: Initially offered as part of fast food, this service is referred to as drive or drive-in in Belgium and France.
+
+[7 - Débutant]
+Question: What specific sauce do we find in the Big Mac at McDonald's ?
+A > Mac Sauce *
+B > Tartar sauce
+C > Tasty Sauce
+D > McChicken Sauce
+Anecdote: All sandwiches are seasoned from the crown of the bread to the heel of the bread (bottom part), except the Big Mac.
+
+[8 - Débutant]
+Question: What name did Jim Schindler give to the McDonald's logo created in 1962 ?
+A > Golden arches *
+B > Big M
+C > Double loop
+D > McRing
+Anecdote: It is inspired by the two yellow arches on the facade of the very first McDonald's restaurant designed by architect Stanley Meston.
+
+[9 - Débutant]
+Question: What is the name of the character dressed as a clown from McDonald's ?
+A > Ronald *
+B > Diego
+C > Billy
+D > Harold
+Anecdote: Today, along with the Marlboro Man and Green Giant, Ronald McDonald is one of the three most famous advertising icons in the world.
+
+[10 - Débutant]
+Question: What did the machines that Ray Kroc initially sold produced ?
+A > Milk shakes *
+B > Coffee
+C > Compotes
+D > Cakes
+Anecdote: In prospecting to sell his machines, Ray Kroc was fascinated by learning of the extraordinary profitability and popularity of the brothers.
+
+[11 - Confirmé]
+Question: In which country was the first McDonald's located outside the United States opened ?
+A > Canada *
+B > Netherlands
+C > Costa Rica
+D > Germany
+Anecdote: The establishment project, for the chain, opens in a building of its own, with a mansard roof and seats inside.
+
+[12 - Confirmé]
+Question: Who was burned in the third degree in 1992 by a take-out coffee bought at McDonald's ?
+A > Stella Liebeck *
+B > Sarah Whitten
+C > Alisson Goldwin
+D > Liz Clarke
+Anecdote: The Liebeck lawsuit against McDonald's is a lawsuit often mentioned in debates on tort law reform.
+
+[13 - Confirmé]
+Question: How many seats did the ephemeral McDonald's for the London Olympics offer ?
+A > 1,500 *
+B > 1,300
+C > 1,100
+D > 900
+Anecdote: This restaurant, built only for the occasion, will remain in service for six weeks before being subsequently dismantled.
+
+[14 - Confirmé]
+Question: In which country did the first McDonald's restaurant in Europe open ?
+A > Netherlands *
+B > Germany
+C > France
+D > Belgium
+Anecdote: In Europe, the first restaurant of the name opened in Zaandam (Amsterdam) on August 20, 1971 (the first franchisee being Ahold).
+
+[15 - Confirmé]
+Question: How many American employees have worked at McDonald's at least once in their life ?
+A > One in eight *
+B > One in ten
+C > One in twelve
+D > One in six
+Anecdote: In all of the countries where McDonald's is established, it has the highest number of fast food outlets.
+
+[16 - Confirmé]
+Question: Which company is the historic supplier of fries to McDonald's ?
+A > McCain *
+B > Lutosa
+C > Intersnack
+D > Flodor
+Anecdote: McCain Foods, a privately held company in Canada, employs 20,000 people in its 55 plants around the world.
+
+[17 - Confirmé]
+Question: What McDonald's derivative word is used to refer to tough, low-paying jobs ?
+A > McJob *
+B > McPay
+C > McHard
+D > McMoney
+Anecdote: The term applies to low-skilled jobs that do not require training and where activities are strictly regulated.
+
+[18 - Confirmé]
+Question: How many McDonald's meals are served on average each day in France ?
+A > 1.8 million *
+B > 1.6 million
+C > 1.4 million
+D > 1.2 million
+Anecdote: France is one of the most dynamic markets : in 2003, McDonald's France turnover increased by 10%.
+
+[19 - Confirmé]
+Question: Which French peasant activist illegally dismantled a McDonald's establishment ?
+A > José Bové *
+B > Yannick Jadot
+C > Pascal Durand
+D > David Cormand
+Anecdote: He wished to alert public opinion to the restrictive measures of the United States towards French agri-food products.
+
+[20 - Confirmé]
+Question: Who is the main actor in the film « The Founder », released in 2016 ?
+A > Michael Keaton *
+B > Robert de Niro
+C > Al Pacino
+D > Will Smith
+Anecdote: Robert Siegel's screenplay was rated one of the best screenplays of 2014 pending production.
+
+[21 - Expert]
+Question: Who was in 1953 the first franchisee by the McDonald brothers ?
+A > Neil Fox *
+B > Tim Hortons
+C > Jamie Oliver
+D > Michael Augustin
+Anecdote: Each McDonald's fast food restaurant is operated by a commercial network, by an affiliate or by the company itself.
+
+[22 - Expert]
+Question: In which city did one of the largest McDonald's open in 1990 ?
+A > Moscow *
+B > Beijing
+C > Brussels
+D > Montreal
+Anecdote: To compensate for Russian supply problems, the company created its own production line, including farms.
+
+[23 - Expert]
+Question: Who published « Fast Food Nation », a critical book on McDonald's in particular ?
+A > Eric Schlosser *
+B > Robert Parry
+C > Mark Curtis
+D > John Stossel
+Anecdote: Investigative reporter Eric Schlosser has studied the local and global impact of the American fast food industry.
+
+[24 - Expert]
+Question: How long does it take on average for McDonald's to open a new restaurant ?
+A > 17 weeks *
+B > 13 weeks
+C > 21 weeks
+D > 25 weeks
+Anecdote: The record is twelve weeks (avenue Alexandre Marqui in Lourdes) between the start of the work and the opening of the restaurant.
+
+[25 - Expert]
+Question: In a documentary, who only ate McDonald's on purpose for thirty days ?
+A > Morgan Spurlock *
+B > Stephen Evans
+C > Sean Rossman
+D > Edouard Caupeil
+Anecdote: The film aims to denounce the harmful effects of fast food, including obesity and liver problems (Spurlock will gain 11 kilos).
+
+[26 - Expert]
+Question: Which McDonald's burger is appreciated by Moroccans for its spicy meat ?
+A > McArabia *
+B > McSpicy
+C > McMoroco
+D > McMorning
+Anecdote: McArabia is 566 Kcal (2370 kJ) distributed as follows : 50g of carbohydrate, 30g of lipid and 24g of protein.
+
+[27 - Expert]
+Question: Which company is the historic supplier of poultry to McDonald's ?
+A > Cargill *
+B > Tyson
+C > Hormel
+D > Olymel
+Anecdote: Since 2008, Minnesota-based Cargill has been the largest unlisted company in the United States ahead of Koch Industries.
+
+[28 - Expert]
+Question: Who killed 21 people in a McDonald's on July 18, 1984 ?
+A > James Huberty *
+B > Stephen Paddock
+C > Omar Mateen
+D > Dylann Roof
+Anecdote: A 41-year-old man, James Huberty, entered a McDonald's establishment in San Ysidro, California, with a gun.
+
+[29 - Expert]
+Question: What economical food additive was added to meat at McDonald's until 2015 ?
+A > Pink slime *
+B > Bromelain
+C > Tylosin
+D > Polysorbate
+Anecdote: Pink slime consists of finely shredded pieces of ground beef, tendons, fat and connective tissue.
+
+[30 - Expert]
+Question: In what year was the Ronald McDonald Foundation created ?
+A > 1994 *
+B > 1984
+C > 2004
+D > 2014
+Anecdote: Under the aegis of the Fondation de France, this foundation acts for the well-being of hospitalized children and their families.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Von welchem Geschäftsmann wurde die McDonald's-Kette 1952 gegründet ?
+A > Ray Kroc *
+B > Steve Easterbrook
+C > Richard Linklater
+D > Eric Schlosser
+Anecdote: Zuvor kaufte Ray Kroc die Rechte an einer kleinen Hamburgerkette, die seit 1937 von Richard und Maurice McDonald betrieben wurde.
+
+[2 - Débutant]
+Question: Wie viele Kunden bedient die McDonald's-Kette durchschnittlich pro Tag auf der ganzen Welt ?
+A > 69 Millionen *
+B > 54 Millionen
+C > 47 Millionen
+D > 33 Millionen
+Anecdote: Laut dieser Statistik wäre McDonald's die größte Fast-Food-Kette der Welt, gemessen an der Anzahl der servierten Mahlzeiten.
+
+[3 - Débutant]
+Question: Welcher berühmte Hamburger, ähnlich dem Big Boy, wird 1968 bei McDonald's verkauft ?
+A > Big Mac *
+B > Groß lecker
+C > Großer Fisch
+D > Großes Huhn
+Anecdote: Diese Marke und das dazugehörige Sandwich wurden von Jim Delligatti, einem der ersten Franchisenehmer von Ray Kroc, kreiert.
+
+[4 - Débutant]
+Question: Welche Kinderspeisekarte wird seit 1979 von der McDonald's-Kette verkauft ?
+A > Fröhliches Essen *
+B > Mac-Box
+C > Riesenkinder
+D > Zauberkiste
+Anecdote: Das Happy Meal wird in einer skurrilen Schachtel geliefert, die normalerweise von einem themenbezogenen Spielzeug in limitierter Auflage begleitet wird.
+
+[5 - Débutant]
+Question: Was war das erste McDonald's-Produkt, das aus Geflügel hergestellt wurde ?
+A > McChicken *
+B > Groß lecker
+C > Fröhliches Essen
+D > Big Mac
+Anecdote: Es wird nicht verkauft und wird von den Speisekarten genommen, bevor es später, nach den Chicken McNuggets, auf jeden Fall wieder auf den Markt kommt.
+
+[6 - Débutant]
+Question: Mit welchem Service können Sie bei McDonald's bedient werden, während Sie in Ihrem Auto bleiben ?
+A > McDrive *
+B > McCar
+C > McFast
+D > McSpeed
+Anecdote: Ursprünglich als Teil von Fast Food angeboten, wird dieser Service in Belgien und Frankreich als Drive oder Drive-in bezeichnet.
+
+[7 - Débutant]
+Question: Welche spezielle Sauce finden wir im Big Mac bei McDonald's ?
+A > Mac-Sauce *
+B > Sauce Tartare
+C > Leckere Soße
+D > McChicken-Sauce
+Anecdote: Alle Sandwiches werden von der Brotkrone bis zum Brotbacken (unterer Teil) gewürzt, mit Ausnahme des Big Mac.
+
+[8 - Débutant]
+Question: Welchen Namen hat Jim Schindler dem 1962 geschaffenen McDonald's-Logo gegeben ?
+A > Goldene Bögen *
+B > Großes M
+C > Doppelschleife
+D > McRing
+Anecdote: Es ist inspiriert von den beiden gelben Bögen an der Fassade des allerersten McDonald's-Restaurants, das vom Architekten Stanley Meston entworfen wurde.
+
+[9 - Débutant]
+Question: Wie heißt die als Clown verkleidete Figur von McDonald's ?
+A > Ronald *
+B > Diego
+C > Billy
+D > Harold
+Anecdote: Heute ist Ronald McDonald neben dem Marlboro Man und Green Giant eine der drei bekanntesten Werbeikonen der Welt.
+
+[10 - Débutant]
+Question: Was produzierten die Maschinen, die Ray Kroc ursprünglich verkaufte ?
+A > Milchshakes *
+B > Kaffee
+C > Kompotte
+D > Kuchen
+Anecdote: Bei der Suche nach dem Verkauf seiner Maschinen war Ray Kroc fasziniert von der außerordentlichen Rentabilität und Popularität der Brüder.
+
+[11 - Confirmé]
+Question: In welchem Land wurde der erste McDonald's außerhalb der Vereinigten Staaten eröffnet ?
+A > Kanada *
+B > Niederlande
+C > Costa Rica
+D > Deutschland
+Anecdote: Das Gründungsprojekt der Kette wird in einem eigenen Gebäude mit Mansardendach und Sitzgelegenheiten im Inneren eröffnet.
+
+[12 - Confirmé]
+Question: Wer wurde 1992 von einem bei McDonald's gekauften Imbisskaffee im dritten Grad verbrannt ?
+A > Stella Liebeck *
+B > Sarah Whitten
+C > Alisson Goldwin
+D > Liz Clarke
+Anecdote: Die Liebeck-Klage gegen McDonald's ist eine Klage, die oft in Debatten zur Deliktsrechtsreform erwähnt wird.
+
+[13 - Confirmé]
+Question: Wie viele Sitze bot das kurzlebige McDonald's für die Olympischen Spiele in London ?
+A > 1.500 *
+B > 1.300
+C > 1.100
+D > 900
+Anecdote: Dieses nur für diesen Anlass gebaute Restaurant wird sechs Wochen lang in Betrieb bleiben, bevor es anschließend abgebaut wird.
+
+[14 - Confirmé]
+Question: In welchem Land hat das erste McDonald's-Restaurant Europas eröffnet ?
+A > Niederlande *
+B > Deutschland
+C > Frankreich
+D > Belgien
+Anecdote: In Europa wurde am 20. August 1971 das erste Restaurant dieses Namens in Zaandam (Amsterdam) eröffnet (der erste Franchisenehmer war Ahold).
+
+[15 - Confirmé]
+Question: Wie viele amerikanische Angestellte haben mindestens einmal in ihrem Leben bei McDonald's gearbeitet ?
+A > Einer von acht *
+B > Einer von zehn
+C > Einer von zwölf
+D > Einer von sechs
+Anecdote: In allen Ländern, in denen McDonald's ansässig ist, gibt es die meisten Fastfood-Restaurants.
+
+[16 - Confirmé]
+Question: Welches Unternehmen ist der historische Lieferant von Pommes für McDonald's ?
+A > McCain *
+B > Lutosa
+C > Zwischensnack
+D > Flodor
+Anecdote: McCain Foods, ein in Privatbesitz befindliches Unternehmen in Kanada, beschäftigt 20.000 Mitarbeiter in seinen 55 Werken auf der ganzen Welt.
+
+[17 - Confirmé]
+Question: Welches abgeleitete Wort von McDonald's wird verwendet, um sich auf harte, schlecht bezahlte Jobs zu beziehen ?
+A > McJob *
+B > McPay
+C > McHard
+D > McMoney
+Anecdote: Der Begriff gilt für gering qualifizierte Tätigkeiten, die keine Ausbildung erfordern und deren Tätigkeiten streng reglementiert sind.
+
+[18 - Confirmé]
+Question: Wie viele McDonald's-Mahlzeiten werden in Frankreich durchschnittlich pro Tag serviert ?
+A > 1,8 Millionen *
+B > 1,6 Millionen
+C > 1,4 Millionen
+D > 1,2 Millionen
+Anecdote: Frankreich ist einer der dynamischsten Märkte : Im Jahr 2003 stieg der Umsatz von McDonald's Frankreich um 10 %.
+
+[19 - Confirmé]
+Question: Welcher französische Bauernaktivist hat illegal ein McDonald's-Restaurant demontiert ?
+A > José Bové *
+B > Yannick Jadot
+C > Pascal Durand
+D > David Cormand
+Anecdote: Er möchte die öffentliche Meinung auf die restriktiven Maßnahmen der Vereinigten Staaten gegenüber französischen Agrar- und Lebensmittelprodukten aufmerksam machen.
+
+[20 - Confirmé]
+Question: Wer ist der Hauptdarsteller in dem 2016 erschienenen Film « Der Gründer » ?
+A > Michael Keaton *
+B > Robert de Niro
+C > Al Pacino
+D > Will Smith
+Anecdote: Das Drehbuch von Robert Siegel wurde als eines der besten Drehbücher des anstehenden Drehbuchs 2014 bewertet.
+
+[21 - Expert]
+Question: Wer war 1953 der erste Franchisenehmer der McDonald-Brüder ?
+A > Neil Fox *
+B > Tim Hortons
+C > Jamie Oliver
+D > Michael Augustin
+Anecdote: Jedes Fastfood-Restaurant von McDonald's wird von einem kommerziellen Netzwerk, von einem verbundenen Unternehmen oder vom Unternehmen selbst betrieben.
+
+[22 - Expert]
+Question: In welcher Stadt eröffnete 1990 einer der größten McDonald's ?
+A > Moskau *
+B > Peking
+C > Brüssel
+D > Montreal
+Anecdote: Um russische Lieferprobleme auszugleichen, hat das Unternehmen eine eigene Produktionslinie einschließlich Farmen geschaffen.
+
+[23 - Expert]
+Question: Wer hat « Fast Food Nation » veröffentlicht, ein besonders kritisches Buch über McDonald's ?
+A > Eric Schlosser *
+B > Robert Parry
+C > Mark Curtis
+D > John Stossel
+Anecdote: Der investigative Reporter Eric Schlosser hat die lokalen und globalen Auswirkungen der amerikanischen Fastfood-Industrie untersucht.
+
+[24 - Expert]
+Question: Wie lange dauert es durchschnittlich, bis McDonald's ein neues Restaurant eröffnet ?
+A > 17 Wochen *
+B > 13 Wochen
+C > 21 Wochen
+D > 25 Wochen
+Anecdote: Der Rekord liegt zwischen dem Beginn der Arbeiten und der Eröffnung des Restaurants zwölf Wochen (Alexandre Marqui in Lourdes).
+
+[25 - Expert]
+Question: Wer hat in einem Dokumentarfilm 30 Tage lang absichtlich McDonald's gegessen ?
+A > Morgan Spurlock *
+B > Stephen Evans
+C > Sean Rossman
+D > Edouard Caupeil
+Anecdote: Der Film zielt darauf ab, die schädlichen Auswirkungen von Fast Food anzuprangern, einschließlich Fettleibigkeit und Leberproblemen (Spurlock wird 11 Kilo zunehmen).
+
+[26 - Expert]
+Question: Welcher McDonald's Burger wird von Marokkanern wegen seines würzigen Fleisches geschätzt ?
+A > McArabia *
+B > McSpicy
+C > McMoroco
+D > McMorning
+Anecdote: McArabia macht 566 Kcal (2370 kJ) verteilt wie folgt : 50 g Kohlenhydrate, 30 g Lipide und 24 g Protein.
+
+[27 - Expert]
+Question: Welches Unternehmen ist der historische Geflügellieferant von McDonald's ?
+A > Cargill *
+B > Tyson
+C > Hormel
+D > Olymel
+Anecdote: Seit 2008 ist Cargill mit Sitz in Minnesota das größte nicht börsennotierte Unternehmen in den USA vor Koch Industries.
+
+[28 - Expert]
+Question: Wer hat am 18. Juli 1984 21 Menschen in einem McDonald's getötet ?
+A > James Huberty *
+B > Stephen Paddock
+C > Omar Mateen
+D > Dylann Roof
+Anecdote: Ein 41-jähriger Mann, James Huberty, drang mit einer Waffe in ein McDonald's-Geschäft im kalifornischen San Ysidro ein.
+
+[29 - Expert]
+Question: Welcher wirtschaftliche Lebensmittelzusatzstoff wurde bei McDonald's bis 2015 zu Fleisch hinzugefügt ?
+A > Rosa Schleim *
+B > Bromelain
+C > Tylosin
+D > Polysorbat
+Anecdote: Pink Slime besteht aus fein zerkleinerten Hackfleischstücken, Sehnen, Fett und Bindegewebe.
+
+[30 - Expert]
+Question: In welchem Jahr wurde die Ronald McDonald Foundation gegründet ?
+A > 1994 *
+B > 1984
+C > 2004
+D > 2014
+Anecdote: Unter der Ägide der Fondation de France setzt sich diese Stiftung für das Wohl der hospitalisierten Kinder und ihrer Familien ein.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué empresario creó la cadena McDonald's en 1952 ?
+A > Ray Kroc *
+B > Steve Easterbrook
+C > Richard Linklater
+D > Eric Schlosser
+Anecdote: Anteriormente, Ray Kroc compraría los derechos de una pequeña cadena de hamburguesas operada desde 1937 por Richard y Maurice McDonald.
+
+[2 - Débutant]
+Question: ¿A cuántos clientes en promedio atiende la cadena McDonald's cada día en todo el mundo ?
+A > 69 millones *
+B > 54 millones
+C > 47 millones
+D > 33 millones
+Anecdote: Según estas estadísticas, McDonald's sería la cadena de comida rápida más grande del mundo en términos de cantidad de comidas servidas.
+
+[3 - Débutant]
+Question: ¿Qué hamburguesa famosa, similar al Big Boy, estará a la venta en 1968 en McDonald's ?
+A > Big Mac *
+B > Big Tasty
+C > Big Fish
+D > Big Chiken
+Anecdote: Esta marca y el sándwich adjunto fueron creados por Jim Delligatti, uno de los primeros franquiciados de Ray Kroc.
+
+[4 - Débutant]
+Question: ¿Qué menú de comida para niños ha vendido la cadena McDonald's desde 1979 ?
+A > Happy Meal *
+B > Mac Box
+C > Niños gigantes
+D > Caja mágica
+Anecdote: El Happy Meal viene en una caja caprichosa, generalmente acompañada de un juguete temático de edición limitada.
+
+[5 - Débutant]
+Question: ¿Cuál fue el primer producto de McDonald's elaborado con aves de corral ?
+A > McChicken *
+B > Big Tasty
+C > Happy Meal
+D > Big Mac
+Anecdote: No se venderá y será retirado de los menús, antes de ser relanzado más tarde, tras los Chicken McNuggets, sin falta.
+
+[6 - Débutant]
+Question: En McDonald's, ¿qué servicio le permite ser atendido mientras permanece en su automóvil ?
+A > McDrive *
+B > McCar
+C > McFast
+D > McSpeed
+Anecdote: Inicialmente ofrecido como parte de la comida rápida, este servicio se conoce como drive o drive-in en Bélgica y Francia.
+
+[7 - Débutant]
+Question: ¿Qué salsa específica encontramos en el Big Mac de McDonald's ?
+A > Salsa Mac *
+B > Salsa tártara
+C > Salsa Sabrosa
+D > Salsa McChicken
+Anecdote: Todos los bocadillos se sazonan desde la corona del pan hasta la base del pan (parte inferior), excepto el Big Mac.
+
+[8 - Débutant]
+Question: ¿Qué nombre le dio Jim Schindler al logo de McDonald's creado en 1962 ?
+A > Arcos dorados *
+B > Big M
+C > Bucle doble
+D > McRing
+Anecdote: Está inspirado en los dos arcos amarillos de la fachada del primer restaurante McDonald's diseñado por el arquitecto Stanley Meston.
+
+[9 - Débutant]
+Question: ¿Cómo se llama el personaje disfrazado de payaso de McDonald's ?
+A > Ronald *
+B > Diego
+C > Billy
+D > Harold
+Anecdote: Hoy, junto con Marlboro Man y Green Giant, Ronald McDonald es uno de los tres íconos publicitarios más famosos del mundo.
+
+[10 - Débutant]
+Question: ¿Qué produjeron las máquinas que inicialmente vendió Ray Kroc ?
+A > Batidos de leche *
+B > Café
+C > Compotas
+D > Tortas ","Gâteaux
+Anecdote: Mientras buscaba vender sus máquinas, Ray Kroc quedó fascinado al conocer la extraordinaria rentabilidad y popularidad de los hermanos.
+
+[11 - Confirmé]
+Question: ¿En qué país se abrió el primer McDonald's ubicado fuera de los Estados Unidos ?
+A > Canadá *
+B > Holanda
+C > Costa Rica
+D > Alemania
+Anecdote: El proyecto de establecimiento, para la cadena, se abre en un edificio propio, con techo abuhardillado y asientos en el interior.
+
+[12 - Confirmé]
+Question: ¿Quién se quemó en tercer grado en 1992 por un café para llevar comprado en McDonald's ?
+A > Stella Liebeck *
+B > Sarah Whitten
+C > Alisson Goldwin
+D > Liz Clarke
+Anecdote: La demanda de Liebeck contra McDonald's es una demanda que se menciona a menudo en los debates sobre la reforma de la ley de daños.
+
+[13 - Confirmé]
+Question: ¿Cuántos asientos ofrecía el efímero McDonald's para los Juegos Olímpicos de Londres ?
+A > 1,500 *
+B > 1.300
+C > 1,100
+D > 900
+Anecdote: Este restaurante, construido solo para la ocasión, permanecerá en servicio durante seis semanas antes de ser posteriormente desmantelado.
+
+[14 - Confirmé]
+Question: ¿En qué país abrió el primer restaurante McDonald's de Europa ?
+A > Holanda *
+B > Alemania
+C > Francia
+D > Bélgica
+Anecdote: En Europa, el primer restaurante del nombre abrió en Zaandam (Amsterdam) el 20 de agosto de 1971 (siendo el primer franquiciado Ahold).
+
+[15 - Confirmé]
+Question: ¿Cuántos empleados estadounidenses han trabajado en McDonald's al menos una vez en su vida ?
+A > Uno de cada ocho *
+B > Uno de cada diez
+C > Uno de cada doce
+D > Uno de cada seis
+Anecdote: En todos los países donde está establecido McDonald's, tiene el mayor número de establecimientos de comida rápida.
+
+[16 - Confirmé]
+Question: ¿Qué empresa es el proveedor histórico de patatas fritas de McDonald's ?
+A > McCain *
+B > Lutosa
+C > Intersnack
+D > Flodor
+Anecdote: McCain Foods, una empresa privada de Canadá, emplea a 20.000 personas en sus 55 plantas en todo el mundo.
+
+[17 - Confirmé]
+Question: ¿Qué palabra derivada de McDonald's se usa para referirse a trabajos difíciles y mal pagados ?
+A > McJob *
+B > McPay
+C > McHard
+D > McMoney
+Anecdote: El término se aplica a trabajos poco cualificados que no requieren formación y donde las actividades están estrictamente reguladas.
+
+[18 - Confirmé]
+Question: ¿Cuántas comidas McDonald's se sirven en promedio cada día en Francia ?
+A > 1,8 millones *
+B > 1,6 millones
+C > 1,4 millones
+D > 1,2 millones
+Anecdote: Francia es uno de los mercados más dinámicos : en 2003, la facturación de McDonald's Francia aumentó un 10%.
+
+[19 - Confirmé]
+Question: ¿Qué activista campesino francés desmanteló ilegalmente un establecimiento de McDonald's ?
+A > José Bové *
+B > Yannick Jadot
+C > Pascal Durand
+D > David Cormand
+Anecdote: Desea alertar a la opinión pública sobre las medidas restrictivas de los Estados Unidos hacia los productos agroalimentarios franceses.
+
+[20 - Confirmé]
+Question: ¿Quién es el actor principal de la película « The Founder », estrenada en 2016 ?
+A > Michael Keaton *
+B > Robert de Niro
+C > Al Pacino
+D > Will Smith
+Anecdote: El guión de Robert Siegel fue calificado como uno de los mejores guiones de 2014 pendiente de producción.
+
+[21 - Expert]
+Question: ¿Quién fue en 1953 el primer franquiciado de los hermanos McDonald ?
+A > Neil Fox *
+B > Tim Hortons
+C > Jamie Oliver
+D > Michael Augustin
+Anecdote: Cada restaurante de comida rápida McDonald's es operado por una red comercial, por un afiliado o por la propia compañía.
+
+[22 - Expert]
+Question: ¿En qué ciudad abrió uno de los McDonald's más grandes en 1990 ?
+A > Moscú *
+B > Beijing
+C > Bruselas
+D > Montreal
+Anecdote: Para compensar los problemas de suministro de Rusia, la empresa creó su propia línea de producción, incluidas las granjas.
+
+[23 - Expert]
+Question: ¿Quién publicó « Fast Food Nation », un libro crítico sobre McDonald's en particular ?
+A > Eric Schlosser *
+B > Robert Parry
+C > Mark Curtis
+D > John Stossel
+Anecdote: El reportero de investigación Eric Schlosser ha estudiado el impacto local y global de la industria de comida rápida estadounidense.
+
+[24 - Expert]
+Question: ¿Cuánto tiempo tarda en promedio McDonald's en abrir un nuevo restaurante ?
+A > 17 semanas *
+B > 13 semanas
+C > 21 semanas
+D > 25 semanas
+Anecdote: El récord es de doce semanas (avenida Alexandre Marqui en Lourdes) entre el inicio de las obras y la apertura del restaurante.
+
+[25 - Expert]
+Question: En un documental, ¿quién solo comió McDonald's a propósito durante treinta días ?
+A > Morgan Spurlock *
+B > Stephen Evans
+C > Sean Rossman
+D > Edouard Caupeil
+Anecdote: La película pretende denunciar los efectos nocivos de la comida rápida, entre ellos la obesidad y los problemas hepáticos (Spurlock engordará 11 kilos).
+
+[26 - Expert]
+Question: ¿Qué hamburguesa de McDonald's aprecian los marroquíes por su carne picante ?
+A > McArabia *
+B > McSpicy
+C > McMoroco
+D > McMorning
+Anecdote: McArabia produce 566 Kcal (2370 kJ) distribuidas de la siguiente manera : 50 g de carbohidratos, 30 g de lípidos y 24 g de proteínas.
+
+[27 - Expert]
+Question: ¿Qué empresa es el proveedor histórico de aves de corral de McDonald's ?
+A > Cargill *
+B > Tyson
+C > Hormel
+D > Olymel
+Anecdote: Desde 2008, Cargill, con sede en Minnesota, ha sido la empresa no cotizada más grande de los Estados Unidos por delante de Koch Industries.
+
+[28 - Expert]
+Question: ¿Quién mató a 21 personas en un McDonald's el 18 de julio de 1984 ?
+A > James Huberty *
+B > Stephen Paddock
+C > Omar Mateen
+D > Dylann Roof
+Anecdote: Un hombre de 41 años, James Huberty, ingresó a un establecimiento de McDonald's en San Ysidro, California, con una pistola.
+
+[29 - Expert]
+Question: ¿Qué aditivo alimentario económico se agregó a la carne en McDonald's hasta 2015 ?
+A > Limo rosa *
+B > Bromelina
+C > Tylosin
+D > Polisorbato
+Anecdote: El limo rosa consiste en trozos finamente desmenuzados de carne molida, tendones, grasa y tejido conectivo.
+
+[30 - Expert]
+Question: ¿En qué año se creó la Fundación Ronald McDonald ?
+A > 1994 *
+B > 1984
+C > 2004
+D > 2014
+Anecdote: Bajo los auspicios de la Fondation de France, esta fundación actúa por el bienestar de los niños hospitalizados y sus familias.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Da quale uomo d'affari è stata creata la catena McDonald's nel 1952 ?
+A > Ray Kroc *
+B > Steve Easterbrook
+C > Richard Linklater
+D > Eric Schlosser
+Anecdote: In precedenza, Ray Kroc avrebbe acquistato i diritti di una piccola catena di hamburger gestita dal 1937 da Richard e Maurice McDonald.
+
+[2 - Débutant]
+Question: Quanti clienti serve in media ogni giorno la catena McDonald's in tutto il mondo ?
+A > 69 milioni *
+B > 54 milioni
+C > 47 milioni
+D > 33 milioni
+Anecdote: Secondo queste statistiche McDonald's sarebbe la più grande catena di fast food al mondo per numero di pasti serviti.
+
+[3 - Débutant]
+Question: Quale famoso hamburger, simile al Big Boy, sarà in vendita nel 1968 da McDonald's ?
+A > Big Mac *
+B > Grande gustoso
+C > Pesce grosso
+D > Grande pollo
+Anecdote: Questo marchio e il panino allegato sono stati creati da Jim Delligatti, uno dei primi affiliati di Ray Kroc.
+
+[4 - Débutant]
+Question: Quale menu per bambini è stato venduto dalla catena McDonald's dal 1979 ?
+A > Buon Pasto *
+B > Mac Box
+C > Bambini giganti
+D > Scatola magica
+Anecdote: L'Happy Meal arriva in una scatola stravagante, solitamente accompagnata da un giocattolo a tema in edizione limitata.
+
+[5 - Débutant]
+Question: Qual è stato il primo prodotto McDonald's a base di pollame ?
+A > McChicken *
+B > Grande gustoso
+C > Buon Pasto
+D > Big Mac
+Anecdote: Non si venderà e verrà tolto dai menù, per poi essere rilanciato in seguito, dopo i Chicken McNuggets, a colpo sicuro.
+
+[6 - Débutant]
+Question: Da McDonald's, quale servizio ti permette di essere servito restando in macchina ?
+A > McDrive *
+B > McCar
+C > McFast
+D > McSpeed
+Anecdote: Inizialmente offerto come parte del fast food, questo servizio è indicato come drive o drive-in in Belgio e Francia.
+
+[7 - Débutant]
+Question: Quale salsa specifica troviamo nel Big Mac di McDonald's ?
+A > Salsa Mac *
+B > Salsa tartara
+C > Salsa Gustosa
+D > Salsa McChicken
+Anecdote: Tutti i panini sono conditi dalla corona del pane al tallone del pane (parte inferiore), tranne il Big Mac.
+
+[8 - Débutant]
+Question: Che nome ha dato Jim Schindler al logo di McDonald's creato nel 1962 ?
+A > Archi dorati *
+B > Grande M
+C > Doppio anello
+D > McRing
+Anecdote: Si ispira ai due archi gialli sulla facciata del primissimo ristorante McDonald's progettato dall'architetto Stanley Meston.
+
+[9 - Débutant]
+Question: Come si chiama il personaggio vestito da clown di McDonald's ?
+A > Ronald *
+B > Diego
+C > Billy
+D > Harold
+Anecdote: Oggi, insieme a Marlboro Man e Green Giant, Ronald McDonald è una delle tre icone pubblicitarie più famose al mondo.
+
+[10 - Débutant]
+Question: Cosa producevano le macchine inizialmente vendute da Ray Kroc ?
+A > Frappè *
+B > Caffè
+C > Composte
+D > Torte
+Anecdote: Nella prospettiva di vendere le sue macchine, Ray Kroc rimase affascinato dall'apprendere la straordinaria redditività e popolarità dei fratelli.
+
+[11 - Confirmé]
+Question: In quale paese è stato aperto il primo McDonald's al di fuori degli Stati Uniti ?
+A > Canada *
+B > Paesi Bassi
+C > Costa Rica
+D > Germania
+Anecdote: Il progetto dello stabilimento, per la catena, si apre in un edificio a sé stante, con mansarda e posti a sedere all'interno.
+
+[12 - Confirmé]
+Question: Chi è stato bruciato in terzo grado nel 1992 da un caffè da asporto comprato da McDonald's ?
+A > Stella Liebeck *
+B > Sarah Whitten
+C > Alisson Goldwin
+D > Liz Clarke
+Anecdote: La causa Liebeck contro McDonald's è una causa spesso citata nei dibattiti sulla riforma della legge sulla responsabilità civile.
+
+[13 - Confirmé]
+Question: Quanti posti offriva l'effimero McDonald's per le Olimpiadi di Londra ?
+A > 1.500 *
+B > 1.300
+C > 1.100
+D > 900
+Anecdote: Questo ristorante, costruito solo per l'occasione, resterà in servizio per sei settimane prima di essere successivamente smantellato.
+
+[14 - Confirmé]
+Question: In quale paese ha aperto il primo ristorante McDonald's in Europa ?
+A > Paesi Bassi *
+B > Germania
+C > Francia
+D > Belgio
+Anecdote: In Europa, il 20 agosto 1971 viene aperto il primo ristorante omonimo a Zaandam (Amsterdam) (il primo affiliato è stato Ahold).
+
+[15 - Confirmé]
+Question: Quanti dipendenti americani hanno lavorato da McDonald's almeno una volta nella vita ?
+A > Uno su otto *
+B > Uno su dieci
+C > Uno su dodici
+D > Uno su sei
+Anecdote: In tutti i paesi in cui ha sede McDonald's, ha il maggior numero di fast food.
+
+[16 - Confirmé]
+Question: Quale azienda è lo storico fornitore di patatine a McDonald's ?
+A > McCain *
+B > Lutosa
+C > Intersnack
+D > Flodor
+Anecdote: McCain Foods, un'azienda privata in Canada, impiega 20.000 persone nei suoi 55 stabilimenti in tutto il mondo.
+
+[17 - Confirmé]
+Question: Quale parola derivata da McDonald's viene usata per riferirsi a lavori difficili e poco pagati ?
+A > McJob *
+B > McPay
+C > McHard
+D > McMoney
+Anecdote: Il termine si applica a lavori poco qualificati che non richiedono formazione e in cui le attività sono rigorosamente regolamentate.
+
+[18 - Confirmé]
+Question: Quanti pasti McDonald's vengono serviti in media ogni giorno in Francia ?
+A > 1,8 milioni *
+B > 1,6 milioni
+C > 1,4 milioni
+D > 1,2 milioni
+Anecdote: La Francia è uno dei mercati più dinamici : nel 2003 il fatturato di McDonald's France è aumentato del 10%.
+
+[19 - Confirmé]
+Question: Quale attivista contadino francese ha smantellato illegalmente un McDonald's ?
+A > José Bové *
+B > Yannick Jadot
+C > Pascal Durand
+D > David Cormand
+Anecdote: Ha voluto allertare l'opinione pubblica sulle misure restrittive degli Stati Uniti nei confronti dei prodotti agroalimentari francesi.
+
+[20 - Confirmé]
+Question: Chi è l'attore principale nel film « The Founder », uscito nel 2016 ?
+A > Michael Keaton *
+B > Robert de Niro
+C > Al Pacino
+D > Will Smith
+Anecdote: La sceneggiatura di Robert Siegel è stata valutata come una delle migliori sceneggiature del 2014 in attesa di produzione.
+
+[21 - Expert]
+Question: Chi è stato nel 1953 il primo franchisee dei fratelli McDonald ?
+A > Neil Fox *
+B > Tim Hortons
+C > Jamie Oliver
+D > Michael Augustin
+Anecdote: Ogni fast food McDonald's è gestito da una rete commerciale, da un affiliato o dall'azienda stessa.
+
+[22 - Expert]
+Question: In quale città ha aperto nel 1990 uno dei più grandi McDonald's ?
+A > Mosca *
+B > Pechino
+C > Bruxelles
+D > Montreal
+Anecdote: Per compensare i problemi di approvvigionamento russo, l'azienda ha creato una propria linea di produzione, comprese le aziende agricole.
+
+[23 - Expert]
+Question: Chi ha pubblicato « Fast Food Nation », un libro critico su McDonald's in particolare ?
+A > Eric Schlosser *
+B > Robert Parry
+C > Mark Curtis
+D > John Stossel
+Anecdote: Il giornalista investigativo Eric Schlosser ha studiato l'impatto locale e globale dell'industria americana del fast food.
+
+[24 - Expert]
+Question: Quanto tempo impiega in media McDonald's ad aprire un nuovo ristorante ?
+A > 17 settimane *
+B > 13 settimane
+C > 21 settimane
+D > 25 settimane
+Anecdote: Il record è di dodici settimane (avenue Alexandre Marqui a Lourdes) tra l'inizio dei lavori e l'apertura del ristorante.
+
+[25 - Expert]
+Question: In un documentario, chi ha mangiato McDonald's apposta per trenta giorni ?
+A > Morgan Spurlock *
+B > Stephen Evans
+C > Sean Rossman
+D > Edouard Caupeil
+Anecdote: Il film mira a denunciare gli effetti dannosi del fast food, tra cui obesità e problemi al fegato (Spurlock guadagnerà 11 chili).
+
+[26 - Expert]
+Question: Quale hamburger di McDonald's è apprezzato dai marocchini per la sua carne piccante ?
+A > McArabia *
+B > McSpicy
+C > McMoroco
+D > McMorning
+Anecdote: McArabia apporta 566 Kcal (2370 kJ) così distribuite : 50 g di carboidrati, 30 g di lipidi e 24 g di proteine.
+
+[27 - Expert]
+Question: Quale azienda è lo storico fornitore di pollame di McDonald's ?
+A > Cargill *
+B > Tyson
+C > Hormel
+D > Olymel
+Anecdote: Dal 2008, Cargill, con sede nel Minnesota, è la più grande azienda non quotata negli Stati Uniti davanti a Koch Industries.
+
+[28 - Expert]
+Question: Chi ha ucciso 21 persone in un McDonald's il 18 luglio 1984 ?
+A > James Huberty *
+B > Stephen Paddock
+C > Omar Mateen
+D > Dylann Roof
+Anecdote: Un uomo di 41 anni, James Huberty, è entrato in un McDonald's a San Ysidro, in California, con una pistola.
+
+[29 - Expert]
+Question: Quale additivo alimentare economico è stato aggiunto alla carne da McDonald's fino al 2015 ?
+A > Melma rosa *
+B > Bromelina
+C > Tilosina
+D > Polisorbato
+Anecdote: La melma rosa è costituita da pezzi di carne macinata finemente tritata, tendini, grasso e tessuto connettivo.
+
+[30 - Expert]
+Question: In che anno è stata creata la Fondazione Ronald McDonald ?
+A > 1994 *
+B > 1984
+C > 2004
+D > 2014
+Anecdote: Sotto l'egida della Fondation de France, questa fondazione agisce per il benessere dei bambini ospedalizzati e delle loro famiglie.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Door welke zakenman werd de McDonald's-keten in 1952 opgericht ?
+A > Ray Kroc *
+B > Steve Easterbrook
+C > Richard Linklater
+D > Eric Schlosser
+Anecdote: Voorheen kocht Ray Kroc de rechten op een kleine hamburgerketen die sinds 1937 wordt geëxploiteerd door Richard en Maurice McDonald.
+
+[2 - Débutant]
+Question: Hoeveel klanten bedient de McDonald's-keten gemiddeld per dag over de hele wereld ?
+A > 69 miljoen *
+B > 54 miljoen
+C > 47 miljoen
+D > 33 miljoen
+Anecdote: Volgens deze statistieken zou McDonald's qua aantal geserveerde maaltijden de grootste fastfoodketen ter wereld zijn.
+
+[3 - Débutant]
+Question: Welke beroemde hamburger, vergelijkbaar met de Big Boy, zal in 1968 te koop zijn bij McDonald's ?
+A > Big Mac *
+B > Grote Lekker
+C > Grote Vis
+D > Grote Kip
+Anecdote: Dit merk en de bijgevoegde sandwich zijn gemaakt door Jim Delligatti, een van de eerste franchisenemers van Ray Kroc.
+
+[4 - Débutant]
+Question: Welk kindermenu wordt er sinds 1979 verkocht door de McDonald's-keten ?
+A > Happy Meal *
+B > Mac Box
+C > Gigantische kinderen
+D > Magische Doos
+Anecdote: De Happy Meal wordt geleverd in een speelse doos, meestal vergezeld van speelgoed in een beperkte oplage.
+
+[5 - Débutant]
+Question: Wat was het eerste McDonald's-product dat van gevogelte werd gemaakt ?
+A > McChicken *
+B > Grote Lekker
+C > Happy Meal
+D > Big Mac
+Anecdote: Het zal niet verkopen en zal van de menu's worden gehaald, voordat het later, na de Chicken McNuggets, opnieuw wordt gelanceerd, zonder mankeren.
+
+[6 - Débutant]
+Question: Met welke service kunt u bij McDonald's worden bediend terwijl u in uw auto blijft ?
+A > McDrive *
+B > McCar
+C > McFast
+D > McSpeed
+Anecdote: Aanvankelijk aangeboden als onderdeel van fastfood, wordt deze service drive of drive-in genoemd in België en Frankrijk.
+
+[7 - Débutant]
+Question: Welke specifieke saus vinden we in de Big Mac bij McDonald's ?
+A > Mac Saus *
+B > Tartaarsaus
+C > Lekkere saus
+D > McChickensaus
+Anecdote: Alle sandwiches zijn gekruid van de kruin van het brood tot aan de hak van het brood (onderste deel), behalve de Big Mac.
+
+[8 - Débutant]
+Question: Welke naam gaf Jim Schindler aan het McDonald's-logo dat in 1962 werd gecreëerd ?
+A > Gouden bogen *
+B > Grote M
+C > Dubbele lus
+D > McRing
+Anecdote: Het is geïnspireerd op de twee gele bogen op de gevel van het allereerste McDonald's-restaurant ontworpen door architect Stanley Meston.
+
+[9 - Débutant]
+Question: Hoe heet het personage verkleed als clown van McDonald's ?
+A > Ronald *
+B > Diego
+C > Billy
+D > Harold
+Anecdote: Tegenwoordig is Ronald McDonald, samen met de Marlboro Man en Green Giant, een van de drie beroemdste reclame-iconen ter wereld.
+
+[10 - Débutant]
+Question: Wat produceerden de machines die Ray Kroc aanvankelijk verkocht ?
+A > Milkshakes *
+B > Koffie
+C > Compotes
+D > Taarten
+Anecdote: Bij het zoeken naar de verkoop van zijn machines was Ray Kroc gefascineerd door de buitengewone winstgevendheid en populariteit van de broers.
+
+[11 - Confirmé]
+Question: In welk land werd de eerste McDonald's buiten de Verenigde Staten geopend ?
+A > Canada *
+B > Nederland
+C > Costa Rica
+D > Duitsland
+Anecdote: Het vestigingsproject, voor de keten, opent in een eigen gebouw, met een mansardedak en zitplaatsen binnen.
+
+[12 - Confirmé]
+Question: Wie werd in 1992 in de derde graad verbrand door een afhaalkoffie gekocht bij McDonald's ?
+A > Stella Liebeck *
+B > Sarah Whitten
+C > Alisson Goldwin
+D > Liz Clarke
+Anecdote: De Liebeck-rechtszaak tegen McDonald's is een rechtszaak die vaak genoemd wordt in debatten over de hervorming van het aansprakelijkheidsrecht.
+
+[13 - Confirmé]
+Question: Hoeveel zitplaatsen bood de kortstondige McDonald's voor de Olympische Spelen in Londen ?
+A > 1.500 *
+B > 1.300
+C > 1.100
+D > 900
+Anecdote: Dit restaurant, dat alleen voor de gelegenheid is gebouwd, blijft zes weken in gebruik en wordt vervolgens afgebroken.
+
+[14 - Confirmé]
+Question: In welk land is het eerste McDonald's-restaurant in Europa geopend ?
+A > Nederland *
+B > Duitsland
+C > Frankrijk
+D > België
+Anecdote: In Europa opende op 20 augustus 1971 het eerste restaurant met de naam in Zaandam (Amsterdam) (de eerste franchisenemer was Ahold).
+
+[15 - Confirmé]
+Question: Hoeveel Amerikaanse werknemers hebben minstens één keer in hun leven bij McDonald's gewerkt ?
+A > Een op de acht *
+B > Een op de tien
+C > Een op de twaalf
+D > Een op de zes
+Anecdote: In alle landen waar McDonald's is gevestigd, heeft het het grootste aantal fastfoodrestaurants.
+
+[16 - Confirmé]
+Question: Welk bedrijf is de historische leverancier van frites aan McDonald's ?
+A > McCain *
+B > Lutosa
+C > Intersnack
+D > Bloem
+Anecdote: McCain Foods, een beursgenoteerd bedrijf in Canada, biedt werk aan 20.000 mensen in 55 fabrieken over de hele wereld.
+
+[17 - Confirmé]
+Question: Welk afgeleid woord van McDonald's wordt gebruikt om te verwijzen naar zware, laagbetaalde banen ?
+A > McJob *
+B > McPay
+C > McHard
+D > McMoney
+Anecdote: De term is van toepassing op laaggeschoolde banen waarvoor geen opleiding vereist is en waarbij de activiteiten strikt gereguleerd zijn.
+
+[18 - Confirmé]
+Question: Hoeveel maaltijden van McDonald's worden er gemiddeld per dag geserveerd in Frankrijk ?
+A > 1,8 miljoen *
+B > 1,6 miljoen
+C > 1,4 miljoen
+D > 1,2 miljoen
+Anecdote: Frankrijk is een van de meest dynamische markten : in 2003 steeg de omzet van McDonald's Frankrijk met 10%.
+
+[19 - Confirmé]
+Question: Welke Franse boerenactivist heeft illegaal een McDonald's-etablissement ontmanteld ?
+A > José Bové *
+B > Yannick Jadot
+C > Pascal Durand
+D > David Cormand
+Anecdote: Hij wilde de publieke opinie attent maken op de beperkende maatregelen van de Verenigde Staten ten aanzien van Franse agrovoedingsproducten.
+
+[20 - Confirmé]
+Question: Wie is de hoofdrolspeler in de film « The Founder », uitgebracht in 2016 ?
+A > Michael Keaton *
+B > Robert de Niro
+C > Al Pacino
+D > Will Smith
+Anecdote: Het scenario van Robert Siegel werd in afwachting van productie beoordeeld als een van de beste scenario's van 2014.
+
+[21 - Expert]
+Question: Wie was in 1953 de eerste franchisenemer van de gebroeders McDonald ?
+A > Neil Fox *
+B > Tim Hortons
+C > Jamie Oliver
+D > Michael Augustin
+Anecdote: Elk fastfoodrestaurant van McDonald's wordt geëxploiteerd door een commercieel netwerk, door een gelieerde onderneming of door het bedrijf zelf.
+
+[22 - Expert]
+Question: In welke stad opende in 1990 een van de grootste McDonald's ?
+A > Moskou *
+B > Peking
+C > Brussel
+D > Montréal
+Anecdote: Om de Russische bevoorradingsproblemen te compenseren, creëerde het bedrijf zijn eigen productielijn, inclusief boerderijen.
+
+[23 - Expert]
+Question: Wie publiceerde « Fast Food Nation », een kritisch boek over met name McDonald's ?
+A > Eric Schlosser *
+B > Robert Parry
+C > Mark Curtis
+D > John Stossel
+Anecdote: Onderzoeksverslaggever Eric Schlosser heeft de lokale en wereldwijde impact van de Amerikaanse fastfoodindustrie bestudeerd.
+
+[24 - Expert]
+Question: Hoe lang duurt het gemiddeld voordat McDonald's een nieuw restaurant opent ?
+A > 17 weken *
+B > 13 weken
+C > 21 weken
+D > 25 weken
+Anecdote: Het record is twaalf weken (laan Alexandre Marqui in Lourdes) tussen de start van de werken en de opening van het restaurant.
+
+[25 - Expert]
+Question: Wie at in een documentaire dertig dagen alleen expres McDonald's ?
+A > Morgan Spurlock *
+B > Stephen Evans
+C > Sean Rossman
+D > Edouard Caupeil
+Anecdote: De film wil de schadelijke effecten van fastfood aan de kaak stellen, waaronder obesitas en leverproblemen (Spurlock zal 11 kilo aankomen).
+
+[26 - Expert]
+Question: Welke hamburger van McDonald's wordt door Marokkanen gewaardeerd om zijn pittige vlees ?
+A > Mc-Arabië *
+B > McSpicy
+C > McMaroco
+D > McMorning
+Anecdote: McArabia maakt 566 Kcal (2370 kJ) als volgt verdeeld : 50 g koolhydraten, 30 g lipiden en 24 g eiwit.
+
+[27 - Expert]
+Question: Welk bedrijf is de historische leverancier van pluimvee aan McDonald's ?
+A > Cargill *
+B > Tyson
+C > Hormel
+D > Olymel
+Anecdote: Sinds 2008 is het in Minnesota gevestigde Cargill het grootste niet-beursgenoteerde bedrijf in de Verenigde Staten, vóór Koch Industries.
+
+[28 - Expert]
+Question: Wie doodde op 18 juli 1984 21 mensen in een McDonald's ?
+A > James Huberty *
+B > Stephen Paddock
+C > Omar Mateen
+D > Dylann Roof
+Anecdote: Een 41-jarige man, James Huberty, ging een McDonald's-vestiging in San Ysidro, Californië binnen, met een pistool.
+
+[29 - Expert]
+Question: Welk zuinig voedseladditief werd tot 2015 toegevoegd aan vlees bij McDonald's ?
+A > Roze slijm *
+B > Bromelaïne
+C > Tylosine
+D > Polysorbaat
+Anecdote: Roze slijm bestaat uit fijngesnipperde stukjes rundergehakt, pezen, vet en bindweefsel.
+
+[30 - Expert]
+Question: In welk jaar is de Ronald McDonald Stichting opgericht ?
+A > 1994 *
+B > 1984
+C > 2004
+D > 2014
+Anecdote: Onder auspiciën van de Fondation de France zet deze stichting zich in voor het welzijn van gehospitaliseerde kinderen en hun families.
+
+* = Bonne réponse

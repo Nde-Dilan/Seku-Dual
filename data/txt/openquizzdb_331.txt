@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Système solaire
+** [ Système planétaire de la Voie lactée ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle est la plus grande étoile présente dans notre Système solaire ?
+A > Soleil *
+B > Junon
+C > Obéron
+D > Rhéa
+Anecdote: Le Soleil représente environ 99 % de la masse du Système solaire ainsi constitué, Jupiter représentant plus des deux tiers du reste.
+
+[2 - Débutant]
+Question: Combien de planètes confirmées gravitent autour du Soleil ?
+A > Huit *
+B > Neuf
+C > Sept
+D > Quatre
+Anecdote: Le demi-grand axe de l'orbite de la Terre autour du Soleil est la définition originale de l'unité astronomique (ua).
+
+[3 - Débutant]
+Question: Quelle ceinture est composée d'au moins trois planètes naines, dont Pluton ?
+A > Ceinture de Kuiper *
+B > Ceinture de Callisto
+C > Ceinture de Chiron
+D > Ceinture de Rhéa
+Anecdote: Cette zone en forme d'anneau est similaire à la ceinture d'astéroïdes, mais plus étendue et 200 fois plus massive.
+
+[4 - Débutant]
+Question: Quel est le principal corps céleste du Système solaire ?
+A > Soleil *
+B > Terre
+C > Lune
+D > Pluton
+Anecdote: Cette étoile naine jaune de la séquence principale de type G2 contient 99% de toute la masse connue du Système solaire.
+
+[5 - Débutant]
+Question: Quelle est la plus connue de toutes les comètes du Système solaire ?
+A > Halley *
+B > Encke
+C > Borrelly
+D > Wild 2
+Anecdote: On en connaît beaucoup plus sur la comète Halley depuis que la sonde Giotto, lancée en 1985, en a sondé le coeur.
+
+[6 - Débutant]
+Question: Quel cosmonaute soviétique fut le premier être humain à avoir orbité la Terre ?
+A > Youri Gagarine *
+B > Vladimir Komarov
+C > Guerman Titov
+D > Grigori Nelioubov
+Anecdote: Le premier homme à marcher sur la Lune fut l'astronaute américain Neil Armstrong, qui atterrit sur la Lune le 21 juillet 1969.
+
+[7 - Débutant]
+Question: Quelle est la plus dense des planètes internes du Système solaire ?
+A > Terre *
+B > Mercure
+C > Jupiter
+D > Saturne
+Anecdote: Son hydrosphère liquide est unique parmi les planètes telluriques, et elle est la seule planète où une activité tectonique a été observée.
+
+[8 - Débutant]
+Question: Quelle planète possède deux petits satellites naturels, Déimos et Phobos ?
+A > Mars *
+B > Jupiter
+C > Mercure
+D > Vénus
+Anecdote: L'orbite de Phobos diminue et devrait s'écraser sur Mars dans 50 millions d'années, tandis que Deimos s'éloigne progressivement.
+
+[9 - Débutant]
+Question: Quelle planète est surtout connue pour son système d'anneaux ?
+A > Saturne *
+B > Jupiter
+C > Mercure
+D > Vénus
+Anecdote: Saturne est une planète géante, au même titre que Jupiter, Uranus et Neptune, et plus précisément une géante gazeuse.
+
+[10 - Débutant]
+Question: De quelle galaxie le Système solaire fait-il intégralement partie ?
+A > Voie lactée *
+B > Petite Ourse
+C > M32
+D > Grand Chien
+Anecdote: La Voie lactée est une galaxie spirale barrée comprend de 200 à 400 milliards d'étoiles et au minimum 100 milliards de planètes.
+
+[11 - Confirmé]
+Question: De quelle catégorie de planète Mercure, Vénus, la Terre et Mars font-elles partie ?
+A > Tellurique *
+B > Gazeuses
+C > Géantes
+D > Naines
+Anecdote: Une planète tellurique est essentiellement composée de roches et de métal qui possède en général trois enveloppes concentriques.
+
+[12 - Confirmé]
+Question: Quel est le plus grand objet connu de la ceinture de Kuiper ?
+A > Pluton *
+B > Lempo
+C > Orcus
+D > Varuna
+Anecdote: Découvert en 1930 et considéré comme une planète, Pluton fut reclassifié en 2006 lors de l'adoption d'une définition de ces corps.
+
+[13 - Confirmé]
+Question: Quelle est l'étoile la plus proche de la Terre après le Soleil ?
+A > Proxima Centauri *
+B > Castor
+C > Ross 248
+D > Alpha Arae
+Anecdote: C'est une naine rouge dont le rayon est environ une fois et demi celui de Jupiter et la masse un huitième de celle du Soleil.
+
+[14 - Confirmé]
+Question: Quel cercle représente la trajectoire annuelle du Soleil vue de la Terre ?
+A > Écliptique *
+B > Équinoxe
+C > Solstice
+D > Zodiaque
+Anecdote: Le point sur l'écliptique le plus au nord de l'équateur céleste s'appelle solstice d'été (nord) et solstice d'hiver (austral).
+
+[15 - Confirmé]
+Question: Quelles lois décrivent le mouvement des planètes autour du Soleil ?
+A > Lois de Kepler *
+B > Lois de Fick
+C > Lois de Cassini
+D > Lois de Bragg
+Anecdote: Elles ont été découvertes par Johannes Kepler à partir des mesures de la position des planètes faites par Tycho Brahe.
+
+[16 - Confirmé]
+Question: Quel satellite fut le premier à envoyer une image de la Terre prise de l'espace ?
+A > Explorer 6 *
+B > Orbiter 3
+C > Mariner 2
+D > Pioneer 5
+Anecdote: Ce petit satellite sphérique était désigné à étudier des radiations énergétiques ainsi que la radio propagation dans l'atmosphère.
+
+[17 - Confirmé]
+Question: Quel astronome moderne a développé et défendu la théorie de l'héliocentrisme ?
+A > Nicolas Copernic *
+B > Tycho Brahe
+C > Johannes Kepler
+D > Edmond Halley
+Anecdote: Les conséquences de cette théorie dans le changement profond de ses points de vue sont baptisées révolution copernicienne.
+
+[18 - Confirmé]
+Question: Laquelle de ces planètes ne fait pas partie du Système solaire interne ?
+A > Saturne *
+B > Mercure
+C > Vénus
+D > Mars
+Anecdote: Le Système solaire interne, dont fait partie la Terre, désigne la région située entre le Soleil et la ceinture d'astéroïdes.
+
+[19 - Confirmé]
+Question: Quelle sonde fut la première à survoler Vénus en 1962 ?
+A > Mariner 2 *
+B > Pioneer 5
+C > Explorer 6
+D > Orbiter 3
+Anecdote: Au terme de 3 mois et demi de voyage, elle survole Venus, devenant ainsi la première sonde à survoler une planète autre que la Terre.
+
+[20 - Confirmé]
+Question: Quelle planète doit son nom au dieu du commerce et du voyage ?
+A > Mercure *
+B > Vénus
+C > Mars
+D > Jupiter
+Anecdote: Mercure est la planète la plus proche du Soleil ainsi que la plus petite et la moins massive, avec plus du vingtième de la masse terrestre.
+
+[21 - Expert]
+Question: Quelle est la planète la plus chaude du Système solaire ?
+A > Vénus *
+B > Mercure
+C > Saturne
+D > Uranus
+Anecdote: Sa température de surface (462°C) est maintenue par l'effet de serre causé par son atmosphère riche en gaz carbonique.
+
+[22 - Expert]
+Question: Quels petits corps sont composés de roches et de minéraux métalliques ?
+A > Astéroïdes *
+B > Comètes
+C > Météores
+D > Anneaux
+Anecdote: La ceinture d'astéroïdes occupe une orbite située entre Mars et Jupiter, à une distance comprise entre 2,3 et 3,3 UA du Soleil.
+
+[23 - Expert]
+Question: Combien de satellites naturels connus appartiennent au Système solaire ?
+A > 175 *
+B > 235
+C > 345
+D > 495
+Anecdote: Ces objets sont en orbite autour des planètes, des planètes naines et des petits corps du Système solaire plutôt qu'autour du Soleil.
+
+[24 - Expert]
+Question: Quel nom a-t-on donné à la limite magnétique du Système solaire ?
+A > Héliopause *
+B > Héliosphère
+C > Héliogaine
+D > Héliozone
+Anecdote: Lorsque des particules émises par le Soleil entrent en collision avec les particules interstellaires, elles émettent de l'énergie.
+
+[25 - Expert]
+Question: Quel nuage contiendrait des milliards de noyaux cométaires stables ?
+A > Nuage de Oort *
+B > Nuage de Dalton
+C > Nuage de Planck
+D > Nuage de Graham
+Anecdote: On l'appelle parfois le nuage externe, par opposition avec le nuage de Hills qui porte le nom du scientifique qui l'a mis en évidence.
+
+[26 - Expert]
+Question: Quelle est la plus petite planète naine reconnue du Système solaire ?
+A > Cérès *
+B > Hauméa
+C > Makémaké
+D > Charon
+Anecdote: Seule planète naine située dans la ceinture d'astéroïdes, Cérès fut découverte le 1er janvier 1801 par Giuseppe Piazzi.
+
+[27 - Expert]
+Question: Quel phénomène résulte de l'implosion d'une étoile en fin de vie ?
+A > Supernova *
+B > Étoile noire
+C > Pulsar
+D > Apex
+Anecdote: Les supernovas sont des événements rares à l'échelle humaine: leur taux est estimé à environ une à trois par siècle dans la Voie lactée.
+
+[28 - Expert]
+Question: Quelle hypothétique planète orbiterait entre le Soleil et Mercure ?
+A > Vulcain *
+B > Thémis
+C > Gravastar
+D > Tiamat
+Anecdote: Dans l'univers de fiction de « Star Trek », les Vulcains sont originaires de la planète du même nom située dans le Quadrant Beta.
+
+[29 - Expert]
+Question: Situé sur Mars, quel est le plus massif des volcans du Système solaire ?
+A > Olympus Mons *
+B > Biblis Tholus
+C > Nili Patera
+D > Victoria
+Anecdote: Olympus Mons est le plus haut relief connu du système solaire avec 21.229 mètres au-dessus du niveau de référence martien.
+
+[30 - Expert]
+Question: Quelle planète externe possède quatre satellites galiléens ?
+A > Jupiter *
+B > Mars
+C > Uranus
+D > Saturne
+Anecdote: Découverts par l'astronome italien Galilée, Ganymède, Callisto, Io et Europe présentent des similarités avec les planètes telluriques.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What is the largest star present in our Solar System ?
+A > Sun *
+B > Juno
+C > Oberon
+D > Rhea
+Anecdote: The Sun represents about 99% of the mass of the Solar System thus constituted, Jupiter representing more than two thirds of the rest.
+
+[2 - Débutant]
+Question: How many confirmed planets orbit the Sun ?
+A > Eight *
+B > New
+C > Seven
+D > Four
+Anecdote: The semi-major axis of the Earth's orbit around the Sun is the original definition of the astronomical unit (au).
+
+[3 - Débutant]
+Question: Which belt is made up of at least three dwarf planets, including Pluto ?
+A > Kuiper Belt *
+B > Belt of Callisto
+C > Belt of Chiron
+D > Belt of Rhea
+Anecdote: This ring-shaped area is similar to the asteroid belt, but larger and 200 times more massive.
+
+[4 - Débutant]
+Question: What is the main celestial body in the Solar System ?
+A > Sun *
+B > Earth
+C > Moon
+D > Pluto
+Anecdote: This G2-type yellow dwarf main-sequence star contains 99% of all known mass in the Solar System.
+
+[5 - Débutant]
+Question: What is the best known of all the comets in the Solar System ?
+A > haley *
+B > Enke
+C > borelly
+D > Wild 2
+Anecdote: We know a lot more about Comet Halley since the Giotto probe, launched in 1985, probed its heart.
+
+[6 - Débutant]
+Question: Which Soviet cosmonaut was the first human being to orbit the Earth ?
+A > Youri Gagarine *
+B > Vladimir Komarov
+C > Guerman Titov
+D > Grigori Nelyubov
+Anecdote: The first man to walk on the Moon was American astronaut Neil Armstrong, who landed on the Moon on July 21, 1969.
+
+[7 - Débutant]
+Question: What is the densest inner planet in the Solar System ?
+A > Earth *
+B > Mercury
+C > Jupiter
+D > Saturn
+Anecdote: Its liquid hydrosphere is unique among terrestrial planets, and it is the only planet where tectonic activity has been observed.
+
+[8 - Débutant]
+Question: Which planet has two small natural satellites, Deimos and Phobos ?
+A > March *
+B > Jupiter
+C > Mercury
+D > Venus
+Anecdote: Phobos' orbit is shrinking and is expected to crash into Mars in 50 million years, as Deimos gradually recedes.
+
+[9 - Débutant]
+Question: Which planet is best known for its ring system ?
+A > Saturn *
+B > Jupiter
+C > Mercury
+D > Venus
+Anecdote: Saturn is a giant planet, just like Jupiter, Uranus and Neptune, and more precisely a gas giant.
+
+[10 - Débutant]
+Question: Of which galaxy is the Solar System an integral part ?
+A > Milky Way *
+B > Little Dipper
+C > M32
+D > Big Dog
+Anecdote: The Milky Way is a barred spiral galaxy comprising 200 to 400 billion stars and at least 100 billion planets.
+
+[11 - Confirmé]
+Question: What category of planets do Mercury, Venus, Earth and Mars belong to ?
+A > Telluric *
+B > Carbonated
+C > Giantess
+D > Dwarfs
+Anecdote: A telluric planet is essentially composed of rocks and metal which generally has three concentric envelopes.
+
+[12 - Confirmé]
+Question: What is the largest known object in the Kuiper Belt ?
+A > Pluto *
+B > lempo
+C > Orcus
+D > varuna
+Anecdote: Discovered in 1930 and considered a planet, Pluto was reclassified in 2006 when a definition of these bodies was adopted.
+
+[13 - Confirmé]
+Question: What is the closest star to Earth after the Sun ?
+A > Proxima Centauri *
+B > beaver
+C > Ross 248
+D > Alpha Arae
+Anecdote: It is a red dwarf with a radius about one and a half times that of Jupiter and a mass one eighth that of the Sun.
+
+[14 - Confirmé]
+Question: Which circle represents the annual path of the Sun as seen from Earth ?
+A > Ecliptic *
+B > Equinox
+C > Solstice
+D > Zodiac
+Anecdote: The point on the ecliptic furthest north of the celestial equator is called the summer solstice (north) and winter solstice (austral).
+
+[15 - Confirmé]
+Question: What laws describe the motion of the planets around the Sun ?
+A > Kepler's Laws *
+B > Fick's Laws
+C > Cassini's Laws
+D > Bragg's Laws
+Anecdote: They were discovered by Johannes Kepler from measurements of the position of the planets made by Tycho Brahe.
+
+[16 - Confirmé]
+Question: Which satellite was the first to send an image of the Earth taken from space ?
+A > Explore 6 *
+B > Orbit 3
+C > Mariner 2
+D > Pioneer 5
+Anecdote: This small spherical satellite was designed to study energetic radiation as well as radio propagation in the atmosphere.
+
+[17 - Confirmé]
+Question: What modern astronomer developed and defended the theory of heliocentrism ?
+A > Nicolaus Copernicus *
+B > Tycho Brahe
+C > Johannes Kepler
+D > Edmond Halley
+Anecdote: The consequences of this theory in the profound change of points of view that it imposes are called the Copernican revolution.
+
+[18 - Confirmé]
+Question: Which of these planets is not part of the inner solar system ?
+A > Saturn *
+B > Mercury
+C > Venus
+D > March
+Anecdote: The inner Solar System, of which the Earth is a part, refers to the region between the Sun and the asteroid belt.
+
+[19 - Confirmé]
+Question: Which probe was the first to fly over Venus in 1962 ?
+A > Mariner 2 *
+B > Pioneer 5
+C > Explore 6
+D > Orbit 3
+Anecdote: After 3.5 months of travel, it flies over Venus, thus becoming the first probe to fly over a planet other than Earth.
+
+[20 - Confirmé]
+Question: Which planet owes its name to the god of trade and travel ?
+A > Mercury *
+B > Venus
+C > March
+D > Jupiter
+Anecdote: Mercury is the closest planet to the Sun as well as the smallest and least massive, with more than one-twentieth the mass of Earth.
+
+[21 - Expert]
+Question: What is the hottest planet in the Solar System ?
+A > Venus *
+B > Mercury
+C > Saturn
+D > Uranus
+Anecdote: Its surface temperature (462°C) is maintained by the greenhouse effect caused by its carbon dioxide-rich atmosphere.
+
+[22 - Expert]
+Question: What small bodies are composed of rocks and metallic minerals ?
+A > Asteroids *
+B > Comets
+C > Meteors
+D > Rings
+Anecdote: The asteroid belt occupies an orbit between Mars and Jupiter, at a distance of between 2.3 and 3.3 AU from the Sun.
+
+[23 - Expert]
+Question: How many known natural satellites belong to the Solar System ?
+A > 175 *
+B > 235
+C > 345
+D > 495
+Anecdote: These objects orbit planets, dwarf planets and small bodies in the Solar System rather than around the Sun.
+
+[24 - Expert]
+Question: What name was given to the magnetic boundary of the Solar System ?
+A > Heliopause *
+B > Heliosphere
+C > Heliosheath
+D > Heliozone
+Anecdote: When particles emitted by the Sun collide with interstellar particles, they emit energy.
+
+[25 - Expert]
+Question: Which cloud would contain billions of stable cometary nuclei ?
+A > Oort cloud *
+B > Dalton Cloud
+C > Planck cloud
+D > Graham's Cloud
+Anecdote: It is sometimes called the outer cloud, as opposed to the Hills cloud which is named after the scientist who discovered it.
+
+[26 - Expert]
+Question: What is the smallest recognized dwarf planet in the Solar System ?
+A > Ceres *
+B > Haumea
+C > Makemake
+D > Charron
+Anecdote: The only dwarf planet located in the asteroid belt, Ceres was discovered on January 1, 1801 by Giuseppe Piazzi.
+
+[27 - Expert]
+Question: What phenomenon results from the implosion of a star at the end of its life ?
+A > Supernova *
+B > Black Star
+C > pulsar
+D > peak
+Anecdote: Supernovae are rare events on a human scale : their rate is estimated at around one to three per century in the Milky Way.
+
+[28 - Expert]
+Question: What hypothetical planet would orbit between the Sun and Mercury ?
+A > Vulcan *
+B > Themis
+C > Gravastar
+D > tiamate
+Anecdote: In the fictional universe of « Star Trek », Vulcans are native to the planet of the same name located in the Beta Quadrant.
+
+[29 - Expert]
+Question: Located on Mars, what is the most massive volcano in the Solar System ?
+A > Olympus Mons *
+B > Biblis Tholus
+C > Nili Patera
+D > Victoria
+Anecdote: Olympus Mons is the highest known landform in the solar system at 21,229 meters above Martian baseline.
+
+[30 - Expert]
+Question: Which outer planet has four Galilean satellites ?
+A > Jupiter *
+B > March
+C > Uranus
+D > Saturn
+Anecdote: Discovered by the Italian astronomer Galileo, Ganymede, Callisto, Io and Europa have similarities with the telluric planets.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Was ist der größte Stern in unserem Sonnensystem ?
+A > Sonne *
+B > Juno
+C > Oberon
+D > Rhea
+Anecdote: Die Sonne stellt etwa 99 % der Masse des so gebildeten Sonnensystems dar, Jupiter mehr als zwei Drittel des Rests.
+
+[2 - Débutant]
+Question: Wie viele bestätigte Planeten umkreisen die Sonne ?
+A > Acht *
+B > Neu
+C > Sieben
+D > Vier
+Anecdote: Die große Halbachse der Erdumlaufbahn um die Sonne ist die ursprüngliche Definition der astronomischen Einheit (au).
+
+[3 - Débutant]
+Question: Welcher Gürtel besteht aus mindestens drei Zwergplaneten, einschließlich Pluto ?
+A > Kuipergürtel *
+B > Gürtel von Callisto
+C > Gürtel von Chiron
+D > Gürtel von Rhea
+Anecdote: Dieser ringförmige Bereich ähnelt dem Asteroidengürtel, ist aber größer und 200-mal massiver.
+
+[4 - Débutant]
+Question: Was ist der wichtigste Himmelskörper im Sonnensystem ?
+A > Sonne *
+B > Erde
+C > Mond
+D > Pluto
+Anecdote: Dieser Gelbe-Zwerg-Hauptreihenstern vom Typ G2 enthält 99 % der gesamten bekannten Masse im Sonnensystem.
+
+[5 - Débutant]
+Question: Was ist der bekannteste aller Kometen im Sonnensystem ?
+A > Haley *
+B > Enke
+C > langweilig
+D > Wild 2
+Anecdote: Wir wissen viel mehr über den Kometen Halley, seit die Giotto-Sonde, die 1985 gestartet wurde, sein Herz untersuchte.
+
+[6 - Débutant]
+Question: Welcher sowjetische Kosmonaut umkreiste als erster Mensch die Erde ?
+A > Youri Gagarine *
+B > Vladimir Komarov
+C > Guerman Titov
+D > Grigori Nelioubov
+Anecdote: Der erste Mensch, der den Mond betrat, war der amerikanische Astronaut Neil Armstrong, der am 21. Juli 1969 auf dem Mond landete.
+
+[7 - Débutant]
+Question: Was ist der dichteste innere Planet im Sonnensystem ?
+A > Erde *
+B > Merkur
+C > Jupiter
+D > Saturn
+Anecdote: Seine flüssige Hydrosphäre ist einzigartig unter den terrestrischen Planeten und es ist der einzige Planet, auf dem tektonische Aktivität beobachtet wurde.
+
+[8 - Débutant]
+Question: Welcher Planet hat zwei kleine natürliche Satelliten, Deimos und Phobos ?
+A > März *
+B > Jupiter
+C > Merkur
+D > Venus
+Anecdote: Die Umlaufbahn von Phobos schrumpft und wird voraussichtlich in 50 Millionen Jahren auf den Mars stürzen, während Deimos allmählich zurückweicht.
+
+[9 - Débutant]
+Question: Welcher Planet ist am bekanntesten für sein Ringsystem ?
+A > Saturn *
+B > Jupiter
+C > Merkur
+D > Venus
+Anecdote: Saturn ist ein Riesenplanet, genau wie Jupiter, Uranus und Neptun, genauer gesagt ein Gasriese.
+
+[10 - Débutant]
+Question: Von welcher Galaxie ist das Sonnensystem ein integraler Bestandteil ?
+A > Milchstraße *
+B > Kleiner Wagen
+C > M32
+D > Großer Hund
+Anecdote: Die Milchstraße ist eine vergitterte Spiralgalaxie mit 200 bis 400 Milliarden Sternen und mindestens 100 Milliarden Planeten.
+
+[11 - Confirmé]
+Question: Zu welcher Kategorie von Planeten gehören Merkur, Venus, Erde und Mars ?
+A > Tellur *
+B > Kohlensäure
+C > Riesin
+D > Zwerge
+Anecdote: Ein tellurischer Planet besteht im Wesentlichen aus Gestein und Metall, das im Allgemeinen drei konzentrische Hüllen hat.
+
+[12 - Confirmé]
+Question: Was ist das größte bekannte Objekt im Kuipergürtel ?
+A > Pluto *
+B > Lempo
+C > Orkus
+D > Varuna
+Anecdote: 1930 entdeckt und als Planet betrachtet, wurde Pluto 2006 neu klassifiziert, als eine Definition dieser Körper angenommen wurde.
+
+[13 - Confirmé]
+Question: Welcher Stern ist der Erde nach der Sonne am nächsten ?
+A > Proxima Centauri *
+B > Biber
+C > Roß 248
+D > Alpha-Bereich
+Anecdote: Es ist ein Roter Zwerg mit einem Radius von etwa dem Anderthalbfachen des Jupiters und einer Masse von einem Achtel der Sonne.
+
+[14 - Confirmé]
+Question: Welcher Kreis stellt die Jahresbahn der Sonne von der Erde aus gesehen dar ?
+A > Ekliptik *
+B > Tagundnachtgleiche
+C > Sonnenwende
+D > Sternzeichen
+Anecdote: Der Punkt auf der Ekliptik, der am weitesten nördlich vom Himmelsäquator liegt, wird Sommersonnenwende (Nord) und Wintersonnenwende (Austral) genannt.
+
+[15 - Confirmé]
+Question: Welche Gesetze beschreiben die Bewegung der Planeten um die Sonne ?
+A > Keplers Gesetze *
+B > Ficks Gesetze
+C > Cassinis Gesetze
+D > Braggsche Gesetze
+Anecdote: Sie wurden von Johannes Kepler aus Messungen der Planetenposition von Tycho Brahe entdeckt.
+
+[16 - Confirmé]
+Question: Welcher Satellit hat als erster ein aus dem All aufgenommenes Bild der Erde gesendet ?
+A > Entdecken Sie 6 *
+B > Umlaufbahn 3
+C > Seemann 2
+D > Pionier 5
+Anecdote: Dieser kleine kugelförmige Satellit wurde entwickelt, um die energiereiche Strahlung sowie die Funkausbreitung in der Atmosphäre zu untersuchen.
+
+[17 - Confirmé]
+Question: Welcher moderne Astronom hat die Theorie des Heliozentrismus entwickelt und verteidigt ?
+A > Nikolaus Kopernikus *
+B > Tycho Brahe
+C > Johannes Kepler
+D > Edmond Halley
+Anecdote: Die Folgen dieser Theorie in der tiefgreifenden Änderung der Standpunkte, die sie auferlegt, werden die kopernikanische Revolution genannt.
+
+[18 - Confirmé]
+Question: Welcher dieser Planeten gehört nicht zum inneren Sonnensystem ?
+A > Saturn *
+B > Merkur
+C > Venus
+D > März
+Anecdote: Das innere Sonnensystem, zu dem die Erde gehört, bezeichnet die Region zwischen der Sonne und dem Asteroidengürtel.
+
+[19 - Confirmé]
+Question: Welche Sonde überflog 1962 als erste die Venus ?
+A > Seemann 2 *
+B > Pionier 5
+C > Entdecken Sie 6
+D > Umlaufbahn 3
+Anecdote: Nach 3,5 Monaten Reise überfliegt sie die Venus und ist damit die erste Sonde, die einen anderen Planeten als die Erde überfliegt.
+
+[20 - Confirmé]
+Question: Welcher Planet verdankt seinen Namen dem Gott des Handels und des Reisens ?
+A > Merkur *
+B > Venus
+C > März
+D > Jupiter
+Anecdote: Merkur ist der sonnennächste Planet sowie der kleinste und am wenigsten massive, mit mehr als einem Zwanzigstel der Masse der Erde.
+
+[21 - Expert]
+Question: Was ist der heißeste Planet im Sonnensystem ?
+A > Venus *
+B > Merkur
+C > Saturn
+D > Uranos
+Anecdote: Seine Oberflächentemperatur (462 °C) wird durch den Treibhauseffekt aufrechterhalten, der durch seine kohlendioxidreiche Atmosphäre verursacht wird.
+
+[22 - Expert]
+Question: Welche kleinen Körper bestehen aus Steinen und metallischen Mineralien ?
+A > Asteroiden *
+B > Kometen
+C > Meteore
+D > Ringe
+Anecdote: Der Asteroidengürtel nimmt eine Umlaufbahn zwischen Mars und Jupiter ein, in einem Abstand zwischen 2,3 und 3,3 AE von der Sonne.
+
+[23 - Expert]
+Question: Wie viele bekannte natürliche Satelliten gehören zum Sonnensystem ?
+A > 175 *
+B > 235
+C > 345
+D > 495
+Anecdote: Diese Objekte umkreisen Planeten, Zwergplaneten und kleine Körper im Sonnensystem und nicht um die Sonne.
+
+[24 - Expert]
+Question: Wie wurde die magnetische Grenze des Sonnensystems genannt ?
+A > Heliopause *
+B > Heliosphäre
+C > Helioseath
+D > Heliozon
+Anecdote: Wenn von der Sonne emittierte Teilchen mit interstellaren Teilchen kollidieren, geben sie Energie ab.
+
+[25 - Expert]
+Question: Welche Wolke würde Milliarden stabiler Kometenkerne enthalten ?
+A > Oortsche Wolke *
+B > Dalton-Wolke
+C > Planck-Wolke
+D > Grahams Wolke
+Anecdote: Sie wird manchmal als äußere Wolke bezeichnet, im Gegensatz zu der Hills-Wolke, die nach dem Wissenschaftler benannt ist, der sie entdeckt hat.
+
+[26 - Expert]
+Question: Was ist der kleinste anerkannte Zwergplanet im Sonnensystem ?
+A > Ceres *
+B > Haumea
+C > Makemake
+D > Charon
+Anecdote: Ceres, der einzige Zwergplanet im Asteroidengürtel, wurde am 1. Januar 1801 von Giuseppe Piazzi entdeckt.
+
+[27 - Expert]
+Question: Welches Phänomen entsteht durch die Implosion eines Sterns am Ende seines Lebens ?
+A > Supernova *
+B > Schwarzer Stern
+C > Pulsar
+D > Spitze
+Anecdote: Supernovae sind seltene Ereignisse im menschlichen Maßstab : Ihre Häufigkeit wird in der Milchstraße auf etwa ein bis drei pro Jahrhundert geschätzt.
+
+[28 - Expert]
+Question: Welcher hypothetische Planet würde zwischen Sonne und Merkur kreisen ?
+A > Vulkan *
+B > Thema
+C > Gravastern
+D > Tiamat
+Anecdote: Im fiktiven Universum von « Star Trek » sind Vulkanier auf dem gleichnamigen Planeten im Beta-Quadranten beheimatet.
+
+[29 - Expert]
+Question: Was ist der massivste Vulkan im Sonnensystem auf dem Mars ?
+A > Olympus Mons *
+B > Biblis Tholus
+C > Nili Patera
+D > Viktoria
+Anecdote: Olympus Mons ist mit 21.229 Metern über der Mars-Referenzebene die höchste bekannte Landform im Sonnensystem.
+
+[30 - Expert]
+Question: Welcher äußere Planet hat vier Galileische Satelliten ?
+A > Jupiter *
+B > März
+C > Uranos
+D > Saturn
+Anecdote: Entdeckt von dem italienischen Astronomen Galileo, Ganymed, Callisto, Io und Europa haben Ähnlichkeiten mit den tellurischen Planeten.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Cuál es la estrella más grande presente en nuestro Sistema Solar ?
+A > sol *
+B > Juno
+C > Oberón
+D > Rea
+Anecdote: El Sol representa alrededor del 99% de la masa del Sistema Solar así constituido, representando Júpiter más de dos tercios del resto.
+
+[2 - Débutant]
+Question: ¿Cuántos planetas confirmados orbitan alrededor del Sol ?
+A > Ocho *
+B > Nuevo
+C > Siete
+D > Cuatro
+Anecdote: El semieje mayor de la órbita de la Tierra alrededor del Sol es la definición original de la unidad astronómica (au).
+
+[3 - Débutant]
+Question: ¿Qué cinturón está formado por al menos tres planetas enanos, incluido Plutón ?
+A > Cinturón de Kuiper *
+B > Cinturón de Calisto
+C > Cinturón de Quirón
+D > Cinturón de Rea
+Anecdote: Esta área en forma de anillo es similar al cinturón de asteroides, pero más grande y 200 veces más masiva.
+
+[4 - Débutant]
+Question: ¿Cuál es el principal cuerpo celeste del Sistema Solar ?
+A > sol *
+B > Tierra
+C > Luna
+D > Plutón
+Anecdote: Esta estrella de secuencia principal enana amarilla de tipo G2 contiene el 99% de toda la masa conocida en el Sistema Solar.
+
+[5 - Débutant]
+Question: ¿Cuál es el más conocido de todos los cometas del Sistema Solar ?
+A > haley *
+B > Enke
+C > borel
+D > Salvaje 2
+Anecdote: Sabemos mucho más sobre el cometa Halley desde que la sonda Giotto, lanzada en 1985, sondeó su corazón.
+
+[6 - Débutant]
+Question: ¿Qué cosmonauta soviético fue el primer ser humano en orbitar la Tierra ?
+A > Youri Gagarine *
+B > Vladimir Komarov
+C > Guerman Titov
+D > Grigori Nelioubov
+Anecdote: El primer hombre en caminar sobre la Luna fue el astronauta estadounidense Neil Armstrong, quien aterrizó en la Luna el 21 de julio de 1969.
+
+[7 - Débutant]
+Question: ¿Cuál es el planeta interior más denso del Sistema Solar ?
+A > Tierra *
+B > Mercurio
+C > Júpiter
+D > Saturno
+Anecdote: Su hidrosfera líquida es única entre los planetas terrestres, y es el único planeta donde se ha observado actividad tectónica.
+
+[8 - Débutant]
+Question: ¿Qué planeta tiene dos pequeños satélites naturales, Deimos y Phobos ?
+A > marzo *
+B > Júpiter
+C > Mercurio
+D > venus
+Anecdote: La órbita de Fobos se está reduciendo y se espera que choque con Marte en 50 millones de años, a medida que Deimos retrocede gradualmente.
+
+[9 - Débutant]
+Question: ¿Qué planeta es mejor conocido por su sistema de anillos ?
+A > Saturno *
+B > Júpiter
+C > Mercurio
+D > venus
+Anecdote: Saturno es un planeta gigante, como Júpiter, Urano y Neptuno, y más precisamente un gigante gaseoso.
+
+[10 - Débutant]
+Question: ¿De qué galaxia es parte integral el Sistema Solar ?
+A > Vía Láctea *
+B > Cazo Pequeño
+C > M32
+D > Perro grande
+Anecdote: La Vía Láctea es una galaxia espiral barrada que comprende de 200 a 400 mil millones de estrellas y al menos 100 mil millones de planetas.
+
+[11 - Confirmé]
+Question: ¿A qué categoría de planetas pertenecen Mercurio, Venus, la Tierra y Marte ?
+A > Telúrico *
+B > carbonatadas
+C > giganta
+D > Enanos
+Anecdote: Un planeta telúrico está compuesto esencialmente de rocas y metal que generalmente tiene tres envolturas concéntricas.
+
+[12 - Confirmé]
+Question: ¿Cuál es el objeto más grande conocido en el cinturón de Kuiper ?
+A > Plutón *
+B > lempo
+C > Orco
+D > varuña
+Anecdote: Plutón, descubierto en 1930 y considerado un planeta, fue reclasificado en 2006 cuando se adoptó una definición de estos cuerpos.
+
+[13 - Confirmé]
+Question: ¿Cuál es la estrella más cercana a la Tierra después del Sol ?
+A > Próxima Centauro *
+B > castor
+C > rosa 248
+D > alfa arae
+Anecdote: Es una enana roja con un radio de aproximadamente una vez y media el de Júpiter y una masa de un octavo de la del Sol.
+
+[14 - Confirmé]
+Question: ¿Qué círculo representa la trayectoria anual del Sol visto desde la Tierra ?
+A > Eclíptica *
+B > Equinoccio
+C > solsticio
+D > Zodíaco
+Anecdote: El punto de la eclíptica más al norte del ecuador celeste se denomina solsticio de verano (norte) y solsticio de invierno (austral).
+
+[15 - Confirmé]
+Question: ¿Qué leyes describen el movimiento de los planetas alrededor del Sol ?
+A > Leyes de Kepler *
+B > Leyes de Fick
+C > Leyes de Cassini
+D > Leyes de Bragg
+Anecdote: Fueron descubiertos por Johannes Kepler a partir de mediciones de la posición de los planetas realizadas por Tycho Brahe.
+
+[16 - Confirmé]
+Question: ¿Qué satélite fue el primero en enviar una imagen de la Tierra tomada desde el espacio ?
+A > Explorar 6 *
+B > Órbita 3
+C > Marinero 2
+D > pionero 5
+Anecdote: Este pequeño satélite esférico fue diseñado para estudiar la radiación energética y la propagación de radio en la atmósfera.
+
+[17 - Confirmé]
+Question: ¿Qué astrónomo moderno desarrolló y defendió la teoría del heliocentrismo ?
+A > Nicolás Copérnico *
+B > Tycho Brahe
+C > Juan Kepler
+D > Edmundo Halley
+Anecdote: Las consecuencias de esta teoría en el profundo cambio de puntos de vista que impone se denominan revolución copernicana.
+
+[18 - Confirmé]
+Question: ¿Cuál de estos planetas no es parte del sistema solar interior ?
+A > Saturno *
+B > Mercurio
+C > venus
+D > marzo
+Anecdote: El Sistema Solar interior, del cual forma parte la Tierra, se refiere a la región entre el Sol y el cinturón de asteroides.
+
+[19 - Confirmé]
+Question: ¿Qué sonda fue la primera en sobrevolar Venus en 1962 ?
+A > Marinero 2 *
+B > pionero 5
+C > Explorar 6
+D > Órbita 3
+Anecdote: Después de 3,5 meses de viaje, sobrevuela Venus, convirtiéndose así en la primera sonda en sobrevolar un planeta que no sea la Tierra.
+
+[20 - Confirmé]
+Question: ¿Qué planeta debe su nombre al dios del comercio y los viajes ?
+A > Mercurio *
+B > venus
+C > marzo
+D > Júpiter
+Anecdote: Mercurio es el planeta más cercano al Sol, así como el más pequeño y menos masivo, con más de una vigésima parte de la masa de la Tierra.
+
+[21 - Expert]
+Question: ¿Cuál es el planeta más caliente del Sistema Solar ?
+A > venus *
+B > Mercurio
+C > Saturno
+D > Urano
+Anecdote: Su temperatura superficial (462°C) se mantiene por el efecto invernadero provocado por su atmósfera rica en dióxido de carbono.
+
+[22 - Expert]
+Question: ¿Qué cuerpos pequeños están compuestos de rocas y minerales metálicos ?
+A > Asteroides *
+B > Cometas
+C > Meteoritos
+D > Anillos
+Anecdote: El cinturón de asteroides ocupa una órbita entre Marte y Júpiter, a una distancia de entre 2,3 y 3,3 UA del Sol.
+
+[23 - Expert]
+Question: ¿Cuántos satélites naturales conocidos pertenecen al Sistema Solar ?
+A > 175 *
+B > 235
+C > 345
+D > 495
+Anecdote: Estos objetos orbitan planetas, planetas enanos y cuerpos pequeños en el Sistema Solar en lugar de alrededor del Sol.
+
+[24 - Expert]
+Question: ¿Qué nombre se le dio al límite magnético del Sistema Solar ?
+A > Heliopausa *
+B > Heliosfera
+C > Heliovaina
+D > Heliozona
+Anecdote: Cuando las partículas emitidas por el Sol chocan con las partículas interestelares, emiten energía.
+
+[25 - Expert]
+Question: ¿Qué nube contendría miles de millones de núcleos cometarios estables ?
+A > Nube de Oort *
+B > Nube de Dalton
+C > Nube de Planck
+D > Nube de Graham
+Anecdote: A veces se le llama la nube exterior, a diferencia de la nube de Hills, que lleva el nombre del científico que la descubrió.
+
+[26 - Expert]
+Question: ¿Cuál es el planeta enano más pequeño reconocido en el Sistema Solar ?
+A > Ceres *
+B > haumea
+C > Hacerhacer
+D > Charrón
+Anecdote: El único planeta enano ubicado en el cinturón de asteroides, Ceres fue descubierto el 1 de enero de 1801 por Giuseppe Piazzi.
+
+[27 - Expert]
+Question: ¿Qué fenómeno resulta de la implosión de una estrella al final de su vida ?
+A > supernova *
+B > estrella negra
+C > púlsar
+D > pico
+Anecdote: Las supernovas son eventos raros a escala humana : su tasa se estima en alrededor de uno a tres por siglo en la Vía Láctea.
+
+[28 - Expert]
+Question: ¿Qué planeta hipotético orbitaría entre el Sol y Mercurio ?
+A > Vulcano *
+B > Temis
+C > Gravestar
+D > tiamato
+Anecdote: En el universo ficticio de « Star Trek », los vulcanos son nativos del planeta del mismo nombre ubicado en el Cuadrante Beta.
+
+[29 - Expert]
+Question: Ubicado en Marte, ¿cuál es el volcán más masivo del Sistema Solar ?
+A > Monte Olimpo *
+B > Biblia Tholus
+C > Nili Pátera
+D > vitoria
+Anecdote: Olympus Mons es la forma de relieve más alta conocida en el sistema solar a 21.229 metros sobre el nivel de referencia marciano.
+
+[30 - Expert]
+Question: ¿Qué planeta exterior tiene cuatro satélites galileanos ?
+A > Júpiter *
+B > marzo
+C > Urano
+D > Saturno
+Anecdote: Descubiertos por el astrónomo italiano Galileo, Ganímedes, Calisto, Io y Europa tienen similitudes con los planetas telúricos.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Qual è la stella più grande presente nel nostro Sistema Solare ?
+A > Sole *
+B > Giunone
+C > Oberone
+D > Rea
+Anecdote: Il Sole rappresenta circa il 99% della massa del Sistema Solare così costituito, Giove rappresenta più di due terzi del resto.
+
+[2 - Débutant]
+Question: Quanti pianeti confermati orbitano attorno al Sole ?
+A > Otto *
+B > Nuovo
+C > Sette
+D > Quattro
+Anecdote: Il semiasse maggiore dell'orbita terrestre attorno al Sole è la definizione originale dell'unità astronomica (au).
+
+[3 - Débutant]
+Question: Quale fascia è formata da almeno tre pianeti nani, compreso Plutone ?
+A > Cintura di Kuiper *
+B > Cintura di Callisto
+C > Cintura di Chirone
+D > Cintura di Rea
+Anecdote: Quest'area a forma di anello è simile alla fascia degli asteroidi, ma più grande e 200 volte più massiccia.
+
+[4 - Débutant]
+Question: Qual è il principale corpo celeste del Sistema Solare ?
+A > Sole *
+B > Terra
+C > Luna
+D > Plutone
+Anecdote: Questa nana gialla di sequenza principale di tipo G2 contiene il 99% di tutta la massa conosciuta nel Sistema Solare.
+
+[5 - Débutant]
+Question: Qual è la più conosciuta di tutte le comete del Sistema Solare ?
+A > haley *
+B > Enke
+C > borely
+D > Selvaggio 2
+Anecdote: Sappiamo molto di più sulla cometa di Halley da quando la sonda Giotto, lanciata nel 1985, ne ha sondato il cuore.
+
+[6 - Débutant]
+Question: Quale cosmonauta sovietico è stato il primo essere umano ad orbitare attorno alla Terra ?
+A > Youri Gagarine *
+B > Vladimir Komarov
+C > Guerman Titov
+D > Grigori Nelioubov
+Anecdote: Il primo uomo a camminare sulla Luna fu l'astronauta americano Neil Armstrong, che atterrò sulla Luna il 21 luglio 1969.
+
+[7 - Débutant]
+Question: Qual è il pianeta interno più denso del Sistema Solare ?
+A > Terra *
+B > Mercurio
+C > Giove
+D > Saturno
+Anecdote: La sua idrosfera liquida è unica tra i pianeti terrestri ed è l'unico pianeta in cui è stata osservata attività tettonica.
+
+[8 - Débutant]
+Question: Quale pianeta ha due piccoli satelliti naturali, Deimos e Phobos ?
+A > marzo *
+B > Giove
+C > Mercurio
+D > Venere
+Anecdote: L'orbita di Phobos si sta restringendo e si prevede che si schianterà su Marte tra 50 milioni di anni, man mano che Deimos si ritirerà gradualmente.
+
+[9 - Débutant]
+Question: Quale pianeta è meglio conosciuto per il suo sistema di anelli ?
+A > Saturno *
+B > Giove
+C > Mercurio
+D > Venere
+Anecdote: Saturno è un pianeta gigante, proprio come Giove, Urano e Nettuno, e più precisamente un gigante gassoso.
+
+[10 - Débutant]
+Question: Di quale galassia è parte integrante il Sistema Solare ?
+A > Via Lattea *
+B > Piccolo Carro
+C > M32
+D > Grande cane
+Anecdote: La Via Lattea è una galassia a spirale barrata che comprende da 200 a 400 miliardi di stelle e almeno 100 miliardi di pianeti.
+
+[11 - Confirmé]
+Question: A quale categoria di pianeti appartengono Mercurio, Venere, Terra e Marte ?
+A > Tellurico *
+B > Carbonato
+C > Gigantessa
+D > Nani
+Anecdote: Un pianeta tellurico è essenzialmente composto da rocce e metallo che generalmente ha tre involucri concentrici.
+
+[12 - Confirmé]
+Question: Qual è l'oggetto più grande conosciuto nella fascia di Kuiper ?
+A > Plutone *
+B > lembo
+C > Orco
+D > varuna
+Anecdote: Scoperto nel 1930 e considerato un pianeta, Plutone è stato riclassificato nel 2006 quando è stata adottata una definizione di questi corpi.
+
+[13 - Confirmé]
+Question: Qual è la stella più vicina alla Terra dopo il Sole ?
+A > Prossima Centauri *
+B > castoro
+C > Ross 248
+D > Alpha Arae
+Anecdote: È una nana rossa con un raggio circa una volta e mezzo quello di Giove e una massa un ottavo di quella del Sole.
+
+[14 - Confirmé]
+Question: Quale cerchio rappresenta il percorso annuale del Sole visto dalla Terra ?
+A > Eclittica *
+B > Equinozio
+C > Solstizio
+D > Zodiaco
+Anecdote: Il punto sull'eclittica più a nord dell'equatore celeste è chiamato solstizio d'estate (nord) e solstizio d'inverno (australe).
+
+[15 - Confirmé]
+Question: Quali leggi descrivono il moto dei pianeti attorno al Sole ?
+A > Le leggi di Keplero *
+B > Le leggi di Fick
+C > Leggi di Cassini
+D > Le leggi di Bragg
+Anecdote: Sono stati scoperti da Johannes Kepler dalle misurazioni della posizione dei pianeti effettuate da Tycho Brahe.
+
+[16 - Confirmé]
+Question: Quale satellite è stato il primo a inviare un'immagine della Terra presa dallo spazio ?
+A > Esplora 6 *
+B > Orbita 3
+C > Marinaio 2
+D > Pioniere 5
+Anecdote: Questo piccolo satellite sferico è stato progettato per studiare la radiazione energetica e la propagazione radio nell'atmosfera.
+
+[17 - Confirmé]
+Question: Quale astronomo moderno ha sviluppato e difeso la teoria dell'eliocentrismo ?
+A > Niccolò Copernico *
+B > Tycho Brahe
+C > Giovanni Keplero
+D > Edmond Halley
+Anecdote: Le conseguenze di questa teoria nel profondo cambiamento di punti di vista che essa impone si chiamano rivoluzione copernicana.
+
+[18 - Confirmé]
+Question: Quale di questi pianeti non fa parte del sistema solare interno ?
+A > Saturno *
+B > Mercurio
+C > Venere
+D > marzo
+Anecdote: Il Sistema Solare interno, di cui fa parte la Terra, si riferisce alla regione tra il Sole e la fascia degli asteroidi.
+
+[19 - Confirmé]
+Question: Quale sonda è stata la prima a sorvolare Venere nel 1962 ?
+A > Marinaio 2 *
+B > Pioniere 5
+C > Esplora 6
+D > Orbita 3
+Anecdote: Dopo 3,5 mesi di viaggio, sorvola Venere, diventando così la prima sonda a sorvolare un pianeta diverso dalla Terra.
+
+[20 - Confirmé]
+Question: Quale pianeta deve il suo nome al dio del commercio e dei viaggi ?
+A > Mercurio *
+B > Venere
+C > marzo
+D > Giove
+Anecdote: Mercurio è il pianeta più vicino al Sole, nonché il più piccolo e meno massiccio, con più di un ventesimo della massa della Terra.
+
+[21 - Expert]
+Question: Qual è il pianeta più caldo del Sistema Solare ?
+A > Venere *
+B > Mercurio
+C > Saturno
+D > Urano
+Anecdote: La sua temperatura superficiale (462°C) è mantenuta dall'effetto serra causato dalla sua atmosfera ricca di anidride carbonica.
+
+[22 - Expert]
+Question: Quali piccoli corpi sono composti da rocce e minerali metallici ?
+A > Asteroidi *
+B > Comete
+C > Meteore
+D > Anelli
+Anecdote: La fascia degli asteroidi occupa un'orbita tra Marte e Giove, a una distanza compresa tra 2,3 e 3,3 UA dal Sole.
+
+[23 - Expert]
+Question: Quanti satelliti naturali conosciuti appartengono al Sistema Solare ?
+A > 17 *
+B > 23
+C > 34
+D > 49
+Anecdote: Questi oggetti orbitano attorno a pianeti, pianeti nani e piccoli corpi nel Sistema Solare piuttosto che attorno al Sole.
+
+[24 - Expert]
+Question: Quale nome è stato dato al confine magnetico del Sistema Solare ?
+A > Eliopausa *
+B > Eliosfera
+C > Heliosheath
+D > Eliozone
+Anecdote: Quando le particelle emesse dal Sole si scontrano con le particelle interstellari, emettono energia.
+
+[25 - Expert]
+Question: Quale nube conterrebbe miliardi di nuclei cometari stabili ?
+A > Nuvola di Oort *
+B > Nube di Dalton
+C > Nube di Planck
+D > Nuvola di Graham
+Anecdote: A volte è chiamata la nuvola esterna, in contrasto con la nuvola di Hills che prende il nome dallo scienziato che l'ha scoperta.
+
+[26 - Expert]
+Question: Qual è il più piccolo pianeta nano riconosciuto nel Sistema Solare ?
+A > Cerere *
+B > Haumea
+C > Makemake
+D > Charron
+Anecdote: L'unico pianeta nano situato nella fascia degli asteroidi, Cerere fu scoperto il 1 gennaio 1801 da Giuseppe Piazzi.
+
+[27 - Expert]
+Question: Quale fenomeno risulta dall'implosione di una stella alla fine della sua vita ?
+A > Supernova *
+B > Stella Nera
+C > pulsar
+D > picco
+Anecdote: Le supernove sono eventi rari su scala umana : il loro tasso è stimato intorno a uno a tre per secolo nella Via Lattea.
+
+[28 - Expert]
+Question: Quale ipotetico pianeta orbiterebbe tra il Sole e Mercurio ?
+A > Vulcano *
+B > Temi
+C > Gravastar
+D > tiamato
+Anecdote: Nell'universo immaginario di « Star Trek », i Vulcaniani sono originari dell'omonimo pianeta situato nel Quadrante Beta.
+
+[29 - Expert]
+Question: Situato su Marte, qual è il vulcano più massiccio del Sistema Solare ?
+A > Monte Olimpo *
+B > Biblis Tolo
+C > Nili Patera
+D > Vittoria
+Anecdote: Olympus Mons è la morfologia più alta conosciuta nel sistema solare a 21.229 metri sopra il livello di riferimento marziano.
+
+[30 - Expert]
+Question: Quale pianeta esterno ha quattro satelliti galileiani ?
+A > Giove *
+B > marzo
+C > Urano
+D > Saturno
+Anecdote: Scoperti dall'astronomo italiano Galileo, Ganimede, Callisto, Io ed Europa hanno somiglianze con i pianeti tellurici.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wat is de grootste aanwezige ster in ons zonnestelsel ?
+A > zon *
+B > Juno
+C > Oberon
+D > Rhea
+Anecdote: De zon vertegenwoordigt ongeveer 99% van de massa van het aldus gevormde zonnestelsel, Jupiter vertegenwoordigt meer dan tweederde van de rest.
+
+[2 - Débutant]
+Question: Hoeveel bevestigde planeten draaien er om de zon ?
+A > Acht *
+B > Nieuw
+C > zeven
+D > Vier
+Anecdote: De halve hoofdas van de baan van de aarde rond de zon is de oorspronkelijke definitie van de astronomische eenheid (au).
+
+[3 - Débutant]
+Question: Welke gordel bestaat uit ten minste drie dwergplaneten, waaronder Pluto ?
+A > Kuipergordel *
+B > Riem van Callisto
+C > Gordel van Cheiron
+D > Riem van Rhea
+Anecdote: Dit ringvormige gebied lijkt op de asteroïdengordel, maar is groter en 200 keer zo massief.
+
+[4 - Débutant]
+Question: Wat is het belangrijkste hemellichaam in het zonnestelsel ?
+A > zon *
+B > Aarde
+C > Maan
+D > Pluto
+Anecdote: Deze hoofdreeksster van het G2-type gele dwerg bevat 99% van alle bekende massa in het zonnestelsel.
+
+[5 - Débutant]
+Question: Wat is de bekendste van alle kometen in het zonnestelsel ?
+A > hallo *
+B > Enke
+C > saai
+D > Wilde 2
+Anecdote: We weten veel meer over komeet Halley sinds de Giotto-sonde, gelanceerd in 1985, zijn hart onderzocht.
+
+[6 - Débutant]
+Question: Welke Sovjet-kosmonaut was de eerste mens die in een baan om de aarde cirkelde ?
+A > Youri Gagarine *
+B > Vladimir Komarov
+C > Guerman Titov
+D > Grigori Nelioubov
+Anecdote: De eerste man die op de maan liep, was de Amerikaanse astronaut Neil Armstrong, die op 21 juli 1969 op de maan landde.
+
+[7 - Débutant]
+Question: Wat is de dichtste binnenplaneet in het zonnestelsel ?
+A > Aarde *
+B > Mercurius
+C > Jupiter
+D > Saturnus
+Anecdote: De vloeibare hydrosfeer is uniek onder terrestrische planeten en het is de enige planeet waar tektonische activiteit is waargenomen.
+
+[8 - Débutant]
+Question: Welke planeet heeft twee kleine natuurlijke satellieten, Deimos en Phobos ?
+A > Maart *
+B > Jupiter
+C > Mercurius
+D > Venus
+Anecdote: De baan van Phobos krimpt en zal naar verwachting over 50 miljoen jaar op Mars botsen, naarmate Deimos zich geleidelijk terugtrekt.
+
+[9 - Débutant]
+Question: Welke planeet is vooral bekend om zijn ringsysteem ?
+A > Saturnus *
+B > Jupiter
+C > Mercurius
+D > Venus
+Anecdote: Saturnus is een gigantische planeet, net als Jupiter, Uranus en Neptunus, en meer bepaald een gasreus.
+
+[10 - Débutant]
+Question: Van welk sterrenstelsel is het zonnestelsel een integraal onderdeel ?
+A > Melkweg *
+B > Kleine Beer
+C > M32
+D > Grote hond
+Anecdote: De Melkweg is een balkspiraalstelsel met 200 tot 400 miljard sterren en minstens 100 miljard planeten.
+
+[11 - Confirmé]
+Question: Tot welke categorie planeten behoren Mercurius, Venus, Aarde en Mars ?
+A > Tellurisch *
+B > Koolzuurhoudend
+C > Reuzin
+D > Dwergen
+Anecdote: Een tellurische planeet is in wezen samengesteld uit rotsen en metaal die over het algemeen drie concentrische enveloppen heeft.
+
+[12 - Confirmé]
+Question: Wat is het grootste bekende object in de Kuipergordel ?
+A > Pluto *
+B > lepo
+C > Orkus
+D > varuna
+Anecdote: Ontdekt in 1930 en beschouwd als een planeet, werd Pluto in 2006 opnieuw geclassificeerd toen een definitie van deze lichamen werd aangenomen.
+
+[13 - Confirmé]
+Question: Wat is na de zon de ster die het dichtst bij de aarde staat ?
+A > Proxima Centauri *
+B > bever
+C > Ross 248
+D > Alfa Arae
+Anecdote: Het is een rode dwerg met een straal van ongeveer anderhalf keer die van Jupiter en een massa van een achtste van die van de zon.
+
+[14 - Confirmé]
+Question: Welke cirkel stelt de jaarlijkse baan van de zon voor, gezien vanaf de aarde ?
+A > Ecliptica *
+B > equinox
+C > Zonnewende
+D > Dierenriem
+Anecdote: Het punt op de ecliptica dat het verst ten noorden van de hemelevenaar ligt, wordt de zomerzonnewende (noord) en de winterzonnewende (austral) genoemd.
+
+[15 - Confirmé]
+Question: Welke wetten beschrijven de beweging van de planeten rond de zon ?
+A > Wetten van Kepler *
+B > Fick's wetten
+C > Wetten van Cassini
+D > De wetten van Bragg
+Anecdote: Ze werden ontdekt door Johannes Kepler uit metingen van de positie van de planeten door Tycho Brahe.
+
+[16 - Confirmé]
+Question: Welke satelliet stuurde als eerste een vanuit de ruimte genomen beeld van de aarde ?
+A > Ontdek 6 *
+B > Baan 3
+C > Zeeman 2
+D > Pionier 5
+Anecdote: Deze kleine bolvormige satelliet is ontworpen om zowel energetische straling als radiovoortplanting in de atmosfeer te bestuderen.
+
+[17 - Confirmé]
+Question: Welke moderne astronoom ontwikkelde en verdedigde de theorie van het heliocentrisme ?
+A > Nicolaus Copernicus *
+B > Tycho Brahe
+C > Johannes Kepler
+D > Edmond Halley
+Anecdote: De gevolgen van deze theorie in de diepgaande verandering van standpunten die ze oplegt, worden de Copernicaanse revolutie genoemd.
+
+[18 - Confirmé]
+Question: Welke van deze planeten maakt geen deel uit van het binnenste zonnestelsel ?
+A > Saturnus *
+B > Mercurius
+C > Venus
+D > Maart
+Anecdote: Het binnenste zonnestelsel, waarvan de aarde deel uitmaakt, verwijst naar het gebied tussen de zon en de asteroïdengordel.
+
+[19 - Confirmé]
+Question: Welke sonde vloog als eerste over Venus in 1962 ?
+A > Zeeman 2 *
+B > Pionier 5
+C > Ontdek 6
+D > Baan 3
+Anecdote: Na 3,5 maand reizen vliegt hij over Venus en wordt daarmee de eerste sonde die over een andere planeet dan de aarde vliegt.
+
+[20 - Confirmé]
+Question: Welke planeet dankt zijn naam aan de god van handel en reizen ?
+A > Mercurius *
+B > Venus
+C > Maart
+D > Jupiter
+Anecdote: Mercurius is de planeet die het dichtst bij de zon staat, maar ook de kleinste en minst massieve, met meer dan een twintigste van de massa van de aarde.
+
+[21 - Expert]
+Question: Wat is de heetste planeet in het zonnestelsel ?
+A > Venus *
+B > Mercurius
+C > Saturnus
+D > Uranus
+Anecdote: De oppervlaktetemperatuur (462°C) wordt gehandhaafd door het broeikaseffect dat wordt veroorzaakt door de koolstofdioxiderijke atmosfeer.
+
+[22 - Expert]
+Question: Welke kleine lichamen zijn samengesteld uit rotsen en metallische mineralen ?
+A > Asteroïden *
+B > Kometen
+C > Meteoren
+D > Ringen
+Anecdote: De asteroïdengordel bevindt zich in een baan tussen Mars en Jupiter, op een afstand tussen 2,3 en 3,3 AU van de zon.
+
+[23 - Expert]
+Question: Hoeveel bekende natuurlijke satellieten behoren tot het zonnestelsel ?
+A > 175 *
+B > 235
+C > 345
+D > 495
+Anecdote: Deze objecten draaien rond planeten, dwergplaneten en kleine lichamen in het zonnestelsel in plaats van rond de zon.
+
+[24 - Expert]
+Question: Welke naam werd gegeven aan de magnetische grens van het zonnestelsel ?
+A > Heliopauze *
+B > Heliosfeer
+C > Heliosheath
+D > Heliozone
+Anecdote: Wanneer deeltjes uitgezonden door de zon botsen met interstellaire deeltjes, zenden ze energie uit.
+
+[25 - Expert]
+Question: Welke wolk zou miljarden stabiele komeetkernen bevatten ?
+A > Oortwolk *
+B > Daltonwolk
+C > Planckwolk
+D > Grahams wolk
+Anecdote: Het wordt soms de buitenste wolk genoemd, in tegenstelling tot de Hills-wolk die is vernoemd naar de wetenschapper die het heeft ontdekt.
+
+[26 - Expert]
+Question: Wat is de kleinste erkende dwergplaneet in het zonnestelsel ?
+A > Kers *
+B > Haumea
+C > MaakMaak
+D > Charron
+Anecdote: Ceres, de enige dwergplaneet in de asteroïdengordel, werd op 1 januari 1801 ontdekt door Giuseppe Piazzi.
+
+[27 - Expert]
+Question: Welk fenomeen is het gevolg van de implosie van een ster aan het einde van zijn leven ?
+A > Supernova *
+B > Zwarte Ster
+C > pulser
+D > hoogtepunt
+Anecdote: Supernovae zijn zeldzame gebeurtenissen op menselijke schaal : hun snelheid wordt geschat op ongeveer één tot drie per eeuw in de Melkweg.
+
+[28 - Expert]
+Question: Welke hypothetische planeet zou in een baan tussen de zon en Mercurius draaien ?
+A > Vulcan *
+B > Themis
+C > Gravastar
+D > tiamate
+Anecdote: In het fictieve universum van « Star Trek » komen Vulcans oorspronkelijk voor op de gelijknamige planeet in het Beta Kwadrant.
+
+[29 - Expert]
+Question: Wat is de meest massieve vulkaan in het zonnestelsel, gelegen op Mars ?
+A > Olympus Bergen *
+B > Biblis Tholus
+C > Nili Patera
+D > Victoria
+Anecdote: Olympus Mons is de hoogst bekende landvorm in het zonnestelsel op 21.229 meter boven het referentieniveau van Mars.
+
+[30 - Expert]
+Question: Welke buitenplaneet heeft vier Galilese satellieten ?
+A > Jupiter *
+B > Maart
+C > Uranu
+D > Saturnus
+Anecdote: Ontdekt door de Italiaanse astronoom Galileo, hebben Ganymedes, Callisto, Io en Europa overeenkomsten met de tellurische planeten.
+
+* = Bonne réponse

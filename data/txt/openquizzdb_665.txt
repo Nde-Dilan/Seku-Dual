@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Dishonored 2
+** [ Voyage dans le Grand Vide ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédactrice : Catherine De Smeytere
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: En quelle année est sorti « Dishonored 2 », développé par Arkane Studios ?
+A > 2016 *
+B > 2014
+C > 2012
+D > 2018
+Anecdote: L'histoire se déroule dans la ville côtière de Karnaca, quinze ans après les événements du jeu original, « Dishonored », sortie en 2012.
+
+[2 - Débutant]
+Question: Quel genre de femmes sont les soeurs de l'ordre oraculaire ?
+A > Sorcières *
+B > Vampires
+C > Prêtresses
+D > Loups-garous
+Anecdote: Sorti en 2013, « Les Sorcière de Brigmore » est le deuxième contenu supplémentaire téléchargeable pour le jeu « Dishonored ».
+
+[3 - Débutant]
+Question: Dans quelle ville industrielle se trouve le palais de l'impératrice ?
+A > Dunwall *
+B > Daventry
+C > Dinotopia
+D > Durpar
+Anecdote: Bien que le jeu commence et se termine à Dunwall, une grande partie de son intrigue se déroule dans la ville côtière de Karnaca.
+
+[4 - Débutant]
+Question: Qui a participé à une cérémonie occulte pour rendre Delilah immortelle ?
+A > Aramis Stilton *
+B > Kirin Jindosh
+C > Anton Sokolov
+D > Corvo Attano
+Anecdote: L'Outsider a chargé Daud d'enquêter sur Delilah, et on découvre qu'elle est en fait le leader des puissantes sorcières de Brigmore.
+
+[5 - Débutant]
+Question: Dans quel bateau, propriété de Meagan Foster, Emily échappe-t-elle au coup d'état ?
+A > Dreadful Wale *
+B > Addermire
+C > Silver Spike
+D > Daventry
+Anecdote: Le personnage choisi est aidé par Meagan Foster, capitaine du Dreadful Wale, qui travaille avec l'inventeur Anton Sokolov.
+
+[6 - Débutant]
+Question: Quel être surnaturel règne en maître dans le Grand Vide ?
+A > Outsider *
+B > Dr Hypatia
+C > Corvo
+D > Sokolov
+Anecdote: L'Outsider est l'une des nombreuses représentations du Vide qui ont existé, à l'origine un gamin des rues avant d'être sacrifié.
+
+[7 - Débutant]
+Question: Que permet de détecter le Coeur, donné à Emily par l'Outsider ?
+A > Runes *
+B > Armes
+C > Ennemis
+D > Pièces
+Anecdote: Proposant sa Marque au début du jeu, l'Outsider vous donne le Coeur, contenant l'esprit piégé de Jessamine Kaldwin.
+
+[8 - Débutant]
+Question: À qui appartient le manoir mécanique dans lequel a été emmené Sokolov ?
+A > Kirin Jindosh *
+B > Liam Byrne
+C > Aramis Stilton
+D > Corvo Attano
+Anecdote: C'est également Kirin Jindosh qui fabrique les soldats mécaniques pour les revendre une petite fortune aux riches de la haute société.
+
+[9 - Débutant]
+Question: Quelle armée Kirin Jindosh souhaite-t-il fabriquer en retenant Anton Sokolov ?
+A > Soldats mécaniques *
+B > Bombes
+C > Fusées
+D > Automates
+Anecdote: Rejeté par l'Académie des Sciences pour ses positions contre l'éthique, Kirin Jindosh voue une fascination pour Sokolov.
+
+[10 - Débutant]
+Question: Quel est devenu le principal matériau pour produire de l'énergie électrique ?
+A > Huile de baleine *
+B > Poussière d'argent
+C > Alcool frelaté
+D > Graines de tournesol
+Anecdote: Extraite du lard de l'animal, l'exploitation industrielle de l'huile de baleine est l'une des causes de régression des grands cétacés.
+
+[11 - Confirmé]
+Question: Quel est le grade de Mortimer Ramsey, l'un des fidèles de Delilah ?
+A > Capitaine *
+B > Colonel
+C > Général
+D > Lieutenant
+Anecdote: Sa famille étant tombée en disgrâce, si Delilah redevient impératrice, le nom des Ramzy risque à nouveau d'être flamboyant.
+
+[12 - Confirmé]
+Question: Quel groupe de voleurs et de criminels est dirigé par Paolo ?
+A > Hurleurs *
+B > Superviseurs
+C > Architectes
+D > Sorciers
+Anecdote: Deux factions, les Hurleurs et les Superviseurs, sont en conflit violent et permanent au début du jeu, dans le district de Poussièreville.
+
+[13 - Confirmé]
+Question: Qu'a mis en place la grande garde entre les différents quartiers de la ville ?
+A > Portails foudroyants *
+B > Lecteurs digitaux
+C > Tunnels
+D > Tours
+Anecdote: Ils sont alimentés avec des batteries qui contiennent de l'huile de baleine, matériau principal pour produire de l'énergie.
+
+[14 - Confirmé]
+Question: Où se trouve la marque de l'Outsider sur le corps d'Emily ?
+A > Sa main gauche *
+B > Son bras droit
+C > Son front
+D > Son dos
+Anecdote: L'Outsider était à l'origine un gamin des rues vulnérable, jusqu'à ce qu'il soit retrouvé par une secte, kidnappé et sacrifié rituellement.
+
+[15 - Confirmé]
+Question: Quelle sorcière est également la conservatrice du Conservatoire Royal ?
+A > Breanna Ashworth *
+B > Billie Lurk
+C > Alexandria Hypatia
+D > Meagan Foster
+Anecdote: Les sorcières cruelles ont pris le contrôle du Conservatoire et s'en servent comme laboratoire pour leurs expériences et maléfices.
+
+[16 - Confirmé]
+Question: Pour quel groupe, combattant les sorcières, les Superviseurs travaillent-ils ?
+A > L'Abbaye *
+B > La Forge
+C > Le Domaine
+D > La Mission
+Anecdote: L'Abbaye du Quidam, souvent simplement appelée l'Abbaye, est un ordre religieux actif à travers tout l'Empire des Îles.
+
+[17 - Confirmé]
+Question: Quel matériau extrait-on de la mine située dans le sud de Dunwall ?
+A > Argent *
+B > Cuivre
+C > Bronze
+D > Or
+Anecdote: Dans « Dishonored 2 », si un lieu se trouve près d'une mine d'argent, on y trouvera probablement des objets en argent comme des bijoux.
+
+[18 - Confirmé]
+Question: De quoi ont besoin les mouches de sang pour pondre leurs oeufs ?
+A > Cadavres humains *
+B > Animal vivant
+C > Cave sombre
+D > Rivière
+Anecdote: Originaires du continent Pandyssien, les mouches de sang préfèrent un climat chaud et font des nids dans les cadavres humains.
+
+[19 - Confirmé]
+Question: Dans quelle dimension d'un autre monde réside l'Outsider ?
+A > Le Void *
+B > Le Told
+C > Le Cold
+D > Le Sand
+Anecdote: Développé par Arkane Studios, le Void Engine est aussi le moteur de jeu utilisé dans « Dishonored 2 », basé sur l'id Tech 6 d'id Software.
+
+[20 - Confirmé]
+Question: À quel Grand Inventeur du Duc doit-on l'appareil argengraphique ?
+A > Kirin Jindosh *
+B > Teague Martin
+C > Thaddeus Campbell
+D > Hiram Burrows
+Anecdote: Kirin Jindosh, un savant sans éthique, garda prisonnier Sokolov pour ses connaissances, prévoyant ensuite de le lobotomiser.
+
+[21 - Expert]
+Question: Quelle est la première arme récupérée par Emily sur le Dreadful Wale ?
+A > Arbalète *
+B > Couteau
+C > Épée
+D > Pistolet
+Anecdote: Le joueur dispose de plusieurs objets tels que l'épée, le pistolet, l'arbalète et les grenades, qui peuvent être améliorés.
+
+[22 - Expert]
+Question: Quelle alchimiste travaille dans le laboratoire de l'institut d'Addermire ?
+A > Dr Hypatia *
+B > Dr Batista
+C > Dr Breanna
+D > Dr Karnaca
+Anecdote: C'est par la voie ferrée aérienne que l'on peut rejoindre l'Institut Addermire, un solarium abandonné où travaille Alexandria Hypatia.
+
+[23 - Expert]
+Question: Combien de fois le charme de Paolo lui permet-il de revenir à la vie ?
+A > Une fois par jour *
+B > Une seule fois
+C > Une fois par mois
+D > Une fois par an
+Anecdote: Paolo dirige un groupe de voleurs et de criminels appelé les Hurleurs, qui veulent s'opposer au nouveau duc et à son gouvernement.
+
+[24 - Expert]
+Question: Quel ancien médecin royal est le dirigeant de l'Académie de Philosophie Naturelle ?
+A > Anton Sokolov *
+B > Aramis Stilton
+C > Kirin Jindosh
+D > Thaddeus Campbell
+Anecdote: Non seulement il est un peintre hautement renommé, mais il est aussi un inventeur prolifique et le créateur de technologies militaires.
+
+[25 - Expert]
+Question: Combien d'années se passent entre l'aide de l'Outsider à Corvo puis à Emily ?
+A > 15 ans *
+B > 10 ans
+C > 5 ans
+D > 20 ans
+Anecdote: L'aspect et le caractère de l'Outsider a évolué, apportant des modifications à certains détails et une silhouette plus équilibrée.
+
+[26 - Expert]
+Question: Quel prototype est savamment protégé par les sorcières au Conservatoire Royal ?
+A > Cleui de Roseburrow *
+B > Celui de l'Outsider
+C > Celui de Theodanis
+D > Celui de Stilton
+Anecdote: C'est en 1820 qu'Anton Sokolov rencontra Esmond Roseburrow, qui lui a appris le secret de son raffinage d'huile de baleine.
+
+[27 - Expert]
+Question: Quel est le nom du journal édité pour la population de Dunwall ?
+A > Silver Spike *
+B > Daily Mail
+C > Sunday Times
+D > Daily Express
+Anecdote: L'ennemi que tout le monde poursuit dans le jeu « Dishonored 2 » est connu sous le nom de tueur de la couronne.
+
+[28 - Expert]
+Question: Quel était le prénom du père d'Abel, le nouveau duc de Serkonos ?
+A > Theodanis *
+B > Silver
+C > Mortimer
+D > Aramis
+Anecdote: Le jeu se déroule dans la ville côtière de Karnaca, la capitale de l'île de Serkonos, qui se trouve dans la région sud de l'Empire des îles.
+
+[29 - Expert]
+Question: Qui a fabriqué la lame légère, rétractable et tranchante d'Emily ?
+A > Piero Joplin *
+B > Mortimer Ramsey
+C > Liam Byrne
+D > Aramis Stilton
+Anecdote: Les développeurs du jeu ont noté que la relation entre Emily et le joueur est l'un des éléments les plus convaincants de la suite.
+
+[30 - Expert]
+Question: Quel âge avait Jesamin Caldwin lorsqu'elle est décédée ?
+A > 32 ans *
+B > 22 ans
+C > 42 ans
+D > 52 ans
+Anecdote: En début de jeu, on retrouve sur un mur une affiche en l'honneur de Jesamin Caldwin, sur laquelle on trouve ces dates : 1805-1837.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In what year was « Dishonored 2 » released, developed by Arkane Studios ?
+A > 2016 *
+B > 2014
+C > 2012
+D > 2018
+Anecdote: The story takes place in the coastal town of Karnaca, fifteen years after the events of the original game, « Dishonored », released in 2012.
+
+[2 - Débutant]
+Question: What kind of women are the sisters of the oracular order ?
+A > Witches *
+B > Vampires
+C > Priestesses
+D > Werewolves
+Anecdote: Released in 2013, « The Witches of Brigmore » is the second additional downloadable content for the game « Dishonored ».
+
+[3 - Débutant]
+Question: In which industrial city is the Empress's palace located ?
+A > Dunwall *
+B > Daventry
+C > Dinotopia
+D > Durpar
+Anecdote: Although the game begins and ends in Dunwall, much of its plot takes place in the coastal town of Karnaca.
+
+[4 - Débutant]
+Question: Who participated in an occult ceremony to make Delilah immortal ?
+A > Aramis Stilton *
+B > Kirin Jindosh
+C > Anton Sokolov
+D > Corvo Attano
+Anecdote: The Outsider has tasked Daud with investigating Delilah, and it is discovered that she is in fact the leader of the powerful witches of Brigmore.
+
+[5 - Débutant]
+Question: In which boat, owned by Meagan Foster, did Emily escape the coup ?
+A > Dreadful Wale *
+B > Addermire
+C > Silver Spike
+D > Daventry
+Anecdote: The chosen character is aided by Meagan Foster, captain of the Dreadful Wale, who works with inventor Anton Sokolov.
+
+[6 - Débutant]
+Question: Which supernatural being reigns supreme in the Great Void ?
+A > Outsider *
+B > Dr. Hypatia
+C > Corvo
+D > Sokolov
+Anecdote: The Outsider is one of many representations of the Void that have existed, originally a street urchin before being sacrificed.
+
+[7 - Débutant]
+Question: What can the Heart, given to Emily by the Outsider, detect ?
+A > Runes *
+B > Weapons
+C > Enemies
+D > Parts
+Anecdote: Offering his Mark at the start of the game, the Outsider gives you the Heart, containing the trapped spirit of Jessamine Kaldwin.
+
+[8 - Débutant]
+Question: Who owns the mechanical mansion to which Sokolov was taken ?
+A > Kirin Jindosh *
+B > Liam Byrne
+C > Aramis Stilton
+D > Corvo Attano
+Anecdote: It is also Kirin Jindosh who manufactures the mechanical soldiers to sell them for a small fortune to the rich of high society.
+
+[9 - Débutant]
+Question: What army does Kirin Jindosh want to build by retaining Anton Sokolov ?
+A > Mechanical Soldiers *
+B > Bombs
+C > Rockets
+D > Automata
+Anecdote: Rejected by the Academy of Sciences for his anti-ethics positions, Kirin Jindosh has a fascination with Sokolov.
+
+[10 - Débutant]
+Question: What has become the main material for producing electrical energy ?
+A > Whale oil *
+B > Silver Dust
+C > Adulterated alcohol
+D > Sunflower seeds
+Anecdote: Extracted from the animal's blubber, the industrial exploitation of whale oil is one of the causes of the decline of large cetaceans.
+
+[11 - Confirmé]
+Question: What is the rank of Mortimer Ramsey, one of Delilah's followers ?
+A > Captain *
+B > Colonel
+C > General
+D > Lieutenant
+Anecdote: With her family having fallen into disgrace, if Delilah becomes empress again, the Ramzy name risks once again being flamboyant.
+
+[12 - Confirmé]
+Question: Which group of thieves and criminals is led by Paolo ?
+A > Howlers *
+B > Supervisors
+C > Architects
+D > Wizards
+Anecdote: Two factions, the Howlers and the Overseers, are in violent and constant conflict at the start of the game, in the Dustville district.
+
+[13 - Confirmé]
+Question: What has the grand guard set up between the different districts of the city ?
+A > Lightning Portals *
+B > Fingerprint readers
+C > Tunnels
+D > Towers
+Anecdote: They are powered by batteries that contain whale oil, the main material for producing energy.
+
+[14 - Confirmé]
+Question: Where is the Mark of the Outsider on Emily's body ?
+A > His left hand *
+B > His right arm
+C > His forehead
+D > His back
+Anecdote: The Outsider was originally a vulnerable street urchin, until he was found by a cult, kidnapped, and ritually sacrificed.
+
+[15 - Confirmé]
+Question: Which witch is also the curator of the Royal Conservatory ?
+A > Breanna Ashworth *
+B > Billie Lurk
+C > Alexandria Hypatia
+D > Meagan Foster
+Anecdote: Cruel witches have taken control of the Conservatory and are using it as a laboratory for their experiments and curses.
+
+[16 - Confirmé]
+Question: For which witch-fighting group do the Overseers work ?
+A > The Abbey *
+B > The Forge
+C > The Estate
+D > The Mission
+Anecdote: Quidam Abbey, often simply called the Abbey, is a religious order active throughout the Empire of the Isles.
+
+[17 - Confirmé]
+Question: What material is extracted from the mine located south of Dunwall ?
+A > Money *
+B > Copper
+C > Bronze
+D > Gold
+Anecdote: In « Dishonored 2 », if a location is near a silver mine, silver items like jewelry will likely be found there.
+
+[18 - Confirmé]
+Question: What do blood flies need to lay their eggs ?
+A > Human corpses *
+B > Live animal
+C > Dark cellar
+D > River
+Anecdote: Native to the Pandyssian continent, blood flies prefer a warm climate and make nests in human corpses.
+
+[19 - Confirmé]
+Question: In which otherworldly dimension does the Outsider reside ?
+A > The Void *
+B > The Told
+C > The Cold
+D > The Sand
+Anecdote: Developed by Arkane Studios, the Void Engine is also the game engine used in « Dishonored 2 », based on id Software's id Tech 6.
+
+[20 - Confirmé]
+Question: To which Great Inventor of the Duke do we owe the argengraphic device ?
+A > Kirin Jindosh *
+B > Teague Martin
+C > Thaddeus Campbell
+D > Hiram Burrows
+Anecdote: Kirin Jindosh, an unethical scholar, kept Sokolov prisoner for his knowledge, later planning to lobotomize him.
+
+[21 - Expert]
+Question: What is the first weapon Emily collected from the Dreadful Wale ?
+A > Crossbow *
+B > Knife
+C > Sword
+D > Gun
+Anecdote: The player has several items such as sword, pistol, crossbow and grenades, which can be upgraded.
+
+[22 - Expert]
+Question: Which alchemist works in the Addermire Institute laboratory ?
+A > Dr. Hypatia *
+B > Dr. Batista
+C > Dr. Breanna
+D > Dr. Karnaca
+Anecdote: It is by the elevated railway that one can reach the Addermire Institute, an abandoned solarium where Alexandria Hypatia works.
+
+[23 - Expert]
+Question: How many times does Paolo's charm allow him to come back to life ?
+A > Once a day *
+B > Once a week
+C > Once a month
+D > Once a year
+Anecdote: Paolo leads a group of thieves and criminals called the Howlers, who want to oppose the new Duke and his government.
+
+[24 - Expert]
+Question: Which former royal physician is the leader of the Academy of Natural Philosophy ?
+A > Anton Sokolov *
+B > Aramis Stilton
+C > Kirin Jindosh
+D > Thaddeus Campbell
+Anecdote: Not only is he a highly renowned painter, but he is also a prolific inventor and creator of military technology.
+
+[25 - Expert]
+Question: How many years pass between the Outsider's help to Corvo and then to Emily ?
+A > 15 years *
+B > 10 years
+C > 5 years
+D > 20 years
+Anecdote: The appearance and character of the Outsider has evolved, bringing changes to certain details and a more balanced silhouette.
+
+[26 - Expert]
+Question: Which prototype is carefully protected by witches at the Royal Conservatory ?
+A > Cleui de Roseburrow *
+B > That of the Outsider
+C > That of Theodanis
+D > Stilton's
+Anecdote: It was in 1820 that Anton Sokolov met Esmond Roseburrow, who taught him the secret of his whale oil refining.
+
+[27 - Expert]
+Question: What is the name of the newspaper published for the people of Dunwall ?
+A > Silver Spike *
+B > DailyMail
+C > Sunday Times
+D > DailyExpress
+Anecdote: The enemy that everyone is chasing in the game « Dishonored 2 » is known as the Crown Killer.
+
+[28 - Expert]
+Question: What was the first name of the father of Abel, the new Duke of Serkonos ?
+A > Theodanis *
+B > Silver
+C > Mortimer
+D > Aramis
+Anecdote: The game takes place in the coastal town of Karnaca, the capital of the island of Serkonos, which is located in the southern region of the Empire of the Isles.
+
+[29 - Expert]
+Question: Who made Emily's lightweight, retractable, sharp blade ?
+A > Piero Joplin *
+B > Mortimer Ramsey
+C > Liam Byrne
+D > Aramis Stilton
+Anecdote: The game's developers noted that the relationship between Emily and the player is one of the most compelling elements of the sequel.
+
+[30 - Expert]
+Question: How old was Jesamin Caldwin when she died ?
+A > 32 years old *
+B > 22 years old
+C > 42 years old
+D > 52 years old
+Anecdote: At the start of the game, we find on a wall a poster in honor of Jesamin Caldwin, on which we find these dates : 1805-1837.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: In welchem Jahr wurde « Dishonored 2 » veröffentlicht und von Arkane Studios entwickelt ?
+A > 2016 *
+B > 2014
+C > 2012
+D > 2018
+Anecdote: Die Geschichte spielt in der Küstenstadt Karnaca, fünfzehn Jahre nach den Ereignissen des Originalspiels « Dishonored », das 2012 veröffentlicht wurde.
+
+[2 - Débutant]
+Question: Was für Frauen sind die Schwestern des Orakelordens ?
+A > Hexen *
+B > Vampire
+C > Priesterinnen
+D > Werwölfe
+Anecdote: « The Witches of Brigmore » wurde 2013 veröffentlicht und ist der zweite zusätzliche herunterladbare Inhalt für das Spiel « Dishonored ».
+
+[3 - Débutant]
+Question: In welcher Industriestadt steht der Palast der Kaiserin ?
+A > Dunwall *
+B > Daventry
+C > Dinotopie
+D > Durpar
+Anecdote: Obwohl das Spiel in Dunwall beginnt und endet, spielt sich ein Großteil der Handlung in der Küstenstadt Karnaca ab.
+
+[4 - Débutant]
+Question: Wer nahm an einer okkulten Zeremonie teil, um Delilah unsterblich zu machen ?
+A > Aramis Stilton *
+B > Kirin Jindosh
+C > Anton Sokolov
+D > Corvo Attano
+Anecdote: Der Outsider hat Daud damit beauftragt, gegen Delilah zu ermitteln, und es stellt sich heraus, dass sie tatsächlich die Anführerin der mächtigen Hexen von Brigmore ist.
+
+[5 - Débutant]
+Question: In welchem Boot, das Meagan Foster gehörte, entkam Emily dem Putsch ?
+A > Schrecklicher Wal *
+B > Addermire
+C > Silberne Spitze
+D > Daventry
+Anecdote: Der ausgewählte Charakter wird von Meagan Foster unterstützt, dem Kapitän der Dreadful Wale, der mit dem Erfinder Anton Sokolov zusammenarbeitet.
+
+[6 - Débutant]
+Question: Welches übernatürliche Wesen herrscht in der Großen Leere ?
+A > Außenseiter *
+B > Dr. Hypatia
+C > Corvo
+D > Sokolov
+Anecdote: Der Outsider ist eine von vielen Darstellungen der Leere, die es gab, ursprünglich ein Straßenjunge, bevor er geopfert wurde.
+
+[7 - Débutant]
+Question: Was kann das Herz erkennen, das Emily vom Outsider geschenkt hat ?
+A > Runen *
+B > Waffen
+C > Feinde
+D > Teile
+Anecdote: Zu Beginn des Spiels bietet der Außenseiter sein Mal an und gibt Ihnen das Herz, das den gefangenen Geist von Jessamine Kaldwin enthält.
+
+[8 - Débutant]
+Question: Wem gehört die mechanische Villa, in die Sokolov gebracht wurde ?
+A > Kirin Jindosh *
+B > Liam Byrne
+C > Aramis Stilton
+D > Corvo Attano
+Anecdote: Es ist auch Kirin Jindosh, die die mechanischen Soldaten herstellt, um sie für ein kleines Vermögen an die Reichen der High Society zu verkaufen.
+
+[9 - Débutant]
+Question: Welche Armee möchte Kirin Jindosh aufbauen, indem er Anton Sokolov behält ?
+A > Mechanische Soldaten *
+B > Bomben
+C > Raketen
+D > Automaten
+Anecdote: Kirin Jindosh wurde von der Akademie der Wissenschaften wegen seiner Anti-Ethik-Positionen abgelehnt und ist von Sokolov fasziniert.
+
+[10 - Débutant]
+Question: Was ist zum Hauptmaterial zur Erzeugung elektrischer Energie geworden ?
+A > Walöl *
+B > Silberstaub
+C > Gepanschter Alkohol
+D > Sonnenblumenkerne
+Anecdote: Die industrielle Ausbeutung von Walöl, das aus dem Speck des Tieres gewonnen wird, ist eine der Ursachen für den Rückgang der Großwale.
+
+[11 - Confirmé]
+Question: Welchen Rang hat Mortimer Ramsey, einer von Delilahs Anhängern ?
+A > Kapitän *
+B > Oberst
+C > Allgemein
+D > Leutnant
+Anecdote: Da ihre Familie in Ungnade gefallen ist und Delilah erneut Kaiserin wird, besteht die Gefahr, dass der Name Ramzy erneut extravagant wird.
+
+[12 - Confirmé]
+Question: Welche Gruppe von Dieben und Kriminellen wird von Paolo angeführt ?
+A > Heuler *
+B > Vorgesetzte
+C > Architekten
+D > Zauberer
+Anecdote: Zwei Fraktionen, die Heuler und die Aufseher, befinden sich zu Beginn des Spiels im Bezirk Dustville in einem gewalttätigen und ständigen Konflikt.
+
+[13 - Confirmé]
+Question: Was hat die Großgarde zwischen den verschiedenen Stadtteilen eingerichtet ?
+A > Blitzportale *
+B > Fingerabdruckleser
+C > Tunnel
+D > Türme
+Anecdote: Sie werden von Batterien angetrieben, die Walöl enthalten, den Hauptstoff zur Energieerzeugung.
+
+[14 - Confirmé]
+Question: Wo ist das Mal des Außenseiters auf Emilys Körper ?
+A > Seine linke Hand *
+B > Sein rechter Arm
+C > Seine Stirn
+D > Sein Rücken
+Anecdote: Der Outsider war ursprünglich ein verletzlicher Straßenjunge, bis er von einer Sekte gefunden, entführt und rituell geopfert wurde.
+
+[15 - Confirmé]
+Question: Welche Hexe ist auch Kuratorin des Königlichen Konservatoriums ?
+A > Breanna Ashworth *
+B > Billie Lurk
+C > Alexandria Hypatia
+D > Meagan Foster
+Anecdote: Grausame Hexen haben die Kontrolle über das Konservatorium übernommen und nutzen es als Labor für ihre Experimente und Flüche.
+
+[16 - Confirmé]
+Question: Für welche Hexenbekämpfungsgruppe arbeiten die Aufseher ?
+A > Die Abtei *
+B > Die Schmiede
+C > Das Anwesen
+D > Die Mission
+Anecdote: Die Quidam-Abtei, oft einfach Abtei genannt, ist ein religiöser Orden, der im gesamten Reich der Inseln tätig ist.
+
+[17 - Confirmé]
+Question: Welches Material wird aus der Mine südlich von Dunwall gefördert ?
+A > Geld *
+B > Kupfer
+C > Bronze
+D > Gold
+Anecdote: Wenn sich in « Dishonored 2 » ein Ort in der Nähe einer Silbermine befindet, werden dort wahrscheinlich Silbergegenstände wie Schmuck gefunden.
+
+[18 - Confirmé]
+Question: Was brauchen Blutfliegen zum Eierlegen ?
+A > Menschliche Leichen *
+B > Lebendes Tier
+C > Dunkler Keller
+D > Fluss
+Anecdote: Die auf dem pandyssischen Kontinent beheimateten Blutfliegen bevorzugen ein warmes Klima und bauen Nester in menschlichen Leichen.
+
+[19 - Confirmé]
+Question: In welcher jenseitigen Dimension wohnt der Outsider ?
+A > Die Leere *
+B > Das Erzählte
+C > Die Kälte
+D > Der Sand
+Anecdote: Die von Arkane Studios entwickelte Void Engine ist auch die Spiel-Engine, die in « Dishonored 2 » verwendet wird und auf id Softwares id Tech 6 basiert.
+
+[20 - Confirmé]
+Question: Welchem großen Erfinder des Herzogs verdanken wir das argengraphische Gerät ?
+A > Kirin Jindosh *
+B > Teague Martin
+C > Thaddeus Campbell
+D > Hiram Burrows
+Anecdote: Kirin Jindosh, ein unethischer Gelehrter, hielt Sokolov wegen seines Wissens gefangen und plante später, ihn einer Lobotomie zu unterziehen.
+
+[21 - Expert]
+Question: Was ist die erste Waffe, die Emily vom Dreadful Wale gesammelt hat ?
+A > Armbrust *
+B > Messer
+C > Schwert
+D > Waffe
+Anecdote: Der Spieler verfügt über mehrere Gegenstände wie Schwert, Pistole, Armbrust und Granaten, die aufgerüstet werden können.
+
+[22 - Expert]
+Question: Welcher Alchemist arbeitet im Labor des Addermire Institute ?
+A > Dr. Hypatia *
+B > Dr. Batista
+C > Dr. Breanna
+D > Dr. Karnaca
+Anecdote: Über die Hochbahn erreicht man das Addermire Institute, ein verlassenes Solarium, in dem Alexandria Hypatia arbeitet.
+
+[23 - Expert]
+Question: Wie oft erlaubt ihm Paolos Charme, wieder zum Leben zu erwachen ?
+A > Einmal am Tag *
+B > Einmal pro Woche
+C > Einmal im Monat
+D > Einmal im Jahr
+Anecdote: Paolo führt eine Gruppe von Dieben und Kriminellen namens Howlers an, die sich dem neuen Herzog und seiner Regierung widersetzen wollen.
+
+[24 - Expert]
+Question: Welcher ehemalige königliche Arzt ist der Leiter der Akademie für Naturphilosophie ?
+A > Anton Sokolov *
+B > Aramis Stilton
+C > Kirin Jindosh
+D > Thaddeus Campbell
+Anecdote: Er ist nicht nur ein renommierter Maler, sondern auch ein produktiver Erfinder und Schöpfer militärischer Technologie.
+
+[25 - Expert]
+Question: Wie viele Jahre vergehen zwischen der Hilfe des Outsiders für Corvo und dann für Emily ?
+A > 15 Jahre *
+B > 10 Jahre
+C > 5 Jahre
+D > 20 Jahre
+Anecdote: Das Aussehen und der Charakter des Outsider haben sich weiterentwickelt, was zu Änderungen an bestimmten Details und einer ausgewogeneren Silhouette geführt hat.
+
+[26 - Expert]
+Question: Welcher Prototyp wird am Königlichen Konservatorium sorgfältig von Hexen beschützt ?
+A > Cleui de Roseburrow *
+B > Das des Außenseiters
+C > Das von Theodanis
+D > Stiltons
+Anecdote: Im Jahr 1820 lernte Anton Sokolov Esmond Roseburrow kennen, der ihn in das Geheimnis seiner Walölraffinierung einweihte.
+
+[27 - Expert]
+Question: Wie heißt die Zeitung, die für die Einwohner von Dunwall herausgegeben wird ?
+A > Silberne Spitze *
+B > DailyMail
+C > Sunday Times
+D > DailyExpress
+Anecdote: Der Feind, den jeder im Spiel « Dishonored 2 » jagt, ist als Crown Killer bekannt.
+
+[28 - Expert]
+Question: Wie lautete der Vorname des Vaters von Abel, dem neuen Herzog von Serkonos ?
+A > Theodanis *
+B > Silver
+C > Mortimer
+D > Aramis
+Anecdote: Das Spiel findet in der Küstenstadt Karnaca statt, der Hauptstadt der Insel Serkonos, die in der südlichen Region des Imperiums der Inseln liegt.
+
+[29 - Expert]
+Question: Wer hat Emilys leichte, einziehbare und scharfe Klinge hergestellt ?
+A > Piero Joplin *
+B > Mortimer Ramsey
+C > Liam Byrne
+D > Aramis Stilton
+Anecdote: Die Entwickler des Spiels stellten fest, dass die Beziehung zwischen Emily und dem Spieler eines der fesselndsten Elemente der Fortsetzung ist.
+
+[30 - Expert]
+Question: Wie alt war Jesamin Caldwin, als sie starb ?
+A > 32 Jahre alt *
+B > 22 Jahre alt
+C > 42 Jahre alt
+D > 52 Jahre alt
+Anecdote: Zu Beginn des Spiels finden wir an einer Wand ein Plakat zu Ehren von Jesamin Caldwin, auf dem wir diese Daten finden : 1805-1837.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿En qué año se lanzó « Dishonored 2 », desarrollado por Arkane Studios ?
+A > 2016 *
+B > 2014
+C > 2012
+D > 2018
+Anecdote: La historia tiene lugar en la ciudad costera de Karnaca, quince años después de los acontecimientos del juego original, « Dishonored », lanzado en 2012.
+
+[2 - Débutant]
+Question: ¿Qué clase de mujeres son las hermanas de la orden oracular ?
+A > Brujas *
+B > Vampiros
+C > Sacerdotisas
+D > Hombres lobo
+Anecdote: Lanzado en 2013, « The Witches of Brigmore » es el segundo contenido descargable adicional del juego « Dishonored ».
+
+[3 - Débutant]
+Question: ¿En qué ciudad industrial se encuentra el palacio de la emperatriz ?
+A > Dunwall *
+B > Daventry
+C > Dinotopía
+D > Durpar
+Anecdote: Aunque el juego comienza y termina en Dunwall, gran parte de su trama se desarrolla en la localidad costera de Karnaca.
+
+[4 - Débutant]
+Question: ¿Quién participó en una ceremonia oculta para hacer inmortal a Dalila ?
+A > Aramis Stilton *
+B > Kirin Jindosh
+C > Antón Sokolov
+D > Corvo Attano
+Anecdote: El Forastero le ha encargado a Daud que investigue a Delilah, y se descubre que ella es, de hecho, la líder de las poderosas brujas de Brigmore.
+
+[5 - Débutant]
+Question: ¿En qué barco, propiedad de Meagan Foster, escapó Emily del golpe ?
+A > Terrible Wale *
+B > Addermire
+C > Pico de plata
+D > Daventry
+Anecdote: El personaje elegido cuenta con la ayuda de Meagan Foster, capitana del Dreadful Wale, que trabaja con el inventor Anton Sokolov.
+
+[6 - Débutant]
+Question: ¿Qué ser sobrenatural reina supremo en el Gran Vacío ?
+A > Forastero *
+B > Dra. Hipatia
+C > Corvo
+D > Sokolov
+Anecdote: El Forastero es una de las muchas representaciones del Vacío que han existido, originalmente un pilluelo callejero antes de ser sacrificado.
+
+[7 - Débutant]
+Question: ¿Qué puede detectar el Corazón que el Forastero le dio a Emily ?
+A > Runas *
+B > Armas
+C > Enemigos
+D > Piezas
+Anecdote: Ofreciendo su Marca al comienzo del juego, el Forastero te da el Corazón, que contiene el espíritu atrapado de Jessamine Kaldwin.
+
+[8 - Débutant]
+Question: ¿A quién pertenece la mansión mecánica a la que llevaron a Sokolov ?
+A > Kirin Jindosh *
+B > Liam Byrne
+C > Aramis Stilton
+D > Corvo Attano
+Anecdote: También es Kirin Jindosh quien fabrica los soldados mecánicos para venderlos por una pequeña fortuna a los ricos de la alta sociedad.
+
+[9 - Débutant]
+Question: ¿Qué ejército quiere construir Kirin Jindosh reteniendo a Anton Sokolov ?
+A > Soldados mecánicos *
+B > Bombas
+C > Cohetes
+D > Autómatas
+Anecdote: Rechazado por la Academia de Ciencias por sus posiciones antiéticas, Kirin Jindosh siente fascinación por Sokolov.
+
+[10 - Débutant]
+Question: ¿Cuál se ha convertido en el principal material para producir energía eléctrica ?
+A > Aceite de ballena *
+B > Polvo de plata
+C > Alcohol adulterado
+D > Semillas de girasol
+Anecdote: Extraído de la grasa del animal, la explotación industrial del aceite de ballena es una de las causas del declive de los grandes cetáceos.
+
+[11 - Confirmé]
+Question: ¿Cuál es el rango de Mortimer Ramsey, uno de los seguidores de Delilah ?
+A > Capitán *
+B > Coronel
+C > Generalidades
+D > Teniente
+Anecdote: Con su familia caída en desgracia, si Delilah vuelve a ser emperatriz, el apellido Ramzy corre el riesgo de volver a ser extravagante.
+
+[12 - Confirmé]
+Question: ¿Qué grupo de ladrones y criminales lidera Paolo ?
+A > Aulladores *
+B > Supervisores
+C > Arquitectos
+D > Magos
+Anecdote: Dos facciones, los Aulladores y los Supervisores, están en conflicto violento y constante al comienzo del juego, en el distrito de Dustville.
+
+[13 - Confirmé]
+Question: ¿Qué ha montado la gran guardia entre los distintos barrios de la ciudad ?
+A > Portales de rayos *
+B > Lectores de huellas dactilares
+C > Túneles
+D > Torres
+Anecdote: Funcionan con baterías que contienen aceite de ballena, principal material para producir energía.
+
+[14 - Confirmé]
+Question: ¿Dónde está la Marca del Forastero en el cuerpo de Emily ?
+A > Su mano izquierda *
+B > Su brazo derecho
+C > Su frente
+D > Su espalda
+Anecdote: El Forastero era originalmente un pilluelo callejero vulnerable, hasta que fue encontrado por una secta, secuestrado y sacrificado ritualmente.
+
+[15 - Confirmé]
+Question: ¿Qué bruja es también la curadora del Real Conservatorio ?
+A > Breanna Ashworth *
+B > Billie Lurk
+C > Alexandria Hypatia
+D > Meagan Foster
+Anecdote: Brujas crueles han tomado el control del Conservatorio y lo utilizan como laboratorio para sus experimentos y maldiciones.
+
+[16 - Confirmé]
+Question: ¿Para qué grupo de lucha contra las brujas trabajan los Supervisores ?
+A > La Abadía *
+B > La Forja
+C > La finca
+D > La Misión
+Anecdote: La Abadía de Quidam, a menudo llamada simplemente Abadía, es una orden religiosa activa en todo el Imperio de las Islas.
+
+[17 - Confirmé]
+Question: ¿Qué material se extrae de la mina situada al sur de Dunwall ?
+A > Dinero *
+B > Cobre
+C > Bronce
+D > Oro
+Anecdote: En « Dishonored 2 », si una ubicación está cerca de una mina de plata, es probable que allí se encuentren artículos de plata, como joyas.
+
+[18 - Confirmé]
+Question: ¿Qué necesitan las moscas sanguíneas para poner sus huevos ?
+A > Cadáveres humanos *
+B > Animal vivo
+C > Sótano oscuro
+D > Río
+Anecdote: Originarias del continente Pandisiano, las moscas de sangre prefieren un clima cálido y hacen nidos en cadáveres humanos.
+
+[19 - Confirmé]
+Question: ¿En qué dimensión de otro mundo reside el Forastero ?
+A > El vacío *
+B > Lo dicho
+C > El Frío
+D > La arena
+Anecdote: Desarrollado por Arkane Studios, Void Engine es también el motor de juego utilizado en « Dishonored 2 », basado en id Tech 6 de id Software.
+
+[20 - Confirmé]
+Question: ¿A qué gran inventor del duque le debemos el dispositivo argengráfico ?
+A > Kirin Jindosh *
+B > Teague Martín
+C > Thaddeus Campbell
+D > Hiram Burrows
+Anecdote: Kirin Jindosh, un erudito poco ético, mantuvo prisionero a Sokolov por sus conocimientos y luego planeó lobotomizarlo.
+
+[21 - Expert]
+Question: ¿Cuál es la primera arma que Emily recogió del Dreadful Wale ?
+A > Ballesta *
+B > Cuchillo
+C > Espada
+D > Arma
+Anecdote: El jugador tiene varios elementos, como espada, pistola, ballesta y granadas, que se pueden actualizar.
+
+[22 - Expert]
+Question: ¿Qué alquimista trabaja en el laboratorio del Instituto Addermire ?
+A > Dr. Hypatia *
+B > Dr. Batista
+C > Dr. Breanna
+D > Dr. Karnaca
+Anecdote: A través del ferrocarril elevado se puede llegar al Instituto Addermire, un solárium abandonado donde trabaja Alexandria Hypatia.
+
+[23 - Expert]
+Question: ¿Cuántas veces el encanto de Paolo le permite volver a la vida ?
+A > Una vez al día *
+B > Una vez a la semana
+C > Una vez al mes
+D > Una vez al año
+Anecdote: Paolo lidera un grupo de ladrones y criminales llamados los Aulladores, que quieren oponerse al nuevo Duque y su gobierno.
+
+[24 - Expert]
+Question: ¿Qué ex médico real es el líder de la Academia de Filosofía Natural ?
+A > Antón Sokolov *
+B > Aramis Stilton
+C > Kirin Jindosh
+D > Thaddeus Campbell
+Anecdote: No sólo es un pintor de gran renombre, sino que también es un prolífico inventor y creador de tecnología militar.
+
+[25 - Expert]
+Question: ¿Cuántos años pasan entre la ayuda del Forastero a Corvo y luego a Emily ?
+A > 15 años *
+B > 10 años
+C > 5 años
+D > 20 años
+Anecdote: La apariencia y carácter del Outsider ha evolucionado, trayendo cambios en ciertos detalles y una silueta más equilibrada.
+
+[26 - Expert]
+Question: ¿Qué prototipo está cuidadosamente protegido por las brujas del Real Conservatorio ?
+A > Cleui de Roseburrow *
+B > La del Forastero
+C > El de Teodanis
+D > Stilton
+Anecdote: Fue en 1820 cuando Anton Sokolov conoció a Esmond Roseburrow, quien le enseñó el secreto de cómo refinar el aceite de ballena.
+
+[27 - Expert]
+Question: ¿Cómo se llama el periódico que se publica para la gente de Dunwall ?
+A > Pico de plata *
+B > Correo diario
+C > Horario del domingo
+D > Expreso diario
+Anecdote: El enemigo que todos persiguen en el juego « Dishonored 2 » se conoce como Crown Killer.
+
+[28 - Expert]
+Question: ¿Cuál era el nombre del padre de Abel, el nuevo duque de Serkonos ?
+A > Theodanis *
+B > Silver
+C > Mortimer
+D > Aramís
+Anecdote: El juego tiene lugar en la ciudad costera de Karnaca, la capital de la isla de Serkonos, que se encuentra en la región sur del Imperio de las Islas.
+
+[29 - Expert]
+Question: ¿Quién hizo la espada afilada, retráctil y liviana de Emily ?
+A > Piero Joplin *
+B > Mortimer Ramsey
+C > Liam Byrne
+D > Aramis Stilton
+Anecdote: Los desarrolladores del juego señalaron que la relación entre Emily y el jugador es uno de los elementos más convincentes de la secuela.
+
+[30 - Expert]
+Question: ¿Qué edad tenía Jesamin Caldwin cuando murió ?
+A > 32 años *
+B > 22 años
+C > 42 años
+D > 52 años
+Anecdote: Al inicio del juego, encontramos en una pared un cartel en honor a Jesamin Caldwin, en el que encontramos estas fechas : 1805-1837.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: In che anno è uscito « Dishonored 2 », sviluppato da Arkane Studios ?
+A > 2016 *
+B > 2014
+C > 2012
+D > 2018
+Anecdote: La storia è ambientata nella città costiera di Karnaca, quindici anni dopo gli eventi del gioco originale, « Dishonored », pubblicato nel 2012.
+
+[2 - Débutant]
+Question: Che tipo di donne sono le sorelle dell'ordine oracolare ?
+A > Streghe *
+B > Vampiri
+C > Sacerdotesse
+D > Lupi mannari
+Anecdote: Pubblicato nel 2013, « The Witches of Brigmore » è il secondo contenuto scaricabile aggiuntivo per il gioco « Dishonored ».
+
+[3 - Débutant]
+Question: In quale città industriale si trova il palazzo dell'Imperatrice ?
+A > Dunwall *
+B > Daventry
+C > Dinotopia
+D > Durpar
+Anecdote: Sebbene il gioco inizi e finisca a Dunwall, gran parte della trama si svolge nella città costiera di Karnaca.
+
+[4 - Débutant]
+Question: Chi ha partecipato ad una cerimonia occulta per rendere Dalila immortale ?
+A > Aramis Stilton *
+B > Kirin Jindosh
+C > Anton Sokolov
+D > Corvo Attano
+Anecdote: L'Esterno ha incaricato Daud di indagare su Delilah, e si scopre che lei è in realtà il capo delle potenti streghe di Brigmore.
+
+[5 - Débutant]
+Question: In quale barca, di proprietà di Meagan Foster, Emily è sfuggita al colpo di stato ?
+A > Wale terribile *
+B > Addemire
+C > Punta d'argento
+D > Daventry
+Anecdote: Il personaggio scelto è aiutato da Meagan Foster, capitano della Dreadful Wale, che lavora con l'inventore Anton Sokolov.
+
+[6 - Débutant]
+Question: Quale essere soprannaturale regna supremo nel Grande Vuoto ?
+A > Esterno *
+B > Dott.ssa Ipazia
+C > Corvo
+D > Sokolov
+Anecdote: L'Outsider è una delle tante rappresentazioni del Vuoto che sono esistite, originariamente un monello di strada prima di essere sacrificato.
+
+[7 - Débutant]
+Question: Cosa può rilevare il Cuore donato a Emily dall'Esterno ?
+A > Rune *
+B > Armi
+C > Nemici
+D > Parti
+Anecdote: Offrendo il suo Marchio all'inizio del gioco, l'Esterno ti darà il Cuore, contenente lo spirito intrappolato di Jessamine Kaldwin.
+
+[8 - Débutant]
+Question: Chi possiede la villa meccanica in cui è stato portato Sokolov ?
+A > Kirin Jindosh *
+B > Liam Byrne
+C > Aramis Stilton
+D > Corvo Attano
+Anecdote: È sempre Kirin Jindosh a fabbricare i soldati meccanici per venderli per una piccola fortuna ai ricchi dell'alta società.
+
+[9 - Débutant]
+Question: Quale esercito vuole costruire Kirin Jindosh mantenendo Anton Sokolov ?
+A > Soldati meccanici *
+B > Bombe
+C > Razzi
+D > Automi
+Anecdote: Rifiutato dall'Accademia delle Scienze per le sue posizioni antietiche, Kirin Jindosh è affascinato da Sokolov.
+
+[10 - Débutant]
+Question: Qual è diventato il materiale principale per la produzione di energia elettrica ?
+A > Olio di balena *
+B > Polvere d'argento
+C > Alcol adulterato
+D > Semi di girasole
+Anecdote: Estratto dal grasso dell'animale, lo sfruttamento industriale dell'olio di balena è una delle cause del declino dei grandi cetacei.
+
+[11 - Confirmé]
+Question: Qual è il grado di Mortimer Ramsey, uno dei seguaci di Delilah ?
+A > Capitano *
+B > Colonnello
+C > Generale
+D > Tenente
+Anecdote: Con la sua famiglia caduta in disgrazia, se Delilah diventasse nuovamente imperatrice, il nome Ramzy rischierebbe di essere ancora una volta appariscente.
+
+[12 - Confirmé]
+Question: Quale gruppo di ladri e criminali è guidato da Paolo ?
+A > Urlatori *
+B > Supervisori
+C > Architetti
+D > Maghi
+Anecdote: Due fazioni, gli Urlatori e i Sorveglianti, sono in conflitto violento e costante all'inizio del gioco, nel distretto di Dustville.
+
+[13 - Confirmé]
+Question: Cosa ha disposto la grande guardia tra i diversi quartieri della città ?
+A > Portali fulmini *
+B > Lettori di impronte digitali
+C > Tunnel
+D > Torri
+Anecdote: Sono alimentati da batterie che contengono olio di balena, il materiale principale per la produzione di energia.
+
+[14 - Confirmé]
+Question: Dov'è il marchio dell'outsider sul corpo di Emily ?
+A > La sua mano sinistra *
+B > Il suo braccio destro
+C > La sua fronte
+D > La sua schiena
+Anecdote: L'Outsider era originariamente un monello di strada vulnerabile, finché non fu trovato da una setta, rapito e sacrificato ritualmente.
+
+[15 - Confirmé]
+Question: Quale strega è anche la curatrice del Conservatorio Reale ?
+A > Breanna Ashworth *
+B > Billie Lurk
+C > Alexandria Hypatia
+D > Meagan Foster
+Anecdote: Le streghe crudeli hanno preso il controllo del Conservatorio e lo usano come laboratorio per i loro esperimenti e maledizioni.
+
+[16 - Confirmé]
+Question: Per quale gruppo di lotta alle streghe lavorano i Supervisori ?
+A > L'Abbazia *
+B > La Forgia
+C > La Tenuta
+D > La Missione
+Anecdote: L'Abbazia di Quidam, spesso chiamata semplicemente l'Abbazia, è un ordine religioso attivo in tutto l'Impero delle Isole.
+
+[17 - Confirmé]
+Question: Quale materiale viene estratto dalla miniera situata a sud di Dunwall ?
+A > Soldi *
+B > Rame
+C > Bronzo
+D > Oro
+Anecdote: In « Dishonored 2 », se un luogo è vicino a una miniera d'argento, è probabile che lì si trovino oggetti d'argento come gioielli.
+
+[18 - Confirmé]
+Question: Di cosa hanno bisogno le mosche sanguigne per deporre le uova ?
+A > Cadaveri umani *
+B > Animale vivo
+C > Cantina buia
+D > Fiume
+Anecdote: Originarie del continente pandyssiano, le mosche sanguigne preferiscono un clima caldo e nidificano nei cadaveri umani.
+
+[19 - Confirmé]
+Question: In quale dimensione ultraterrena risiede l'Outsider ?
+A > Il Vuoto *
+B > Il Raccontato
+C > Il freddo
+D > La sabbia
+Anecdote: Sviluppato da Arkane Studios, il Void Engine è anche il motore di gioco utilizzato in « Dishonored 2 », basato su id Tech 6 di id Software.
+
+[20 - Confirmé]
+Question: A quale Grande Inventore del Duca dobbiamo l'apparato argengrafico ?
+A > Kirin Jindosh *
+B > Teague Martin
+C > Thaddeus Campbell
+D > Hiram Burrows
+Anecdote: Kirin Jindosh, uno studioso immorale, tenne prigioniero Sokolov per sua conoscenza, progettando in seguito di lobotomizzarlo.
+
+[21 - Expert]
+Question: Qual è la prima arma che Emily ha raccolto dalla Dreadful Wale ?
+A > Balestra *
+B > Coltello
+C > Spada
+D > Pistola
+Anecdote: Il giocatore ha diversi oggetti come spada, pistola, balestra e granate, che possono essere aggiornati.
+
+[22 - Expert]
+Question: Quale alchimista lavora nel laboratorio dell'Istituto Addermire ?
+A > Dr. Hypatia *
+B > Dr. Batista
+C > Dr. Breanna
+D > Dr. Karnaca
+Anecdote: È tramite la ferrovia sopraelevata che si può raggiungere l'Istituto Addermire, un solarium abbandonato dove lavora Alexandria Hypatia.
+
+[23 - Expert]
+Question: Quante volte il fascino di Paolo gli permette di ritornare in vita ?
+A > Una volta al giorno *
+B > Una volta alla settimana
+C > Una volta al mese
+D > Una volta all'anno
+Anecdote: Paolo è a capo di un gruppo di ladri e criminali chiamati gli Urlatori, che vogliono opporsi al nuovo Duca e al suo governo.
+
+[24 - Expert]
+Question: Quale ex medico reale è il leader dell'Accademia di filosofia naturale ?
+A > Anton Sokolov *
+B > Aramis Stilton
+C > Kirin Jindosh
+D > Thaddeus Campbell
+Anecdote: Non solo è un pittore molto rinomato, ma è anche un prolifico inventore e creatore di tecnologia militare.
+
+[25 - Expert]
+Question: Quanti anni passano tra l'aiuto dell'Outsider a Corvo e poi a Emily ?
+A > 15 anni *
+B > 10 anni
+C > 5 anni
+D > 20 anni
+Anecdote: L'aspetto e il carattere dell'Outsider si sono evoluti, apportando modifiche ad alcuni dettagli e una silhouette più equilibrata.
+
+[26 - Expert]
+Question: Quale prototipo è attentamente protetto dalle streghe al Conservatorio Reale ?
+A > Cleui de Roseburrow *
+B > Quello dell'Outsider
+C > Quello di Teodanis
+D > Stilton
+Anecdote: Fu nel 1820 che Anton Sokolov incontrò Esmond Roseburrow, che gli insegnò il segreto della raffinazione dell'olio di balena.
+
+[27 - Expert]
+Question: Qual è il nome del giornale pubblicato per la gente di Dunwall ?
+A > Punta d'argento *
+B > DailyMail
+C > Domenica Times
+D > DailyExpress
+Anecdote: Il nemico che tutti stanno inseguendo nel gioco « Dishonored 2 » è conosciuto come Crown Killer.
+
+[28 - Expert]
+Question: Qual era il nome del padre di Abele, il nuovo duca di Serkonos ?
+A > Theodanis *
+B > Silver
+C > Mortimer
+D > Aramis
+Anecdote: Il gioco è ambientato nella città costiera di Karnaca, la capitale dell'isola di Serkonos, che si trova nella regione meridionale dell'Impero delle Isole.
+
+[29 - Expert]
+Question: Chi ha realizzato la lama affilata, leggera e retrattile di Emily ?
+A > Piero Joplin *
+B > Mortimer Ramsey
+C > Liam Byrne
+D > Aramis Stilton
+Anecdote: Gli sviluppatori del gioco hanno notato che la relazione tra Emily e il giocatore è uno degli elementi più avvincenti del sequel.
+
+[30 - Expert]
+Question: Quanti anni aveva Jesamin Caldwin quando morì ?
+A > 32 anni *
+B > 22 anni
+C > 42 anni
+D > 52 anni
+Anecdote: All'inizio del gioco troviamo su un muro un poster in onore di Jesamin Caldwin, sul quale troviamo queste date : 1805-1837.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: In welk jaar werd « Dishonored 2 » uitgebracht, ontwikkeld door Arkane Studios ?
+A > 2016 *
+B > 2014
+C > 2012
+D > 2018
+Anecdote: Het verhaal speelt zich af in de kustplaats Karnaca, vijftien jaar na de gebeurtenissen in het originele spel, « Dishonored », uitgebracht in 2012.
+
+[2 - Débutant]
+Question: Wat voor soort vrouwen zijn de zusters van de orakelorde ?
+A > Heksen *
+B > Vampieren
+C > Priesteressen
+D > Weerwolven
+Anecdote: « The Witches of Brigmore », uitgebracht in 2013, is de tweede aanvullende downloadbare content voor de game « Dishonored ».
+
+[3 - Débutant]
+Question: In welke industriële stad bevindt zich het paleis van de keizerin ?
+A > Dunwall *
+B > Daventry
+C > Dinotopie
+D > Durpar
+Anecdote: Hoewel het spel begint en eindigt in Dunwall, speelt een groot deel van het plot zich af in de kustplaats Karnaca.
+
+[4 - Débutant]
+Question: Wie nam deel aan een occulte ceremonie om Delilah onsterfelijk te maken ?
+A > Aramis Stilton *
+B > Kirin Jindosh
+C > Anton Sokolov
+D > Corvo Attano
+Anecdote: De Outsider heeft Daud de opdracht gegeven om Delilah te onderzoeken, en er wordt ontdekt dat zij in feite de leider is van de machtige heksen van Brigmore.
+
+[5 - Débutant]
+Question: In welke boot, eigendom van Meagan Foster, ontsnapte Emily aan de staatsgreep ?
+A > Vreselijke Wale *
+B > Addermire
+C > Zilveren Aar
+D > Daventry
+Anecdote: Het gekozen personage wordt bijgestaan door Meagan Foster, kapitein van de Dreadful Wale, die samenwerkt met uitvinder Anton Sokolov.
+
+[6 - Débutant]
+Question: Welk bovennatuurlijk wezen regeert in de Grote Leegte ?
+A > Buitenstaander *
+B > Dr. Hypatia
+C > Korvo
+D > Sokolov
+Anecdote: De Buitenstaander is een van de vele representaties van de Leegte die er hebben bestaan, oorspronkelijk een straatjongen voordat hij werd opgeofferd.
+
+[7 - Débutant]
+Question: Wat kan het Hart, dat door de Buitenstaander aan Emily is gegeven, detecteren ?
+A > Runen *
+B > Wapens
+C > Vijanden
+D > Onderdelen
+Anecdote: De Outsider biedt je aan het begin van het spel zijn Mark aan en geeft je het Hart, met daarin de gevangen geest van Jessamine Kaldwin.
+
+[8 - Débutant]
+Question: Wie is de eigenaar van het mechanische landhuis waar Sokolov naartoe werd gebracht ?
+A > Kirin Jindosh *
+B > Liam Byrne
+C > Aramis Stilton
+D > Corvo Attano
+Anecdote: Het is ook Kirin Jindosh die de mechanische soldaten vervaardigt om ze voor een klein fortuin te verkopen aan de rijken van de high society.
+
+[9 - Débutant]
+Question: Welk leger wil Kirin Jindosh bouwen door Anton Sokolov vast te houden ?
+A > Mechanische soldaten *
+B > Bommen
+C > Raketten
+D > Automaten
+Anecdote: Kirin Jindosh is door de Academie van Wetenschappen afgewezen vanwege zijn anti-ethische standpunten en heeft een fascinatie voor Sokolov.
+
+[10 - Débutant]
+Question: Wat is het belangrijkste materiaal geworden voor de productie van elektrische energie ?
+A > Walvisolie *
+B > Zilverstof
+C > Vervalste alcohol
+D > Zonnebloempitten
+Anecdote: De industriële exploitatie van walvisolie, gewonnen uit de blubber van het dier, is een van de oorzaken van de achteruitgang van grote walvisachtigen.
+
+[11 - Confirmé]
+Question: Wat is de rang van Mortimer Ramsey, een van Delilah's volgelingen ?
+A > Kapitein *
+B > Kolonel
+C > Algemeen
+D > Luitenant
+Anecdote: Nu haar familie in ongenade is gevallen, dreigt de naam Ramzy opnieuw flamboyant te worden als Delilah opnieuw keizerin wordt.
+
+[12 - Confirmé]
+Question: Welke groep dieven en criminelen wordt geleid door Paolo ?
+A > Brulaars *
+B > Toezichthouders
+C > Architecten
+D > Tovenaars
+Anecdote: Twee facties, de Howlers en de Overseers, zijn aan het begin van het spel in het district Dustville in gewelddadige en voortdurende conflicten verwikkeld.
+
+[13 - Confirmé]
+Question: Wat heeft de grote wacht tussen de verschillende wijken van de stad opgezet ?
+A > Bliksemportals *
+B > Vingerafdruklezers
+C > Tunnels
+D > Torens
+Anecdote: Ze worden aangedreven door batterijen die walvisolie bevatten, het belangrijkste materiaal voor de productie van energie.
+
+[14 - Confirmé]
+Question: Waar is het teken van de buitenstaander op Emily's lichaam ?
+A > Zijn linkerhand *
+B > Zijn rechterarm
+C > Zijn voorhoofd
+D > Zijn rug
+Anecdote: De Outsider was oorspronkelijk een kwetsbare straatjongen, totdat hij door een sekte werd gevonden, ontvoerd en ritueel geofferd.
+
+[15 - Confirmé]
+Question: Welke heks is tevens curator van het Koninklijk Conservatorium ?
+A > Breanna Ashworth *
+B > Billie Lurk
+C > Alexandrië Hypatia
+D > Meagan Foster
+Anecdote: Wrede heksen hebben de controle over het conservatorium overgenomen en gebruiken het als laboratorium voor hun experimenten en vloeken.
+
+[16 - Confirmé]
+Question: Voor welke heksenvechtgroep werken de Overseers ?
+A > De Abdij *
+B > De Smidse
+C > Het landgoed
+D > De missie
+Anecdote: Quidam Abbey, vaak simpelweg de abdij genoemd, is een religieuze orde die actief is in het hele rijk van de eilanden.
+
+[17 - Confirmé]
+Question: Welk materiaal wordt gewonnen uit de mijn ten zuiden van Dunwall ?
+A > Geld *
+B > Koper
+C > Brons
+D > Goud
+Anecdote: Als een locatie in « Dishonored 2 » zich in de buurt van een zilvermijn bevindt, zullen daar waarschijnlijk zilveren voorwerpen zoals sieraden worden gevonden.
+
+[18 - Confirmé]
+Question: Wat hebben bloedvliegen nodig om hun eieren te leggen ?
+A > Menselijke lijken *
+B > Levend dier
+C > Donkere kelder
+D > Rivier
+Anecdote: Bloedvliegen komen oorspronkelijk uit het Pandyssische continent en geven de voorkeur aan een warm klimaat en maken nesten in menselijke lijken.
+
+[19 - Confirmé]
+Question: In welke buitenaardse dimensie verblijft de Buitenstaander ?
+A > De leegte *
+B > Het vertelde
+C > De kou
+D > Het zand
+Anecdote: De Void Engine is ontwikkeld door Arkane Studios en is ook de game-engine die wordt gebruikt in « Dishonored 2 », gebaseerd op id Software's id Tech 6.
+
+[20 - Confirmé]
+Question: Aan welke grote uitvinder van de hertog hebben we het argengrafische apparaat te danken ?
+A > Kirin Jindosh *
+B > Teague Martin
+C > Thaddeus Campbell
+D > Hiram Burrows
+Anecdote: Kirin Jindosh, een onethische geleerde, hield Sokolov gevangen vanwege zijn kennis en was later van plan hem een lobotomie te geven.
+
+[21 - Expert]
+Question: Wat is het eerste wapen dat Emily van de Dreadful Wale verzamelde ?
+A > Kruisboog *
+B > Mes
+C > Zwaard
+D > Geweer
+Anecdote: De speler heeft verschillende items, zoals zwaard, pistool, kruisboog en granaten, die kunnen worden geüpgraded.
+
+[22 - Expert]
+Question: Welke alchemist werkt in het laboratorium van het Addermire Instituut ?
+A > Dr. Hypatia *
+B > Dr. Batista
+C > Dr. Breanna
+D > Dr. Karnaca
+Anecdote: Via de verhoogde spoorlijn kan men het Addermire Instituut bereiken, een verlaten solarium waar Alexandria Hypatia werkt.
+
+[23 - Expert]
+Question: Hoe vaak zorgt Paolo's charme ervoor dat hij weer tot leven komt ?
+A > Eén keer per dag *
+B > Eén keer per week
+C > Eén keer per maand
+D > Eén keer per jaar
+Anecdote: Paolo leidt een groep dieven en criminelen, de Howlers genaamd, die zich willen verzetten tegen de nieuwe hertog en zijn regering.
+
+[24 - Expert]
+Question: Welke voormalige koninklijke arts is de leider van de Academie voor Natuurfilosofie ?
+A > Anton Sokolov *
+B > Aramis Stilton
+C > Kirin Jindosh
+D > Thaddeus Campbell
+Anecdote: Hij is niet alleen een zeer gerenommeerd schilder, maar hij is ook een productief uitvinder en schepper van militaire technologie.
+
+[25 - Expert]
+Question: Hoeveel jaar verstrijken er tussen de hulp van de Outsider aan Corvo en vervolgens aan Emily ?
+A > 15 jaar *
+B > 10 jaar
+C > 5 jaar
+D > 20 jaar
+Anecdote: Het uiterlijk en karakter van de Outsider is geëvolueerd, waardoor bepaalde details zijn gewijzigd en een evenwichtiger silhouet is ontstaan.
+
+[26 - Expert]
+Question: Welk prototype wordt zorgvuldig beschermd door heksen op het Koninklijk Conservatorium ?
+A > Cleui de Roseburrow *
+B > Die van de Buitenstaander
+C > Die van Theodanis
+D > Stilton
+Anecdote: Het was in 1820 dat Anton Sokolov Esmond Roseburrow ontmoette, die hem het geheim van zijn walvisolieraffinage leerde.
+
+[27 - Expert]
+Question: Wat is de naam van de krant die wordt uitgegeven voor de inwoners van Dunwall ?
+A > Zilveren Aar *
+B > DailyMail
+C > Zondagtijden
+D > DagelijksExpress
+Anecdote: De vijand waar iedereen in het spel « Dishonored 2 » achteraan zit, staat bekend als de Crown Killer.
+
+[28 - Expert]
+Question: Wat was de voornaam van de vader van Abel, de nieuwe hertog van Serkonos ?
+A > Theodanis *
+B > Silver
+C > Mortimer
+D > Aramis
+Anecdote: Het spel speelt zich af in de kustplaats Karnaca, de hoofdstad van het eiland Serkonos, gelegen in de zuidelijke regio van het Empire of the Isles.
+
+[29 - Expert]
+Question: Wie heeft Emily's lichtgewicht, intrekbare, scherpe mes gemaakt ?
+A > Piero Joplin *
+B > Mortimer Ramsey
+C > Liam Byrne
+D > Aramis Stilton
+Anecdote: De ontwikkelaars van de game merkten op dat de relatie tussen Emily en de speler een van de meest overtuigende elementen van het vervolg is.
+
+[30 - Expert]
+Question: Hoe oud was Jesamin Caldwin toen ze stierf ?
+A > 32 jaar oud *
+B > 22 jaar oud
+C > 42 jaar oud
+D > 52 jaar oud
+Anecdote: Aan het begin van het spel vinden we op een muur een poster ter ere van Jesamin Caldwin, waarop we deze data vinden : 1805-1837.
+
+* = Bonne réponse

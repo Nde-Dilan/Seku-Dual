@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Livre numérique
+** [ Votre bibliothèque 2.0 ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel projet créé par Michael Heart fut nommé en hommage à un imprimeur allemand ?
+A > Gutenberg *
+B > Koberger
+C > Petri
+D > Lotter
+Anecdote: Le Projet Gutenberg est une bibliothèque de versions électroniques libres de livres du domaine public physiquement existants.
+
+[2 - Débutant]
+Question: Quel appareil mobile est principalement conçu pour lire des livres numériques ?
+A > Liseuse *
+B > Afficheuse
+C > Montreuse
+D > Joueuse
+Anecdote: L'appareil doit également permettre le stockage des publications numériques pour la création d'une bibliothèque numérique.
+
+[3 - Débutant]
+Question: Quel avantage le livre numérique peut-il apporter face à son concurrent papier ?
+A > Accessibilité *
+B > Prix
+C > Disponibilité
+D > Commercialisation
+Anecdote: Le livre numérique peut en effet être restitué sur un appareil adapté, en affichage braille par exemple ou encore en restitution sonore.
+
+[4 - Débutant]
+Question: Quelle liseuse a permis à Amazon de se spécialiser dans la lecture numérique ?
+A > Kindle *
+B > Kobo
+C > Nuvo
+D > Bookeen
+Anecdote: Le plus grand intérêt de l'époque du Kindle réside dans son usage de l'encre électronique qui n'agresse pas les yeux.
+
+[5 - Débutant]
+Question: Quelle est l'autonomie batterie moyenne d'une liseuse ?
+A > Un mois *
+B > Une semaine
+C > Un jour
+D > Un an
+Anecdote: Une liseuse ne consomme pas d'énergie pour afficher du contenu, elle en utilise seulement lorsque le contenu est modifié.
+
+[6 - Débutant]
+Question: Quelle application Apple permet d'acquérir des livres numériques ?
+A > Apple Books *
+B > Safari
+C > Line
+D > Xcode
+Anecdote: iBooks est une application optionnelle sur iOS (iPhone, iPad, et iPod touch). Depuis iOS 8, elle est installée sur l'appareil par défaut.
+
+[7 - Débutant]
+Question: Quel livre numérique a recours à l'ouïe plutôt qu'à la vue ?
+A > Livre audio *
+B > Livre animé
+C > Livre fictif
+D > Livre usuel
+Anecdote: Simple d'utilisation, le livre audio séduit différentes catégories d'âge et socioprofessionnelles, pour des raisons souvent différentes.
+
+[8 - Débutant]
+Question: Quel site propose l'offre de livres numériques en français la plus riche du marché ?
+A > Chapitre.com *
+B > Meslivres.com
+C > Livrelec.com
+D > Frenchpages.com
+Anecdote: On évalue la part des lecteurs numériques en France à 20 % de la population, combinant lecture électronique et lecture papier.
+
+[9 - Débutant]
+Question: Grâce à quelle technique papier une liseuse fonctionne-t-elle ?
+A > Électronique *
+B > Plié
+C > Tissé
+D > Argenté
+Anecdote: Cette technique d'affichage sur support souple, modifiable électroniquement, cherche à imiter l'apparence du papier.
+
+[10 - Débutant]
+Question: Quel minerai rare est nécessaire à la fabrication de batteries longue durée ?
+A > Lithium *
+B > Cuivre
+C > Sodium
+D > Zinc
+Anecdote: Le lithium pur est un métal mou, de couleur gris argenté, qui se ternit et s'oxyde très rapidement au contact de l'air et de l'eau.
+
+[11 - Confirmé]
+Question: Quelle librairie a été rachetée en avril 2005 par Amazon.com ?
+A > Mobipocket *
+B > Cybook
+C > Alliance
+D > Dacos
+Anecdote: Mobipocket.com a lancé Mobipocket Creator pour créer des livres électroniques au format PRC/MOBI (dont il est le créateur).
+
+[12 - Confirmé]
+Question: Quelle licence alternative permet de publier numériquement en protégeant les auteurs ?
+A > Creative Commons *
+B > Melissa
+C > Domitor
+D > Nekomix
+Anecdote: Le CRID a adapté les licences dans le droit belge, ces licences belges existent en français, néerlandais et anglais.
+
+[13 - Confirmé]
+Question: Quelle technique permet d'ajouter un copyright à un livre numérique ?
+A > Watermarking *
+B > YubiKey
+C > GoldCode
+D > Mkaart
+Anecdote: La marque peut être le nom ou un identifiant du créateur, du propriétaire, de l'acheteur ou encore une forme de signature.
+
+[14 - Confirmé]
+Question: Quel format ouvert standardisé pour les livres numériques est fondé sur le XML ?
+A > ePub *
+B > PostScript
+C > Docx
+D > HTM
+Anecdote: EPUB est conçu pour faciliter la mise en page du contenu, le texte affiché étant ajusté au tout dernier moment.
+
+[15 - Confirmé]
+Question: Quel modèle de liseuse est proposé par la FNAC en France et en Belgique ?
+A > Kobo *
+B > Icarus
+C > Onyx
+D > Bookeen
+Anecdote: Le Kobo eReader est une liseuse produite par la compagnie Kobo basée à Toronto. La première version est sortie en mai 2010.
+
+[16 - Confirmé]
+Question: Depuis quelle année le Kindle est-il commercialisé par la société Amazon ?
+A > 2007 *
+B > 2009
+C > 2011
+D > 2013
+Anecdote: Le plus grand intérêt du Kindle réside dans son usage de l'encre électronique qui n'agresse pas les yeux car sans rétro-éclairage.
+
+[17 - Confirmé]
+Question: Quel système protège les fichiers propriétaires du Kindle d'Amazon ?
+A > DRM *
+B > PDF
+C > ZIP
+D > CSV
+Anecdote: Ces dispositifs de contrôle peuvent s'appliquer à tous types de supports numériques physiques ou de transmission.
+
+[18 - Confirmé]
+Question: Quel est le genre de livres numérique le plus vendu par Amazon ?
+A > Romance érotique *
+B > Thriller
+C > Science-fiction
+D > Aventure
+Anecdote: Au premier trimestre 2012, les ventes de livres numériques dépassaient en valeur les ventes de livres papier dans le pays.
+
+[19 - Confirmé]
+Question: Quel est le nom de la technique de gestion numérique des droits (DRM) d'Apple ?
+A > FairPlay *
+B > Topaz
+C > Kepub
+D > Adept
+Anecdote: Tout le contenu protégé acheté à partir d'un même compte iTunes Store ne peut être lu que sur cinq ordinateurs autorisés.
+
+[20 - Confirmé]
+Question: Quel nom porte la liseuse Kindle de cinquième génération ?
+A > Paperwhite *
+B > Fire
+C > Touch
+D > DX
+Anecdote: Le Kindle 5e génération est sorti aux États-Unis en octobre 2012 et est disponible en deux versions : Wi-Fi et Wi-Fi avec 3G.
+
+[21 - Expert]
+Question: Quelle marque de liseuses est commercialisée par Barnes et Noble aux USA ?
+A > Nook *
+B > Tolino
+C > Kobo
+D > Kindle
+Anecdote: Tout comme la marque Kindle, la marque Nook existe aussi sous la forme de logiciels9 pour ordinateurs (PC et Mac).
+
+[22 - Expert]
+Question: Quel nom porte la première maison d'édition numérique francophone ?
+A > Cylibris *
+B > Daisy
+C > Scalar
+D > Gravitons
+Anecdote: Fondée en 1996 par Olivier Gainon, la société Cylibris publie les livres numériques et imprimés sur Internet.
+
+[23 - Expert]
+Question: Quel écrivain a fondé la première coopérative d'auteurs « publie.net » ?
+A > François Bon *
+B > Patrick Bousquet
+C > Claude Boujon
+D > Pascal Brissy
+Anecdote: François Bon est l'un des premiers à faire de son site internet un lieu de dépôt de textes finis, d'ébauches ou de textes de rodage.
+
+[24 - Expert]
+Question: Quel fut le premier appareil commercialisé utilisant le papier électronique ?
+A > Librié *
+B > iLiad
+C > eFlybook
+D > Hanlin
+Anecdote: Le lecteur Sony Librié, sorti en 2004 au Japon, possédait un écran 6 pouces SVGA à matrice active fondé sur l'électrophorèse.
+
+[25 - Expert]
+Question: Quel système d'exploitation est utilisé sur le Kindle d'Amazon ?
+A > Linux *
+B > Windows
+C > iOS
+D > Android
+Anecdote: Une version en couleur, le Kindle Fire, est commercialisée aux États-Unis depuis le 14 novembre 2011.
+
+[26 - Expert]
+Question: Quel format propriétaire de document est utilisé par Amazon sur son Kindle ?
+A > AZW *
+B > ePub
+C > TXT
+D > PDF
+Anecdote: Le Kindle d'Amazon prend également en charge les fichiers images de type JPEG, GIF, PNG et BMP.
+
+[27 - Expert]
+Question: Quelle fut la première tablette de lecture européenne à être lancée en 2001 ?
+A > Cybook *
+B > Kindle
+C > Onyx
+D > Scribd
+Anecdote: Le Cybook Gen3 utilise des écrans équipés du papier électronique qui rend possible une lecture similaire au support papier.
+
+[28 - Expert]
+Question: Quel site de partage de documents en ligne est actif depuis mars 2007 ?
+A > Scribd *
+B > Stormfront
+C > Snopes
+D > Spiral
+Anecdote: Les documents iPaper sont obtenus après conversion de divers fichiers (Powerpoint, PDF, Word) et peuvent être partagés.
+
+[29 - Expert]
+Question: Quelle marque de liseuses est développée par Deutsche Telekom ?
+A > Tolino *
+B > Nook
+C > Onyx
+D > Kobo
+Anecdote: Ces produits sont vendus par Standaard Boekhandel en Belgique, INDIeBook, IBS.it et Libraccio en Italie.
+
+[30 - Expert]
+Question: Quel format ouvert de livres électroniques a gagné sa popularité en Russie ?
+A > FictionBook *
+B > Sodec
+C > Youboox
+D > Davinci
+Anecdote: Ce format est pratique pour le traitement automatique, l'indexation et la gestion des collections de livres numériques.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which project created by Michael Heart was named in honor of a German printer ?
+A > Gutenberg *
+B > Koberger
+C > Petri
+D > Lotter
+Anecdote: The Gutenberg Project is a library of free electronic versions of physically existing public domain books.
+
+[2 - Débutant]
+Question: Which mobile device is primarily designed for reading digital books ?
+A > Reader *
+B > Display
+C > Montreuse
+D > Player
+Anecdote: The device must also allow the storage of digital publications for the creation of a digital library.
+
+[3 - Débutant]
+Question: What advantage can the digital book bring over its paper competitor ?
+A > Accessibility *
+B > Price
+C > Availability
+D > Marketing
+Anecdote: The digital book can in fact be reproduced on a suitable device, in braille display for example or even in sound reproduction.
+
+[4 - Débutant]
+Question: Which e-reader enabled Amazon to specialize in digital reading ?
+A > Kindle *
+B > Kobo
+C > Nuvo
+D > Bookeen
+Anecdote: The greatest interest of the Kindle era is its use of electronic ink, which does not harm the eyes.
+
+[5 - Débutant]
+Question: What is the average battery life of an e-reader ?
+A > One month *
+B > One week
+C > One day
+D > One year
+Anecdote: An eReader does not consume power to display content, it only uses power when the content is changed.
+
+[6 - Débutant]
+Question: Which Apple application allows you to acquire digital books ?
+A > Apple Books *
+B > Safari
+C > Line
+D > Xcode
+Anecdote: IBooks is an optional application on iOS (iPhone, iPad, and iPod Touch). Since iOS 8, it is installed on the default device.
+
+[7 - Débutant]
+Question: Which digital book uses hearing instead of sight ?
+A > Audiobook *
+B > Animated book
+C > Fictitious book
+D > Usual book
+Anecdote: Easy to use, the audio book appeals to different age and socio-professional categories, for often different reasons.
+
+[8 - Débutant]
+Question: Which site offers the richest range of digital books in French on the market ?
+A > Chapter.com *
+B > Meslivres.com
+C > Livrelec.com
+D > Frenchpages.com
+Anecdote: The share of digital readers in France is estimated at 20% of the population, combining electronic reading and paper reading.
+
+[9 - Débutant]
+Question: Thanks to what paper technique a reader works ?
+A > Electronics *
+B > Folded
+C > Woven
+D > Silver
+Anecdote: This display technique on flexible support, electronically modifiable, seeks to imitate the appearance of paper.
+
+[10 - Débutant]
+Question: What rare ore is needed to make long-lasting batteries ?
+A > Lithium *
+B > Copper
+C > Sodium
+D > Zinc
+Anecdote: Pure lithium is a soft, silvery gray metal which tarnishes and oxidizes very quickly on contact with air and water.
+
+[11 - Confirmé]
+Question: Which bookstore was bought in April 2005 by Amazon.com ?
+A > Mobipocket *
+B > Cybook
+C > Alliance
+D > Dacos
+Anecdote: Mobipocket.com launched Mobipocket Creator to create eBooks in PRC / Mobi format (which it is the creator).
+
+[12 - Confirmé]
+Question: Which alternative license allows you to publish digitally while protecting the authors ?
+A > Creative Commons *
+B > Melissa
+C > Domitor
+D > Nekomix
+Anecdote: CRID has adapted the licenses to Belgian law, these Belgian licenses exist in French, Dutch and English.
+
+[13 - Confirmé]
+Question: What technique is used to add copyright information to a digital book ?
+A > Watermarking *
+B > YubiKey
+C > GoldCode
+D > Mkaart
+Anecdote: The mark can be the name or an identifier of the creator, the owner, the purchaser or even a form of signature.
+
+[14 - Confirmé]
+Question: What standardized open format for digital books is XML-based ?
+A > ePub *
+B > PostScript
+C > Docx
+D > HTM
+Anecdote: EPUB is designed to facilitate the layout of the content, with the displayed text being adjusted at the very last moment.
+
+[15 - Confirmé]
+Question: What model of e-reader is offered by FNAC in France and Belgium ?
+A > Kobo *
+B > Icarus
+C > Onyx
+D > Bookeen
+Anecdote: The Kobo eReader is an eReader produced by the Toronto-based company Kobo. The first version was released in May 2010.
+
+[16 - Confirmé]
+Question: Since what year has the Kindle been marketed by the Amazon company ?
+A > 2007 *
+B > 2009
+C > 2011
+D > 2013
+Anecdote: The greatest interest of Kindle lies in its use of electronic ink which does not attack the eyes because it has no backlight.
+
+[17 - Confirmé]
+Question: Which system protects the proprietary files of the Amazon Kindle ?
+A > DRM *
+B > PDF
+C > ZIP
+D > CSV
+Anecdote: These control devices can be applied to all types of physical or transmission digital media.
+
+[18 - Confirmé]
+Question: What is the best-selling genre of digital books by Amazon ?
+A > Erotic romance *
+B > Thriller
+C > Science-fiction
+D > Adventure
+Anecdote: In the first quarter of 2012, digital book sales exceeded in value sales of paper books in the country.
+
+[19 - Confirmé]
+Question: What is the name of Apple's digital rights management (DRM) technique ?
+A > FairPlay *
+B > Topaz
+C > Kepub
+D > Adept
+Anecdote: All protected content purchased from a single iTunes Store account can only be played on five authorized computers.
+
+[20 - Confirmé]
+Question: What is the name of the fifth generation Kindle e-reader ?
+A > Paperwhite *
+B > Fire
+C > Touch
+D > DX
+Anecdote: The 5th Generation Kindle was released in the United States in October 2012 and is available in two versions : Wi-Fi and Wi-Fi with 3G.
+
+[21 - Expert]
+Question: What brand of e-readers is marketed by Barnes and Noble in the United States ?
+A > Nook *
+B > Tolino
+C > Kobo
+D > Kindle
+Anecdote: Like the Kindle brand, the Nook brand also exists in the form of software9 for computers (PC and Mac).
+
+[22 - Expert]
+Question: What is the name of the first French-speaking digital publishing house ?
+A > Cylibris *
+B > Daisy
+C > Scalar
+D > Gravitons
+Anecdote: Founded in 1996 by Olivier Gainon, the Cylibris company publishes digital and printed books on the Internet.
+
+[23 - Expert]
+Question: Which writer founded the first « publie.net » authors' cooperative ?
+A > Francois Bon *
+B > Patrick Bousquet
+C > Claude Boujon
+D > Pascal Brissy
+Anecdote: François Bon is one of the first to make his website a place for depositing finished texts, sketches or running-in texts.
+
+[24 - Expert]
+Question: What was the first device marketed using electronic paper ?
+A > Librié *
+B > iLiad
+C > eFlybook
+D > Hanlin
+Anecdote: The Sony Librié reader, released in 2004 in Japan, had a 6-inch active matrix SVGA screen based on electrophoresis.
+
+[25 - Expert]
+Question: What operating system is used on the Amazon Kindle ?
+A > Linux *
+B > Windows
+C > iOS
+D > Android
+Anecdote: A color version, the Kindle Fire, has been marketed in the United States since November 14, 2011.
+
+[26 - Expert]
+Question: What proprietary document format is Amazon using on its Kindle ?
+A > AZW *
+B > ePub
+C > TXT
+D > PDF
+Anecdote: Amazon Kindle also supports image files such as JPEG, GIF, PNG, and BMP.
+
+[27 - Expert]
+Question: What was the first European reading tablet to be launched in 2001 ?
+A > Cybook *
+B > Kindle
+C > Onyx
+D > Scribd
+Anecdote: The Cybook Gen3 uses screens equipped with electronic paper which makes it possible to read similar to paper.
+
+[28 - Expert]
+Question: Which online document sharing site has been active since March 2007 ?
+A > Scribd *
+B > Stormfront
+C > Snopes
+D > Spiral
+Anecdote: IPaper documents are obtained after converting various files (Powerpoint, PDF, Word) and can be shared.
+
+[29 - Expert]
+Question: Which brand of e-readers is developed by Deutsche Telekom ?
+A > Tolino *
+B > Nook
+C > Onyx
+D > Kobo
+Anecdote: These products are sold by Standaard Boekhandel in Belgium, Indiebook, IBS.IT and Libracio in Italy.
+
+[30 - Expert]
+Question: What open format of e-books has gained popularity in Russia ?
+A > FictionBook *
+B > Sodec
+C > Youboox
+D > Davinci
+Anecdote: This format is convenient for automatic processing, indexing and management of digital book collections.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welches von Michael Heart geschaffene Projekt wurde zu Ehren eines deutschen Druckers benannt ?
+A > Gutenberg *
+B > Koberger
+C > Petri
+D > Lotter
+Anecdote: Das Gutenberg-Projekt ist eine Bibliothek mit kostenlosen elektronischen Versionen physisch vorhandener gemeinfreier Bücher.
+
+[2 - Débutant]
+Question: Welches mobile Gerät ist hauptsächlich zum Lesen digitaler Bücher gedacht ?
+A > Leser *
+B > Anzeige
+C > Montreuse
+D > Spieler
+Anecdote: Das Gerät muss auch die Speicherung digitaler Veröffentlichungen für die Erstellung einer digitalen Bibliothek ermöglichen.
+
+[3 - Débutant]
+Question: Welchen Vorteil kann das digitale Buch gegenüber seinem Papierkonkurrenten bringen ?
+A > Zugänglichkeit *
+B > Preis
+C > Verfügbarkeit
+D > Marketing
+Anecdote: Das digitale Buch kann tatsächlich auf einem geeigneten Gerät reproduziert werden, beispielsweise in Blindenschrift oder sogar in Tonwiedergabe.
+
+[4 - Débutant]
+Question: Mit welchem E-Reader konnte sich Amazon auf digitales Lesen spezialisieren ?
+A > Kindle *
+B > Kobo
+C > Nuvo
+D > Bookeen
+Anecdote: Das größte Interesse der Kindle-Ära ist die Verwendung von elektronischer Tinte, die die Augen nicht schädigt.
+
+[5 - Débutant]
+Question: Was ist die durchschnittliche Akkulaufzeit eines E-Readers ?
+A > Ein Monat *
+B > Eine Woche
+C > Eines Tages
+D > Ein Jahr
+Anecdote: Ein eReader verbraucht keinen Strom zum Anzeigen von Inhalten, sondern verbraucht nur Strom, wenn der Inhalt geändert wird.
+
+[6 - Débutant]
+Question: Mit welcher Apple-Anwendung können Sie digitale Bücher erwerben ?
+A > Apple Bücher *
+B > Safari
+C > Linie
+D > Xcode
+Anecdote: IBooks ist eine optionale Anwendung auf iOS (iPhone, iPad und iPod Touch). Seit iOS 8 ist es auf dem Standardgerät installiert.
+
+[7 - Débutant]
+Question: Welches digitale Buch verwendet Hören statt Sehen ?
+A > Hörbuch *
+B > Animiertes Buch
+C > Fiktives Buch
+D > Übliches Buch
+Anecdote: Das einfach zu bedienende Hörbuch spricht aus oft unterschiedlichen Gründen unterschiedliche Alters- und sozio-professionelle Kategorien an.
+
+[8 - Débutant]
+Question: Welche Website bietet die reichhaltigste Auswahl an digitalen Büchern in französischer Sprache auf dem Markt ?
+A > Chapter.com *
+B > Meslivres.com
+C > Livrelec.com
+D > Frenchpages.com
+Anecdote: Der Anteil digitaler Lesegeräte in Frankreich wird auf 20% der Bevölkerung geschätzt, wobei elektronisches Lesen und Papierlesen kombiniert werden.
+
+[9 - Débutant]
+Question: Dank der Papiertechnik funktioniert ein Leser ?
+A > Elektronik *
+B > Gefaltet
+C > Gewebt
+D > Silber
+Anecdote: Diese elektronisch veränderbare Anzeigetechnik auf flexiblem Träger soll das Erscheinungsbild von Papier imitieren.
+
+[10 - Débutant]
+Question: Welches seltene Erz wird benötigt, um langlebige Batterien herzustellen ?
+A > Lithium *
+B > Kupfer
+C > Natrium
+D > Zink
+Anecdote: Reines Lithium ist ein weiches, silbergraues Metall, das bei Kontakt mit Luft und Wasser sehr schnell anläuft und oxidiert.
+
+[11 - Confirmé]
+Question: Welcher Buchladen wurde im April 2005 von Amazon.com gekauft ?
+A > Mobipocket *
+B > Cybook
+C > Allianz
+D > Dacos
+Anecdote: Mobipocket.com hat MOBIPocket-Ersteller gestartet, um eBooks in PRC / MOBI-Format zu erstellen (der es der Creator ist).
+
+[12 - Confirmé]
+Question: Mit welcher alternativen Lizenz können Sie digital veröffentlichen und gleichzeitig die Autoren schützen ?
+A > Creative Commons *
+B > Melissa
+C > Domitor
+D > Nekomix
+Anecdote: Die CRID hat Lizenzen in einem belgischen Recht angepasst, diese belgischen Lizenzen sind auf Französisch, Niederländisch und Englisch vorhanden.
+
+[13 - Confirmé]
+Question: Mit welcher Technik werden einem digitalen Buch Copyright-Informationen hinzugefügt ?
+A > Wasserzeichen *
+B > YubiKey
+C > GoldCode
+D > Mkaart
+Anecdote: Die Marke kann der Name oder eine Kennung des Urhebers, des Eigentümers, des Käufers oder sogar eine Form der Unterschrift sein.
+
+[14 - Confirmé]
+Question: Welches standardisierte offene Format für digitale Bücher basiert auf XML ?
+A > ePub *
+B > PostScript
+C > Docx
+D > HTM
+Anecdote: EPUB wurde entwickelt, um das Layout des Inhalts zu vereinfachen, wobei der angezeigte Text im allerletzten Moment angepasst wird.
+
+[15 - Confirmé]
+Question: Welches E-Reader-Modell bietet FNAC in Frankreich und Belgien an ?
+A > Kobo *
+B > Ikarus
+C > Onyx
+D > Bookeen
+Anecdote: Der Kobo eReader ist ein eReader der in Toronto ansässigen Firma Kobo. Die erste Version wurde im Mai 2010 veröffentlicht.
+
+[16 - Confirmé]
+Question: Seit welchem Jahr wird der Kindle von der Firma Amazon vermarktet ?
+A > 2007 *
+B > 2009
+C > 2011
+D > 2013
+Anecdote: Das größte Interesse des Kindle liegt in der Verwendung von elektronischer Tinte, die die Augen nicht angreift, da sie keine Hintergrundbeleuchtung hat.
+
+[17 - Confirmé]
+Question: Welches System schützt die proprietären Dateien des Amazon Kindle ?
+A > DRM *
+B > PDF
+C > ZIP
+D > CSV
+Anecdote: Diese Steuergeräte können auf alle Arten von physischen oder digitalen Übertragungsmedien angewendet werden.
+
+[18 - Confirmé]
+Question: Was ist das meistverkaufte Genre digitaler Bücher von Amazon ?
+A > Erotische Romantik *
+B > Thriller
+C > Science-Fiction
+D > Abenteuer
+Anecdote: Im ersten Quartal 2012 übertrafen die Verkäufe digitaler Bücher die Wertverkäufe von Papierbüchern im Land.
+
+[19 - Confirmé]
+Question: Wie heißt die DRM-Technik (Digital Rights Management) von Apple ?
+A > FairPlay *
+B > Topas
+C > Kepub
+D > Adept
+Anecdote: Alle geschützten Inhalte, die in einem einzigen iTunes Store-Konto gekauft wurden, können nur auf fünf autorisierten Computern abgespielt werden.
+
+[20 - Confirmé]
+Question: Wie heißt der Kindle E-Reader der fünften Generation ?
+A > Papierweiß *
+B > Feuer
+C > Berühren Sie
+D > DX
+Anecdote: Die freundliche 5. Generation kam im Oktober 2012 in den Vereinigten Staaten aus und ist in zwei Versionen erhältlich: Wi-Fi und Wi-Fi mit 3G.
+
+[21 - Expert]
+Question: Welche Marke von E-Readern wird von Barnes und Noble in den USA vermarktet ?
+A > Ecke *
+B > Tolino
+C > Kobo
+D > Kindle
+Anecdote: Wie die Marke Kindle gibt es auch die Marke Nook in Form von Software9 für Computer (PC und Mac).
+
+[22 - Expert]
+Question: Wie heißt der erste französischsprachige digitale Verlag ?
+A > Cylibris *
+B > Gänseblümchen
+C > Skalar
+D > Gravitonen
+Anecdote: Das 1996 von Olivier Gainon gegründete Unternehmen Cylibris veröffentlicht digitale und gedruckte Bücher im Internet.
+
+[23 - Expert]
+Question: Welcher Autor hat die erste Autorengenossenschaft von « publie.net » gegründet ?
+A > Francois Bon *
+B > Patrick Bousquet
+C > Claude Boujon
+D > Pascal Brissy
+Anecdote: François Bon ist einer der Ersten, der seine Website zu einem Ort für die Hinterlegung fertiger Texte, Skizzen oder laufender Texte gemacht hat.
+
+[24 - Expert]
+Question: Was war das erste Gerät, das mit elektronischem Papier vermarktet wurde ?
+A > Librié *
+B > iLiad
+C > eFlybook
+D > Hanlin
+Anecdote: Der 2004 in Japan erschienene Sony Librié-Reader verfügte über einen 6-Zoll-Aktivmatrix-SVGA-Bildschirm, der auf Elektrophorese basierte.
+
+[25 - Expert]
+Question: Welches Betriebssystem wird auf dem Amazon Kindle verwendet ?
+A > Linux *
+B > Windows
+C > iOS
+D > Android
+Anecdote: In den USA ist seit dem 14. November 2011 eine Farbversion, der Kindle Fire, erhältlich.
+
+[26 - Expert]
+Question: Welches proprietäre Dokumentformat verwendet Amazon auf seinem Kindle ?
+A > AZW *
+B > ePub
+C > TXT
+D > PDF
+Anecdote: Amazon Kindle unterstützt auch Bilddateien wie JPEG, GIF, PNG und BMP.
+
+[27 - Expert]
+Question: Was war das erste europäische Lesetablett, das 2001 auf den Markt gebracht wurde ?
+A > Cybook *
+B > Kindle
+C > Onyx
+D > Scribd
+Anecdote: Das Cybook Gen3 verwendet Bildschirme, die mit elektronischem Papier ausgestattet sind und das Lesen ähnlich wie Papier ermöglichen.
+
+[28 - Expert]
+Question: Welche Online-Website zum Austausch von Dokumenten ist seit März 2007 aktiv ?
+A > Scribd *
+B > Sturmfront
+C > Snopes
+D > Spirale
+Anecdote: IPaper-Dokumente werden nach dem Konvertieren verschiedener Dateien (Powerpoint, PDF, Word) abgerufen und können freigegeben werden.
+
+[29 - Expert]
+Question: Welche Marke von E-Readern wird von der Deutschen Telekom entwickelt ?
+A > Tolino *
+B > Ecke
+C > Onyx
+D > Kobo
+Anecdote: Diese Produkte werden von Standaard Boekhandel in Belgien, Indiebook, IBS.it und Libracio in Italien verkauft.
+
+[30 - Expert]
+Question: Welches offene Format von E-Books hat in Russland an Popularität gewonnen ?
+A > FictionBook *
+B > Sodec
+C > Youboox
+D > Davinci
+Anecdote: Dieses Format eignet sich für die automatische Verarbeitung, Indizierung und Verwaltung digitaler Buchsammlungen.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué proyecto creado por Michael Heart recibió su nombre en honor a un impresor alemán ?
+A > Gutenberg *
+B > Koberger
+C > Petri
+D > Lotter
+Anecdote: El Proyecto Gutenberg es una biblioteca de versiones electrónicas gratuitas de libros de dominio público físicamente existentes.
+
+[2 - Débutant]
+Question: ¿Qué dispositivo móvil está diseñado principalmente para leer libros digitales ?
+A > Lector *
+B > Pantalla
+C > Montreuse
+D > Jugador
+Anecdote: El dispositivo también debe permitir el almacenamiento de publicaciones digitales para la creación de una biblioteca digital.
+
+[3 - Débutant]
+Question: ¿Qué ventaja puede aportar el libro digital sobre su competidor en papel ?
+A > Accesibilidad *
+B > Precio
+C > Disponibilidad
+D > Marketing
+Anecdote: De hecho, el libro digital se puede reproducir en un dispositivo adecuado, por ejemplo en braille o incluso en reproducción de sonido.
+
+[4 - Débutant]
+Question: ¿Qué lector electrónico permitió a Amazon especializarse en lectura digital ?
+A > Kindle *
+B > Kobo
+C > Nuvo
+D > Bookeen
+Anecdote: El mayor interés de la era Kindle es su uso de tinta electrónica, que no daña la vista.
+
+[5 - Débutant]
+Question: ¿Cuál es la duración media de la batería de un lector electrónico ?
+A > Un mes *
+B > Una semana
+C > Un día
+D > Un año
+Anecdote: Un eReader no consume energía para mostrar contenido, solo usa energía cuando se cambia el contenido.
+
+[6 - Débutant]
+Question: ¿Qué aplicación de Apple te permite adquirir libros digitales ?
+A > Libros de Apple *
+B > Safari
+C > Línea
+D > Xcode
+Anecdote: IBooks es una aplicación opcional en iOS (iPhone, iPad y iPod Touch). Dado que IOS 8, está instalado en el dispositivo predeterminado.
+
+[7 - Débutant]
+Question: ¿Qué libro digital usa el oído en lugar de la vista ?
+A > Audiolibro *
+B > Libro animado
+C > Libro ficticio
+D > Libro habitual
+Anecdote: Fácil de usar, el audiolibro atrae a diferentes categorías de edad y socioprofesionales, a menudo por diferentes razones.
+
+[8 - Débutant]
+Question: ¿Qué sitio ofrece la gama más rica de libros digitales en francés del mercado ?
+A > Chapter.com *
+B > Meslivres.com
+C > Livrelec.com
+D > Frenchpages.com
+Anecdote: La proporción de lectores digitales en Francia se estima en el 20% de la población, combinando lectura electrónica y lectura en papel.
+
+[9 - Débutant]
+Question: Gracias a ¿Qué técnica de papel funciona un lector ?
+A > Electrónica *
+B > Doblado
+C > Tejido
+D > Plata
+Anecdote: Esta técnica de visualización sobre soporte flexible, modificable electrónicamente, busca imitar la apariencia del papel.
+
+[10 - Débutant]
+Question: ¿Qué mineral raro se necesita para fabricar baterías de larga duración ?
+A > Litio *
+B > Cobre
+C > Sodio
+D > Zinc
+Anecdote: El litio puro es un metal suave de color gris plateado que se empaña y oxida muy rápidamente en contacto con el aire y el agua.
+
+[11 - Confirmé]
+Question: ¿Qué librería compró Amazon.com en abril de 2005 ?
+A > Mobipocket *
+B > Cybook
+C > Alliance
+D > Dacos
+Anecdote: MobIPocket.com lanzó MobIPocket creador para crear libros electrónicos en formato PRC / MOBI (que es el Creador).
+
+[12 - Confirmé]
+Question: ¿Qué licencia alternativa le permite publicar digitalmente mientras protege a los autores ?
+A > Creative Commons *
+B > Melissa
+C > Domitor
+D > Nekomix
+Anecdote: CRID ha adaptado las licencias a la ley belga, estas licencias belgas existen en francés, holandés e inglés.
+
+[13 - Confirmé]
+Question: ¿Qué técnica se utiliza para agregar información de derechos de autor a un libro digital ?
+A > Marcas de agua *
+B > YubiKey
+C > GoldCode
+D > Mkaart
+Anecdote: La marca puede ser el nombre o un identificador del creador, el propietario, el comprador o incluso una forma de firma.
+
+[14 - Confirmé]
+Question: ¿Qué formato abierto estandarizado para libros digitales está basado en XML ?
+A > ePub *
+B > PostScript
+C > Docx
+D > HTM
+Anecdote: EPUB está diseñado para facilitar la distribución del contenido, ajustando el texto mostrado en el último momento.
+
+[15 - Confirmé]
+Question: ¿Qué modelo de lector electrónico ofrece la FNAC en Francia y Bélgica ?
+A > Kobo *
+B > Ícaro
+C > Onyx
+D > Bookeen
+Anecdote: El eReader Kobo es un eReader producido por la empresa Kobo con sede en Toronto. La primera versión se lanzó en mayo de 2010.
+
+[16 - Confirmé]
+Question: ¿Desde qué año ha comercializado el Kindle la empresa Amazon ?
+A > 2007 *
+B > 2009
+C > 2011
+D > 2013
+Anecdote: El mayor interés de Kindle radica en el uso de tinta electrónica que no ataca los ojos porque no tiene retroiluminación.
+
+[17 - Confirmé]
+Question: ¿Qué sistema protege los archivos propietarios de Amazon Kindle ?
+A > DRM *
+B > PDF
+C > ZIP
+D > CSV
+Anecdote: Estos dispositivos de control se pueden aplicar a todo tipo de medios digitales físicos o de transmisión.
+
+[18 - Confirmé]
+Question: ¿Cuál es el género de libros digitales más vendido por Amazon ?
+A > Romance erótico *
+B > Thriller
+C > Ciencia-ficcion
+D > Aventura
+Anecdote: En el primer trimestre de 2012, las ventas de libros digitales superaron en valor las ventas de libros en papel en el país.
+
+[19 - Confirmé]
+Question: ¿Cómo se llama la técnica de gestión de derechos digitales (DRM) de Apple ?
+A > FairPlay *
+B > Topacio
+C > Kepub
+D > Adepto
+Anecdote: Todo el contenido protegido comprado en una sola cuenta de iTunes Store solo se puede reproducir en cinco computadoras autorizadas.
+
+[20 - Confirmé]
+Question: ¿Cómo se llama el lector electrónico Kindle de quinta generación ?
+A > Paperwhite *
+B > Fuego
+C > Toque
+D > DX
+Anecdote: El Kindle de quinta generación se lanzó en los Estados Unidos en octubre de 2012 y está disponible en dos versiones : Wi-Fi y Wi-Fi con 3G.
+
+[21 - Expert]
+Question: ¿Qué marca de lectores electrónicos comercializa Barnes e Noble en los Estados Unidos ?
+A > Nook *
+B > Tolino
+C > Kobo
+D > Kindle
+Anecdote: Al igual que la marca Kindle, la marca Nook también existe en forma de software9 para computadoras (PC y Mac).
+
+[22 - Expert]
+Question: ¿Cómo se llama la primera editorial digital francófona ?
+A > Cylibris *
+B > Daisy
+C > Escalar
+D > Gravitones
+Anecdote: Fundada en 1996 por Olivier Gainon, la empresa Cylibris publica libros digitales e impresos en Internet.
+
+[23 - Expert]
+Question: ¿Qué escritor fundó la primera cooperativa de autores de « publie.net » ?
+A > Francois Bon *
+B > Patrick Bousquet
+C > Claude Boujon
+D > Pascal Brissy
+Anecdote: François Bon es uno de los primeros en hacer de su sitio web un lugar para depositar textos terminados, bocetos o textos ejecutados.
+
+[24 - Expert]
+Question: ¿Cuál fue el primer dispositivo comercializado con papel electrónico ?
+A > Librié *
+B > iLiad
+C > eFlybook
+D > Hanlin
+Anecdote: El lector Sony Librié, lanzado en 2004 en Japón, tenía una pantalla SVGA de matriz activa de 6 pulgadas basada en electroforesis.
+
+[25 - Expert]
+Question: ¿Qué sistema operativo se utiliza en el Kindle de Amazon ?
+A > Linux *
+B > Windows
+C > iOS
+D > Android
+Anecdote: Una versión en color, el Kindle Fire, se comercializa en los Estados Unidos desde el 14 de noviembre de 2011.
+
+[26 - Expert]
+Question: ¿Qué formato de documento patentado está usando Amazon en su Kindle ?
+A > AZW *
+B > ePub
+C > TXT
+D > PDF
+Anecdote: Amazon Kindle también admite archivos de imagen como JPEG, GIF, PNG y BMP.
+
+[27 - Expert]
+Question: ¿Cuál fue la primera tableta de lectura europea que se lanzó en 2001 ?
+A > Cybook *
+B > Kindle
+C > Onyx
+D > Scribd
+Anecdote: El Cybook Gen3 utiliza pantallas equipadas con papel electrónico que permite una lectura similar al papel.
+
+[28 - Expert]
+Question: ¿Qué sitio para compartir documentos en línea ha estado activo desde marzo de 2007 ?
+A > Scribd *
+B > Stormfront
+C > Snopes
+D > Espiral
+Anecdote: Los documentos de IPaper se obtienen después de convertir varios archivos (Powerpoint, PDF, Word) y se pueden compartir.
+
+[29 - Expert]
+Question: ¿Qué marca de lectores electrónicos ha desarrollado Deutsche Telekom ?
+A > Tolino *
+B > Nook
+C > Onyx
+D > Kobo
+Anecdote: Estos productos son vendidos por Standaard Boekhandel en Bélgica, IndieBook, IBS.IT y Libracio en Italia.
+
+[30 - Expert]
+Question: ¿Qué formato abierto de libros electrónicos ha ganado popularidad en Rusia ?
+A > FictionBook *
+B > Sodec
+C > Youboox
+D > Davinci
+Anecdote: Este formato es conveniente para el procesamiento, indexación y administración automáticos de colecciones de libros digitales.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale progetto creato da Michael Heart è stato chiamato in onore di uno stampatore tedesco ?
+A > Gutenberg *
+B > Koberger
+C > Petri
+D > Lotter
+Anecdote: Il progetto Gutenberg è una libreria di versioni elettroniche gratuite di libri di dominio pubblico esistenti fisicamente.
+
+[2 - Débutant]
+Question: Quale dispositivo mobile è progettato principalmente per la lettura di libri digitali ?
+A > Lettore *
+B > Visualizza
+C > Montreuse
+D > Giocatore
+Anecdote: Il dispositivo deve anche consentire l'archiviazione di pubblicazioni digitali per la creazione di una biblioteca digitale.
+
+[3 - Débutant]
+Question: Quale vantaggio può portare il libro digitale rispetto al suo concorrente cartaceo ?
+A > Accessibilità *
+B > Prezzo
+C > Disponibilità
+D > Marketing
+Anecdote: Il libro digitale può infatti essere riprodotto su un apposito dispositivo, ad esempio in display braille o anche in riproduzione sonora.
+
+[4 - Débutant]
+Question: Quale e-reader ha permesso ad Amazon di specializzarsi nella lettura digitale ?
+A > Kindle *
+B > Kobo
+C > Nuvo
+D > Bookeen
+Anecdote: Il più grande interesse dell'era Kindle è l'uso dell'inchiostro elettronico, che non danneggia gli occhi.
+
+[5 - Débutant]
+Question: Qual è la durata media della batteria di un e-reader ?
+A > Un mese *
+B > Una settimana
+C > Un giorno
+D > Un anno
+Anecdote: Un eReader non consuma energia per visualizzare il contenuto, utilizza energia solo quando il contenuto viene modificato.
+
+[6 - Débutant]
+Question: Quale applicazione Apple ti consente di acquisire libri digitali ?
+A > Apple Books *
+B > Safari
+C > Linea
+D > Xcode
+Anecdote: IBooks è un'applicazione facoltativa su iOS (iPhone, iPad e iPod Touch). Dall'IOS 8, è installato sul dispositivo predefinito.
+
+[7 - Débutant]
+Question: Quale libro digitale usa l'udito invece della vista ?
+A > Audiolibro *
+B > Libro animato
+C > Libro fittizio
+D > Libro usuale
+Anecdote: Facile da usare, l'audiolibro fa appello a diverse età e categorie socio-professionali, per ragioni spesso diverse.
+
+[8 - Débutant]
+Question: Quale sito offre la più ricca gamma di libri digitali in francese sul mercato ?
+A > Chapter.com *
+B > Meslivres.com
+C > Livrelec.com
+D > Frenchpages.com
+Anecdote: La quota di lettori digitali in Francia è stimata al 20% della popolazione, combinando lettura elettronica e lettura su carta.
+
+[9 - Débutant]
+Question: Grazie a quale tecnica di carta funziona un lettore ?
+A > Elettronica *
+B > Piegato
+C > Tessuto
+D > Argento
+Anecdote: Questa tecnica di visualizzazione su supporto flessibile, modificabile elettronicamente, cerca di imitare l'aspetto della carta.
+
+[10 - Débutant]
+Question: Quale minerale raro è necessario per realizzare batterie a lunga durata ?
+A > Litio *
+B > Rame
+C > Sodio
+D > Zinco
+Anecdote: Il litio puro è un metallo morbido, grigio argenteo che si appanna e si ossida molto rapidamente a contatto con aria e acqua.
+
+[11 - Confirmé]
+Question: Quale libreria è stata acquistata nell'aprile 2005 da Amazon.com ?
+A > Mobipocket *
+B > Cybook
+C > Alliance
+D > Dacos
+Anecdote: Mobipocket.com ha lanciato Mobipocket Creator per creare eBook in formato PRC / MOBI (che è il Creatore).
+
+[12 - Confirmé]
+Question: Quale licenza alternativa ti consente di pubblicare digitalmente proteggendo gli autori ?
+A > Creative Commons *
+B > Melissa
+C > Domitor
+D > Nekomix
+Anecdote: CRID ha adattato le licenze alla legge belga, queste licenze belghe esistono in francese, olandese e inglese.
+
+[13 - Confirmé]
+Question: Quale tecnica viene utilizzata per aggiungere informazioni sul copyright a un libro digitale ?
+A > Filigrana *
+B > YubiKey
+C > GoldCode
+D > Mkaart
+Anecdote: Il marchio può essere il nome o un identificativo del creatore, del proprietario, dell'acquirente o anche una forma di firma.
+
+[14 - Confirmé]
+Question: Quale formato aperto standardizzato per i libri digitali è basato su XML ?
+A > ePub *
+B > PostScript
+C > Docx
+D > HTM
+Anecdote: EPUB è progettato per facilitare il layout del contenuto, con il testo visualizzato che viene regolato all'ultimo momento.
+
+[15 - Confirmé]
+Question: Quale modello di e-reader viene offerto dalla FNAC in Francia e Belgio ?
+A > Kobo *
+B > Icaro
+C > Onice
+D > Bookeen
+Anecdote: L'eReader Kobo è un eReader prodotto dalla società Kobo con sede a Toronto. La prima versione è stata rilasciata nel maggio 2010.
+
+[16 - Confirmé]
+Question: Da che anno il Kindle è stato commercializzato dalla società Amazon ?
+A > 2007 *
+B > 2009
+C > 2011
+D > 2013
+Anecdote: Il più grande interesse di Kindle risiede nel suo utilizzo di inchiostro elettronico che non aggredisce gli occhi perché non ha retroilluminazione.
+
+[17 - Confirmé]
+Question: Quale sistema protegge i file proprietari di Amazon Kindle ?
+A > DRM *
+B > PDF
+C > ZIP
+D > CSV
+Anecdote: Questi dispositivi di controllo possono essere applicati a tutti i tipi di supporti digitali fisici o di trasmissione.
+
+[18 - Confirmé]
+Question: Qual è il genere di libri digitali più venduto di Amazon ?
+A > Romanticismo erotico *
+B > Thriller
+C > Fantascienza
+D > Avventura
+Anecdote: Nel primo trimestre del 2012, le vendite di libri digitali hanno superato le vendite di valore dei libri cartacei nel paese.
+
+[19 - Confirmé]
+Question: Qual è il nome della tecnica di gestione dei diritti digitali (DRM) di Apple ?
+A > FairPlay *
+B > Topaz
+C > Kepub
+D > Adepto
+Anecdote: Tutti i contenuti protetti acquistati da un singolo account iTunes Store possono essere riprodotti solo su cinque computer autorizzati.
+
+[20 - Confirmé]
+Question: Qual è il nome dell'e-reader Kindle di quinta generazione ?
+A > Paperwhite *
+B > Fuoco
+C > Tocca
+D > DX
+Anecdote: Il Kindle di quinta generazione è stato rilasciato negli Stati Uniti nell'ottobre 2012 ed è disponibile in due versioni : Wi-Fi e Wi-Fi con 3G.
+
+[21 - Expert]
+Question: Quale marca di e-reader è commercializzata da Barnes i Noble negli Stati Uniti ?
+A > Nook *
+B > Tolino
+C > Kobo
+D > Kindle
+Anecdote: Come il marchio Kindle, il marchio Nook esiste anche sotto forma di software9 per computer (PC e Mac).
+
+[22 - Expert]
+Question: Qual è il nome della prima casa editrice digitale di lingua francese ?
+A > Cylibris *
+B > Daisy
+C > Scalare
+D > Gravitons
+Anecdote: Fondata nel 1996 da Olivier Gainon, la società Cylibris pubblica libri digitali e stampati su Internet.
+
+[23 - Expert]
+Question: Quale scrittore ha fondato la prima cooperativa di autori « publie.net » ?
+A > Francois Bon *
+B > Patrick Bousquet
+C > Claude Boujon
+D > Pascal Brissy
+Anecdote: François Bon è uno dei primi a fare del suo sito web un luogo in cui depositare testi finiti, schizzi o testi di rodaggio.
+
+[24 - Expert]
+Question: Qual è stato il primo dispositivo commercializzato utilizzando carta elettronica ?
+A > Librié *
+B > iLiad
+C > eFlybook
+D > Hanlin
+Anecdote: Il lettore Sony Librié, pubblicato nel 2004 in Giappone, aveva uno schermo SVGA a matrice attiva da 6 pollici basato sull'elettroforesi.
+
+[25 - Expert]
+Question: Quale sistema operativo viene utilizzato su Amazon Kindle ?
+A > Linux *
+B > Windows
+C > iOS
+D > Android
+Anecdote: Una versione a colori, il Kindle Fire, è stata commercializzata negli Stati Uniti dal 14 novembre 2011.
+
+[26 - Expert]
+Question: Quale formato di documento proprietario utilizza Amazon sul suo Kindle ?
+A > AZW *
+B > ePub
+C > TXT
+D > PDF
+Anecdote: Amazon Kindle supporta anche file di immagine come JPEG, GIF, PNG e BMP.
+
+[27 - Expert]
+Question: Qual è stata la prima tavoletta di lettura europea lanciata nel 2001 ?
+A > Cybook *
+B > Kindle
+C > Onice
+D > Scribd
+Anecdote: Il Cybook Gen3 utilizza schermi dotati di carta elettronica che consente una lettura simile alla carta.
+
+[28 - Expert]
+Question: Quale sito di condivisione di documenti online è attivo da marzo 2007 ?
+A > Scribd *
+B > Stormfront
+C > Snopes
+D > Spirale
+Anecdote: I documenti IPaper si ottengono dopo aver convertito vari file (PowerPoint, PDF, Word) e possono essere condivisi.
+
+[29 - Expert]
+Question: Quale marca di e-reader è sviluppata da Deutsche Telekom ?
+A > Tolino *
+B > Nook
+C > Onice
+D > Kobo
+Anecdote: Questi prodotti sono venduti da Standard Boekhandel in Belgio, Indiebook, Ibs.it e Libracio in Italia.
+
+[30 - Expert]
+Question: Quale formato aperto di e-book ha guadagnato popolarità in Russia ?
+A > FictionBook *
+B > Sodec
+C > Youboox
+D > Davinci
+Anecdote: Questo formato è utile per l'elaborazione automatica, l'indicizzazione e la gestione delle raccolte di libri digitali.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welk project gemaakt door Michael Heart is genoemd ter ere van een Duitse drukker ?
+A > Gutenberg *
+B > Koberger
+C > Petri
+D > Lotter
+Anecdote: Het Gutenberg-project is een bibliotheek met gratis elektronische versies van fysiek bestaande boeken uit het publieke domein.
+
+[2 - Débutant]
+Question: Welk mobiel apparaat is primair ontworpen voor het lezen van digitale boeken ?
+A > Lezer *
+B > Weergave
+C > Montreuse
+D > Speler
+Anecdote: Het apparaat moet ook de opslag van digitale publicaties mogelijk maken voor het creëren van een digitale bibliotheek.
+
+[3 - Débutant]
+Question: Welk voordeel kan het digitale boek opleveren ten opzichte van zijn papieren concurrent ?
+A > Toegankelijkheid *
+B > Prijs
+C > Beschikbaarheid
+D > Marketing
+Anecdote: Het digitale boek kan namelijk op een geschikt apparaat worden weergegeven, bijvoorbeeld in brailleleesregel of zelfs in geluidsweergave.
+
+[4 - Débutant]
+Question: Welke e-reader stelde Amazon in staat zich te specialiseren in digitaal lezen ?
+A > Kindle *
+B > Kobo
+C > Nuvo
+D > Bookeen
+Anecdote: Het grootste belang van het Kindle-tijdperk is het gebruik van elektronische inkt, die niet schadelijk is voor de ogen.
+
+[5 - Débutant]
+Question: Wat is de gemiddelde batterijduur van een e-reader ?
+A > Een maand *
+B > Een week
+C > Op een dag
+D > Een jaar
+Anecdote: Een eReader verbruikt geen stroom om inhoud weer te geven, hij gebruikt alleen stroom wanneer de inhoud wordt gewijzigd.
+
+[6 - Débutant]
+Question: Met welke Apple-applicatie kun je digitale boeken aanschaffen ?
+A > Apple Books *
+B > Safari
+C > Lijn
+D > Xcode
+Anecdote: IBooks is een optionele applicatie op iOS (iPhone, iPad en iPod Touch). Sinds iOS 8 is het op het standaardinrichting geïnstalleerd.
+
+[7 - Débutant]
+Question: Welk digitaal boek gebruikt horen in plaats van zien ?
+A > Audioboek *
+B > Geanimeerd boek
+C > Fictief boek
+D > Gebruikelijk boek
+Anecdote: Het audioboek is gebruiksvriendelijk en spreekt verschillende leeftijdscategorieën en sociaal-professionele categorieën aan, om vaak verschillende redenen.
+
+[8 - Débutant]
+Question: Welke site biedt het grootste aanbod aan digitale boeken in het Frans op de markt ?
+A > Chapter.com *
+B > Meslivres.com
+C > Livrelec.com
+D > Frenchpages.com
+Anecdote: Het aandeel digitale lezers in Frankrijk wordt geschat op 20% van de bevolking, waarbij elektronisch lezen en lezen op papier wordt gecombineerd.
+
+[9 - Débutant]
+Question: Dankzij welke papieren techniek werkt een lezer ?
+A > Elektronica *
+B > Gevouwen
+C > Geweven
+D > Zilver
+Anecdote: Deze weergavetechniek op flexibele drager, elektronisch aanpasbaar, beoogt het uiterlijk van papier te imiteren.
+
+[10 - Débutant]
+Question: Welk zeldzaam erts is er nodig om batterijen met een lange levensduur te maken ?
+A > Lithium *
+B > Koper
+C > Natrium
+D > Zink
+Anecdote: Zuiver lithium is een zacht, zilvergrijs metaal dat bij contact met lucht en water zeer snel verkleurt en oxideert.
+
+[11 - Confirmé]
+Question: Welke boekwinkel is in april 2005 door Amazon.com gekocht ?
+A > Mobipocket *
+B > Cybook
+C > Alliantie
+D > Dacos
+Anecdote: MobiPocket.com lanceerde MobiPocket Creator om e-boeken te maken in het PRC / MOBI-formaat (dat het de Schepper is).
+
+[12 - Confirmé]
+Question: Met welke alternatieve licentie kunt u digitaal publiceren en tegelijkertijd de auteurs beschermen ?
+A > Creative Commons *
+B > Melissa
+C > Domitor
+D > Nekomix
+Anecdote: CRID heeft de licenties aangepast aan de Belgische wetgeving, deze Belgische licenties bestaan in het Frans, Nederlands en Engels.
+
+[13 - Confirmé]
+Question: Welke techniek wordt gebruikt om copyrightinformatie aan een digitaal boek toe te voegen ?
+A > Watermerken *
+B > YubiKey
+C > GoldCode
+D > Mkaart
+Anecdote: Het merk kan de naam of een identificator zijn van de maker, de eigenaar, de koper of zelfs een vorm van handtekening.
+
+[14 - Confirmé]
+Question: Welk gestandaardiseerd open formaat voor digitale boeken is op XML gebaseerd ?
+A > ePub *
+B > PostScript
+C > Docx
+D > HTM
+Anecdote: EPUB is ontworpen om de lay-out van de inhoud te vergemakkelijken, waarbij de weergegeven tekst op het allerlaatste moment wordt aangepast.
+
+[15 - Confirmé]
+Question: Welk model e-reader biedt FNAC aan in Frankrijk en België ?
+A > Kobo *
+B > Icarus
+C > Onyx
+D > Bookeen
+Anecdote: De Kobo eReader is een eReader geproduceerd door het in Toronto gevestigde bedrijf Kobo. De eerste versie is uitgebracht in mei 2010.
+
+[16 - Confirmé]
+Question: Sinds welk jaar wordt de Kindle op de markt gebracht door het bedrijf Amazon ?
+A > 2007 *
+B > 2009
+C > 2011
+D > 2013
+Anecdote: Het grootste belang van Kindle ligt in het gebruik van elektronische inkt die de ogen niet aantast omdat er geen achtergrondverlichting is.
+
+[17 - Confirmé]
+Question: Welk systeem beschermt de eigendomsbestanden van de Amazon Kindle ?
+A > DRM *
+B > PDF
+C > ZIP
+D > CSV
+Anecdote: Deze controle-apparaten kunnen worden toegepast op alle soorten fysieke of digitale transmissiemedia.
+
+[18 - Confirmé]
+Question: Wat is het bestverkochte genre van digitale boeken van Amazon ?
+A > Erotische romantiek *
+B > Thriller
+C > Sciencefiction
+D > Avontuur
+Anecdote: In het eerste kwartaal van 2012 overtrof de verkoop van digitale boeken de waarde van de papieren boeken in het land.
+
+[19 - Confirmé]
+Question: Hoe heet de techniek van Apple's Digital Rights Management (DRM) ?
+A > FairPlay *
+B > Topaas
+C > Kepub
+D > Bedreven
+Anecdote: Alle beschermde inhoud die via één iTunes Store-account is gekocht, kan alleen op vijf geautoriseerde computers worden afgespeeld.
+
+[20 - Confirmé]
+Question: Wat is de naam van de vijfde generatie Kindle-e-reader ?
+A > Paperwhite *
+B > Vuur
+C > Raak
+D > DX
+Anecdote: De 5e generatie Kindle werd in oktober 2012 in de Verenigde Staten uitgebracht en is beschikbaar in twee versies : wifi en wifi met 3G.
+
+[21 - Expert]
+Question: Welk merk e-readers wordt door Barnes en Noble in de Verenigde Staten op de markt gebracht ?
+A > Hoekje *
+B > Tolino
+C > Kobo
+D > Kindle
+Anecdote: Net als het merk Kindle bestaat het merk Nook ook in de vorm van software9 voor computers (pc en Mac).
+
+[22 - Expert]
+Question: Hoe heet de eerste Franstalige digitale uitgeverij ?
+A > Cylibris *
+B > Madeliefje
+C > Scalair
+D > Gravitons
+Anecdote: Het bedrijf Cylibris, opgericht in 1996 door Olivier Gainon, publiceert digitale en gedrukte boeken op internet.
+
+[23 - Expert]
+Question: Welke schrijver heeft de eerste « publie.net » auteurscoöperatie opgericht ?
+A > Francois Bon *
+B > Patrick Bousquet
+C > Claude Boujon
+D > Pascal Brissy
+Anecdote: François Bon is een van de eersten die van zijn website een plek maakt voor het deponeren van afgewerkte teksten, schetsen of inloopteksten.
+
+[24 - Expert]
+Question: Wat was het eerste apparaat dat op de markt werd gebracht met elektronisch papier ?
+A > Librié *
+B > iLiad
+C > eFlybook
+D > Hanlin
+Anecdote: De Sony Librié-lezer, uitgebracht in 2004 in Japan, had een 6-inch active matrix SVGA-scherm op basis van elektroforese.
+
+[25 - Expert]
+Question: Welk besturingssysteem wordt gebruikt op de Amazon Kindle ?
+A > Linux *
+B > Windows
+C > iOS
+D > Android
+Anecdote: Een kleurenversie, de Kindle Fire, is sinds 14 november 2011 in de Verenigde Staten op de markt.
+
+[26 - Expert]
+Question: Welk eigen documentformaat gebruikt Amazon op zijn Kindle ?
+A > AZW *
+B > ePub
+C > TXT
+D > PDF
+Anecdote: Amazon Kindle ondersteunt ook afbeeldingsbestanden zoals JPEG, GIF, PNG en BMP.
+
+[27 - Expert]
+Question: Wat was de eerste Europese leestablet die in 2001 op de markt kwam ?
+A > Cybook *
+B > Kindle
+C > Onyx
+D > Scribd
+Anecdote: De Cybook Gen3 maakt gebruik van schermen die zijn uitgerust met elektronisch papier, waardoor lezen op papier vergelijkbaar is.
+
+[28 - Expert]
+Question: Welke online site voor het delen van documenten is actief sinds maart 2007 ?
+A > Scribd *
+B > Stormfront
+C > Snopes
+D > Spiraal
+Anecdote: IPaper-documenten worden verkregen na het converteren van verschillende bestanden (Powerpoint, PDF, Word) en kunnen worden gedeeld.
+
+[29 - Expert]
+Question: Welk merk e-readers is ontwikkeld door Deutsche Telekom ?
+A > Tolino *
+B > Hoekje
+C > Onyx
+D > Kobo
+Anecdote: Deze producten worden verkocht door Standaard Boekhandel in België, Indiebook, IBS.it en Libracio in Italië.
+
+[30 - Expert]
+Question: Welk open formaat van e-books is in Rusland populair geworden ?
+A > Fictieboek *
+B > Sodec
+C > Youboox
+D > Davinci
+Anecdote: Dit formaat is handig voor het automatisch verwerken, indexeren en beheren van digitale boekencollecties.
+
+* = Bonne réponse

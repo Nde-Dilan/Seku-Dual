@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Sainte-Catherine
+** [ À la Sainte-Catherine, tout bois prend racine ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle vierge et martyre est à la base de la fête de la Sainte-Catherine ?
+A > Cath. d'Alexandrie *
+B > Cath. de Saxe
+C > Cath. de Valois
+D > Cath. de Laval
+Anecdote: Dans le nord de la France, les petites écolières s'offrent des cartes de voeux pour la Sainte-Catherine.
+
+[2 - Débutant]
+Question: Quelle célèbre Catherine est la fille de l'actrice Simone Signoret ?
+A > Catherine Allégret *
+B > Catherine Ceylac
+C > Catherine Deneuve
+D > Catherine Arditi
+Anecdote: Catherine Allégret épousera en 1969 Jean-Pierre Castaldi avec qui elle aura un fils, Benjamin, animateur de télévision.
+
+[3 - Débutant]
+Question: Qui a fait entrer Éric Zemmour et Éric Naulleau dans « On n'est pas couché » ?
+A > Catherine Barma *
+B > Catherine Breillat
+C > Catherine Langeais
+D > Catherine Asaro
+Anecdote: Elle débute à la télévision comme scripte, puis productrice artistique qui la fera créer en 1999 la société Tout sur l'écran.
+
+[4 - Débutant]
+Question: Qui a présenté « Télématin » puis « Thé ou café » de 1996 à 2018 ?
+A > Catherine Ceylac *
+B > Catherine Laborde
+C > Catherine Allégret
+D > Catherine Benguigui
+Anecdote: Compagne du journaliste Claude Sérillon depuis 1984, elle a un fils, Jean-Philippe Oudot, né en 1973 d'un premier mariage.
+
+[5 - Débutant]
+Question: Quelle actrice a reçu un César pour « Le Dernier Métro » et « Indochine » ?
+A > Catherine Deneuve *
+B > Catherine Zeta-Jones
+C > Catherine Frot
+D > Catherine Jacob
+Anecdote: Elle a aussi remporté un prix d'interprétation dans les trois plus grands festivals de cinéma : Cannes, Venise et Berlin.
+
+[6 - Débutant]
+Question: Qui a présenté le bulletin météorologique sur TF1 pendant vingt-huit ans ?
+A > Catherine Laborde *
+B > Catherine Tramell
+C > Catherine Allégret
+D > Catherine Hiegel
+Anecdote: En octobre 2018, Catherine Laborde, mère de deux filles, a révélé être atteinte de la maladie de Parkinson depuis quatre ans.
+
+[7 - Débutant]
+Question: Qui est la rockeuse de diamant, imposant un look audacieux et libéré ?
+A > Catherine Lara *
+B > Catherine Ringer
+C > Catherine Lachens
+D > Catherine Nay
+Anecdote: Catherine Lara a été faite chevalier de l'Ordre des Arts et des Lettres puis Officier de l'Ordre national de la Légion d'honneur.
+
+[8 - Débutant]
+Question: Quelle roturière est l'épouse du prince William, duc de Cambridge ?
+A > Catherine Middleton *
+B > Catherine Ceylac
+C > Catherine Kintzler
+D > Catherine Tramell
+Anecdote: Depuis ce jour, Catherine Middleton porte le titre de duchesse de Cambridge avec le prédicat d'altesse royale.
+
+[9 - Débutant]
+Question: Quelle chanteuse a formé avec Fred Chichin le groupe Les Rita Mitsouko ?
+A > Catherine Ringer *
+B > Catherine Lara
+C > Catherine Hosmalin
+D > Catherine Dufour
+Anecdote: Parallèlement, Catherine Ringer a aussi chanté en duo avec Marc Lavoine ou pour des bandes-originales de films.
+
+[10 - Débutant]
+Question: Quelle actrice est devenue mondialement connue dans « Le Masque de Zorro » ?
+A > Catherine Zeta-Jones *
+B > Catherine Jacob
+C > Catherine Arditi
+D > Catherine Deneuve
+Anecdote: En 2011, Catherine Zeta-Jones a déclarée être atteinte de maniaco-dépression, également appelée trouble bipolaire.
+
+[11 - Confirmé]
+Question: Quelle Catherine de fiction a été interprétée par l'actrice américaine Sharon Stone ?
+A > Catherine Tramell *
+B > Catherine Asaro
+C > Catherine Wong
+D > Catherine Nay
+Anecdote: Catherine Tramell est un personnage de fiction créé par Joe Eszterhas dans le film « Basic Instinct » de Paul Verhoeven en 1992.
+
+[12 - Confirmé]
+Question: Quelle actrice française est la soeur de Françoise Dorléac ?
+A > Catherine Deneuve *
+B > Catherine Arditi
+C > Catherine Jacob
+D > Catherine Frot
+Anecdote: Catherine Deneuve a été l'égérie de réalisateurs majeurs comme Jacques Demy, François Truffaut ou André Téchiné.
+
+[13 - Confirmé]
+Question: Qui a joué au théâtre un personnage inspiré de Liliane Bettencourt ?
+A > Catherine Arditi *
+B > Catherine Benguigui
+C > Catherine Langeais
+D > Catherine Jacob
+Anecdote: Catherine Arditi est la fille du peintre Georges Arditi et la soeur des comédiens Pierre Arditi, Danièle Arditi et Rachel Arditi.
+
+[14 - Confirmé]
+Question: Qui a incarné le médecin à lunettes de la série humoristique « H » ?
+A > Catherine Benguigui *
+B > Catherine Ceylac
+C > Catherine Frot
+D > Catherine Hiegel
+Anecdote: Catherine Benguigui a participé à deux épisodes de la série Caméra Café sur M6 : « Marylin et Madonna » et « La nièce d'Annie ».
+
+[15 - Confirmé]
+Question: Quelle cinéaste a été victime d'escroquerie de la part de Christophe Rocancourt ?
+A > Catherine Breillat *
+B > Catherine Hosmalin
+C > Catherine Lachens
+D > Catherine Langeais
+Anecdote: Profitant de son handicap et de sa faiblesse, Rocancourt lui aurait soutiré des chèques pour plus de 850 000 euros.
+
+[16 - Confirmé]
+Question: Quelle duchesse est devenue reine de France de 1547 à 1559 ?
+A > Catherine de Médicis *
+B > Catherine d'Anjou
+C > Catherine de Bavière
+D > Catherine de Navarre
+Anecdote: Elle est également le mère des rois François II, Charles IX, Henri III, des reines Élisabeth et de la reine Margot.
+
+[17 - Confirmé]
+Question: Qui fut remarquée pour son rôle de cantatrice qui chante faux dans « Marguerite » ?
+A > Catherine Frot *
+B > Catherine Jacob
+C > Catherine Deneuve
+D > Catherine Lachens
+Anecdote: Après six précédentes nominations dans cette catégorie majeure, elle remporte pour ce rôle le César de la meilleure actrice.
+
+[18 - Confirmé]
+Question: Qui a reçu le César du meilleur espoir féminin pour « La Vie est un long fleuve tranquille » ?
+A > Catherine Jacob *
+B > Catherine Frot
+C > Catherine Nay
+D > Catherine Deneuve
+Anecdote: Elle a ensuite été nommée trois fois aux César pour « Tatie Danielle » en 1991, « Merci la vie » en 1992 et « Neuf mois » en 1995.
+
+[19 - Confirmé]
+Question: Quelle journaliste française et peintre à ses heures signe ses toiles CathMath ?
+A > Catherine Matausch *
+B > Catherine Trautmann
+C > Catherine Dufour
+D > Catherine Coquio
+Anecdote: En avril 1987, Catherine Matausch a rejoint la rédaction nationale de FR3 comme présentatrice du journal télévisé.
+
+[20 - Confirmé]
+Question: Qui a publié le roman « L'Homme facile », interdit aux moins de 18 ans ?
+A > Catherine Breillat *
+B > Catherine Hiegel
+C > Catherine Benguigui
+D > Catherine Laborde
+Anecdote: La cinéaste a révélé en juillet 2009 avoir été la victime d'une escroquerie de la part de Christophe Rocancourt.
+
+[21 - Expert]
+Question: Quelle Catherine fut sociétaire de la Comédie-Française pendant 33 ans ?
+A > Catherine Hiegel *
+B > Catherine Breillat
+C > Catherine Arditi
+D > Catherine Allégret
+Anecdote: Son interprétation dans le film « La vie est un long fleuve tranquille » d'Étienne Chatiliez, sorti en 1988, l'a rendue populaire.
+
+[22 - Expert]
+Question: Qui a mis en scène les spectacles de Charlotte de Turckheim en 2004 et 2007 ?
+A > Catherine Hosmalin *
+B > Catherine Dufour
+C > Catherine Kintzler
+D > Catherine Nay
+Anecdote: Catherine Hosmalin a obtenu un de ses rôles les plus conséquents dans la série « Maison close » diffusée de 2010 à 2013.
+
+[23 - Expert]
+Question: Qui a été partenaire à la ville comme à la scène de Laurent Terzieff ?
+A > Catherine Lachens *
+B > Catherine Jacob
+C > Catherine Benguigui
+D > Catherine Arditi
+Anecdote: Celle que Dali se plaisait à surnommer son lion liseur est également sculpteur, sous l'égide de Noor Zade Brener.
+
+[24 - Expert]
+Question: À qui François Mitterrand a-t-il écrit plus de 300 lettres et poèmes ?
+A > Catherine Langeais *
+B > Catherine Deneuve
+C > Catherine Asaro
+D > Catherine Barma
+Anecdote: François Mitterrand épousera toutefois en octobre 1944 Danielle Gouze, rencontrée au sein d'un réseau de la Résistance.
+
+[25 - Expert]
+Question: Quelle chroniqueuse politique a longtemps vécu avec Albin Chalandon ?
+A > Catherine Nay *
+B > Catherine Asaro
+C > Catherine Coquio
+D > Catherine Kintzler
+Anecdote: Depuis 2011, elle fait partie de l'émission « Il n'y en a pas deux comme Elle » présentée par Marion Ruggieri sur Europe 1.
+
+[26 - Expert]
+Question: Quelle femme politique française est née à Strasbourg en 1951 ?
+A > Catherine Trautmann *
+B > Catherine Hosmalin
+C > Catherine Hiegel
+D > Catherine Matausch
+Anecdote: Catherine Trautmann fut la première présidente de l'Institut des villes avant de laisser la place à Edmond Hervé.
+
+[27 - Expert]
+Question: Quelle romancière américaine a obtenu le prix Nebula pour « Quantum Rose » ?
+A > Catherine Asaro *
+B > Catherine Dufour
+C > Catherine Coquio
+D > Catherine Nay
+Anecdote: Mariée à un astrophysicien, elle enseigne les mathématiques, la physique et la chimie en dehors de son travail d'écriture.
+
+[28 - Expert]
+Question: Quelle ingénieure en informatique est chroniqueuse au Monde Diplomatique ?
+A > Catherine Dufour *
+B > Catherine Asaro
+C > Catherine Hiegel
+D > Catherine Coquio
+Anecdote: Elle a fondé le collectif Zanzibar avec d'autres auteurs de science-fiction, dont Norbert Merjagnan et Alain Damasio.
+
+[29 - Expert]
+Question: Quelle Catherine est professeure de littérature comparée à l'université Paris Diderot ?
+A > Catherine Coquio *
+B > Catherine Kintzler
+C > Catherine Dufour
+D > Catherine Ceylac
+Anecdote: Les travaux de Catherine Coquio, influencés par la théorie critique allemande et la philologie critique, portent sur Baudelaire.
+
+[30 - Expert]
+Question: Quelle philosophe française est spécialiste de l'esthétique et de la laïcité ?
+A > Catherine Kintzler *
+B > Catherine Asaro
+C > Catherine Trautmann
+D > Catherine Coquio
+Anecdote: Agrégée de philosophie, docteur d'État en philosophie, Catherine Kintzler est professeur émérite à l'université Lille III.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What virgin and martyr is the basis of the feast of Saint Catherine ?
+A > Catherine of Alexandria *
+B > Catherine of Saxony
+C > Catherine of Valois
+D > Catherine of Laval
+Anecdote: In the north of France, little schoolgirls give each other greeting cards for Sainte-Catherine.
+
+[2 - Débutant]
+Question: Which famous Catherine is the daughter of actress Simone Signoret ?
+A > Catherine Allégret *
+B > Catherine Ceylac
+C > Catherine Deneuve
+D > Catherine Arditi
+Anecdote: Catherine Allégret will marry in 1969 Jean-Pierre Castaldi with whom she will have a son, Benjamin, television presenter.
+
+[3 - Débutant]
+Question: Who brought Éric Zemmour and Éric Naulleau into « We are not lying » ?
+A > Catherine Barma *
+B > Catherine Breillat
+C > Catherine Langeais
+D > Catherine Asaro
+Anecdote: She began on television as a scriptwriter, then an artistic producer who in 1999 created the company Tout sur l'screen.
+
+[4 - Débutant]
+Question: Who presented « Télématin » then « Té ou café » from 1996 to 2018 ?
+A > Catherine Ceylac *
+B > Catherine Laborde
+C > Catherine Allégret
+D > Catherine Benguigui
+Anecdote: Companion of journalist Claude Sérillon since 1984, she has a son, Jean-Philippe Oudot, born in 1973 from a first marriage.
+
+[5 - Débutant]
+Question: Which actress received a César for « Le Dernier Métro » and « Indochine » ?
+A > Catherine Deneuve *
+B > Catherine Zeta-Jones
+C > Catherine Frot
+D > Catherine Jacob
+Anecdote: She also won an interpretation award at the three biggest film festivals : Cannes, Venice and Berlin.
+
+[6 - Débutant]
+Question: Who presented the weather report on TF1 for twenty-eight years ?
+A > Catherine Laborde *
+B > Catherine Tramell
+C > Catherine Allegret
+D > Catherine Hiegel
+Anecdote: In October 2018, Catherine Laborde, mother of two daughters, revealed that she had suffered from Parkinson's disease for four years.
+
+[7 - Débutant]
+Question: Who is the diamond rocker, imposing a bold and liberated look ?
+A > Katherine Lara *
+B > Catherine Ringer
+C > Catherine Lachens
+D > Catherine Nay
+Anecdote: Catherine Lara was made a Knight of the Order of Arts and Letters and then an Officer of the National Order of the Legion of Honor.
+
+[8 - Débutant]
+Question: Which commoner is the wife of Prince William, Duke of Cambridge ?
+A > Catherine Middleton *
+B > Catherine Ceylac
+C > Catherine Kintzler
+D > Catherine Tramell
+Anecdote: Since that day, Catherine Middleton bears the title of Duchess of Cambridge with the predicate of Royal Highness.
+
+[9 - Débutant]
+Question: Which singer formed the group Les Rita Mitsouko with Fred Chichin ?
+A > Catherine Ringer *
+B > Katherine Lara
+C > Catherine Hosmalin
+D > Catherine Dufour
+Anecdote: At the same time, Catherine Ringer also sang in a duet with Marc Lavoine or for film soundtracks.
+
+[10 - Débutant]
+Question: Which actress became world famous in « The Mask of Zorro » ?
+A > Catherine Zeta-Jones *
+B > Katherine Jacob
+C > Catherine Arditi
+D > Catherine Deneuve
+Anecdote: In 2011, Catherine Zeta-Jones declared having manic depression, also known as bipolar disorder.
+
+[11 - Confirmé]
+Question: Which fictional Catherine was played by American actress Sharon Stone ?
+A > Catherine Tramell *
+B > Catherine Asaro
+C > Catherine Trautmann
+D > Catherine Nay
+Anecdote: Catherine Tramell is a fictional character created by Joe Eszterhas in Paul Verhoeven's 1992 film « Basic Instinct ».
+
+[12 - Confirmé]
+Question: Which French actress is Françoise Dorléac's sister ?
+A > Catherine Deneuve *
+B > Catherine Arditi
+C > Catherine Jacob
+D > Catherine Frot
+Anecdote: Catherine Deneuve was the muse of major directors like Jacques Demy, François Truffaut or André Téchiné.
+
+[13 - Confirmé]
+Question: Who has played a character inspired by Liliane Bettencourt in the theater ?
+A > Catherine Arditi *
+B > Catherine Benguigui
+C > Catherine Langeais
+D > Catherine Jacob
+Anecdote: Catherine Arditi is the daughter of the painter Georges Arditi and the sister of actors Pierre Arditi, Danièle Arditi and Rachel Arditi.
+
+[14 - Confirmé]
+Question: Who played the bespectacled doctor in the comedy series « H » ?
+A > Catherine Benguigui *
+B > Catherine Ceylac
+C > Catherine Frot
+D > Catherine Hiegel
+Anecdote: Catherine Benguigui participated in two episodes of the Camera Café series on M6 : « Marylin and Madonna » and « La nièce d'Annie ».
+
+[15 - Confirmé]
+Question: Which filmmaker was the victim of fraud by Christophe Rocancourt ?
+A > Catherine Breillat *
+B > Catherine Hosmalin
+C > Catherine Lachens
+D > Catherine Langeais
+Anecdote: Taking advantage of his handicap and his weakness, Rocancourt would have extracted checks from him for more than 850,000 euros.
+
+[16 - Confirmé]
+Question: Which Duchess became Queen of France from 1547 to 1559 ?
+A > Catherine de Médicis *
+B > Catherine d'Anjou
+C > Catherine de Bavière
+D > Catherine of Navarre
+Anecdote: She is also the mother of Kings François II, Charles IX, Henri III, Queens Elisabeth and Queen Margot.
+
+[17 - Confirmé]
+Question: Who was noticed for her role as a singer who sings out of tune in « Marguerite » ?
+A > Catherine Frot *
+B > Katherine Jacob
+C > Catherine Deneuve
+D > Catherine Lachens
+Anecdote: After six previous nominations in this major category, she won the César for best actress for this role.
+
+[18 - Confirmé]
+Question: Who received the César for best female hope for « Life is a long quiet river » ?
+A > Katherine Jacob *
+B > Catherine Frot
+C > Catherine Nay
+D > Catherine Deneuve
+Anecdote: She was then nominated three times for the Césars for « Tatie Danielle » in 1991, « Merci la vie » in 1992 and « Nine months » in 1995.
+
+[19 - Confirmé]
+Question: Which French journalist and occasional painter signs her CathMath paintings ?
+A > Catherine Matausch *
+B > Catherine Trautman
+C > Catherine Dufour
+D > Catherine Coquio
+Anecdote: In April 1987, Catherine Matausch joined the national editorial staff of FR3 as a television news presenter.
+
+[20 - Confirmé]
+Question: Who published the novel « The Easy Man », prohibited for children under 18 ?
+A > Catherine Breillat *
+B > Catherine Hiegel
+C > Catherine Benguigui
+D > Catherine Laborde
+Anecdote: The filmmaker revealed in July 2009 to have been the victim of a scam on the part of Christophe Rocancourt.
+
+[21 - Expert]
+Question: Which Catherine was a member of the Comédie-Française for 33 years ?
+A > Catherine Hiegel *
+B > Catherine Breillat
+C > Catherine Arditi
+D > Catherine Allegret
+Anecdote: Her performance in the film « Life is a Long Quiet River » by Étienne Chatiliez, released in 1988, made her popular.
+
+[22 - Expert]
+Question: Who staged the Charlotte de Turckheim shows in 2004 and 2007 ?
+A > Catherine Hosmalin *
+B > Catherine Dufour
+C > Catherine Kintzler
+D > Catherine Nay
+Anecdote: Catherine Hosmalin obtained one of her most significant roles in the series « Maison close » broadcast from 2010 to 2013.
+
+[23 - Expert]
+Question: Who has been a partner in the city as well as on the stage of Laurent Terzieff ?
+A > Catherine Lachens *
+B > Katherine Jacob
+C > Catherine Benguigui
+D > Catherine Arditi
+Anecdote: The one Dali liked to call his reading lion is also a sculptor, under the aegis of Noor Zade Brener.
+
+[24 - Expert]
+Question: To whom did François Mitterrand write more than 300 letters and poems ?
+A > Catherine Langeais *
+B > Catherine Deneuve
+C > Catherine Asaro
+D > Catherine Barma
+Anecdote: François Mitterrand will however marry in October 1944 Danielle Gouze, met within a network of the Resistance.
+
+[25 - Expert]
+Question: Which political columnist lived with Albin Chalandon for a long time ?
+A > Catherine Nay *
+B > Catherine Asaro
+C > Catherine Coquio
+D > Catherine Kintzler
+Anecdote: Since 2011, she has been part of the show \u003cI\u003eThere are no two like Her\u003c/I\u003e presented by Marion Ruggieri on Europe 1.
+
+[26 - Expert]
+Question: Which French politician was born in Strasbourg in 1951 ?
+A > Catherine Trautman *
+B > Catherine Hosmalin
+C > Catherine Hiegel
+D > Catherine Matausch
+Anecdote: Catherine Trautmann was the first president of the Institute of Cities before giving way to Edmond Hervé.
+
+[27 - Expert]
+Question: Which American novelist won the Nebula Prize for « Quantum Rose » ?
+A > Catherine Asaro *
+B > Catherine Dufour
+C > Catherine Coquio
+D > Catherine Nay
+Anecdote: Married to an astrophysicist, she teaches mathematics, physics and chemistry apart from her writing work.
+
+[28 - Expert]
+Question: Which computer engineer is a columnist for Le Monde Diplomatique ?
+A > Catherine Dufour *
+B > Catherine Asaro
+C > Catherine Hiegel
+D > Catherine Coquio
+Anecdote: She founded the Zanzibar collective with other science fiction authors, including Norbert Merjagnan and Alain Damasio.
+
+[29 - Expert]
+Question: Which Catherine is a professor of comparative literature at the University of Paris Diderot ?
+A > Catherine Coquio *
+B > Catherine Kintzler
+C > Catherine Dufour
+D > Catherine Ceylac
+Anecdote: The works of Catherine Coquio, influenced by German critical theory and critical philology, focus on Baudelaire.
+
+[30 - Expert]
+Question: Which French philosopher is a specialist in aesthetics and secularism ?
+A > Catherine Kintzler *
+B > Catherine Asaro
+C > Catherine Trautman
+D > Catherine Coquio
+Anecdote: Agrégation in Philosophy, Doctor of State in Philosophy, Catherine Kintzler is Professor Emeritus at the University of Lille III.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Jungfrau und Märtyrerin ist die Grundlage des Festes der Heiligen Katharina ?
+A > Katharina von Alexandria *
+B > Katharina von Sachsen
+C > Katharina von Valois
+D > Katharina von Laval
+Anecdote: In Nordfrankreich schenken sich kleine Schulmädchen Grußkarten für Sainte-Catherine.
+
+[2 - Débutant]
+Question: Welche berühmte Catherine ist die Tochter der Schauspielerin Simone Signoret ?
+A > Catherine Allégret *
+B > Catherine Ceylac
+C > Catherine Deneuve
+D > Catherine Arditi
+Anecdote: Catherine Allégret wird 1969 Jean-Pierre Castaldi heiraten, mit dem sie einen Sohn, Benjamin, Fernsehmoderator, haben wird.
+
+[3 - Débutant]
+Question: Wer brachte Éric Zemmour und Éric Naulleau zu « Wir lügen nicht » ?
+A > Catherine Barma *
+B > Catherine Breillat
+C > Catherine Langeais
+D > Catherine Asaro
+Anecdote: Sie begann beim Fernsehen als Drehbuchautorin, dann als künstlerische Produzentin, die 1999 die Firma Tout sur l'screen gründete.
+
+[4 - Débutant]
+Question: Wer präsentierte von 1996 bis 2018 « Télématin » und dann « Thé ou café » ?
+A > Catherine Ceylac *
+B > Catherine Laborde
+C > Catherine Allégret
+D > Catherine Benguigui
+Anecdote: Sie ist seit 1984 Lebensgefährtin des Journalisten Claude Sérillon und hat einen Sohn, Jean-Philippe Oudot, geboren 1973 aus erster Ehe.
+
+[5 - Débutant]
+Question: Welche Schauspielerin erhielt einen César für « Le Dernier Métro » und « Indochine » ?
+A > Catherine Deneuve *
+B > Catherine Zeta-Jones
+C > Catherine Frot
+D > Catherine Jacob
+Anecdote: Sie gewann auch einen Interpretationspreis bei den drei größten Filmfestivals : Cannes, Venedig und Berlin.
+
+[6 - Débutant]
+Question: Wer präsentierte achtundzwanzig Jahre lang den Wetterbericht auf TF1 ?
+A > Katharina Laborde *
+B > Katharina Tramell
+C > Katharina Allegret
+D > Katharina Hiegel
+Anecdote: Im Oktober 2018 gab Catherine Laborde, Mutter zweier Töchter, bekannt, dass sie seit vier Jahren an der Parkinson-Krankheit leide.
+
+[7 - Débutant]
+Question: Wer ist der Diamant-Rocker, der einen mutigen und befreiten Look imponiert ?
+A > Katherine Lara *
+B > Katharina Ringer
+C > Katharina Lachens
+D > Katharina Nay
+Anecdote: Catherine Lara wurde zum Knight of the Order of Arts and Letters und dann zum Officer of the National Order of the Legion of Honor ernannt.
+
+[8 - Débutant]
+Question: Welche Bürgerliche ist die Frau von Prinz William, Herzog von Cambridge ?
+A > Katharina Middleton *
+B > Katharina Ceylac
+C > Katharina Kintzler
+D > Katharina Tramell
+Anecdote: Seit diesem Tag trägt Catherine Middleton den Titel einer Herzogin von Cambridge mit dem Prädikat Königliche Hoheit.
+
+[9 - Débutant]
+Question: Welche Sängerin hat mit Fred Chichin die Gruppe Les Rita Mitsouko gegründet ?
+A > Katharina Ringer *
+B > Katherine Lara
+C > Katharina Hosmalin
+D > Katharina Dufour
+Anecdote: Gleichzeitig sang Catherine Ringer auch im Duett mit Marc Lavoine oder für Filmmusik.
+
+[10 - Débutant]
+Question: Welche Schauspielerin wurde in « Die Maske des Zorro » weltberühmt ?
+A > Catherine Zeta-Jones *
+B > Katherine Jakob
+C > Katharina Arditi
+D > Katharina Deneuve
+Anecdote: Im Jahr 2011 erklärte Catherine Zeta-Jones, an einer manischen Depression zu leiden, die auch als bipolare Störung bekannt ist.
+
+[11 - Confirmé]
+Question: Welche fiktive Catherine wurde von der amerikanischen Schauspielerin Sharon Stone gespielt ?
+A > Catherine Tramell *
+B > Catherine Asaro
+C > Catherine Trautmann
+D > Catherine Nay
+Anecdote: Catherine Tramell ist eine fiktive Figur, die von Joe Eszterhas in Paul Verhoevens Film « Basic Instinct » von 1992 geschaffen wurde.
+
+[12 - Confirmé]
+Question: Welche französische Schauspielerin ist die Schwester von Françoise Dorléac ?
+A > Catherine Deneuve *
+B > Catherine Arditi
+C > Catherine Jacob
+D > Catherine Frot
+Anecdote: Catherine Deneuve war die Muse großer Regisseure wie Jacques Demy, François Truffaut oder André Téchiné.
+
+[13 - Confirmé]
+Question: Wer hat im Theater eine von Liliane Bettencourt inspirierte Figur gespielt ?
+A > Catherine Arditi *
+B > Catherine Benguigui
+C > Catherine Langeais
+D > Catherine Jacob
+Anecdote: Catherine Arditi ist die Tochter des Malers Georges Arditi und die Schwester der Schauspieler Pierre Arditi, Danièle Arditi und Rachel Arditi.
+
+[14 - Confirmé]
+Question: Wer spielte den bebrillten Arzt in der Comedyserie « H » ?
+A > Catherine Benguigui *
+B > Catherine Ceylac
+C > Catherine Frot
+D > Catherine Hiegel
+Anecdote: Catherine Benguigui nahm an zwei Folgen der Camera Café-Serie auf M6 teil : « Marylin und Madonna » und « La nièce d'Annie ».
+
+[15 - Confirmé]
+Question: Welcher Filmemacher wurde Opfer eines Betrugs von Christophe Rocancourt ?
+A > Catherine Breillat *
+B > Catherine Hosmalin
+C > Catherine Lachens
+D > Catherine Langeais
+Anecdote: Unter Ausnutzung seines Handicaps und seiner Schwäche hätte Rocancourt ihm Schecks über 850.000 Euro entzogen.
+
+[16 - Confirmé]
+Question: Welche Herzogin wurde von 1547 bis 1559 Königin von Frankreich ?
+A > Catherine de Médicis *
+B > Catherine d'Anjou
+C > Catherine de Bavière
+D > Katharina von Navarra
+Anecdote: Sie ist auch die Mutter der Könige François II, Charles IX, Henri III, Queens Elisabeth und Queen Margot.
+
+[17 - Confirmé]
+Question: Wer wurde für ihre Rolle als Sängerin wahrgenommen, die in « Marguerite » verstimmt singt ?
+A > Katharina Frot *
+B > Katherine Jakob
+C > Katharina Deneuve
+D > Katharina Lachens
+Anecdote: Nach sechs früheren Nominierungen in dieser großen Kategorie gewann sie für diese Rolle den César als beste Schauspielerin.
+
+[18 - Confirmé]
+Question: Wer erhielt den César für die beste weibliche Hoffnung für « Life is a long quiet river » ?
+A > Katherine Jakob *
+B > Katharina Frot
+C > Katharina Nay
+D > Katharina Deneuve
+Anecdote: Anschließend wurde sie dreimal für die Césars für « Tatie Danielle » im Jahr 1991, « Merci la vie » im Jahr 1992 und « Neun Monate » im Jahr 1995 nominiert.
+
+[19 - Confirmé]
+Question: Welche französische Journalistin und Gelegenheitsmalerin signiert ihre CathMath-Gemälde ?
+A > Katharina Matausch *
+B > Catherine Trautmann
+C > Katharina Dufour
+D > Katharina Coquio
+Anecdote: Im April 1987 trat Catherine Matausch als Fernsehnachrichtenmoderatorin in die nationale Redaktion von FR3 ein.
+
+[20 - Confirmé]
+Question: Wer hat den Roman « The Easy Man » veröffentlicht, der für Kinder unter 18 Jahren verboten ist ?
+A > Katharina Breillat *
+B > Katharina Hiegel
+C > Katharina Benguigui
+D > Katharina Laborde
+Anecdote: Der Filmemacher gab im Juli 2009 bekannt, Opfer eines Betrugs von Christophe Rocancourt geworden zu sein.
+
+[21 - Expert]
+Question: Welche Catherine war 33 Jahre lang Mitglied der Comédie-Française ?
+A > Katharina Hiegel *
+B > Katharina Breillat
+C > Katharina Arditi
+D > Katharina Allegret
+Anecdote: Ihre Rolle in dem 1988 erschienenen Film « Life is a Long Quiet River » von Étienne Chatiliez machte sie populär.
+
+[22 - Expert]
+Question: Wer hat 2004 und 2007 die Shows von Charlotte de Turckheim inszeniert ?
+A > Katharina Hosmalin *
+B > Katharina Dufour
+C > Katharina Kintzler
+D > Katharina Nay
+Anecdote: Catherine Hosmalin erhielt eine ihrer bedeutendsten Rollen in der Serie « Maison close », die von 2010 bis 2013 ausgestrahlt wurde.
+
+[23 - Expert]
+Question: Wer war Partner in der Stadt und auf der Bühne von Laurent Terzieff ?
+A > Katharina Lachens *
+B > Katherine Jakob
+C > Katharina Benguigui
+D > Katharina Arditi
+Anecdote: Derjenige, den Dali gerne seinen lesenden Löwen nannte, ist ebenfalls ein Bildhauer unter der Ägide von Noor Zade Brener.
+
+[24 - Expert]
+Question: An wen hat François Mitterrand mehr als 300 Briefe und Gedichte geschrieben ?
+A > Katharina Langeais *
+B > Katharina Deneuve
+C > Katharina Asaro
+D > Katharina Barma
+Anecdote: François Mitterrand heiratet jedoch im Oktober 1944 Danielle Gouze, die sich in einem Netzwerk der Résistance kennengelernt hat.
+
+[25 - Expert]
+Question: Welcher politische Kolumnist lebte lange mit Albin Chalandon zusammen ?
+A > Katharina Nay *
+B > Katharina Asaro
+C > Katharina Coquio
+D > Katharina Kintzler
+Anecdote: Seit 2011 ist sie Teil der Sendung \u003cI\u003eThere are no two like Her\u003c/I\u003e, die von Marion Ruggieri auf Europe 1 präsentiert wird.
+
+[26 - Expert]
+Question: Welcher französische Politiker wurde 1951 in Straßburg geboren ?
+A > Catherine Trautmann *
+B > Katharina Hosmalin
+C > Katharina Hiegel
+D > Katharina Matausch
+Anecdote: Catherine Trautmann war die erste Präsidentin des Institute of Cities, bevor sie von Edmond Hervé abgelöst wurde.
+
+[27 - Expert]
+Question: Welcher amerikanische Schriftsteller gewann den Nebula Prize für « Quantum Rose » ?
+A > Katharina Asaro *
+B > Katharina Dufour
+C > Katharina Coquio
+D > Katharina Nay
+Anecdote: Verheiratet mit einer Astrophysikerin, unterrichtet sie neben ihrer schriftstellerischen Tätigkeit Mathematik, Physik und Chemie.
+
+[28 - Expert]
+Question: Welcher Informatiker ist Kolumnist für Le Monde Diplomatique ?
+A > Katharina Dufour *
+B > Katharina Asaro
+C > Katharina Hiegel
+D > Katharina Coquio
+Anecdote: Mit anderen Science-Fiction-Autoren, darunter Norbert Merjagnan und Alain Damasio, gründete sie das Kollektiv Zanzibar.
+
+[29 - Expert]
+Question: Welche Catherine ist Professorin für Vergleichende Literaturwissenschaft an der Universität Paris Diderot ?
+A > Katharina Coquio *
+B > Katharina Kintzler
+C > Katharina Dufour
+D > Katharina Ceylac
+Anecdote: Die Arbeiten von Catherine Coquio, beeinflusst von deutscher Kritischer Theorie und Kritischer Philologie, konzentrieren sich auf Baudelaire.
+
+[30 - Expert]
+Question: Welcher französische Philosoph ist Spezialist für Ästhetik und Säkularismus ?
+A > Katharina Kintzler *
+B > Katharina Asaro
+C > Catherine Trautmann
+D > Katharina Coquio
+Anecdote: Agrégation in Philosophie, Staatsdoktorin in Philosophie, Catherine Kintzler ist emeritierte Professorin an der Universität Lille III.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué virgen y mártir es la base de la fiesta de Santa Catalina ?
+A > Catalina de Alejandría *
+B > Catalina de Sajonia
+C > Catalina de Valois
+D > Catalina de Laval
+Anecdote: En el norte de Francia, las colegialas se regalan tarjetas de felicitación para Sainte-Catherine.
+
+[2 - Débutant]
+Question: ¿Qué famosa Catherine es hija de la actriz Simone Signoret ?
+A > Catherine Allégret *
+B > Catherine Ceylac
+C > Catherine Deneuve
+D > Catherine Arditi
+Anecdote: Catherine Allégret se casará en 1969 con Jean-Pierre Castaldi con quien tendrá un hijo, Benjamin, presentador de televisión.
+
+[3 - Débutant]
+Question: ¿Quién trajo a Éric Zemmour y Éric Naulleau a « No mentimos » ?
+A > Catherine Barma *
+B > Catherine Breillat
+C > Catherine Langeais
+D > Catherine Asaro
+Anecdote: Comenzó en televisión como guionista, luego productora artística que en 1999 creó la compañía Tout sur l'screen.
+
+[4 - Débutant]
+Question: ¿Quién presentó « Télématin » y luego « Thé ou café » de 1996 a 2018 ?
+A > Catherine Ceylac *
+B > Catherine Laborde
+C > Catherine Allégret
+D > Catherine Benguigui
+Anecdote: Compañera del periodista Claude Sérillon desde 1984, tiene un hijo, Jean-Philippe Oudot, nacido en 1973 de un primer matrimonio.
+
+[5 - Débutant]
+Question: ¿Qué actriz recibió un César por « Le Dernier Métro » e « Indochine » ?
+A > Catherine Deneuve *
+B > Catherine Zeta-Jones
+C > Catherine Frot
+D > Catherine Jacob
+Anecdote: También ganó un premio de interpretación en los tres festivales de cine más importantes : Cannes, Venecia y Berlín.
+
+[6 - Débutant]
+Question: ¿Quién presentó el informe meteorológico en TF1 durante veintiocho años ?
+A > Catalina Laborde *
+B > Catalina Tramell
+C > Catalina Allegret
+D > Catalina Hiegel
+Anecdote: En octubre de 2018, Catherine Laborde, madre de dos niñas, reveló que padecía Parkinson desde hacía cuatro años.
+
+[7 - Débutant]
+Question: ¿Quién es el rockero de diamantes que impone un look atrevido y liberado ?
+A > katherine lara *
+B > Catalina Timbre
+C > Catalina Lachens
+D > Catalina Nay
+Anecdote: Catherine Lara fue nombrada Caballero de la Orden de las Artes y las Letras y luego Oficial de la Orden Nacional de la Legión de Honor.
+
+[8 - Débutant]
+Question: ¿Qué plebeya es la esposa del príncipe Guillermo, duque de Cambridge ?
+A > Catalina Middleton *
+B > Catalina Ceylac
+C > Catalina Kintzler
+D > Catalina Tramell
+Anecdote: Desde ese día, Catherine Middleton ostenta el título de Duquesa de Cambridge con el predicado de Alteza Real.
+
+[9 - Débutant]
+Question: ¿Qué cantante formó el grupo Les Rita Mitsouko con Fred Chichin ?
+A > Catalina Timbre *
+B > katherine lara
+C > Catalina Hosmalin
+D > Catalina Dufour
+Anecdote: Al mismo tiempo, Catherine Ringer también cantó a dúo con Marc Lavoine o para bandas sonoras de películas.
+
+[10 - Débutant]
+Question: ¿Qué actriz se hizo mundialmente famosa en « La máscara del Zorro » ?
+A > Catherine Zeta-Jones *
+B > Catalina Jacob
+C > Catalina Arditi
+D > Catalina Deneuve
+Anecdote: En 2011, Catherine Zeta-Jones declaró tener depresión maníaca, también conocida como trastorno bipolar.
+
+[11 - Confirmé]
+Question: ¿Qué Catherine ficticia fue interpretada por la actriz estadounidense Sharon Stone ?
+A > Catherine Tramell *
+B > Catherine Asaro
+C > Catherine Trautmann
+D > Catherine Nay
+Anecdote: Catherine Tramell es un personaje ficticio creado por Joe Eszterhas en la película « Basic Instinct » de Paul Verhoeven de 1992.
+
+[12 - Confirmé]
+Question: ¿Qué actriz francesa es hermana de Françoise Dorléac ?
+A > Catherine Deneuve *
+B > Catherine Arditi
+C > Catherine Jacob
+D > Catherine Frot
+Anecdote: Catherine Deneuve fue la musa de grandes directores como Jacques Demy, François Truffaut o André Téchiné.
+
+[13 - Confirmé]
+Question: ¿Quién ha interpretado un personaje inspirado en Liliane Bettencourt en el teatro ?
+A > Catherine Arditi *
+B > Catherine Benguigui
+C > Catherine Langeais
+D > Catherine Jacob
+Anecdote: Catherine Arditi es hija del pintor Georges Arditi y hermana de los actores Pierre Arditi, Danièle Arditi y Rachel Arditi.
+
+[14 - Confirmé]
+Question: ¿Quién interpretó al doctor con gafas en la serie de comedia « H » ?
+A > Catherine Benguigui *
+B > Catherine Ceylac
+C > Catherine Frot
+D > Catherine Hiegel
+Anecdote: Catherine Benguigui participó en dos episodios de la serie Camera Café en M6 : « Marylin and Madonna » y « La nièce d'Annie ».
+
+[15 - Confirmé]
+Question: ¿Qué cineasta fue víctima del fraude de Christophe Rocancourt ?
+A > Catherine Breillat *
+B > Catherine Hosmalin
+C > Catherine Lachens
+D > Catherine Langeais
+Anecdote: Aprovechando su minusvalía y su debilidad, Rocancourt le habría sacado cheques por más de 850.000 euros.
+
+[16 - Confirmé]
+Question: ¿Qué duquesa se convirtió en reina de Francia entre 1547 y 1559 ?
+A > Catherine de Médicis *
+B > Catherine d'Anjou
+C > Catherine de Bavière
+D > Catalina de Navarra
+Anecdote: También es madre de los reyes Francisco II, Carlos IX, Enrique III, la reina Isabel y la reina Margot.
+
+[17 - Confirmé]
+Question: ¿Quién se destacó por su papel de cantante desafinadora en « Marguerite » ?
+A > Catalina Frot *
+B > Catalina Jacob
+C > Catalina Deneuve
+D > Catalina Lachens
+Anecdote: Tras seis nominaciones anteriores en esta gran categoría, ganó el César a la mejor actriz por este papel.
+
+[18 - Confirmé]
+Question: ¿Quién recibió el César a la mejor esperanza femenina por « La vida es un río largo y tranquilo » ?
+A > Catalina Jacob *
+B > Catalina Frot
+C > Catalina Nay
+D > Catalina Deneuve
+Anecdote: Luego fue nominada tres veces a los César por « Tatie Danielle » en 1991, « Merci la vie » en 1992 y « Nine months » en 1995.
+
+[19 - Confirmé]
+Question: ¿Qué periodista francés y pintor ocasional firma sus pinturas de CathMath ?
+A > Catalina Matausch *
+B > Catalina Trautman
+C > Catalina Dufour
+D > Catalina Coquio
+Anecdote: En abril de 1987, Catherine Matausch se unió al equipo editorial nacional de FR3 como presentadora de noticias de televisión.
+
+[20 - Confirmé]
+Question: ¿Quién publicó la novela « El hombre fácil », prohibida para menores de 18 años ?
+A > Catalina Breillat *
+B > Catalina Hiegel
+C > Catalina Benguigui
+D > Catalina Laborde
+Anecdote: El cineasta reveló en julio de 2009 haber sido víctima de una estafa por parte de Christophe Rocancourt.
+
+[21 - Expert]
+Question: ¿Qué Catherine fue miembro de la Comédie-Française durante 33 años ?
+A > Catalina Hiegel *
+B > Catalina Breillat
+C > Catalina Arditi
+D > Catalina Allegret
+Anecdote: Su actuación en la película « Life is a Long Quiet River » de Étienne Chatiliez, estrenada en 1988, la hizo popular.
+
+[22 - Expert]
+Question: ¿Quién organizó los espectáculos de Charlotte de Turckheim en 2004 y 2007 ?
+A > Catalina Hosmalín *
+B > Catalina Dufour
+C > Catalina Kintzler
+D > Catalina Nay
+Anecdote: Catherine Hosmalin obtuvo uno de sus papeles más significativos en la serie « Maison close » emitida entre 2010 y 2013.
+
+[23 - Expert]
+Question: ¿Quién ha sido compañero tanto en la ciudad como en el escenario de Laurent Terzieff ?
+A > Catalina Lachens *
+B > Catalina Jacob
+C > Catalina Benguigui
+D > Catalina Arditi
+Anecdote: El que a Dalí le gustaba llamar su león lector también es escultor, bajo la égida de Noor Zade Brener.
+
+[24 - Expert]
+Question: ¿A quién escribió François Mitterrand más de 300 cartas y poemas ?
+A > Catalina Langeais *
+B > Catalina Deneuve
+C > Catalina Asaro
+D > Catalina Barma
+Anecdote: Sin embargo, François Mitterrand se casará en octubre de 1944 con Danielle Gouze, conocida en el seno de una red de la Resistencia.
+
+[25 - Expert]
+Question: ¿Qué columnista político vivió con Albin Chalandon durante mucho tiempo ?
+A > Catalina Nay *
+B > Catalina Asaro
+C > Catalina Coquio
+D > Catalina Kintzler
+Anecdote: Desde 2011 forma parte del programa \u003cI\u003eNo hay dos como ella\u003c/I\u003e presentado por Marion Ruggieri en Europe 1.
+
+[26 - Expert]
+Question: ¿Qué político francés nació en Estrasburgo en 1951 ?
+A > Catalina Trautman *
+B > Catalina Hosmalin
+C > Catalina Hiegel
+D > Catalina Matausch
+Anecdote: Catherine Trautmann fue la primera presidenta del Instituto de las Ciudades antes de dar paso a Edmond Hervé.
+
+[27 - Expert]
+Question: ¿Qué novelista estadounidense ganó el Premio Nebula por « Quantum Rose » ?
+A > Catalina Asaro *
+B > Catalina Dufour
+C > Catalina Coquio
+D > Catalina Nay
+Anecdote: Casada con un astrofísico, enseña matemáticas, física y química además de escribir.
+
+[28 - Expert]
+Question: ¿Qué ingeniero informático es columnista de Le Monde Diplomatique ?
+A > Catalina Dufour *
+B > Catalina Asaro
+C > Catalina Hiegel
+D > Catalina Coquio
+Anecdote: Fundó el colectivo Zanzibar con otros autores de ciencia ficción, incluidos Norbert Merjagnan y Alain Damasio.
+
+[29 - Expert]
+Question: ¿Qué Catherine es profesora de literatura comparada en la Universidad de París Diderot ?
+A > Catalina Coquio *
+B > Catalina Kintzler
+C > Catalina Dufour
+D > Catalina Ceylac
+Anecdote: Las obras de Catherine Coquio, influenciadas por la teoría crítica alemana y la filología crítica, se centran en Baudelaire.
+
+[30 - Expert]
+Question: ¿Qué filósofo francés es especialista en estética y laicismo ?
+A > Catalina Kintzler *
+B > Catalina Asaro
+C > Catalina Trautman
+D > Catalina Coquio
+Anecdote: Agregada en filosofía, doctora estatal en filosofía, Catherine Kintzler es profesora emérita de la Universidad de Lille III.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale vergine e martire è alla base della festa di Santa Caterina ?
+A > Caterina d'Alessandria *
+B > Caterina di Sassonia
+C > Caterina di Valois
+D > Caterina di Laval
+Anecdote: Nel nord della Francia, scolarette si scambiano biglietti di auguri per Sainte-Catherine.
+
+[2 - Débutant]
+Question: Quale famosa Catherine è la figlia dell'attrice Simone Signoret ?
+A > Catherine Allégret *
+B > Catherine Ceylac
+C > Catherine Deneuve
+D > Catherine Arditi
+Anecdote: Catherine Allégret sposerà nel 1969 Jean-Pierre Castaldi dal quale avrà un figlio, Benjamin, conduttore televisivo.
+
+[3 - Débutant]
+Question: Chi ha portato Éric Zemmour ed Éric Naulleau in « Non stiamo mentendo » ?
+A > Catherine Barma *
+B > Catherine Breillat
+C > Catherine Langeais
+D > Catherine Asaro
+Anecdote: Ha iniziato in televisione come sceneggiatrice, poi produttrice artistica che nel 1999 ha creato la compagnia Tout sur l'screen.
+
+[4 - Débutant]
+Question: Chi ha presentato « Télématin » e poi « Thé ou café » dal 1996 al 2018 ?
+A > Catherine Ceylac *
+B > Catherine Laborde
+C > Catherine Allégret
+D > Catherine Benguigui
+Anecdote: Compagna del giornalista Claude Sérillon dal 1984, ha un figlio, Jean-Philippe Oudot, nato nel 1973 da un primo matrimonio.
+
+[5 - Débutant]
+Question: Quale attrice ha ricevuto un César per « Le Dernier Métro » e « Indochine » ?
+A > Catherine Deneuve *
+B > Catherine Zeta Jones
+C > Catherine Frot
+D > Catherine Jacob
+Anecdote: Ha anche vinto un premio per l'interpretazione ai tre maggiori festival cinematografici : Cannes, Venezia e Berlino.
+
+[6 - Débutant]
+Question: Chi ha presentato il bollettino meteorologico su TF1 per ventotto anni ?
+A > Caterina Laborde *
+B > Catherine Tramell
+C > Caterina Allegret
+D > Caterina Hiegel
+Anecdote: Nell'ottobre 2018, Catherine Laborde, madre di due figlie, ha rivelato di soffrire di morbo di Parkinson da quattro anni.
+
+[7 - Débutant]
+Question: Chi è il rocker di diamanti, che impone un look audace e liberato ?
+A > Caterina Lara *
+B > Caterina Suoneria
+C > Caterina Lachens
+D > Caterina No
+Anecdote: Catherine Lara fu nominata Cavaliere dell'Ordine delle Arti e delle Lettere e poi Ufficiale dell'Ordine Nazionale della Legion d'Onore.
+
+[8 - Débutant]
+Question: Quale cittadino comune è la moglie del principe William, duca di Cambridge ?
+A > Catherine Middleton *
+B > Catherine Ceylac
+C > Catherine Kintzler
+D > Catherine Tramell
+Anecdote: Da quel giorno, Catherine Middleton porta il titolo di Duchessa di Cambridge con il predicato di Altezza Reale.
+
+[9 - Débutant]
+Question: Quale cantante ha formato il gruppo Les Rita Mitsuuko con Fred Chichin ?
+A > Caterina Suoneria *
+B > Caterina Lara
+C > Caterina Hosmalin
+D > Catherine Dufour
+Anecdote: Allo stesso tempo, Catherine Ringer ha anche cantato in un duetto con Marc Lavoine o per le colonne sonore di film.
+
+[10 - Débutant]
+Question: Quale attrice è diventata famosa nel mondo in « La maschera di Zorro » ?
+A > Catherine Zeta Jones *
+B > Caterina Giacobbe
+C > Caterina Arditi
+D > Caterina Deneuve
+Anecdote: Nel 2011, Catherine Zeta-Jones ha dichiarato di soffrire di depressione maniacale, nota anche come disturbo bipolare.
+
+[11 - Confirmé]
+Question: Quale immaginaria Catherine è stata interpretata dall'attrice americana Sharon Stone ?
+A > Catherine Tramell *
+B > Catherine Asaro
+C > Catherine Trautmann
+D > Catherine Nay
+Anecdote: Catherine Tramell è un personaggio immaginario creato da Joe Eszterhas nel film « Basic Instinct » di Paul Verhoeven del 1992.
+
+[12 - Confirmé]
+Question: Quale attrice francese è la sorella di Françoise Dorléac ?
+A > Catherine Deneuve *
+B > Catherine Arditi
+C > Catherine Jacob
+D > Catherine Frot
+Anecdote: Catherine Deneuve è stata la musa ispiratrice di grandi registi come Jacques Demy, François Truffaut o André Téchiné.
+
+[13 - Confirmé]
+Question: Chi ha interpretato a teatro un personaggio ispirato a Liliane Bettencourt ?
+A > Catherine Arditi *
+B > Catherine Benguigui
+C > Catherine Langeais
+D > Catherine Jacob
+Anecdote: Catherine Arditi è la figlia del pittore Georges Arditi e la sorella degli attori Pierre Arditi, Danièle Arditi e Rachel Arditi.
+
+[14 - Confirmé]
+Question: Chi ha interpretato il dottore occhialuto nella serie comica « H » ?
+A > Catherine Benguigui *
+B > Catherine Ceylac
+C > Catherine Frot
+D > Catherine Hiegel
+Anecdote: Catherine Benguigui ha partecipato a due episodi della serie Camera Café su M6 : « Marylin e Madonna » e « La nièce d'Annie ».
+
+[15 - Confirmé]
+Question: Quale regista è stato vittima della frode di Christophe Rocancourt ?
+A > Catherine Breillat *
+B > Catherine Hosmalin
+C > Catherine Lachens
+D > Catherine Langeais
+Anecdote: Approfittando del suo handicap e della sua debolezza, Rocancourt gli avrebbe estorto assegni da oltre 850.000 euro.
+
+[16 - Confirmé]
+Question: Quale duchessa divenne regina di Francia dal 1547 al 1559 ?
+A > Catherine de Médicis *
+B > Catherine d'Anjou
+C > Catherine de Bavière
+D > Caterina di Navarra
+Anecdote: È anche la madre dei re Francesco II, Carlo IX, Enrico III, della regina Elisabetta e della regina Margot.
+
+[17 - Confirmé]
+Question: Chi è stato notato per il suo ruolo di cantante che canta stonato in « Marguerite » ?
+A > Caterina Frot *
+B > Caterina Giacobbe
+C > Caterina Deneuve
+D > Caterina Lachens
+Anecdote: Dopo sei precedenti nomination in questa grande categoria, ha vinto il César come migliore attrice per questo ruolo.
+
+[18 - Confirmé]
+Question: Chi ha ricevuto il César per la migliore speranza femminile per « La vita è un fiume lungo e tranquillo » ?
+A > Caterina Giacobbe *
+B > Caterina Frot
+C > Caterina No
+D > Caterina Deneuve
+Anecdote: È stata poi nominata tre volte ai César per « Tatie Danielle » nel 1991, « Merci la vie » nel 1992 e « Nove mesi » nel 1995.
+
+[19 - Confirmé]
+Question: Quale giornalista francese e pittore occasionale firma i suoi dipinti di CathMath ?
+A > Caterina Matausch *
+B > Catherine Trautman
+C > Catherine Dufour
+D > Caterina Coquio
+Anecdote: Nell'aprile 1987 Catherine Matausch è entrata a far parte della redazione nazionale di FR3 come conduttrice di telegiornali.
+
+[20 - Confirmé]
+Question: Chi ha pubblicato il romanzo « The Easy Man », vietato ai minori di 18 anni ?
+A > Caterina Breillat *
+B > Caterina Hiegel
+C > Caterina Benguigui
+D > Caterina Laborde
+Anecdote: Il regista ha rivelato nel luglio 2009 di essere stato vittima di una truffa da parte di Christophe Rocancourt.
+
+[21 - Expert]
+Question: Quale Catherine è stata membro della Comédie-Française per 33 anni ?
+A > Caterina Hiegel *
+B > Caterina Breillat
+C > Caterina Arditi
+D > Caterina Allegret
+Anecdote: La sua interpretazione nel film « La vita è un fiume lungo e tranquillo » di Étienne Chatiliez, uscito nel 1988, l'ha resa popolare.
+
+[22 - Expert]
+Question: Chi ha messo in scena gli spettacoli di Charlotte de Turckheim nel 2004 e nel 2007 ?
+A > Caterina Hosmalin *
+B > Catherine Dufour
+C > Catherine Kintzler
+D > Caterina No
+Anecdote: Catherine Hosmalin ha ottenuto uno dei suoi ruoli più significativi nella serie « Maison close » trasmessa dal 2010 al 2013.
+
+[23 - Expert]
+Question: Chi è stato partner in città oltre che sul palco di Laurent Terzieff ?
+A > Caterina Lachens *
+B > Caterina Giacobbe
+C > Caterina Benguigui
+D > Caterina Arditi
+Anecdote: Quello che Dalì amava chiamare il suo leone che legge è anche uno scultore, sotto l'egida di Noor Zade Brener.
+
+[24 - Expert]
+Question: A chi François Mitterrand ha scritto più di 300 lettere e poesie ?
+A > Caterina Langeais *
+B > Caterina Deneuve
+C > Caterina Asaro
+D > Caterina Barma
+Anecdote: François Mitterrand sposerà invece nell'ottobre del 1944 Danielle Gouze, conosciuta all'interno di una rete della Resistenza.
+
+[25 - Expert]
+Question: Quale giornalista politico ha vissuto a lungo con Albin Chalandon ?
+A > Caterina No *
+B > Caterina Asaro
+C > Caterina Coquio
+D > Catherine Kintzler
+Anecdote: Dal 2011 fa parte della trasmissione \u003cI\u003eNon ce ne sono due come lei\u003c/I\u003e presentata da Marion Ruggieri su Europe 1.
+
+[26 - Expert]
+Question: Quale politico francese è nato a Strasburgo nel 1951 ?
+A > Catherine Trautman *
+B > Caterina Hosmalin
+C > Caterina Hiegel
+D > Caterina Matausch
+Anecdote: Catherine Trautmann è stata la prima presidente dell'Institute of Cities prima di lasciare il posto a Edmond Hervé.
+
+[27 - Expert]
+Question: Quale romanziere americano ha vinto il Nebula Prize per « Quantum Rose » ?
+A > Caterina Asaro *
+B > Catherine Dufour
+C > Caterina Coquio
+D > Caterina No
+Anecdote: Sposata con un astrofisico, insegna matematica, fisica e chimica oltre al suo lavoro di scrittrice.
+
+[28 - Expert]
+Question: Quale ingegnere informatico è editorialista di Le Monde Diplomatique ?
+A > Catherine Dufour *
+B > Caterina Asaro
+C > Caterina Hiegel
+D > Caterina Coquio
+Anecdote: Ha fondato il collettivo di Zanzibar con altri autori di fantascienza, tra cui Norbert Merjagnan e Alain Damasio.
+
+[29 - Expert]
+Question: Quale Catherine è professoressa di letteratura comparata all'Università di Parigi Diderot ?
+A > Caterina Coquio *
+B > Catherine Kintzler
+C > Catherine Dufour
+D > Catherine Ceylac
+Anecdote: Le opere di Catherine Coquio, influenzate dalla teoria critica e dalla filologia critica tedesca, si concentrano su Baudelaire.
+
+[30 - Expert]
+Question: Quale filosofo francese è specialista in estetica e secolarismo ?
+A > Catherine Kintzler *
+B > Caterina Asaro
+C > Catherine Trautman
+D > Caterina Coquio
+Anecdote: Agrégation in filosofia, dottore in filosofia, Catherine Kintzler è professoressa emerita all'Università di Lille III.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke maagd en martelares is de basis van het feest van de heilige Catharina ?
+A > Catharina van Alexandrië *
+B > Catharina van Saksen
+C > Catharina van Valois
+D > Catharina van Laval
+Anecdote: In het noorden van Frankrijk geven kleine schoolmeisjes elkaar wenskaarten voor Sainte-Catherine.
+
+[2 - Débutant]
+Question: Welke beroemde Catherine is de dochter van actrice Simone Signoret ?
+A > Catherine Allégret *
+B > Catherine Ceylac
+C > Catherine Deneuve
+D > Catherine Arditi
+Anecdote: Catherine Allégret trouwt in 1969 met Jean-Pierre Castaldi met wie ze een zoon krijgt, Benjamin, televisiepresentator.
+
+[3 - Débutant]
+Question: Wie heeft Éric Zemmour en Éric Naulleau naar « We liegen niet » gebracht ?
+A > Catherine Barma *
+B > Catherine Breillat
+C > Catherine Langeais
+D > Catherine Asaro
+Anecdote: Ze begon op televisie als scenarioschrijver en vervolgens als artistiek producer die in 1999 het bedrijf Tout sur l'screen oprichtte.
+
+[4 - Débutant]
+Question: Wie presenteerde « Télématin » en vervolgens « Thé ou café » van 1996 tot 2018 ?
+A > Catherine Ceylac *
+B > Catherine Laborde
+C > Catherine Allégret
+D > Catherine Benguigui
+Anecdote: Metgezel van journalist Claude Sérillon sinds 1984, ze heeft een zoon, Jean-Philippe Oudot, geboren in 1973 uit een eerste huwelijk.
+
+[5 - Débutant]
+Question: Welke actrice kreeg een César voor « Le Dernier Métro » en « Indochine » ?
+A > Catherine Deneuve *
+B > Catherine Zeta-Jones
+C > Catherine Frot
+D > Catherine Jacob
+Anecdote: Ze won ook een interpretatieprijs op de drie grootste filmfestivals : Cannes, Venetië en Berlijn.
+
+[6 - Débutant]
+Question: Wie presenteerde al achtentwintig jaar het weerbericht op TF1 ?
+A > Catherine Laborde *
+B > Catherine Tramel
+C > Catherine Allegret
+D > Catharina Hiegel
+Anecdote: In oktober 2018 onthulde Catherine Laborde, moeder van twee dochters, dat ze al vier jaar aan de ziekte van Parkinson leed.
+
+[7 - Débutant]
+Question: Wie is de diamanten rocker, die een gedurfde en bevrijde look oplegt ?
+A > Katherine Lara *
+B > Catherine Ringer
+C > Catharina Lachens
+D > Catherine Nay
+Anecdote: Catherine Lara werd benoemd tot Ridder in de Orde van Kunsten en Letteren en vervolgens tot Officier in de Nationale Orde van het Legioen van Eer.
+
+[8 - Débutant]
+Question: Welke burger is de vrouw van prins William, hertog van Cambridge ?
+A > Catherine Middleton *
+B > Catherine Ceylac
+C > Catherine Kintzler
+D > Catherine Tramel
+Anecdote: Sinds die dag draagt Catherine Middleton de titel van hertogin van Cambridge met het predikaat Koninklijke Hoogheid.
+
+[9 - Débutant]
+Question: Welke zanger vormde samen met Fred Chichin de groep Les Rita Mitsouko ?
+A > Catherine Ringer *
+B > Katherine Lara
+C > Catharina Hosmalin
+D > Catherine Dufour
+Anecdote: Tegelijkertijd zong Catherine Ringer ook in een duet met Marc Lavoine of voor filmmuziek.
+
+[10 - Débutant]
+Question: Welke actrice werd wereldberoemd in « The Mask of Zorro » ?
+A > Catherine Zeta-Jones *
+B > Katherine Jacob
+C > Catherine Arditi
+D > Catherine Deneuve
+Anecdote: In 2011 verklaarde Catherine Zeta-Jones dat ze manische depressie had, ook wel bipolaire stoornis genoemd.
+
+[11 - Confirmé]
+Question: Welke fictieve Catherine werd gespeeld door de Amerikaanse actrice Sharon Stone ?
+A > Catherine Tramell *
+B > Catharina Asaro
+C > Catherine Trautmann
+D > Catherine Nay
+Anecdote: Catherine Tramell is een fictief personage gecreëerd door Joe Eszterhas in Paul Verhoevens film « Basic Instinct » uit 1992.
+
+[12 - Confirmé]
+Question: Welke Franse actrice is de zus van Françoise Dorléac ?
+A > Catherine Deneuve *
+B > Catherine Arditi
+C > Catherine Jacob
+D > Catherine Frot
+Anecdote: Catherine Deneuve was de muze van grote regisseurs als Jacques Demy, François Truffaut of André Téchiné.
+
+[13 - Confirmé]
+Question: Wie speelde een personage geïnspireerd door Liliane Bettencourt in het theater ?
+A > Catherine Arditi *
+B > Catherine Benguigui
+C > Catherine Langeais
+D > Catherine Jacob
+Anecdote: Catherine Arditi is de dochter van de schilder Georges Arditi en de zus van acteurs Pierre Arditi, Danièle Arditi en Rachel Arditi.
+
+[14 - Confirmé]
+Question: Wie speelde de bebrilde dokter in de comedyserie « H » ?
+A > Catherine Benguigui *
+B > Catherine Ceylac
+C > Catherine Frot
+D > Catherine Hiegel
+Anecdote: Catherine Benguigui nam deel aan twee afleveringen van de Camera Café-serie op M6 : « Marylin and Madonna » en « La nièce d'Annie ».
+
+[15 - Confirmé]
+Question: Welke filmmaker werd het slachtoffer van fraude door Christophe Rocancourt ?
+A > Catherine Breillat *
+B > Catherine Hosmalin
+C > Catherine Lachens
+D > Catherine Langeais
+Anecdote: Door gebruik te maken van zijn handicap en zijn zwakte zou Rocancourt hem cheques van meer dan 850.000 euro hebben afgenomen.
+
+[16 - Confirmé]
+Question: Welke hertogin werd van 1547 tot 1559 koningin van Frankrijk ?
+A > Catherine de Médicis *
+B > Catherine d'Anjou
+C > Catherine de Bavière
+D > Catharina van Navarra
+Anecdote: Ze is ook de moeder van de koningen François II, Charles IX, Henri III, Queens Elisabeth en Queen Margot.
+
+[17 - Confirmé]
+Question: Wie viel op vanwege haar rol als zangeres die vals zingt in « Marguerite » ?
+A > Catherine Frot *
+B > Katherine Jacob
+C > Catherine Deneuve
+D > Catharina Lachens
+Anecdote: Na zes eerdere nominaties in deze grote categorie won ze voor deze rol de César voor beste actrice.
+
+[18 - Confirmé]
+Question: Wie ontving de César voor de beste vrouwelijke hoop voor « Het leven is een lange, stille rivier » ?
+A > Katherine Jacob *
+B > Catherine Frot
+C > Catherine Nay
+D > Catherine Deneuve
+Anecdote: Ze werd vervolgens drie keer genomineerd voor de Césars voor « Tatie Danielle » in 1991, « Merci la vie » in 1992 en « Nine months » in 1995.
+
+[19 - Confirmé]
+Question: Welke Franse journaliste en gelegenheidsschilder signeert haar CathMath-schilderijen ?
+A > Catharina Matausch *
+B > Catherine Trautman
+C > Catherine Dufour
+D > Catharina Coquio
+Anecdote: In april 1987 trad Catherine Matausch toe tot de nationale redactie van FR3 als presentator van televisienieuws.
+
+[20 - Confirmé]
+Question: Wie publiceerde de roman « The Easy Man », verboden voor kinderen onder de 18 ?
+A > Catharina Breillat *
+B > Catharina Hiegel
+C > Catherine Benguigui
+D > Catherine Laborde
+Anecdote: De filmmaker onthulde in juli 2009 het slachtoffer te zijn van oplichting door Christophe Rocancourt.
+
+[21 - Expert]
+Question: Welke Catherine was 33 jaar lid van de Comédie-Française ?
+A > Catharina Hiegel *
+B > Catharina Breillat
+C > Catherine Arditi
+D > Catherine Allegret
+Anecdote: Haar optreden in de film « Life is a Long Quiet River » van Étienne Chatiliez, uitgebracht in 1988, maakte haar populair.
+
+[22 - Expert]
+Question: Wie verzorgde de shows van Charlotte de Turckheim in 2004 en 2007 ?
+A > Catharina Hosmalin *
+B > Catherine Dufour
+C > Catherine Kintzler
+D > Catherine Nay
+Anecdote: Catherine Hosmalin kreeg een van haar belangrijkste rollen in de serie « Maison close » die werd uitgezonden van 2010 tot 2013.
+
+[23 - Expert]
+Question: Wie was al partner in de stad en op het podium van Laurent Terzieff ?
+A > Catharina Lachens *
+B > Katherine Jacob
+C > Catherine Benguigui
+D > Catherine Arditi
+Anecdote: Degene die Dali zijn lezende leeuw graag noemde, is ook een beeldhouwer, onder auspiciën van Noor Zade Brener.
+
+[24 - Expert]
+Question: Aan wie schreef François Mitterrand meer dan 300 brieven en gedichten ?
+A > Catharina Langeais *
+B > Catherine Deneuve
+C > Catharina Asaro
+D > Catharina Barma
+Anecdote: François Mitterrand trouwt echter in oktober 1944 met Danielle Gouze, ontmoet binnen een netwerk van het verzet.
+
+[25 - Expert]
+Question: Welke politieke columnist woonde lange tijd bij Albin Chalandon ?
+A > Catherine Nay *
+B > Catharina Asaro
+C > Catharina Coquio
+D > Catherine Kintzler
+Anecdote: Sinds 2011 maakt ze deel uit van de show \u003cI\u003eEr zijn geen twee zoals Her\u003c/I\u003e gepresenteerd door Marion Ruggieri op Europe 1.
+
+[26 - Expert]
+Question: Welke Franse politicus werd in 1951 in Straatsburg geboren ?
+A > Catherine Trautman *
+B > Catharina Hosmalin
+C > Catharina Hiegel
+D > Catharina Matausch
+Anecdote: Catherine Trautmann was de eerste president van het Institute of Cities voordat ze plaats maakte voor Edmond Hervé.
+
+[27 - Expert]
+Question: Welke Amerikaanse romanschrijver won de Nebula Prize voor « Quantum Rose » ?
+A > Catharina Asaro *
+B > Catherine Dufour
+C > Catharina Coquio
+D > Catherine Nay
+Anecdote: Ze is getrouwd met een astrofysicus en geeft naast haar schrijfwerk ook wiskunde, natuurkunde en scheikunde.
+
+[28 - Expert]
+Question: Welke computeringenieur is columnist voor Le Monde Diplomatique ?
+A > Catherine Dufour *
+B > Catharina Asaro
+C > Catharina Hiegel
+D > Catharina Coquio
+Anecdote: Samen met andere sciencefictionschrijvers, waaronder Norbert Merjagnan en Alain Damasio, richtte ze het Zanzibar-collectief op.
+
+[29 - Expert]
+Question: Welke Catherine is hoogleraar vergelijkende literatuurwetenschap aan de universiteit van Diderot in Parijs ?
+A > Catharina Coquio *
+B > Catherine Kintzler
+C > Catherine Dufour
+D > Catherine Ceylac
+Anecdote: De werken van Catherine Coquio, beïnvloed door de Duitse kritische theorie en kritische filologie, richten zich op Baudelaire.
+
+[30 - Expert]
+Question: Welke Franse filosoof is specialist in esthetiek en secularisme ?
+A > Catherine Kintzler *
+B > Catharina Asaro
+C > Catherine Trautman
+D > Catharina Coquio
+Anecdote: Agregatie in de filosofie, staatsdoctor in de filosofie, Catherine Kintzler is emeritus hoogleraar aan de Universiteit van Lille III.
+
+* = Bonne réponse

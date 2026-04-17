@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Club des 27
+** [ Jeunes superstars disparues ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle chanteuse a inspiré plusieurs stylistes avec ses tatouages et son eye-liner ?
+A > Amy Winehouse *
+B > Joan Osborne
+C > Linda Ronstadt
+D > Norah Jones
+Anecdote: Amy Winehouse a connu dès 2007 des problèmes de dépression, de toxicomanie, d'alcoolisme, et de boulimie.
+
+[2 - Débutant]
+Question: Quel guitariste légendaire a commencé à enregistrer deux ans avant sa mort ?
+A > Robert Johnson *
+B > Junior Watson
+C > Robert Cray
+D > Matt Murphy
+Anecdote: Grande source d'inspiration pour de nombreux artistes, Robert Johnson a été classé cinquième meilleur guitariste de tous les temps.
+
+[3 - Débutant]
+Question: Quel fondateur des Rolling Stones a joué pour le groupe de 1962 à 1969 ?
+A > Brian Jones *
+B > Steve Winwood
+C > Neil Hannon
+D > Chris Corner
+Anecdote: Guitariste et harmoniciste, Brian Jones maîtrisait de nombreux instruments notamment à partir de l'album de 1966 « Aftermath ».
+
+[4 - Débutant]
+Question: Quel artiste noir a proposé une approche révolutionnaire de la guitare électrique ?
+A > Jimi Hendrix *
+B > Luke Jordan
+C > B. B. King
+D > Popa Chubby
+Anecdote: Hendrix avait la particularité d'être un guitariste gaucher et de souvent jouer sur une guitare de droitier, jouant donc à l'envers.
+
+[5 - Débutant]
+Question: Quelle chanteuse était surnommée la « Mama Cosmique » ou encore « Pearl » ?
+A > Janis Joplin *
+B > Rory Block
+C > Demi Evans
+D > Barbara Lynn
+Anecdote: Janis Joplin a marqué les esprits par ses performances vocales et sa présence scénique électrique pour ses nombreux fans.
+
+[6 - Débutant]
+Question: Quel sex-symbol provocant et excessif est devenu une véritable idole du rock ?
+A > Jim Morrison *
+B > Ben Harper
+C > Jackson Browne
+D > Ry Cooder
+Anecdote: Attiré par le chamanisme, on lui attribue une réputation de poète maudit que sa mort prématurée a transformé en légende.
+
+[7 - Débutant]
+Question: Quel artiste a formé le groupe Nirvana en 1987 avec Krist Novoselic ?
+A > Kurt Cobain *
+B > Dan Peters
+C > Buzz Osborne
+D > Dave Grohl
+Anecdote: Le 8 avril 1994, il sera retrouvé mort dans sa maison à Seattle, s'étant suicidé d'une balle dans la tête trois jours plus tôt.
+
+[8 - Débutant]
+Question: Quel rappeur mort à 27 ans était un ami et proche collaborateur de Tupac Shakur ?
+A > Stretch *
+B > Bink
+C > Nottz
+D > Rakim
+Anecdote: Leur amitié va toutefois rapidement se dégrader lorsqu'il apprend que Stretch collabore encore avec The Notorious BIG.
+
+[9 - Débutant]
+Question: Quel bassiste du groupe The Stooges est mort d'un oedème aigu du poumon ?
+A > Dave Alexander *
+B > Jim Messina
+C > Chris Chaney
+D > Tony Sales
+Anecdote: Dave Alexander sera bassiste du groupe sur leurs deux premiers albums, avant de s'en faire exclure en 1970 pour alcoolisme.
+
+[10 - Débutant]
+Question: Quel DJ français était l'un des membres fondateurs du fanzine eDEN ?
+A > Tom Bouthier *
+B > Claude Challe
+C > Greg Parys
+D > Frank Savannah
+Anecdote: Pilier de la nuit parisienne, il multipliera les résidences dans les clubs de la capitale (La Luna, Le Queen, Le Boccacio).
+
+[11 - Confirmé]
+Question: Quel chanteur de reggae jamaïcain est mort à 27 ans dans un accident de voiture ?
+A > Jacob Miller *
+B > Peter Broggs
+C > Stranger Cole
+D > Tony Rebel
+Anecdote: Jacob Miller a connu le succès en 1974 grâce à « Keep on Knocking », une nouvelle version de « Love is the Message ».
+
+[12 - Confirmé]
+Question: Quel guitariste de talent fut l'un des membres du groupe Minutemen ?
+A > D. Boon *
+B > Marc Ford
+C > Al Jardine
+D > Dave Sabo
+Anecdote: Le magazine Rolling Stone a classé le compositeur américain Dennes Dale Boon 89e meilleur guitariste de tous les temps.
+
+[13 - Confirmé]
+Question: Quelle chanteuse américaine a été étranglée en sortant de chez une amie ?
+A > Mia Zapata *
+B > Candice Night
+C > Brix Smith
+D > Joy Villa
+Anecdote: Dix ans après sa mort, les progrès de la science ont permis de trouver le coupable : Jesus Mezquia, un Floridien de 48 ans.
+
+[14 - Confirmé]
+Question: Quelle bassiste de rock fut découverte morte deux mois après Kurt Cobain ?
+A > Kristen Pfaff *
+B > Michelle Mae
+C > Nicole Fiorentino
+D > Lori Black
+Anecdote: Autodidacte, ayant étudié le piano et le violoncelle durant sa jeunesse, Kristen Pfaff a appris d'elle-même à jouer de la basse.
+
+[15 - Confirmé]
+Question: Quel cousin du rappeur Chief Keef a rejoint le club des 27 le 19 janvier 2018 ?
+A > Fredo Santana *
+B > Nick Cannon
+C > Jarren Benton
+D > Dudley Perkins
+Anecdote: Fredo Santana était issu du label Glory Boyz Entertainment, un label regroupant déjà des noms connus du hip-hop américain.
+
+[16 - Confirmé]
+Question: Qui est entré directement au Top 40 avec son single « Guess Who » ?
+A > Jesse Belvin *
+B > Lee Moses
+C > Jerry Butler
+D > Piano Red
+Anecdote: Le style de Jesse Belvin, influencé par Nat King Cole et Billy Eckstine, devint un modèle pour Sam Cooke et d'autres.
+
+[17 - Confirmé]
+Question: Quel musicien est intimement lié au début du théâtre franco-ontarien ?
+A > André Paiement *
+B > François Paré
+C > Georges Bugnet
+D > Maurice Henrie
+Anecdote: Membre du groupe musical CANO, il a écrit plusieurs pièces de théâtre, dont « La vie et les temps de Médéric Boileau ».
+
+[18 - Confirmé]
+Question: Quelle chanteuse yéyé a connu le succès avec « Et quelque chose me dit » ?
+A > Ria Bartok *
+B > Marcia Ball
+C > Nikka Costa
+D > Billie Holiday
+Anecdote: Ria Bartok, qui a donné son dernier concert en France le 13 mai 1967, décèdera subitement en 1970 dans un incendie.
+
+[19 - Confirmé]
+Question: Quel musicien était surnommé le hibou aveugle en raison de sa très mauvaise vue ?
+A > Alan Wilson *
+B > Jerry McCain
+C > James Cotton
+D > Sonny Terry
+Anecdote: En novembre 1965, il a fondé avec son ami le chanteur Bob Hite le groupe de blues-rock Canned Heat en hommage à Tommy Johnson.
+
+[20 - Confirmé]
+Question: Quel artiste a été trouvé mort par hémorragie digestive dans sa maison de Californie ?
+A > Ron McKernan *
+B > David Bryan
+C > Korey Cooper
+D > Nicky Hopkins
+Anecdote: Il a assuré dans Grateful Dead les rôles de chanteur, d'harmonica, d'organiste, de percussionniste et parfois de guitariste.
+
+[21 - Expert]
+Question: Quel membre du groupe Badfinger a mis fin à ses jours le 24 avril 1975 ?
+A > Pete Ham *
+B > Roy Lynes
+C > Eddy Grant
+D > Chris Rainbow
+Anecdote: Le succès du groupe The Iveys, rebaptisé Badfinger, viendra avec une composition de Paul McCartney, « Come and Get It ».
+
+[22 - Expert]
+Question: À qui Ken Hensley a-t-il demandé de rejoindre le groupe Uriah Heep ?
+A > Gary Thain *
+B > Kim Gordon
+C > John Carney
+D > Roland Wolf
+Anecdote: En 1974, Gary Thain souffrira d'une sévère électrocution et de brûlures, le groupe devant annuler le reste de sa tournée.
+
+[23 - Expert]
+Question: Quel batteur du groupe Echo and the Bunnymen s'est tué en moto en 1989 ?
+A > Pete de Freitas *
+B > Phillip Tomanov
+C > Keef Hartley
+D > Terry Cox
+Anecdote: En 1979, il devient le batteur du groupe mais le quitte en 1985 pour tenter de fonder un nouveau groupe à La Nouvelle-Orléans.
+
+[24 - Expert]
+Question: Quelle compositrice allemande a chanté en français, anglais, russe et hébreu ?
+A > Alexandra *
+B > Cassandra
+C > Francesca
+D > Loretta
+Anecdote: Le 31 juillet 1969, elle est tuée sur le coup dans un accident automobile alors qu'elle conduisait avec sa mère et son fils.
+
+[25 - Expert]
+Question: Quel saxophoniste fut un représentant du jazz West Coast dans les années 1950 ?
+A > Bob Gordon *
+B > Alvin Tyler
+C > Ronnie Cuber
+D > Nick Brignola
+Anecdote: Il a participé à de nombreux enregistrements avec Bob Enevoldsen, Herbie Harper, Bud Shank, Marty Paich et Harry Babasin.
+
+[26 - Expert]
+Question: Quel guitariste écossais fut tué sur scène par électrocution en 1972 ?
+A > Leslie Harvey *
+B > Robin Simon
+C > Dick Gaughan
+D > Tony Bowers
+Anecdote: Dans les années 1960, Alan Price lui a demandé de rejoindre The Animals, mais Harvey choisit de rester avec son frère Alex.
+
+[27 - Expert]
+Question: Qui fut un pionnier de l'intégration de la musique populaire brésilienne ?
+A > Alexandre Levy *
+B > Sergio Mendes
+C > Marcos Valle
+D > Arnaldo Jabor
+Anecdote: Alexandre Levy est un compositeur brésilien, pianiste et chef d'orchestre qui possède aujourd'hui un prestigieux prix à son nom.
+
+[28 - Expert]
+Question: Quel compositeur tchèque est mort des suites d'une fièvre typhoïde ?
+A > Josef Slavik *
+B > Leopold Jansa
+C > Franz Benda
+D > Hans Sitt
+Anecdote: Chopin dira de lui dans une lettre à ses parents : « Il prive le public de la parole et met les larmes aux yeux ».
+
+[29 - Expert]
+Question: Quel compositeur brésilien était pourtant paralysé de naissance ?
+A > Marco Aurelio Yano *
+B > Almeida Prado
+C > Jorge Antunes
+D > Gilberto Mendes
+Anecdote: Son oeuvre la plus connue est son concerto pour hautbois composé en 1991 mais inachevée suite à une tumeur au cerveau.
+
+[30 - Expert]
+Question: Qui est considéré comme le plus important des musiciens de Guinée-Bissau ?
+A > José Carlos Schwarz *
+B > Vasco Cabral
+C > Amilcar Cabral
+D > Odete Semedo
+Anecdote: Après l'indépendance, José Carlos Schwarz est devenu directeur de département des arts et de la culture de Guinée-Bissau.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which singer has inspired several stylists with her tattoos and her eyeliner ?
+A > Amy Winehouse *
+B > Joan Osborne
+C > Linda Ronstadt
+D > norah jones
+Anecdote: Amy Winehouse experienced problems of depression, drug addiction, alcoholism, and bulimia since 2007.
+
+[2 - Débutant]
+Question: Which legendary guitarist started recording two years before his death ?
+A > Robert Johnson *
+B > Junior Watson
+C > Robert Cray
+D > matt murphy
+Anecdote: A great source of inspiration for many artists, Robert Johnson was ranked the fifth best guitarist of all time.
+
+[3 - Débutant]
+Question: Which Rolling Stones founder played for the band from 1962 to 1969 ?
+A > Brian Jones *
+B > Steve Winwood
+C > Neil Hannon
+D > Chris Corner
+Anecdote: Guitarist and harmonica player, Brian Jones mastered many instruments, notably from the 1966 album « Aftermath ».
+
+[4 - Débutant]
+Question: Which black artist came up with a revolutionary take on the electric guitar ?
+A > Jimi Hendrix *
+B > luke jordan
+C > B.B. King
+D > Popa Chubby
+Anecdote: Hendrix had the distinction of being a left-handed guitarist and often playing on a right-handed guitar, thus playing upside down.
+
+[5 - Débutant]
+Question: Which singer was nicknamed the Cosmic Mama or even Pearl ?
+A > Janis Joplin *
+B > Rory Block
+C > Demi Evans
+D > Barbara Lynn
+Anecdote: Janis Joplin made an impression with her vocal performances and electric stage presence for her many fans.
+
+[6 - Débutant]
+Question: What provocative and excessive sex symbol became a true rock idol ?
+A > Jim Morrison *
+B > Ben Harper
+C > Jackson Brown
+D > Ry Cooder
+Anecdote: Drawn to shamanism, he is credited with a reputation as a cursed poet that his untimely death turned into legend.
+
+[7 - Débutant]
+Question: Which artist formed the group Nirvana in 1987 with Krist Novoselic ?
+A > Kurt Cobain *
+B > Dan Peters
+C > Buzz Osborne
+D > Dave Grohl
+Anecdote: On April 8, 1994, he was found dead in his Seattle home, having committed suicide by a bullet to the head three days earlier.
+
+[8 - Débutant]
+Question: Which rapper who died at 27 was a friend and close collaborator of Tupac Shakur ?
+A > Stretch *
+B > bink
+C > Notz
+D > Rahim
+Anecdote: Their friendship, however, will quickly deteriorate when he learns that Stretch is still collaborating with The Notorious BIG.
+
+[9 - Débutant]
+Question: Which bassist from The Stooges died of acute pulmonary edema ?
+A > dave alexander *
+B > Jim Messina
+C > Chris Chaney
+D > Tony Sales
+Anecdote: Dave Alexander will be the band's bassist on their first two albums, before being expelled in 1970 for alcoholism.
+
+[10 - Débutant]
+Question: Which French DJ was one of the founding members of the eDEN fanzine ?
+A > Tom Bouthier *
+B > Claude Challé
+C > Greg Parys
+D > Frank Savannah
+Anecdote: Pillar of the Parisian night, he will multiply residences in the clubs of the capital (La Luna, Le Queen, Le Boccacio).
+
+[11 - Confirmé]
+Question: Which Jamaican reggae singer died at age 27 in a car accident ?
+A > Jacob Miller *
+B > Peter Broggs
+C > Stranger Cole
+D > Tony Rebel
+Anecdote: Jacob Miller found success in 1974 with « Keep on Knocking », a new version of « Love is the Message ».
+
+[12 - Confirmé]
+Question: Which talented guitarist was one of the members of the band Minutemen ?
+A > D.Boon *
+B > Mark Ford
+C > Al Jardine
+D > Dave Sabo
+Anecdote: Rolling Stone magazine ranked American composer Dennes Dale Boon the 89th best guitarist of all time.
+
+[13 - Confirmé]
+Question: Which American singer was strangled leaving a friend's house ?
+A > Mia Zapata *
+B > Candice Night
+C > Brix Smith
+D > Joy Villa
+Anecdote: Ten years after his death, advances in science have found the culprit : Jesus Mezquia, a 48-year-old Floridian.
+
+[14 - Confirmé]
+Question: Which rock bassist was found dead two months after Kurt Cobain ?
+A > Kristen Pfaff *
+B > Michelle Mae
+C > Nicole Fiorentino
+D > Lori Black
+Anecdote: Self-taught, having studied the piano and the cello during her youth, Kristen Pfaff taught herself to play the bass.
+
+[15 - Confirmé]
+Question: Which cousin of rapper Chief Keef joined the 27 club on January 19, 2018 ?
+A > Fredo Santana *
+B > Nick Cannon
+C > Jarren Benton
+D > Dudley Perkins
+Anecdote: Fredo Santana was from the Glory Boyz Entertainment label, a label that already brought together well-known names in American hip-hop.
+
+[16 - Confirmé]
+Question: Who went straight to the Top 40 with their single « Guess Who » ?
+A > Jesse Belvin *
+B > Lee Moses
+C > Jerry Butler
+D > Piano Red
+Anecdote: Jesse Belvin's style, influenced by Nat King Cole and Billy Eckstine, became a model for Sam Cooke and others.
+
+[17 - Confirmé]
+Question: Which musician is intimately linked to the beginnings of Franco-Ontarian theatre ?
+A > André Paiement *
+B > François Paré
+C > Georges Bugnet
+D > Maurice Henrie
+Anecdote: A member of the musical group CANO, he has written several plays, including « La vie et les temps de Médéric Boileau ».
+
+[18 - Confirmé]
+Question: Which yéyé singer had success with « Et quelque chose me dit » ?
+A > Ria Bartok *
+B > Marcia Ball
+C > Nikka Costa
+D > Billie Holiday
+Anecdote: Ria Bartok, who gave her last concert in France on May 13, 1967, died suddenly in 1970 in a fire.
+
+[19 - Confirmé]
+Question: Which musician was nicknamed the blind owl because of his very poor eyesight ?
+A > Alan Wilson *
+B > Jerry McCain
+C > James Cotton
+D > Sonny Terry
+Anecdote: In November 1965, he founded the blues-rock group Canned Heat in tribute to Tommy Johnson with his friend singer Bob Hite.
+
+[20 - Confirmé]
+Question: Which artist was found dead of gastrointestinal bleeding in his California home ?
+A > Ron McKernan *
+B > David Bryan
+C > Korey Cooper
+D > Nicky Hopkins
+Anecdote: He assured in Grateful Dead the roles of singer, harmonica, organist, percussionist and sometimes guitarist.
+
+[21 - Expert]
+Question: Which Badfinger band member took his own life on April 24, 1975 ?
+A > Pete Ham *
+B > Roy Lynes
+C > Eddy Grant
+D > Chris Rainbow
+Anecdote: The success of the group The Iveys, renamed Badfinger, will come with a composition by Paul McCartney, « Come and Get It ».
+
+[22 - Expert]
+Question: Who did Ken Hensley ask to join the Uriah Heep band ?
+A > Gary Thain *
+B > Kim Gordon
+C > John Carney
+D > Roland Wolf
+Anecdote: In 1974, Gary Thain will suffer from a severe electrocution and burns, the group having to cancel the remainder of its tour.
+
+[23 - Expert]
+Question: Which Echo and the Bunnymen drummer was killed on a motorcycle in 1989 ?
+A > Pete deFreitas *
+B > Phillip Tomanov
+C > Keef Hartley
+D > Terry Cox
+Anecdote: In 1979, he became the band's drummer but left in 1985 to try to found a new band in New Orleans.
+
+[24 - Expert]
+Question: Which German composer sang in French, English, Russian and Hebrew ?
+A > Alexandra *
+B > Cassandra
+C > Francesca
+D > Loretta
+Anecdote: On July 31, 1969, she was killed instantly in an automobile accident while driving with her mother and son.
+
+[25 - Expert]
+Question: Which saxophonist was a representative of West Coast jazz in the 1950s ?
+A > Bob Gordon *
+B > Alvin Tyler
+C > Ronnie Cuber
+D > Nick Brignola
+Anecdote: He has participated in numerous recordings with Bob Enevoldsen, Herbie Harper, Bud Shank, Marty Paich and Harry Babasin.
+
+[26 - Expert]
+Question: Which Scottish guitarist was electrocuted on stage in 1972 ?
+A > Leslie Harvey *
+B > Robin Simon
+C > Dick Gaughan
+D > Tony Bowers
+Anecdote: In the 1960s, Alan Price asked him to join The Animals, but Harvey opted to stay with his brother Alex.
+
+[27 - Expert]
+Question: Who was a pioneer in the integration of Brazilian popular music ?
+A > Alexander Levy *
+B > Sergio Mendes
+C > Marcos Vallé
+D > Arnaldo Jabor
+Anecdote: Alexandre Levy is a Brazilian composer, pianist and conductor who today has a prestigious prize in his name.
+
+[28 - Expert]
+Question: Which Czech composer died of typhoid fever ?
+A > Josef Slavik *
+B > Leopold Jansa
+C > Franz Benda
+D > Hans Sitt
+Anecdote: Chopin will say of him in a letter to his parents : « He deprives the public of speech and brings tears to their eyes ».
+
+[29 - Expert]
+Question: Which Brazilian composer was paralyzed from birth ?
+A > Marco Aurelio Yano *
+B > Almeida Prado
+C > Jorge Antunes
+D > Gilberto Mendes
+Anecdote: His best known work is his oboe concerto composed in 1991 but unfinished due to a brain tumour.
+
+[30 - Expert]
+Question: Who is considered the most important of Guinea-Bissau's musicians ?
+A > Jose Carlos Schwarz *
+B > Vasco Cabral
+C > Amilcar Cabral
+D > Odete Semedo
+Anecdote: After independence, José Carlos Schwarz became director of the arts and culture department of Guinea-Bissau.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Sängerin hat mehrere Stylisten mit ihren Tattoos und ihrem Eyeliner inspiriert ?
+A > Amy Winehouse *
+B > Joan Osborne
+C > Linda Ronstadt
+D > norah jones
+Anecdote: Amy Winehouse litt seit 2007 an Depressionen, Drogenabhängigkeit, Alkoholismus und Bulimie.
+
+[2 - Débutant]
+Question: Welcher legendäre Gitarrist begann zwei Jahre vor seinem Tod mit der Aufnahme ?
+A > Robert Johnson *
+B > Junior Watson
+C > Robert Cray
+D > matt murphy
+Anecdote: Robert Johnson war eine große Inspirationsquelle für viele Künstler und wurde zum fünftbesten Gitarristen aller Zeiten gewählt.
+
+[3 - Débutant]
+Question: Welcher Rolling-Stones-Gründer spielte von 1962 bis 1969 für die Band ?
+A > Brian Jones *
+B > Steve Winwood
+C > Neil Hannon
+D > Chris-Ecke
+Anecdote: Gitarrist und Mundharmonikaspieler Brian Jones beherrschte viele Instrumente, insbesondere vom 1966er Album « Aftermath ».
+
+[4 - Débutant]
+Question: Welcher schwarze Künstler hatte eine revolutionäre Version der E-Gitarre ?
+A > Jimi Hendrix *
+B > Lukas Jordan
+C > B. B. König
+D > Popa mollig
+Anecdote: Hendrix hatte die Auszeichnung, ein linkshändiger Gitarrist zu sein und oft auf einer rechtshändigen Gitarre zu spielen, also auf dem Kopf zu spielen.
+
+[5 - Débutant]
+Question: Welche Sängerin wurde Cosmic Mama oder sogar Pearl genannt ?
+A > Janis Joplin *
+B > Rory-Block
+C > Demi Evans
+D > Barbara Lynn
+Anecdote: Janis Joplin beeindruckte ihre vielen Fans mit ihren Gesangsdarbietungen und ihrer elektrisierenden Bühnenpräsenz.
+
+[6 - Débutant]
+Question: Welches provokative und exzessive Sexsymbol wurde zu einem wahren Rock-Idol ?
+A > Jim Morrison *
+B > Ben Harper
+C > Jackson Brown
+D > Ry Cooder
+Anecdote: Vom Schamanismus angezogen, wird ihm der Ruf eines verfluchten Dichters zugeschrieben, dessen früher Tod zur Legende wurde.
+
+[7 - Débutant]
+Question: Welcher Künstler gründete 1987 mit Krist Novoselic die Gruppe Nirvana ?
+A > Kurt Cobain *
+B > Dan Peters
+C > Summen Osborne
+D > Dave Grohl
+Anecdote: Am 8. April 1994 wurde er tot in seinem Haus in Seattle aufgefunden, nachdem er drei Tage zuvor durch eine Kugel in den Kopf Selbstmord begangen hatte.
+
+[8 - Débutant]
+Question: Welcher Rapper, der mit 27 starb, war ein Freund und enger Mitarbeiter von Tupac Shakur ?
+A > Strecken *
+B > bink
+C > Notz
+D > Rahim
+Anecdote: Ihre Freundschaft wird sich jedoch schnell verschlechtern, als er erfährt, dass Stretch immer noch mit The Notorious BIG zusammenarbeitet.
+
+[9 - Débutant]
+Question: Welcher Bassist von The Stooges starb an akutem Lungenödem ?
+A > dave alexander *
+B > Jim Messina
+C > Chris Chaney
+D > Toni Vertrieb
+Anecdote: Dave Alexander wird der Bassist der Band auf ihren ersten beiden Alben sein, bevor er 1970 wegen Alkoholismus ausgewiesen wird.
+
+[10 - Débutant]
+Question: Welcher französische DJ war eines der Gründungsmitglieder des eDEN-Fanzines ?
+A > Tom Bouthier *
+B > Claude Challe
+C > Greg Parys
+D > Frank Savannah
+Anecdote: Als Säule der Pariser Nacht wird er Residenzen in den Clubs der Hauptstadt vervielfachen (La Luna, Le Queen, Le Boccacio).
+
+[11 - Confirmé]
+Question: Welcher jamaikanische Reggae-Sänger starb im Alter von 27 Jahren bei einem Autounfall ?
+A > Jacob Miller *
+B > Peter Broggs
+C > Stranger Cole
+D > Tony Rebel
+Anecdote: Jacob Miller hatte 1974 Erfolg mit « Keep on Knocking », einer neuen Version von « Love is the Message ».
+
+[12 - Confirmé]
+Question: Welcher talentierte Gitarrist war eines der Mitglieder der Band Minutemen ?
+A > D. Segen *
+B > Mark Ford
+C > Al-Jardine
+D > David Sabo
+Anecdote: Das Magazin Rolling Stone stufte den amerikanischen Komponisten Dennes Dale Boon auf Platz 89 der besten Gitarristen aller Zeiten ein.
+
+[13 - Confirmé]
+Question: Welcher amerikanische Sänger wurde erdrosselt, als er das Haus eines Freundes verließ ?
+A > Mia Zapata *
+B > Candice Night
+C > Brix Smith
+D > Joy Villa
+Anecdote: Zehn Jahre nach seinem Tod haben Fortschritte in der Wissenschaft den Schuldigen gefunden : Jesus Mezquia, ein 48-jähriger Floridianer.
+
+[14 - Confirmé]
+Question: Welcher Rockbassist wurde zwei Monate nach Kurt Cobain tot aufgefunden ?
+A > Kristen Pfaff *
+B > Michelle Mae
+C > Nicole Fiorentino
+D > Lori Black
+Anecdote: Als Autodidaktin, die in ihrer Jugend Klavier und Cello studierte, brachte sich Kristen Pfaff das Bassspielen selbst bei.
+
+[15 - Confirmé]
+Question: Welcher Cousin von Rapper Chief Keef ist am 19. Januar 2018 dem 27 Club beigetreten ?
+A > Fredo Santana *
+B > Nick Cannon
+C > Jarren Benton
+D > Dudley Perkins
+Anecdote: Fredo Santana war vom Label Glory Boyz Entertainment, einem Label, das bereits bekannte Namen des amerikanischen Hip-Hop vereinte.
+
+[16 - Confirmé]
+Question: Wer schaffte es mit seiner Single « Guess Who » direkt in die Top 40 ?
+A > Jesse Belvin *
+B > Lee Moses
+C > Jerry Butler
+D > Piano Red
+Anecdote: Jesse Belvins Stil, beeinflusst von Nat King Cole und Billy Eckstine, wurde zum Vorbild für Sam Cooke und andere.
+
+[17 - Confirmé]
+Question: Welcher Musiker ist eng mit den Anfängen des franko-ontarischen Theaters verbunden ?
+A > André Paiement *
+B > François Paré
+C > Georges Bugnet
+D > Maurice Henrie
+Anecdote: Als Mitglied der Musikgruppe CANO hat er mehrere Theaterstücke geschrieben, darunter « La vie et les temps de Médéric Boileau ».
+
+[18 - Confirmé]
+Question: Welcher Yéyé-Sänger hatte Erfolg mit « Et quelque chose me dit » ?
+A > Ria Bartök *
+B > Marcia Ball
+C > Nikka Costa
+D > Billie Holiday
+Anecdote: Ria Bartok, die am 13. Mai 1967 ihr letztes Konzert in Frankreich gab, starb 1970 plötzlich bei einem Brand.
+
+[19 - Confirmé]
+Question: Welcher Musiker wurde wegen seines sehr schlechten Sehvermögens die blinde Eule genannt ?
+A > Alan Wilson *
+B > Jerry McCain
+C > James Cotton
+D > Sonny Terry
+Anecdote: Im November 1965 gründete er mit seinem befreundeten Sänger Bob Hite die Bluesrock-Gruppe Canned Heat zu Ehren von Tommy Johnson.
+
+[20 - Confirmé]
+Question: Welcher Künstler wurde in seinem kalifornischen Haus an Magen-Darm-Blutungen tot aufgefunden ?
+A > Ron McKernan *
+B > David Bryan
+C > Korey Cooper
+D > Nicky Hopkins
+Anecdote: Er sicherte sich in Grateful Dead die Rollen des Sängers, der Mundharmonika, des Organisten, des Schlagzeugers und manchmal des Gitarristen.
+
+[21 - Expert]
+Question: Welches Badfinger-Bandmitglied nahm sich am 24. April 1975 das Leben ?
+A > Pete Ham *
+B > Roy Lynes
+C > Eddy Grant
+D > Chris Rainbow
+Anecdote: Der Erfolg der Gruppe The Iveys, umbenannt in Badfinger, kommt mit einer Komposition von Paul McCartney, « Come and Get It ».
+
+[22 - Expert]
+Question: Wen hat Ken Hensley gebeten, der Uriah Heep Band beizutreten ?
+A > Gary Thain *
+B > Kim Gordon
+C > John Carney
+D > Roland Wolf
+Anecdote: 1974 wird Gary Thain einen schweren Stromschlag und Verbrennungen erleiden, die Gruppe muss den Rest ihrer Tournee absagen.
+
+[23 - Expert]
+Question: Welcher Schlagzeuger von Echo and the Bunnymen wurde 1989 auf einem Motorrad getötet ?
+A > Peter de Freitas *
+B > Phillip Tomanow
+C > Keef Hartley
+D > Terry Cox
+Anecdote: 1979 wurde er Schlagzeuger der Band, verließ sie aber 1985, um zu versuchen, in New Orleans eine neue Band zu gründen.
+
+[24 - Expert]
+Question: Welcher deutsche Komponist sang auf Französisch, Englisch, Russisch und Hebräisch ?
+A > Alexandra *
+B > Cassandra
+C > Francesca
+D > Loretta
+Anecdote: Am 31. Juli 1969 kam sie bei einem Autounfall beim Autofahren mit ihrer Mutter und ihrem Sohn sofort ums Leben.
+
+[25 - Expert]
+Question: Welcher Saxophonist war in den 1950er Jahren ein Vertreter des Westcoast-Jazz ?
+A > Bob Gordon *
+B > Alvin Tyler
+C > Ronnie Cuber
+D > Nick Brignola
+Anecdote: Er hat an zahlreichen Aufnahmen mit Bob Enevoldsen, Herbie Harper, Bud Shank, Marty Paich und Harry Babasin mitgewirkt.
+
+[26 - Expert]
+Question: Welcher schottische Gitarrist erlitt 1972 auf der Bühne einen Stromschlag ?
+A > Leslie Harvey *
+B > Robin Simon
+C > Dick Gaugan
+D > Tony Bowers
+Anecdote: In den 1960er Jahren bat ihn Alan Price, sich The Animals anzuschließen, aber Harvey entschied sich dafür, bei seinem Bruder Alex zu bleiben.
+
+[27 - Expert]
+Question: Wer war ein Pionier bei der Integration der brasilianischen Popmusik ?
+A > Alexander Levy *
+B > Sergio Mendes
+C > Marcos Valle
+D > Arnaldo Jabor
+Anecdote: Alexandre Levy ist ein brasilianischer Komponist, Pianist und Dirigent, der heute einen renommierten Preis in seinem Namen trägt.
+
+[28 - Expert]
+Question: Welcher tschechische Komponist starb an Typhus ?
+A > Josef Slavik *
+B > Leopold Jansa
+C > Franz Benda
+D > Hans Sitt
+Anecdote: Chopin wird in einem Brief an seine Eltern über ihn sagen : « Er entzieht der Öffentlichkeit die Sprache und bringt ihnen Tränen in die Augen ».
+
+[29 - Expert]
+Question: Welcher brasilianische Komponist war von Geburt an gelähmt ?
+A > Marco Aurelio Yano *
+B > Almeida Prado
+C > Jorge Antunes
+D > Gilberto Mendes
+Anecdote: Sein bekanntestes Werk ist sein 1991 komponiertes Oboenkonzert, das aufgrund eines Gehirntumors unvollendet blieb.
+
+[30 - Expert]
+Question: Wer gilt als der bedeutendste Musiker Guinea-Bissaus ?
+A > José Carlos Schwarz *
+B > Vasco Cabral
+C > Amilcar Cabral
+D > Odete Semedo
+Anecdote: Nach der Unabhängigkeit wurde José Carlos Schwarz Direktor des Kunst- und Kulturministeriums von Guinea-Bissau.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué cantante ha inspirado a varios estilistas con sus tatuajes y su delineado ?
+A > Amy Winehouse *
+B > joan osborne
+C > Linda Ronstadt
+D > norah jones
+Anecdote: Amy Winehouse experimentó problemas de depresión, drogadicción, alcoholismo y bulimia desde 2007.
+
+[2 - Débutant]
+Question: ¿Qué guitarrista legendario comenzó a grabar dos años antes de su muerte ?
+A > Roberto Johnson *
+B > Junior Watson
+C > Roberto Cray
+D > mate murphy
+Anecdote: Una gran fuente de inspiración para muchos artistas, Robert Johnson fue clasificado como el quinto mejor guitarrista de todos los tiempos.
+
+[3 - Débutant]
+Question: ¿Qué fundador de los Rolling Stones tocó para la banda de 1962 a 1969 ?
+A > Brian Jones *
+B > Steve Winwood
+C > Neil Hannon
+D > Rincón de Chris
+Anecdote: Guitarrista y armonicista, Brian Jones dominaba muchos instrumentos, especialmente del álbum de 1966 « Aftermath ».
+
+[4 - Débutant]
+Question: ¿A qué artista negro se le ocurrió una versión revolucionaria de la guitarra eléctrica ?
+A > jimi hendrix *
+B > lucas jordan
+C > BB King
+D > Popa gordita
+Anecdote: Hendrix tenía la distinción de ser un guitarrista zurdo y, a menudo, tocaba una guitarra para diestros, por lo que tocaba al revés.
+
+[5 - Débutant]
+Question: ¿Qué cantante fue apodada la Mamá Cósmica o incluso la Perla ?
+A > Janis Joplin *
+B > Bloque Rory
+C > Demi Evans
+D > Bárbara Lynn
+Anecdote: Janis Joplin impresionó con sus interpretaciones vocales y su presencia eléctrica en el escenario para sus muchos fanáticos.
+
+[6 - Débutant]
+Question: ¿Qué sex symbol provocador y desmedido se convirtió en un verdadero ídolo del rock ?
+A > Jim Morrison *
+B > Ben Harper
+C > marron jackson
+D > Cooder Ry
+Anecdote: Atraído por el chamanismo, se le atribuye una reputación de poeta maldito que su muerte prematura convirtió en leyenda.
+
+[7 - Débutant]
+Question: ¿Qué artista formó el grupo Nirvana en 1987 con Krist Novoselic ?
+A > Kurt Cobain *
+B > Dan Peters
+C > Zumbido Osborne
+D > David Grohl
+Anecdote: El 8 de abril de 1994 fue encontrado muerto en su casa de Seattle, habiéndose suicidado de un balazo en la cabeza tres días antes.
+
+[8 - Débutant]
+Question: ¿Qué rapero fallecido a los 27 años era amigo y colaborador cercano de Tupac Shakur ?
+A > Estirar *
+B > bink
+C > Notz
+D > Rahim
+Anecdote: Su amistad, sin embargo, se deteriorará rápidamente cuando se entera de que Stretch todavía colabora con The Notorious BIG.
+
+[9 - Débutant]
+Question: ¿Qué bajista de The Stooges murió de edema pulmonar agudo ?
+A > david alexander *
+B > Jim Mesina
+C > Chris Chaney
+D > Tony Ventas
+Anecdote: Dave Alexander será el bajista de la banda en sus dos primeros discos, antes de ser expulsado en 1970 por alcoholismo.
+
+[10 - Débutant]
+Question: ¿Qué DJ francés fue uno de los miembros fundadores del eDEN fanzine ?
+A > Tom Bouthier *
+B > Claude Challé
+C > Greg Parys
+D > franco sabana
+Anecdote: Pilar de la noche parisina, multiplicará residencias en los clubs de la capital (La Luna, Le Queen, Le Boccacio).
+
+[11 - Confirmé]
+Question: ¿Qué cantante jamaiquino de reggae murió a los 27 años en un accidente automovilístico ?
+A > Jacob Miller *
+B > Peter Broggs
+C > Stranger Cole
+D > Tony Rebel
+Anecdote: Jacob Miller encontró el éxito en 1974 con « Keep on Knocking », una nueva versión de « Love is the Message ».
+
+[12 - Confirmé]
+Question: ¿Qué guitarrista talentoso fue uno de los miembros de la banda Minutemen ?
+A > D. Boon *
+B > Marcos Ford
+C > Al Jardine
+D > David Sabo
+Anecdote: La revista Rolling Stone clasificó al compositor estadounidense Dennes Dale Boon como el 89º mejor guitarrista de todos los tiempos.
+
+[13 - Confirmé]
+Question: ¿Qué cantante estadounidense fue estrangulado saliendo de la casa de un amigo ?
+A > Mía Zapata *
+B > Candice Night
+C > Brix Smith
+D > Joy Villa
+Anecdote: Diez años después de su muerte, los avances de la ciencia han encontrado al culpable : Jesús Mezquia, un floridano de 48 años.
+
+[14 - Confirmé]
+Question: ¿Qué bajista de rock fue encontrado muerto dos meses después de Kurt Cobain ?
+A > Kristen Pfaff *
+B > Michelle Mae
+C > Nicole Fiorentino
+D > Lori Black
+Anecdote: Autodidacta, habiendo estudiado piano y violonchelo durante su juventud, Kristen Pfaff aprendió sola a tocar el bajo.
+
+[15 - Confirmé]
+Question: ¿Qué primo del rapero Chief Keef se unió al club 27 el 19 de enero de 2018 ?
+A > Fredo Santana *
+B > Nick Cannon
+C > Jarren Benton
+D > Dudley Perkins
+Anecdote: Fredo Santana era del sello Glory Boyz Entertainment, sello que ya agrupaba a nombres muy conocidos del hip-hop estadounidense.
+
+[16 - Confirmé]
+Question: ¿Quién subió directo al Top 40 con su sencillo « Guess Who » ?
+A > Jesse Belvin *
+B > Lee Moisés
+C > Jerry Butler
+D > Piano Red
+Anecdote: El estilo de Jesse Belvin, influenciado por Nat King Cole y Billy Eckstine, se convirtió en un modelo para Sam Cooke y otros.
+
+[17 - Confirmé]
+Question: ¿Qué músico está íntimamente ligado a los inicios del teatro franco-ontario ?
+A > André Paiement *
+B > François Paré
+C > Georges Bugnet
+D > Maurice Henrie
+Anecdote: Miembro del grupo musical CANO, ha escrito varias obras de teatro, entre ellas « La vie et les temps de Médéric Boileau ».
+
+[18 - Confirmé]
+Question: ¿Con qué cantante yéyé tuvo éxito « Et quelque chose me dit » ?
+A > Ria Bartók *
+B > Marcia Ball
+C > Nikka Costa
+D > Billie Holiday
+Anecdote: Ria Bartok, que dio su último concierto en Francia el 13 de mayo de 1967, murió repentinamente en 1970 en un incendio.
+
+[19 - Confirmé]
+Question: ¿Qué músico fue apodado el búho ciego debido a su muy mala vista ?
+A > Alan Wilson *
+B > Jerry McCain
+C > James Cotton
+D > Sonny Terry
+Anecdote: En noviembre de 1965, fundó el grupo de blues-rock Canned Heat en homenaje a Tommy Johnson con su amigo el cantante Bob Hite.
+
+[20 - Confirmé]
+Question: ¿Qué artista fue encontrado muerto por hemorragia gastrointestinal en su casa de California ?
+A > Ron McKernan *
+B > David Bryan
+C > Korey Cooper
+D > Nicky Hopkins
+Anecdote: Aseguró en Grateful Dead los roles de cantante, armónica, organista, percusionista y en ocasiones guitarrista.
+
+[21 - Expert]
+Question: ¿Qué miembro de la banda de Badfinger se quitó la vida el 24 de abril de 1975 ?
+A > Pete Ham *
+B > Roy Lynes
+C > Eddy Grant
+D > Chris Rainbow
+Anecdote: El éxito del grupo The Iveys, rebautizado como Badfinger, llegará con una composición de Paul McCartney, « Come and Get It ».
+
+[22 - Expert]
+Question: ¿A quién le pidió Ken Hensley que se uniera a la banda de Uriah Heep ?
+A > Gary Thain *
+B > Kim Gordon
+C > John Carney
+D > Roland Wolf
+Anecdote: En 1974, Gary Thain sufrirá una severa electrocución y quemaduras, y el grupo tendrá que cancelar el resto de su gira.
+
+[23 - Expert]
+Question: ¿Qué baterista de Echo and the Bunnymen fue asesinado en una motocicleta en 1989 ?
+A > Pete de Freitas *
+B > Felipe Tomanov
+C > Keef Hartley
+D > Terry Cox
+Anecdote: En 1979, se convirtió en el baterista de la banda, pero se fue en 1985 para tratar de fundar una nueva banda en Nueva Orleans.
+
+[24 - Expert]
+Question: ¿Qué compositor alemán cantó en francés, inglés, ruso y hebreo ?
+A > Alexandra *
+B > Cassandra
+C > Francesca
+D > Loretta
+Anecdote: El 31 de julio de 1969 murió instantáneamente en un accidente automovilístico mientras conducía con su madre y su hijo.
+
+[25 - Expert]
+Question: ¿Qué saxofonista fue un representante del jazz de la costa oeste en la década de 1950 ?
+A > Bob Gordon *
+B > Alvin Tyler
+C > Ronnie Cuber
+D > Nick Brignola
+Anecdote: Ha participado en numerosas grabaciones con Bob Enevoldsen, Herbie Harper, Bud Shank, Marty Paich y Harry Babasin.
+
+[26 - Expert]
+Question: ¿Qué guitarrista escocés se electrocutó en el escenario en 1972 ?
+A > Leslie Harvey *
+B > Robin Simon
+C > dick gaughan
+D > Tony Bowers
+Anecdote: En la década de 1960, Alan Price le pidió que se uniera a The Animals, pero Harvey optó por quedarse con su hermano Alex.
+
+[27 - Expert]
+Question: ¿Quién fue pionero en la integración de la música popular brasileña ?
+A > Alejandro Levy *
+B > Sergio Mendes
+C > Marcos Valle
+D > Arnaldo Jabor
+Anecdote: Alexandre Levy es un compositor, pianista y director brasileño que hoy tiene un prestigioso premio a su nombre.
+
+[28 - Expert]
+Question: ¿Qué compositor checo murió de fiebre tifoidea ?
+A > Josef Slavik *
+B > Leopold Jansa
+C > Franz Benda
+D > Hans Sitt
+Anecdote: Chopin dirá de él en una carta a sus padres : « Priva al público de la palabra y hace que se le salten las lágrimas ».
+
+[29 - Expert]
+Question: ¿Qué compositor brasileño quedó paralítico de nacimiento ?
+A > Marco Aurelio Yano *
+B > Almeida Prado
+C > Jorge Antunes
+D > Gilberto Mendes
+Anecdote: Su obra más conocida es su concierto para oboe compuesto en 1991 pero inconcluso debido a un tumor cerebral.
+
+[30 - Expert]
+Question: ¿Quién es considerado el más importante de los músicos de Guinea-Bissau ?
+A > José Carlos Schwarz *
+B > Vasco Cabral
+C > Amilcar Cabral
+D > Odete Semedo
+Anecdote: Después de la independencia, José Carlos Schwarz se convirtió en director del departamento de arte y cultura de Guinea-Bissau.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale cantante ha ispirato diversi stilisti con i suoi tatuaggi e il suo eyeliner ?
+A > Amy Winehouse *
+B > Giovanna Osborne
+C > Linda Ronstadt
+D > norah jones
+Anecdote: Amy Winehouse ha avuto problemi di depressione, tossicodipendenza, alcolismo e bulimia dal 2007.
+
+[2 - Débutant]
+Question: Quale leggendario chitarrista ha iniziato a registrare due anni prima della sua morte ?
+A > Roberto Johnson *
+B > Junior Watson
+C > Robert Cray
+D > murphy opaco
+Anecdote: Grande fonte di ispirazione per molti artisti, Robert Johnson è stato classificato come il quinto miglior chitarrista di tutti i tempi.
+
+[3 - Débutant]
+Question: Quale fondatore dei Rolling Stones ha suonato per la band dal 1962 al 1969 ?
+A > Brian Jones *
+B > Steve Winwood
+C > Neil Hannon
+D > Chris Angolo
+Anecdote: Chitarrista e armonicista, Brian Jones ha imparato molti strumenti, in particolare dall'album del 1966 « Aftermath ».
+
+[4 - Débutant]
+Question: Quale artista di colore ha inventato una versione rivoluzionaria della chitarra elettrica ?
+A > Jimi Hendrix *
+B > Luca giordania
+C > BB King
+D > Papà Chubby
+Anecdote: Hendrix aveva la particolarità di essere un chitarrista mancino e spesso suonava su una chitarra destri, suonando così a testa in giù.
+
+[5 - Débutant]
+Question: Quale cantante è stata soprannominata la Cosmic Mama o anche Pearl ?
+A > Janis Joplin *
+B > Blocco Rory
+C > Demi Evans
+D > Barbara Lynn
+Anecdote: Janis Joplin ha impressionato con le sue esibizioni vocali e la presenza sul palco elettrica per i suoi numerosi fan.
+
+[6 - Débutant]
+Question: Quale sex symbol provocatorio ed eccessivo è diventato un vero idolo del rock ?
+A > Jim Morrison *
+B > Ben Harper
+C > Jackson Brown
+D > Ry Cooder
+Anecdote: Attratto dallo sciamanesimo, gli viene attribuita la reputazione di poeta maledetto che la sua morte prematura si è trasformata in leggenda.
+
+[7 - Débutant]
+Question: Quale artista ha formato il gruppo Nirvana nel 1987 con Krist Novoselic ?
+A > Kurt Cobain *
+B > Dan Peters
+C > Buzz Osborne
+D > Dave Grohl
+Anecdote: L'8 aprile 1994 fu trovato morto nella sua casa di Seattle, suicidatosi tre giorni prima da un proiettile alla testa.
+
+[8 - Débutant]
+Question: Quale rapper morto a 27 anni era amico e stretto collaboratore di Tupac Shakur ?
+A > Allunga *
+B > bin
+C > Noz
+D > Rahim
+Anecdote: La loro amicizia, tuttavia, si deteriorerà rapidamente quando verrà a sapere che Stretch sta ancora collaborando con The Notorious BIG.
+
+[9 - Débutant]
+Question: Quale bassista dei The Stooges è morto di edema polmonare acuto ?
+A > dave alexander *
+B > Jim Messina
+C > Chris Chaney
+D > Tony vendite
+Anecdote: Dave Alexander sarà il bassista della band nei loro primi due album, prima di essere espulso nel 1970 per alcolismo.
+
+[10 - Débutant]
+Question: Quale DJ francese è stato uno dei membri fondatori della fanzine eDEN ?
+A > Tom Bouthier *
+B > Claude Challe
+C > Greg Parys
+D > Frank Savana
+Anecdote: Pilastro della notte parigina, moltiplicherà le residenze nei locali della capitale (La Luna, Le Queen, Le Boccacio).
+
+[11 - Confirmé]
+Question: Quale cantante reggae giamaicano è morto all'età di 27 anni in un incidente d'auto ?
+A > Jacob Miller *
+B > Peter Broggs
+C > Stranger Cole
+D > Tony Rebel
+Anecdote: Jacob Miller ha avuto successo nel 1974 con « Keep on Knocking », una nuova versione di « Love is the Message ».
+
+[12 - Confirmé]
+Question: Quale chitarrista di talento era uno dei membri della band Minutemen ?
+A > D.Boon *
+B > Marco Ford
+C > Al Jardine
+D > Dave Sabo
+Anecdote: La rivista Rolling Stone ha classificato il compositore americano Dennes Dale Boon come l'89° miglior chitarrista di tutti i tempi.
+
+[13 - Confirmé]
+Question: Quale cantante americana è stata strangolata lasciando la casa di un amico ?
+A > Mia Zapata *
+B > Candice Night
+C > Brix Smith
+D > Joy Villa
+Anecdote: Dieci anni dopo la sua morte, i progressi della scienza hanno trovato il colpevole : Jesus Mezquia, un 48enne della Florida.
+
+[14 - Confirmé]
+Question: Quale bassista rock è stato trovato morto due mesi dopo Kurt Cobain ?
+A > Kristen Pfaff *
+B > Michelle Mae
+C > Nicole Fiorentino
+D > Lori Black
+Anecdote: Autodidatta, dopo aver studiato pianoforte e violoncello durante la sua giovinezza, Kristen Pfaff ha imparato da autodidatta a suonare il basso.
+
+[15 - Confirmé]
+Question: Quale cugino del rapper Chief Keef si è unito al club 27 il 19 gennaio 2018 ?
+A > Fredo Santana *
+B > Nick Cannon
+C > Jarren Benton
+D > Dudley Perkins
+Anecdote: Fredo Santana era dell'etichetta Glory Boyz Entertainment, un'etichetta che già riuniva nomi noti dell'hip-hop americano.
+
+[16 - Confirmé]
+Question: Chi è entrato direttamente nella Top 40 con il loro singolo « Guess Who » ?
+A > Jesse Belvin *
+B > Lee Mosè
+C > Jerry Butler
+D > Piano Red
+Anecdote: Lo stile di Jesse Belvin, influenzato da Nat King Cole e Billy Eckstine, divenne un modello per Sam Cooke e altri.
+
+[17 - Confirmé]
+Question: Quale musicista è intimamente legato agli inizi del teatro franco-ontario ?
+A > André Paiement *
+B > François Paré
+C > Georges Bugnet
+D > Maurice Henrie
+Anecdote: Membro del gruppo musicale CANO, ha scritto diverse opere teatrali, tra cui « La vie et les temps de Médéric Boileau ».
+
+[18 - Confirmé]
+Question: Quale cantante yéyé ha avuto successo con « Et quelque chose me dit » ?
+A > Ria Bartok *
+B > Marcia Ball
+C > Nikka Costa
+D > Billie Holiday
+Anecdote: Ria Bartok, che tenne il suo ultimo concerto in Francia il 13 maggio 1967, morì improvvisamente nel 1970 in un incendio.
+
+[19 - Confirmé]
+Question: Quale musicista è stato soprannominato il gufo cieco a causa della sua pessima vista ?
+A > Alan Wilson *
+B > Jerry McCain
+C > James Cotton
+D > Sonny Terry
+Anecdote: Nel novembre 1965 fondò il gruppo blues-rock Canned Heat in omaggio a Tommy Johnson con il suo amico cantante Bob Hite.
+
+[20 - Confirmé]
+Question: Quale artista è stato trovato morto per emorragia gastrointestinale nella sua casa in California ?
+A > Ron McKernan *
+B > David Bryan
+C > Korey Cooper
+D > Nicky Hopkins
+Anecdote: Ha assicurato in Grateful Dead i ruoli di cantante, armonica, organista, percussionista e talvolta chitarrista.
+
+[21 - Expert]
+Question: Quale membro della band Badfinger si è tolto la vita il 24 aprile 1975 ?
+A > Pete Ham *
+B > Roy Lynes
+C > Eddy Grant
+D > Chris Rainbow
+Anecdote: Il successo del gruppo The Iveys, ribattezzato Badfinger, arriverà con una composizione di Paul McCartney, « Come and Get It ».
+
+[22 - Expert]
+Question: A chi ha chiesto Ken Hensley di unirsi alla band degli Uriah Heep ?
+A > Gary Thain *
+B > Kim Gordon
+C > John Carney
+D > Roland Wolf
+Anecdote: Nel 1974, Gary Thain subirà una grave folgorazione e ustioni, e il gruppo dovrà cancellare il resto del tour.
+
+[23 - Expert]
+Question: Quale batterista di Echo and the Bunnymen è stato ucciso su una motocicletta nel 1989 ?
+A > Pete de Freitas *
+B > Phillip Tomanov
+C > Keef Hartley
+D > Terry Cox
+Anecdote: Nel 1979 divenne il batterista della band, ma se ne andò nel 1985 per provare a fondare una nuova band a New Orleans.
+
+[24 - Expert]
+Question: Quale compositore tedesco ha cantato in francese, inglese, russo ed ebraico ?
+A > Alexandra *
+B > Cassandra
+C > Francesca
+D > Loretta
+Anecdote: Il 31 luglio 1969 morì sul colpo in un incidente automobilistico mentre guidava con sua madre e suo figlio.
+
+[25 - Expert]
+Question: Quale sassofonista era un rappresentante del jazz della West Coast negli anni '50 ?
+A > Bob Gordon *
+B > Alvin Tyler
+C > Ronnie Cuber
+D > Nick Brignola
+Anecdote: Ha partecipato a numerose registrazioni con Bob Enevoldsen, Herbie Harper, Bud Shank, Marty Paich e Harry Babasin.
+
+[26 - Expert]
+Question: Quale chitarrista scozzese è stato fulminato sul palco nel 1972 ?
+A > Leslie Harvey *
+B > Robin Simon
+C > Dick Gaughan
+D > Tony Bower
+Anecdote: Negli anni '60, Alan Price gli chiese di unirsi a The Animals, ma Harvey decise di restare con suo fratello Alex.
+
+[27 - Expert]
+Question: Chi è stato un pioniere nell'integrazione della musica popolare brasiliana ?
+A > Alessandro Levi *
+B > Sergio Mende
+C > Marcos Vallé
+D > Arnaldo Jabor
+Anecdote: Alexandre Levy è un compositore, pianista e direttore d'orchestra brasiliano che oggi ha un prestigioso premio a suo nome.
+
+[28 - Expert]
+Question: Quale compositore ceco è morto di febbre tifoide ?
+A > Josef Slavik *
+B > Leopold Jansa
+C > Franz Benda
+D > Hans Sitt
+Anecdote: Chopin dirà di lui in una lettera ai suoi genitori : « Priva il pubblico della parola e fa venire le lacrime agli occhi ».
+
+[29 - Expert]
+Question: Quale compositore brasiliano è stato paralizzato dalla nascita ?
+A > Marco Aurelio Yano *
+B > Almeida Prado
+C > Jorge Antunes
+D > Gilberto Mendes
+Anecdote: Il suo lavoro più noto è il suo concerto per oboe composto nel 1991 ma incompiuto a causa di un tumore al cervello.
+
+[30 - Expert]
+Question: Chi è considerato il più importante dei musicisti della Guinea-Bissau ?
+A > José Carlos Schwarz *
+B > Vasco Cabral
+C > Amilcar Cabral
+D > Odete Semedo
+Anecdote: Dopo l'indipendenza, José Carlos Schwarz divenne direttore del dipartimento delle arti e della cultura della Guinea-Bissau.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke zangeres heeft meerdere stylisten geïnspireerd met haar tatoeages en haar eyeliner ?
+A > Amy Winehouse *
+B > Joan Osborne
+C > Linda Ronstadt
+D > norah jones
+Anecdote: Amy Winehouse had sinds 2007 problemen met depressie, drugsverslaving, alcoholisme en boulimia.
+
+[2 - Débutant]
+Question: Welke legendarische gitarist begon twee jaar voor zijn dood met opnemen ?
+A > Robert Johnson *
+B > Junior Watson
+C > Robert Cray
+D > mat murphy
+Anecdote: Robert Johnson was een grote inspiratiebron voor veel artiesten en werd gerangschikt als de vijfde beste gitarist aller tijden.
+
+[3 - Débutant]
+Question: Welke Rolling Stones-oprichter speelde van 1962 tot 1969 voor de band ?
+A > Brian Jones *
+B > Steve Winwood
+C > Neil Hannon
+D > Chris Hoek
+Anecdote: Gitarist en mondharmonicaspeler, Brian Jones beheerste veel instrumenten, met name van het album « Aftermath ».
+
+[4 - Débutant]
+Question: Welke zwarte artiest bedacht een revolutionaire kijk op de elektrische gitaar ?
+A > Jimi Hendrix *
+B > luke jordanië
+C > BB King
+D > Popa Mollig
+Anecdote: Hendrix onderscheidde zich als linkshandige gitarist en speelde vaak op een rechtshandige gitaar, waardoor hij ondersteboven speelde.
+
+[5 - Débutant]
+Question: Welke zangeres kreeg de bijnaam Cosmic Mama of zelfs Pearl ?
+A > Janis Joplin *
+B > Rory Blok
+C > Demi Evans
+D > Barbara Lynn
+Anecdote: Janis Joplin maakte indruk met haar vocale optredens en elektrische podiumpresentatie voor haar vele fans.
+
+[6 - Débutant]
+Question: Welk provocerend en buitensporig sekssymbool werd een waar rockidool ?
+A > Jim Morrison *
+B > Ben Harper
+C > Jackson Bruin
+D > Ry Cader
+Anecdote: Hij wordt aangetrokken door het sjamanisme en wordt gecrediteerd met een reputatie als een vervloekte dichter die zijn vroegtijdige dood in een legende veranderde.
+
+[7 - Débutant]
+Question: Welke artiest vormde in 1987 samen met Krist Novoselic de groep Nirvana ?
+A > Kurt Cobain *
+B > Dan Peters
+C > Buzz Osborne
+D > Dave Grohl
+Anecdote: Op 8 april 1994 werd hij dood aangetroffen in zijn huis in Seattle, nadat hij drie dagen eerder zelfmoord had gepleegd door een kogel in het hoofd.
+
+[8 - Débutant]
+Question: Welke rapper die op 27-jarige leeftijd stierf, was een vriend en naaste medewerker van Tupac Shakur ?
+A > Rekken *
+B > bink
+C > Notz
+D > Rahim
+Anecdote: Hun vriendschap zal echter snel verslechteren als hij hoort dat Stretch nog steeds samenwerkt met The Notorious BIG.
+
+[9 - Débutant]
+Question: Welke bassist van The Stooges is overleden aan acuut longoedeem ?
+A > dave alexander *
+B > Jim Messina
+C > Chris Chaney
+D > Tony Verkoop
+Anecdote: Dave Alexander zal de bassist van de band zijn op hun eerste twee albums, voordat hij in 1970 wordt geschorst wegens alcoholisme.
+
+[10 - Débutant]
+Question: Welke Franse DJ was een van de oprichters van het eDEN-fanzine ?
+A > Tom Bouhier *
+B > Claude Challé
+C > Greg Parys
+D > Frank Savannah
+Anecdote: Pijler van de Parijse nacht, hij zal woningen vermenigvuldigen in de clubs van de hoofdstad (La Luna, Le Queen, Le Boccacio).
+
+[11 - Confirmé]
+Question: Welke Jamaicaanse reggaezanger stierf op 27-jarige leeftijd bij een auto-ongeluk ?
+A > Jacob Miller *
+B > Peter Broggs
+C > Stranger Cole
+D > Tony Rebel
+Anecdote: Jacob Miller vond succes in 1974 met « Keep on Knocking », een nieuwe versie van « Love is the Message ».
+
+[12 - Confirmé]
+Question: Welke getalenteerde gitarist was een van de leden van de band Minutemen ?
+A > D.Boon *
+B > Mark Ford
+C > Al Jardine
+D > Dave Sabo
+Anecdote: Het tijdschrift Rolling Stone rangschikte de Amerikaanse componist Dennes Dale Boon als de 89e beste gitarist aller tijden.
+
+[13 - Confirmé]
+Question: Welke Amerikaanse zanger werd gewurgd bij het verlaten van het huis van een vriend ?
+A > Mia Zapata *
+B > Candice Night
+C > Brix Smith
+D > Joy Villa
+Anecdote: Tien jaar na zijn dood hebben vorderingen in de wetenschap de boosdoener gevonden : Jesus Mezquia, een 48-jarige Floridiaan.
+
+[14 - Confirmé]
+Question: Welke rockbassist werd twee maanden na Kurt Cobain dood gevonden ?
+A > Kristen Pfaff *
+B > Michelle Mae
+C > Nicole Fiorentino
+D > Lori Black
+Anecdote: Kristen Pfaff was autodidact, ze had in haar jeugd piano en cello gestudeerd en leerde zichzelf bas spelen.
+
+[15 - Confirmé]
+Question: Welke neef van rapper Chief Keef kwam op 19 januari 2018 bij de 27 club ?
+A > Fredo Santana *
+B > Nick Cannon
+C > Jarren Benton
+D > Dudley Perkins
+Anecdote: Fredo Santana was van het label Glory Boyz Entertainment, een label dat al bekende namen in de Amerikaanse hiphop samenbracht.
+
+[16 - Confirmé]
+Question: Wie ging er meteen naar de Top 40 met hun single « Guess Who » ?
+A > Jesse Belvin *
+B > Lee Moses
+C > Jerry Butler
+D > Piano Red
+Anecdote: De stijl van Jesse Belvin, beïnvloed door Nat King Cole en Billy Eckstine, werd een model voor Sam Cooke en anderen.
+
+[17 - Confirmé]
+Question: Welke muzikant is nauw verbonden met het begin van het Frans-Ontarian theater ?
+A > André Paiement *
+B > François Pare
+C > Georges Bugnet
+D > Maurice Henrie
+Anecdote: Als lid van de muziekgroep CANO heeft hij verschillende toneelstukken geschreven, waaronder « La vie et les temps de Médéric Boileau ».
+
+[18 - Confirmé]
+Question: Welke yéyé-zanger had succes met « Et quelque chose me dit » ?
+A > Ria Bartok *
+B > Marcia Bal
+C > Nikka Costa
+D > Billie Holiday
+Anecdote: Ria Bartok, die op 13 mei 1967 haar laatste concert in Frankrijk gaf, stierf in 1970 plotseling bij een brand.
+
+[19 - Confirmé]
+Question: Welke muzikant kreeg de bijnaam de blinde uil vanwege zijn zeer slechte gezichtsvermogen ?
+A > Alan Wilson *
+B > Jerry McCain
+C > James Cotton
+D > Sonny Terry
+Anecdote: In november 1965 richtte hij samen met zijn vriend zanger Bob Hite de bluesrockgroep Canned Heat op als eerbetoon aan Tommy Johnson.
+
+[20 - Confirmé]
+Question: Welke artiest werd dood aangetroffen door gastro-intestinale bloedingen in zijn huis in Californië ?
+A > Ron McKernan *
+B > David Bryan
+C > Korey Cooper
+D > Nicky Hopkins
+Anecdote: Hij verzekerde in Grateful Dead de rollen van zanger, mondharmonica, organist, percussionist en soms gitarist.
+
+[21 - Expert]
+Question: Welk lid van de Badfinger-band maakte op 24 april 1975 een einde aan zijn leven ?
+A > Pete Ham *
+B > Roy Lynes
+C > Eddy Grant
+D > Chris Rainbow
+Anecdote: Het succes van de groep The Iveys, omgedoopt tot Badfinger, komt met een compositie van Paul McCartney, « Come and Get It ».
+
+[22 - Expert]
+Question: Wie vroeg Ken Hensley om lid te worden van de Uriah Heep-band ?
+A > Gary Thain *
+B > Kim Gordon
+C > John Carney
+D > Roland Wolf
+Anecdote: In 1974 lijdt Gary Thain aan een ernstige elektrocutie en brandwonden, waardoor de groep de rest van hun tour moet annuleren.
+
+[23 - Expert]
+Question: Welke drummer van Echo and the Bunnymen kwam in 1989 om het leven op een motorfiets ?
+A > Piet de Freitas *
+B > Filip Tomanov
+C > Keef Hartly
+D > Terry Cox
+Anecdote: In 1979 werd hij de drummer van de band, maar vertrok in 1985 om te proberen een nieuwe band op te richten in New Orleans.
+
+[24 - Expert]
+Question: Welke Duitse componist zong in het Frans, Engels, Russisch en Hebreeuws ?
+A > Alexandra *
+B > Cassandra
+C > Francesca
+D > Loretta
+Anecdote: Op 31 juli 1969 kwam ze op slag om het leven bij een auto-ongeluk tijdens het rijden met haar moeder en zoon.
+
+[25 - Expert]
+Question: Welke saxofonist was een vertegenwoordiger van de West Coast-jazz in de jaren vijftig ?
+A > Bob Gordon *
+B > Alvin Tyler
+C > Ronnie Cuber
+D > Nick Brignola
+Anecdote: Hij nam deel aan tal van opnames met Bob Enevoldsen, Herbie Harper, Bud Shank, Marty Paich en Harry Babasin.
+
+[26 - Expert]
+Question: Welke Schotse gitarist werd in 1972 op het podium geëlektrocuteerd ?
+A > Leslie Harvey *
+B > Robin Simon
+C > Dick Gaughan
+D > Tony Boogers
+Anecdote: In de jaren zestig vroeg Alan Price hem om bij The Animals te komen, maar Harvey koos ervoor om bij zijn broer Alex te blijven.
+
+[27 - Expert]
+Question: Wie was een pionier in de integratie van Braziliaanse populaire muziek ?
+A > Alexander Levy *
+B > Sergio Mendes
+C > Marcos Valle
+D > Arnaldo Jabor
+Anecdote: Alexandre Levy is een Braziliaanse componist, pianist en dirigent die vandaag een prestigieuze prijs op zijn naam heeft staan.
+
+[28 - Expert]
+Question: Welke Tsjechische componist stierf aan buiktyfus ?
+A > Josef Slavik *
+B > Leopold Jansa
+C > Franz Benda
+D > Hans Sitt
+Anecdote: Chopin zal in een brief aan zijn ouders over hem zeggen : « Hij berooft het publiek van spraak en brengt tranen in de ogen ».
+
+[29 - Expert]
+Question: Welke Braziliaanse componist was vanaf zijn geboorte verlamd ?
+A > Marco Aurelio Yano *
+B > Almeida Prado
+C > Jorge Antunes
+D > Gilberto Mendes
+Anecdote: Zijn bekendste werk is zijn hoboconcert, gecomponeerd in 1991 maar onvoltooid vanwege een hersentumor.
+
+[30 - Expert]
+Question: Wie wordt beschouwd als de belangrijkste muzikant van Guinee-Bissau ?
+A > José Carlos Schwarz *
+B > Vasco Cabral
+C > Amilcar Cabral
+D > Odette Semedo
+Anecdote: Na de onafhankelijkheid werd José Carlos Schwarz directeur van de afdeling kunst en cultuur van Guinee-Bissau.
+
+* = Bonne réponse

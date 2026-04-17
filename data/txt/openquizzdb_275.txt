@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Vocabulaire sportif
+** [ Parfois spécifiquement utilisé ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Sur quoi est inscrit le numéro présent sur le dos des athlètes aux Jeux olympiques ?
+A > Dossard *
+B > Brassard
+C > Mouchard
+D > Cuissard
+Anecdote: En cyclisme sur route, le leader de l'équipe porte traditionnellement le premier numéro de la dizaine dédiée à sa formation : 1, 11, 21.
+
+[2 - Débutant]
+Question: En sport collectif, qui est l'intermédiaire entre ses coéquipiers et l'arbitre ?
+A > Capitaine *
+B > Commandant
+C > Lieutenant
+D > Sergent
+Anecdote: S'il n'est pas forcément le meilleur joueur de l'équipe, un capitaine possède néanmoins une certaine autorité au sein du vestiaire.
+
+[3 - Débutant]
+Question: Quel adepte d'un sport utilise la violence pour peser sur le sort d'une rencontre ?
+A > Hooligan *
+B > Mulligan
+C > Cardigan
+D > Vegan
+Anecdote: Le terme ferait référence à un ivrogne irlandais notoire de Londres, Patrick Hooligan, régulièrement impliqué dans des bagarres.
+
+[4 - Débutant]
+Question: Quel animal sert parfois de symbole ou d'emblème à un groupe sportif ?
+A > Mascotte *
+B > Grizzli
+C > Tifo
+D > Rookie
+Anecdote: Les mascottes sont conçues à des fins commerciales ou sportives, ou encore pour renforcer l'image d'une entreprise ou d'un logiciel.
+
+[5 - Débutant]
+Question: Quel petit objet métallique est remis aux vainqueurs de compétitions sportives ?
+A > Médaille *
+B > Emblème
+C > Décoration
+D > Pièce
+Anecdote: Dans la plupart des sports, en particulier olympiques, une médaille est décernée aux trois premiers à l'issue d'une compétition.
+
+[6 - Débutant]
+Question: Quelle analyse tente de prévoir l'issue des résultats de matchs de football ?
+A > Pronostic *
+B > Statistiques
+C > Analytique
+D > Rhétorique
+Anecdote: Cette analyse, basée sur une recherche statistique, a pour intérêt d'essayer de prévoir l'issue d'un événement quelconque.
+
+[7 - Débutant]
+Question: En sport, quelle manière de jouer va à l'encontre de l'esprit du jeu ?
+A > Antijeu *
+B > Hors-jeu
+C > Enjeu
+D > Mi-jeu
+Anecdote: Le match de foot qui illustre le mieux l'antijeu est le match de la honte RFA-Autriche lors des phases de poule du mondial 1982.
+
+[8 - Débutant]
+Question: Quel espace privilégié est réservé à des supporteurs lors d'événements ?
+A > Fan zone *
+B > Fan square
+C > Fan group
+D > Fan house
+Anecdote: À l'origine, ce terme était fréquemment utilisé en 1 où les personnes pouvaient profiter d'animations avant un Grand Prix.
+
+[9 - Débutant]
+Question: En sport, quel mouvement en avant anticipe une autorisation de bouger ?
+A > Faux départ *
+B > Hors-jeu
+C > Amorti
+D > Envoi
+Anecdote: Suivant le sport, un faux départ peut entraîner une disqualification, un avertissement ou une pénalité pour le sportif et son équipe.
+
+[10 - Débutant]
+Question: Quelle est la loi 11 du football qui est punie d'un coup franc indirect ?
+A > Hors-jeu *
+B > Penalty
+C > Coup franc
+D > Corner
+Anecdote: Un joueur en position de hors-jeu doit être sanctionné uniquement lorsque le joueur commence à prendre une part active au jeu.
+
+[11 - Confirmé]
+Question: Quel repêchage est présent dans tous les sports collectifs nord-américains ?
+A > Draft *
+B > Yard
+C > Drive
+D > Swipe
+Anecdote: Comparable à une bourse aux joueurs, les équipes y sélectionnent des sportifs issus de l'université ou parfois d'une autre ligue.
+
+[12 - Confirmé]
+Question: En phase d'élimination, quel terme est le plus souvent synonyme de groupe ?
+A > Poule *
+B > Coq
+C > Dindon
+D > Paon
+Anecdote: Le terme aurait été repris par les milieux des courses hippiques avant de devenir un mot familier aux joueurs de rugby et de football.
+
+[13 - Confirmé]
+Question: Dans le cadre du contrôle de dopage, qui est chargé de surveiller un sportif ?
+A > Chaperon *
+B > Officiel
+C > Entraîneur
+D > Shaper
+Anecdote: En compétition cycliste, le logo avec les bandes arc-en-ciel de l'Union cycliste internationale (UCI) est apposé sur son vêtement.
+
+[14 - Confirmé]
+Question: Quel terme définit une rencontre sportive entre deux équipes d'une même ville ?
+A > Derby *
+B > Ultra
+C > Compétition
+D > Challenge
+Anecdote: Il arrive que la portée de ces rencontres suscite un engouement qui dépasse le cadre du sport, en raison du chauvinisme local.
+
+[15 - Confirmé]
+Question: Quel exercice sert à renforcer les muscles abdominaux et dorsaux ?
+A > Gainage *
+B > Squat
+C > Traction
+D > Flexion
+Anecdote: Sa principale forme est la planche, qui consiste à se positionner face au sol, en appui sur les pointes de pied et les avant-bras.
+
+[16 - Confirmé]
+Question: Comment appelle-t-on le dernier d'une course sportive ou d'un classement ?
+A > Lanterne rouge *
+B > Baroudeur
+C > Gruppetto
+D > Chapatte
+Anecdote: Cette expression, souvent utilisée en cyclisme, est une référence au feu rouge porté par le dernier véhicule d'un convoi ferroviaire.
+
+[17 - Confirmé]
+Question: Quelle vague ou mouvement de foule est semblable à la houle ?
+A > Ola *
+B > Olé
+C > Oli
+D > Olo
+Anecdote: Elle se manifeste principalement dans les stades lors de rencontres sportives, mais aussi dans des rassemblements importants.
+
+[18 - Confirmé]
+Question: Quel sportif en compétition pourrait gagner, en dépit des pronostics ?
+A > Outsider *
+B > Challenger
+C > Commander
+D > Puncher
+Anecdote: L'image du Petit Poucet est parfois reprise comme synonyme d'outsider : telle équipe est le Petit Poucet de la compétition.
+
+[19 - Confirmé]
+Question: Quelle rencontre oppose les perdants des demi-finales de certains tournois ?
+A > Petite finale *
+B > Courte finale
+C > Fausse finale
+D > Dernière finale
+Anecdote: Elle permet de déterminer qui occupera les troisième et quatrième places (respectivement le gagnant et le perdant de cette finale).
+
+[20 - Confirmé]
+Question: Dans certains sports collectifs, quelle courte pause de jeu permet de récupérer ?
+A > Temps mort *
+B > Temps plein
+C > Temps court
+D > Temps fort
+Anecdote: En NBA, une règle spécifique permet au joueur qui possède la balle d'éventuellement arrêter le jeu pour lancer un temps mort.
+
+[21 - Expert]
+Question: Quel effet consiste en la modération d'un déplacement pour obtenir un contrôle ?
+A > Amorti *
+B > Lob
+C > Smash
+D > Ace
+Anecdote: L'amorti est un coup technique qui ralentit le jeu, qui crée une rupture de rythme et qui sert à faire avancer l'adversaire.
+
+[22 - Expert]
+Question: Quelle vaste infrastructure regroupe des équipements dédiés au sport ?
+A > Complexe *
+B > Centre
+C > Salle
+D > Gymnase
+Anecdote: Un équipement sportif est un aménagement spatial ou une construction permettant la pratique d'un ou plusieurs sports.
+
+[23 - Expert]
+Question: Quel terme désigne le fait de faire plusieurs voies en escalade ou en montagne ?
+A > Enchaînement *
+B > Circuit
+C > Parade
+D > Série
+Anecdote: Certains enchaînent les voies pour se préparer à des difficultés plus importantes mais souvent le but est de réussir ces enchaînements.
+
+[24 - Expert]
+Question: En athlétisme, quelle catégorie renferme les courses de fond et de demi-fond ?
+A > Endurance *
+B > Marche
+C > Combiné
+D > Relais
+Anecdote: En sport auto, l'endurance est une forme de compétition destinée à tester la régularité des véhicules sur une distance donnée.
+
+[25 - Expert]
+Question: Quelle est la méthode essentielle pour marquer des points au football américain ?
+A > Touchdown *
+B > Snap
+C > Blitz
+D > Holding
+Anecdote: Un touchdown (parfois nommé TD) est inscrit lorsque l'une des équipes parvient à franchir la ligne d'en-but adverse avec le ballon.
+
+[26 - Expert]
+Question: Quel désavantage sportif peut parfois être imposé à un concurrent ?
+A > Handicap *
+B > Réserve
+C > Malus
+D > Barrière
+Anecdote: Pour permettre à des joueurs de niveaux différents de s'affronter, un système de handicap est pratiqué au jeu de go et au sh ?gi.
+
+[27 - Expert]
+Question: Quel terme désigne la pratique de sports hors du milieu naturel de plein air ?
+A > Indoor *
+B > Internal
+C > Crossing
+D > Monitored
+Anecdote: Indoor est aussi un terme anglais désignant les modèles réduits d'aéronefs qui évoluent dans un espace fermé comme un gymnase.
+
+[28 - Expert]
+Question: En basket-ball, durant quelle période les champions font-ils des prouesses ?
+A > Money time *
+B > Cup time
+C > Perfect time
+D > Gift time
+Anecdote: L'expression a été introduite en France par George Eddy, commentateur franco-américain pour Canal+ des matchs de la NBA.
+
+[29 - Expert]
+Question: Quel procédé est utilisé lorsque l'oeil nu n'est pas suffisant lors d'une arrivée ?
+A > Photo-finish *
+B > Témoin
+C > Lièvre
+D > Starting-block
+Anecdote: Quand la différence ne peut être remarquée à l'oeil nu, on prend une série de photos tirées très vite les unes après les autres.
+
+[30 - Expert]
+Question: Quel objet se transmettent les coéquipiers d'une course de relais ?
+A > Témoin *
+B > Juré
+C > Juge
+D > Avocat
+Anecdote: Le témoin est un tube lisse d'environ 50 grammes, de section circulaire, fait en métal ou en tout autre matériau rigide.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What is the number on the backs of athletes at the Olympic Games written on ?
+A > Bib *
+B > Armband
+C > Snitch
+D > Shorts
+Anecdote: In road cycling, the team leader traditionally wears the first number of the dozen dedicated to his training : 1, 11, 21.
+
+[2 - Débutant]
+Question: In team sport, who is the intermediary between his teammates and the referee ?
+A > Captain *
+B > Commander
+C > Lieutenant
+D > Sergeant
+Anecdote: Although he is not necessarily the best player on the team, a captain nevertheless has a certain authority within the locker room.
+
+[3 - Débutant]
+Question: Which sports fan uses violence to influence the fate of a match ?
+A > Hooligan *
+B > Mulligan
+C > Cardigan
+D > Vegan
+Anecdote: The term is said to refer to a notorious Irish drunk from London, Patrick Hooligan, who was regularly involved in fights.
+
+[4 - Débutant]
+Question: What animal is sometimes used as a symbol or emblem for a sporting group ?
+A > Mascot *
+B > Grizzly
+C > Tifo
+D > Rookie
+Anecdote: Mascots are designed for commercial or sporting purposes, or to reinforce the image of a company or software.
+
+[5 - Débutant]
+Question: What small metal object is given to the winners of sports competitions ?
+A > Medal *
+B > Emblem
+C > Decoration
+D > Room
+Anecdote: In most sports, especially Olympic sports, a medal is awarded to the top three finishers at the end of a competition.
+
+[6 - Débutant]
+Question: What analysis attempts to predict the outcome of football match results ?
+A > Prediction *
+B > Statistics
+C > Analytics
+D > Rhetoric
+Anecdote: This analysis, based on statistical research, has the advantage of trying to predict the outcome of any event.
+
+[7 - Débutant]
+Question: In sport, what way of playing goes against the spirit of the game ?
+A > Antigaming *
+B > Offside
+C > Issue
+D > Mid-game
+Anecdote: The football match that best illustrates anti-gaming is the shameful match between Germany and Austria during the group stages of the 1982 World Cup.
+
+[8 - Débutant]
+Question: What privileged space is reserved for supporters during events ?
+A > Fanzone *
+B > Fan square
+C > Fan group
+D > Fanhouse
+Anecdote: Originally, this term was frequently used in 1 where people could enjoy entertainment before a Grand Prix.
+
+[9 - Débutant]
+Question: In sport, what forward movement anticipates permission to move ?
+A > False start *
+B > Offside
+C > Cushioned
+D > Sending
+Anecdote: Depending on the sport, a false start can result in disqualification, a warning or a penalty for the athlete and his team.
+
+[10 - Débutant]
+Question: What is the law 11 of football which is punished by an indirect free kick ?
+A > Offside *
+B > Penalty
+C > Free kick
+D > Corner
+Anecdote: A player in an offside position should only be penalized when the player begins to take an active part in the game.
+
+[11 - Confirmé]
+Question: Which draft is present in all North American team sports ?
+A > Draft *
+B > Yard
+C > Drive
+D > Swipe
+Anecdote: Comparable to a players' scholarship, the teams select athletes from the university or sometimes from another league.
+
+[12 - Confirmé]
+Question: In the elimination phase, which term is most often synonymous with group ?
+A > Hen *
+B > Rooster
+C > Turkey
+D > Peacock
+Anecdote: The term would have been taken up by horse racing circles before becoming a familiar word to rugby and football players.
+
+[13 - Confirmé]
+Question: In the context of doping control, who is responsible for monitoring an athlete ?
+A > Chaperone *
+B > Official
+C > Coach
+D > Shaper
+Anecdote: In cycling competitions, the logo with the rainbow stripes of the International Cycling Union (UCI) is affixed to its clothing.
+
+[14 - Confirmé]
+Question: What term defines a sporting encounter between two teams from the same city ?
+A > Derby *
+B > Ultra
+C > Competition
+D > Challenge
+Anecdote: It happens that the scope of these meetings arouses enthusiasm that goes beyond the framework of sport, due to local chauvinism.
+
+[15 - Confirmé]
+Question: What exercise is used to strengthen the abdominal and back muscles ?
+A > Sheathing *
+B > Squat
+C > Traction
+D > Flexion
+Anecdote: Its main form is the plank, which consists of positioning yourself facing the ground, resting on your toes and forearms.
+
+[16 - Confirmé]
+Question: What is the last one in a sports race or ranking called ?
+A > Red Lantern *
+B > Backpacker
+C > Group
+D > Chapatte
+Anecdote: This expression, often used in cycling, is a reference to the red light carried by the last vehicle in a railway convoy.
+
+[17 - Confirmé]
+Question: What wave or crowd movement is similar to swell ?
+A > Ola *
+B > Olé
+C > Olivia
+D > Olo
+Anecdote: It mainly occurs in stadiums during sporting events, but also in large gatherings.
+
+[18 - Confirmé]
+Question: Which competing athlete could win, despite the odds ?
+A > Outsider *
+B > Challenger
+C > Order
+D > Punch
+Anecdote: The image of Tom Thumb is sometimes used as a synonym for outsider : such a team is the Tom Thumb of the competition.
+
+[19 - Confirmé]
+Question: What match does the losers of the semi-finals of certain tournaments face ?
+A > Small finale *
+B > Short finale
+C > False finale
+D > Last final
+Anecdote: It allows you to determine who will occupy third and fourth places (respectively the winner and loser of this final).
+
+[20 - Confirmé]
+Question: In certain team sports, what short break from play allows you to recover ?
+A > Time out *
+B > Full time
+C > Short time
+D > Highlights
+Anecdote: In the NBA, a specific rule allows the player who has the ball to possibly stop the game to start a timeout.
+
+[21 - Expert]
+Question: What is the effect of moderating a move to gain control ?
+A > Cushioned *
+B > Lob
+C > Smash
+D > Ace
+Anecdote: The drop shot is a technical shot that slows down the game, creates a break in rhythm and serves to move the opponent forward.
+
+[22 - Expert]
+Question: What vast infrastructure brings together equipment dedicated to sport ?
+A > Complex *
+B > Center
+C > Room
+D > Gym
+Anecdote: Sports equipment is a spatial arrangement or construction allowing the practice of one or more sports.
+
+[23 - Expert]
+Question: What term refers to doing several routes in climbing or in the mountains ?
+A > Sequencing *
+B > Circuit
+C > Parade
+D > Series
+Anecdote: Some people chain routes to prepare for greater difficulties, but often the goal is to succeed in these sequences.
+
+[24 - Expert]
+Question: In athletics, which category includes long-distance and middle-distance races ?
+A > Endurance *
+B > Walk
+C > Combined
+D > Relays
+Anecdote: In motorsport, endurance is a form of competition intended to test the regularity of vehicles over a given distance.
+
+[25 - Expert]
+Question: What is the essential method for scoring points in American football ?
+A > Touchdown *
+B > Snap
+C > Blitz
+D > Holding
+Anecdote: A touchdown (sometimes called TD) is scored when one of the teams manages to cross the opposing goal line with the ball.
+
+[26 - Expert]
+Question: What sporting disadvantage can sometimes be imposed on a competitor ?
+A > Disability *
+B > Reserve
+C > Penalty
+D > Barrier
+Anecdote: To allow players of different levels to compete, a handicap system is used in the game of go and sh ?gi.
+
+[27 - Expert]
+Question: What term refers to the practice of sports outside the natural outdoor environment ?
+A > Indoor *
+B > Internal
+C > Crossing
+D > Monitored
+Anecdote: Indoor is also an English term designating model aircraft which operate in a closed space such as a gymnasium.
+
+[28 - Expert]
+Question: In basketball, during what period do champions perform ?
+A > Money time *
+B > Cup time
+C > Perfect time
+D > Gift time
+Anecdote: The expression was introduced in France by George Eddy, Franco-American commentator for Canal+ on NBA matches.
+
+[29 - Expert]
+Question: What process is used when the naked eye is not sufficient upon arrival ?
+A > Photo finish *
+B > Witness
+C > Hare
+D > Starting block
+Anecdote: When the difference cannot be noticed with the naked eye, we take a series of photos printed very quickly one after the other.
+
+[30 - Expert]
+Question: What object do teammates pass to each other in a relay race ?
+A > Witness *
+B > Juror
+C > Judge
+D > Lawyer
+Anecdote: The indicator is a smooth tube of approximately 50 grams, of circular section, made of metal or any other rigid material.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Nummer steht auf dem Rücken der Sportler bei den Olympischen Spielen ?
+A > Lätzchen *
+B > Armband
+C > Schnatz
+D > Shorts
+Anecdote: Im Straßenradsport trägt der Teamleiter traditionell die erste Nummer von Dutzenden, die seinem Training gewidmet sind : 1, 11, 21.
+
+[2 - Débutant]
+Question: Wer ist im Mannschaftssport der Vermittler zwischen seinen Mitspielern und dem Schiedsrichter ?
+A > Kapitän *
+B > Kommandant
+C > Leutnant
+D > Sergeant
+Anecdote: Obwohl er nicht unbedingt der beste Spieler im Team ist, verfügt ein Kapitän dennoch über eine gewisse Autorität in der Umkleidekabine.
+
+[3 - Débutant]
+Question: Welcher Sportfan nutzt Gewalt, um den Ausgang eines Spiels zu beeinflussen ?
+A > Hooligan *
+B > Mulligan
+C > Strickjacke
+D > Vegan
+Anecdote: Der Begriff soll sich auf einen berüchtigten irischen Trunkenbold aus London, Patrick Hooligan, beziehen, der regelmäßig in Schlägereien verwickelt war.
+
+[4 - Débutant]
+Question: Welches Tier wird manchmal als Symbol oder Emblem für eine Sportgruppe verwendet ?
+A > Maskottchen *
+B > Grizzly
+C > Tifo
+D > Anfänger
+Anecdote: Maskottchen dienen kommerziellen oder sportlichen Zwecken oder sollen das Image eines Unternehmens oder einer Software stärken.
+
+[5 - Débutant]
+Question: Welcher kleine Metallgegenstand wird den Gewinnern von Sportwettkämpfen geschenkt ?
+A > Medaille *
+B > Emblem
+C > Dekoration
+D > Zimmer
+Anecdote: In den meisten Sportarten, insbesondere bei olympischen Sportarten, wird den drei Erstplatzierten am Ende eines Wettkampfs eine Medaille verliehen.
+
+[6 - Débutant]
+Question: Welche Analyse versucht, den Ausgang von Fußballspielergebnissen vorherzusagen ?
+A > Vorhersage *
+B > Statistik
+C > Analytik
+D > Rhetorik
+Anecdote: Diese auf statistischer Forschung basierende Analyse hat den Vorteil, dass versucht wird, den Ausgang eines Ereignisses vorherzusagen.
+
+[7 - Débutant]
+Question: Welche Spielweise im Sport widerspricht dem Geist des Spiels ?
+A > Antigaming *
+B > Abseits
+C > Problem
+D > Mittelspiel
+Anecdote: Das Fußballspiel, das Anti-Gaming am besten veranschaulicht, ist das beschämende Spiel zwischen Deutschland und Österreich während der Gruppenphase der Weltmeisterschaft 1982.
+
+[8 - Débutant]
+Question: Welcher privilegierte Raum ist bei Veranstaltungen für Fans reserviert ?
+A > Fanzone *
+B > Fächerquadrat
+C > Fangruppe
+D > Fanhaus
+Anecdote: Ursprünglich wurde dieser Begriff häufig verwendet, wenn Menschen vor einem Grand Prix Unterhaltung genießen konnten.
+
+[9 - Débutant]
+Question: Welche Vorwärtsbewegung setzt im Sport die Erlaubnis zur Bewegung voraus ?
+A > Fehlstart *
+B > Abseits
+C > Gepolstert
+D > Senden
+Anecdote: Je nach Sportart kann ein Fehlstart zu einer Disqualifikation, einer Verwarnung oder einer Strafe für den Athleten und sein Team führen.
+
+[10 - Débutant]
+Question: Was ist die Regel 11 des Fußballs, die mit einem indirekten Freistoß bestraft wird ?
+A > Abseits *
+B > Strafe
+C > Freistoß
+D > Ecke
+Anecdote: Ein Spieler in einer Abseitsposition sollte nur dann bestraft werden, wenn der Spieler beginnt, sich aktiv am Spiel zu beteiligen.
+
+[11 - Confirmé]
+Question: Welcher Draft ist in allen nordamerikanischen Mannschaftssportarten vorhanden ?
+A > Entwurf *
+B > Hof
+C > Fahren
+D > Wischen
+Anecdote: Vergleichbar mit einem Spielerstipendium wählen die Teams Sportler der Universität oder teilweise auch einer anderen Liga aus.
+
+[12 - Confirmé]
+Question: Welcher Begriff wird in der Eliminierungsphase am häufigsten mit Gruppe gleichgesetzt ?
+A > Henne *
+B > Hahn
+C > Türkei
+D > Pfau
+Anecdote: Der Begriff wurde von Pferderennkreisen aufgegriffen, bevor er für Rugby- und Fußballspieler zu einem vertrauten Wort wurde.
+
+[13 - Confirmé]
+Question: Wer ist im Rahmen der Dopingkontrolle für die Überwachung eines Sportlers verantwortlich ?
+A > Begleitperson *
+B > Offiziell
+C > Trainer
+D > Former
+Anecdote: Bei Radsportwettkämpfen wird das Logo mit den Regenbogenstreifen der International Cycling Union (UCI) auf der Kleidung angebracht.
+
+[14 - Confirmé]
+Question: Welcher Begriff definiert ein sportliches Aufeinandertreffen zweier Mannschaften aus derselben Stadt ?
+A > Derby *
+B > Ultra
+C > Wettbewerb
+D > Herausforderung
+Anecdote: Es kommt vor, dass der Umfang dieser Treffen aufgrund des lokalen Chauvinismus Begeisterung hervorruft, die über den Rahmen des Sports hinausgeht.
+
+[15 - Confirmé]
+Question: Mit welcher Übung stärkt man die Bauch- und Rückenmuskulatur ?
+A > Ummantelung *
+B > Kniebeugen
+C > Traktion
+D > Flexion
+Anecdote: Seine Hauptform ist die Planke, bei der man sich mit dem Gesicht zum Boden positioniert und sich auf die Zehen und Unterarme stützt.
+
+[16 - Confirmé]
+Question: Wie heißt der Letzte in einem Sportrennen oder einer Rangliste ?
+A > Rote Laterne *
+B > Rucksacktourist
+C > Gruppe
+D > Chapatte
+Anecdote: Dieser im Radsport häufig verwendete Ausdruck bezieht sich auf die rote Ampel, die das letzte Fahrzeug eines Eisenbahnkonvois mit sich führte.
+
+[17 - Confirmé]
+Question: Welche Wellen- oder Massenbewegung ähnelt dem Seegang ?
+A > Ola *
+B > Olé
+C > Olivia
+D > Olo
+Anecdote: Sie kommt vor allem in Stadien bei Sportveranstaltungen vor, aber auch bei großen Versammlungen.
+
+[18 - Confirmé]
+Question: Welcher konkurrierende Athlet könnte trotz aller Chancen gewinnen ?
+A > Außenseiter *
+B > Herausforderer
+C > Bestellen
+D > Schlag
+Anecdote: Das Bild von Tom Thumb wird manchmal als Synonym für Außenseiter verwendet : Ein solches Team ist der Tom Thumb der Konkurrenz.
+
+[19 - Confirmé]
+Question: Welches Spiel erwartet die Verlierer der Halbfinals bestimmter Turniere ?
+A > Kleines Finale *
+B > Kurzes Finale
+C > Falsches Finale
+D > Letztes Finale
+Anecdote: Damit können Sie bestimmen, wer den dritten und vierten Platz belegt (bzw. Gewinner und Verlierer dieses Finales).
+
+[20 - Confirmé]
+Question: Welche kurze Spielpause ermöglicht Ihnen bei bestimmten Mannschaftssportarten, sich zu erholen ?
+A > Auszeit *
+B > Vollzeit
+C > Kurze Zeit
+D > Höhepunkte
+Anecdote: In der NBA erlaubt eine spezielle Regel dem Spieler, der den Ball hat, möglicherweise das Spiel zu unterbrechen, um eine Auszeit zu beginnen.
+
+[21 - Expert]
+Question: Welchen Effekt hat es, einen Versuch zu moderieren, um die Kontrolle zu erlangen ?
+A > Gepolstert *
+B > Lob
+C > Zerschlagen
+D > Ass
+Anecdote: Der Drop Shot ist ein technischer Schlag, der das Spiel verlangsamt, den Rhythmus unterbricht und dazu dient, den Gegner vorwärts zu bewegen.
+
+[22 - Expert]
+Question: Welche riesige Infrastruktur vereint Sportgeräte ?
+A > Komplex *
+B > Zentrum
+C > Zimmer
+D > Fitnessstudio
+Anecdote: Sportgeräte sind räumliche Anordnungen oder Konstruktionen, die die Ausübung einer oder mehrerer Sportarten ermöglichen.
+
+[23 - Expert]
+Question: Unter welchem Begriff versteht man das Bewältigen mehrerer Routen beim Klettern oder in den Bergen ?
+A > Sequenzierung *
+B > Schaltung
+C > Parade
+D > Serie
+Anecdote: Manche Leute verketten Routen, um sich auf größere Schwierigkeiten vorzubereiten, aber oft besteht das Ziel darin, in diesen Sequenzen erfolgreich zu sein.
+
+[24 - Expert]
+Question: Zu welcher Kategorie der Leichtathletik gehören Langstrecken- und Mittelstreckenrennen ?
+A > Ausdauer *
+B > Gehen
+C > Kombiniert
+D > Relais
+Anecdote: Im Motorsport ist Endurance eine Wettkampfform, bei der die Regelmäßigkeit von Fahrzeugen über eine bestimmte Distanz getestet wird.
+
+[25 - Expert]
+Question: Was ist die wesentliche Methode, um im American Football Punkte zu erzielen ?
+A > Landung *
+B > Snap
+C > Blitz
+D > Halten
+Anecdote: Ein Touchdown (manchmal auch TD genannt) wird erzielt, wenn es einer der Mannschaften gelingt, mit dem Ball die gegnerische Torlinie zu überqueren.
+
+[26 - Expert]
+Question: Welcher sportliche Nachteil kann einem Konkurrenten manchmal auferlegt werden ?
+A > Behinderung *
+B > Reservieren
+C > Strafe
+D > Barriere
+Anecdote: Um Spielern unterschiedlichen Niveaus den Wettbewerb zu ermöglichen, wird beim Go- und Sh ?gi-Spiel ein Handicap-System verwendet.
+
+[27 - Expert]
+Question: Welcher Begriff bezieht sich auf die Ausübung von Sportarten außerhalb der natürlichen Umgebung im Freien ?
+A > Innen *
+B > Intern
+C > Kreuzung
+D > Überwacht
+Anecdote: Indoor ist auch ein englischer Begriff für Modellflugzeuge, die in einem geschlossenen Raum wie einer Turnhalle betrieben werden.
+
+[28 - Expert]
+Question: In welchem Zeitraum treten im Basketball Champions auf ?
+A > Geldzeit *
+B > Pokalzeit
+C > Perfekte Zeit
+D > Geschenkzeit
+Anecdote: Der Ausdruck wurde in Frankreich von George Eddy, dem französisch-amerikanischen Kommentator von NBA-Spielen für Canal+, eingeführt.
+
+[29 - Expert]
+Question: Welches Verfahren kommt zum Einsatz, wenn das bloße Auge bei der Ankunft nicht ausreicht ?
+A > Fotofinish *
+B > Zeuge
+C > Hase
+D > Startblock
+Anecdote: Wenn der Unterschied mit bloßem Auge nicht erkennbar ist, machen wir eine sehr schnell hintereinander ausgedruckte Fotoserie.
+
+[30 - Expert]
+Question: Welchen Gegenstand geben sich Teamkollegen bei einem Staffellauf gegenseitig zu ?
+A > Zeuge *
+B > Juror
+C > Richter
+D > Anwalt
+Anecdote: Der Indikator ist ein glattes Rohr von etwa 50 Gramm mit kreisförmigem Querschnitt aus Metall oder einem anderen starren Material.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Cuál es el número escrito en la espalda de los atletas en los Juegos Olímpicos ?
+A > Babero *
+B > Brazalete
+C > Soplón
+D > Pantalones cortos
+Anecdote: En el ciclismo de ruta, el líder del equipo tradicionalmente lleva el primer número de la docena dedicada a su entrenamiento : 1, 11, 21.
+
+[2 - Débutant]
+Question: En el deporte de equipo, ¿quién es el intermediario entre sus compañeros y el árbitro ?
+A > Capitán *
+B > Comandante
+C > Teniente
+D > Sargento
+Anecdote: Aunque no sea necesariamente el mejor jugador del equipo, un capitán tiene cierta autoridad dentro del vestuario.
+
+[3 - Débutant]
+Question: ¿Qué aficionado al deporte utiliza la violencia para influir en el destino de un partido ?
+A > Gamberro *
+B > Mulligan
+C > Cárdigan
+D > Vegano
+Anecdote: Se dice que el término se refiere a un famoso borracho irlandés de Londres, Patrick Hooligan, que se involucraba regularmente en peleas.
+
+[4 - Débutant]
+Question: ¿Qué animal se utiliza a veces como símbolo o emblema de un grupo deportivo ?
+A > Mascota *
+B > Grizzly
+C > Tifo
+D > Novato
+Anecdote: Las mascotas están diseñadas con fines comerciales o deportivos, o para reforzar la imagen de una empresa o software.
+
+[5 - Débutant]
+Question: ¿Qué pequeño objeto metálico se regala a los ganadores de las competiciones deportivas ?
+A > Medalla *
+B > Emblema
+C > Decoración
+D > Habitación
+Anecdote: En la mayoría de los deportes, especialmente los olímpicos, se otorga una medalla a los tres primeros clasificados al final de una competición.
+
+[6 - Débutant]
+Question: ¿Qué análisis intenta predecir el resultado de los resultados de los partidos de fútbol ?
+A > Predicción *
+B > Estadísticas
+C > Análisis
+D > Retórica
+Anecdote: Este análisis, basado en investigaciones estadísticas, tiene la ventaja de intentar predecir el resultado de cualquier evento.
+
+[7 - Débutant]
+Question: En el deporte, ¿qué forma de jugar va en contra del espíritu del juego ?
+A > Antijuegos *
+B > Fuera de juego
+C > Problema
+D > Mitad del juego
+Anecdote: El partido de fútbol que mejor ilustra el antijuego es el vergonzoso partido entre Alemania y Austria durante la fase de grupos del Mundial de 1982.
+
+[8 - Débutant]
+Question: ¿Qué espacio privilegiado se reserva a los aficionados durante los eventos ?
+A > Zona de fans *
+B > Plaza del ventilador
+C > Grupo de fans
+D > Casa de fans
+Anecdote: Originalmente, este término se usaba con frecuencia en 1 donde la gente podía disfrutar del entretenimiento antes de un Gran Premio.
+
+[9 - Débutant]
+Question: En el deporte, ¿qué movimiento hacia adelante anticipa el permiso para moverse ?
+A > Comienzo en falso *
+B > Fuera de juego
+C > Acolchado
+D > Enviando
+Anecdote: Dependiendo del deporte, una salida en falso puede resultar en una descalificación, una advertencia o una penalización para el atleta y su equipo.
+
+[10 - Débutant]
+Question: ¿Cuál es la ley 11 del fútbol que se castiga con tiro libre indirecto ?
+A > Fuera de juego *
+B > Penalización
+C > Tiro libre
+D > Esquina
+Anecdote: Un jugador en posición de fuera de juego sólo debe ser sancionado cuando comienza a tomar parte activa en el juego.
+
+[11 - Confirmé]
+Question: ¿Qué draft está presente en todos los deportes de equipo norteamericanos ?
+A > Borrador *
+B > Patio
+C > Conducir
+D > Deslizar
+Anecdote: De manera similar a una beca para jugadores, los equipos seleccionan a los atletas de la universidad o, a veces, de otra liga.
+
+[12 - Confirmé]
+Question: En la fase de eliminación, ¿qué término suele ser sinónimo de grupo ?
+A > Gallina *
+B > Gallo
+C > Turquía
+D > pavo real
+Anecdote: El término habría sido adoptado por los círculos hípicos antes de convertirse en una palabra familiar para los jugadores de rugby y fútbol.
+
+[13 - Confirmé]
+Question: En el contexto del control antidopaje, ¿quién es responsable del seguimiento de un deportista ?
+A > Acompañante *
+B > Oficial
+C > Entrenador
+D > Modelador
+Anecdote: En las competiciones ciclistas, el logo con las franjas del arcoíris de la Unión Ciclista Internacional (UCI) está pegado en su vestimenta.
+
+[14 - Confirmé]
+Question: ¿Qué término define un encuentro deportivo entre dos equipos de una misma ciudad ?
+A > Derbi *
+B > Ultra
+C > Competencia
+D > Desafío
+Anecdote: Sucede que el alcance de estos encuentros despierta un entusiasmo que va más allá del ámbito deportivo, debido al chovinismo local.
+
+[15 - Confirmé]
+Question: ¿Qué ejercicio se utiliza para fortalecer los músculos abdominales y de la espalda ?
+A > Revestimiento *
+B > Sentadilla
+C > Tracción
+D > Flexión
+Anecdote: Su forma principal es la plancha, que consiste en posicionarse de cara al suelo, apoyado sobre los dedos de los pies y los antebrazos.
+
+[16 - Confirmé]
+Question: ¿Cómo se llama el último de una carrera o ranking deportivo ?
+A > Linterna Roja *
+B > Mochilero
+C > Grupo
+D > Chapatte
+Anecdote: Esta expresión, muy utilizada en bicicleta, es una referencia a la luz roja que lleva el último vehículo de un convoy ferroviario.
+
+[17 - Confirmé]
+Question: ¿Qué movimiento de olas o multitudes es similar al oleaje ?
+A > ola *
+B > Olé
+C > Olivia
+D > Oló
+Anecdote: Ocurre principalmente en los estadios durante eventos deportivos, pero también en grandes reuniones.
+
+[18 - Confirmé]
+Question: ¿Qué atleta podría ganar, a pesar de las probabilidades ?
+A > Forastero *
+B > Retador
+C > Orden
+D > Puñetazo
+Anecdote: La imagen de Pulgarcito se utiliza a veces como sinónimo de forastero : dicho equipo es el Pulgarcito de la competición.
+
+[19 - Confirmé]
+Question: ¿A qué partido se enfrentan los perdedores de las semifinales de determinados torneos ?
+A > Pequeño final *
+B > Final corto
+C > Falso final
+D > Última final
+Anecdote: Te permite determinar quién ocupará el tercer y cuarto lugar (respectivamente el ganador y el perdedor de esta final).
+
+[20 - Confirmé]
+Question: En determinados deportes de equipo, ¿qué breve descanso del juego te permite recuperarte ?
+A > Tiempo muerto *
+B > Tiempo completo
+C > Poco tiempo
+D > Aspectos destacados
+Anecdote: En la NBA, una regla específica permite que el jugador que tiene el balón posiblemente detenga el juego para iniciar un tiempo muerto.
+
+[21 - Expert]
+Question: ¿Cuál es el efecto de moderar un movimiento para ganar control ?
+A > Acolchado *
+B > globo
+C > Aplastar
+D > As
+Anecdote: El drop shot es un tiro técnico que ralentiza el juego, crea una ruptura en el ritmo y sirve para hacer avanzar al oponente.
+
+[22 - Expert]
+Question: ¿Qué vasta infraestructura reúne equipos dedicados al deporte ?
+A > Complejo *
+B > Centro
+C > Habitación
+D > Gimnasio
+Anecdote: El equipamiento deportivo es una disposición o construcción espacial que permite la práctica de uno o más deportes.
+
+[23 - Expert]
+Question: ¿Qué término se refiere a hacer varias rutas en escalada o en montaña ?
+A > Secuenciación *
+B > Circuito
+C > Desfile
+D > Serie
+Anecdote: Algunas personas encadenan rutas para prepararse para mayores dificultades, pero muchas veces el objetivo es tener éxito en estas secuencias.
+
+[24 - Expert]
+Question: En atletismo, ¿qué categoría incluye las carreras de fondo y medio fondo ?
+A > Resistencia *
+B > Caminar
+C > Combinado
+D > Relés
+Anecdote: En los deportes de motor, la resistencia es una forma de competición destinada a poner a prueba la regularidad de los vehículos en una distancia determinada.
+
+[25 - Expert]
+Question: ¿Cuál es el método esencial para sumar puntos en el fútbol americano ?
+A > Aterrizaje *
+B > Ajustar
+C > Bombardeo
+D > Explotación
+Anecdote: Un touchdown (a veces llamado TD) se anota cuando uno de los equipos logra cruzar la línea de gol contraria con el balón.
+
+[26 - Expert]
+Question: ¿Qué desventaja deportiva se le puede imponer a veces a un competidor ?
+A > Discapacidad *
+B > Reservar
+C > Penalización
+D > Barrera
+Anecdote: Para permitir que jugadores de diferentes niveles compitan, se utiliza un sistema de hándicap en el juego de go y sh ?gi.
+
+[27 - Expert]
+Question: ¿Qué término se refiere a la práctica de deportes fuera del entorno natural al aire libre ?
+A > Interior *
+B > Interno
+C > Cruce
+D > Monitoreado
+Anecdote: Indoor es también un término inglés que designa a los modelos de aviones que operan en un espacio cerrado como un gimnasio.
+
+[28 - Expert]
+Question: En baloncesto, ¿durante qué periodo actúan los campeones ?
+A > Tiempo de dinero *
+B > Hora de la Copa
+C > Momento perfecto
+D > Tiempo de regalo
+Anecdote: La expresión fue introducida en Francia por George Eddy, comentarista franco-estadounidense de Canal+ sobre los partidos de la NBA.
+
+[29 - Expert]
+Question: ¿Qué proceso se utiliza cuando a simple vista no basta al llegar ?
+A > Acabado fotográfico *
+B > Testigo
+C > liebre
+D > Bloque de salida
+Anecdote: Cuando la diferencia no se nota a simple vista, tomamos una serie de fotografías impresas muy rápidamente, una tras otra.
+
+[30 - Expert]
+Question: ¿Qué objeto se pasan los compañeros de equipo en una carrera de relevos ?
+A > Testigo *
+B > Jurado
+C > Juez
+D > Abogado
+Anecdote: El indicador es un tubo liso de aproximadamente 50 gramos, de sección circular, fabricado en metal o cualquier otro material rígido.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Qual è il numero che c'è scritto sulla schiena degli atleti ai Giochi Olimpici ?
+A > Bavaglino *
+B > Fascia da braccio
+C > Spia
+D > Pantaloncini
+Anecdote: Nel ciclismo su strada, il leader della squadra indossa tradizionalmente il primo numero della dozzina dedicata al suo allenamento : 1, 11, 21.
+
+[2 - Débutant]
+Question: Nello sport di squadra chi è l'intermediario tra i compagni e l'arbitro ?
+A > Capitano *
+B > Comandante
+C > Tenente
+D > Sergente
+Anecdote: Anche se non è necessariamente il miglior giocatore della squadra, un capitano ha comunque una certa autorità all'interno dello spogliatoio.
+
+[3 - Débutant]
+Question: Quale tifoso sportivo usa la violenza per influenzare le sorti di una partita ?
+A > Teppista *
+B > Mulligan
+C > Cardigan
+D > Vegano
+Anecdote: Si dice che il termine si riferisca a un noto ubriacone irlandese di Londra, Patrick Hooligan, che era regolarmente coinvolto in risse.
+
+[4 - Débutant]
+Question: Quale animale viene talvolta utilizzato come simbolo o emblema di un gruppo sportivo ?
+A > Mascotte *
+B > Grizzly
+C > Tifo
+D > Principiante
+Anecdote: Le mascotte sono progettate per scopi commerciali o sportivi o per rafforzare l'immagine di un'azienda o di un software.
+
+[5 - Débutant]
+Question: Quale piccolo oggetto metallico viene regalato ai vincitori delle competizioni sportive ?
+A > Medaglia *
+B > Emblema
+C > Decorazione
+D > Camera
+Anecdote: Nella maggior parte degli sport, in particolare negli sport olimpici, viene assegnata una medaglia ai primi tre classificati al termine di una competizione.
+
+[6 - Débutant]
+Question: Quale analisi tenta di prevedere l'esito dei risultati delle partite di calcio ?
+A > Pronostico *
+B > Statistiche
+C > Analitica
+D > Retorica
+Anecdote: Questa analisi, basata su ricerche statistiche, ha il vantaggio di cercare di prevedere l'esito di qualsiasi evento.
+
+[7 - Débutant]
+Question: Nello sport, quale modo di giocare va contro lo spirito del gioco ?
+A > Antigioco *
+B > Fuorigioco
+C > Problema
+D > A metà partita
+Anecdote: La partita di calcio che meglio illustra l'anti-gioco è la vergognosa partita tra Germania e Austria durante la fase a gironi della Coppa del Mondo del 1982.
+
+[8 - Débutant]
+Question: Quale spazio privilegiato è riservato ai tifosi durante gli eventi ?
+A > Zona fan *
+B > Piazza del tifoso
+C > Gruppo di tifosi
+D > Fancasa
+Anecdote: In origine, questo termine veniva spesso utilizzato in 1 dove le persone potevano divertirsi prima di un Gran Premio.
+
+[9 - Débutant]
+Question: Nello sport, quale movimento in avanti anticipa il permesso di muoversi ?
+A > Falsa partenza *
+B > Fuorigioco
+C > Ammortizzato
+D > Invio
+Anecdote: A seconda dello sport, una falsa partenza può comportare la squalifica, un'ammonizione o una penalità per l'atleta e la sua squadra.
+
+[10 - Débutant]
+Question: Qual è la legge 11 del calcio che prevede la punizione indiretta con un calcio di punizione ?
+A > Fuorigioco *
+B > Penalità
+C > Calcio di punizione
+D > Angolo
+Anecdote: Un giocatore in posizione di fuorigioco dovrebbe essere penalizzato solo quando inizia a prendere parte attiva al gioco.
+
+[11 - Confirmé]
+Question: Quale draft è presente in tutti gli sport di squadra nordamericani ?
+A > Bozza *
+B > Cortile
+C > Guidare
+D > Scorri
+Anecdote: Paragonabile ad una borsa di studio per giocatori, le squadre selezionano atleti dell'università o talvolta di un'altra lega.
+
+[12 - Confirmé]
+Question: Nella fase di eliminazione, quale termine è più spesso sinonimo di gruppo ?
+A > Gallina *
+B > Gallo
+C > Turchia
+D > Pavone
+Anecdote: Il termine sarebbe stato ripreso dai circoli delle corse di cavalli prima di diventare una parola familiare ai giocatori di rugby e di football.
+
+[13 - Confirmé]
+Question: Nell'ambito del controllo antidoping, chi è responsabile del monitoraggio di un atleta ?
+A > Accompagnatore *
+B > Ufficiale
+C > Allenatore
+D > Modellatore
+Anecdote: Nelle competizioni ciclistiche, sull'abbigliamento è apposto il logo con le strisce arcobaleno dell'Unione Ciclistica Internazionale (UCI).
+
+[14 - Confirmé]
+Question: Quale termine definisce un incontro sportivo tra due squadre della stessa città ?
+A > Derby *
+B > Ultra
+C > Concorrenza
+D > Sfida
+Anecdote: Accade che la portata di questi incontri susciti un entusiasmo che va oltre l'ambito dello sport, a causa dello sciovinismo locale.
+
+[15 - Confirmé]
+Question: Quale esercizio viene utilizzato per rafforzare i muscoli addominali e della schiena ?
+A > Guaina *
+B > Squat
+C > Trazione
+D > Flessione
+Anecdote: La sua forma principale è il plank, che consiste nel posizionarsi di fronte al suolo, appoggiandosi sulle punte dei piedi e sugli avambracci.
+
+[16 - Confirmé]
+Question: Come si chiama l'ultimo di una gara sportiva o di una classifica ?
+A > Lanterna Rossa *
+B > Zaino in spalla
+C > Gruppo
+D > Capatte
+Anecdote: Questa espressione, usata spesso nel ciclismo, fa riferimento al semaforo rosso trasportato dall'ultimo veicolo di un convoglio ferroviario.
+
+[17 - Confirmé]
+Question: Quale movimento delle onde o della folla è simile al moto ondoso ?
+A > Olà *
+B > Olè
+C > Olivia
+D > Olo
+Anecdote: Si manifesta soprattutto negli stadi in occasione di eventi sportivi, ma anche in grandi raduni.
+
+[18 - Confirmé]
+Question: Quale atleta in competizione potrebbe vincere, nonostante le probabilità ?
+A > Esterno *
+B > Sfidante
+C > Ordina
+D > Pugno
+Anecdote: L'immagine di Pollicino è talvolta usata come sinonimo di outsider : una squadra del genere è il Pollicino della competizione.
+
+[19 - Confirmé]
+Question: Che partita affrontano le perdenti delle semifinali di alcuni tornei ?
+A > Piccolo finale *
+B > Finale breve
+C > Falso finale
+D > Ultimo finale
+Anecdote: Permette di determinare chi occuperà il terzo e il quarto posto (rispettivamente il vincitore e il perdente di questa finale).
+
+[20 - Confirmé]
+Question: In alcuni sport di squadra, quale breve pausa dal gioco permette di recuperare ?
+A > Tempo scaduto *
+B > A tempo pieno
+C > Poco tempo
+D > In evidenza
+Anecdote: Nella NBA una regola specifica permette al giocatore che ha la palla di fermare eventualmente il gioco per iniziare un timeout.
+
+[21 - Expert]
+Question: Qual è l'effetto di moderare una mossa per ottenere il controllo ?
+A > Ammortizzato *
+B > Pallone
+C > Distruggere
+D > Asso
+Anecdote: Il drop shot è un tiro tecnico che rallenta il gioco, crea una pausa nel ritmo e serve a spostare in avanti l'avversario.
+
+[22 - Expert]
+Question: Quale vasta infrastruttura riunisce attrezzature dedicate allo sport ?
+A > Complesso *
+B > Centro
+C > Camera
+D > Palestra
+Anecdote: L'attrezzatura sportiva è una sistemazione o costruzione spaziale che consente la pratica di uno o più sport.
+
+[23 - Expert]
+Question: Quale termine si riferisce al fare più vie in arrampicata o in montagna ?
+A > Sequenziamento *
+B > Circuito
+C > Sfilata
+D > Serie
+Anecdote: Alcune persone concatenano i percorsi per prepararsi a difficoltà maggiori, ma spesso l'obiettivo è riuscire in queste sequenze.
+
+[24 - Expert]
+Question: Nell'atletica leggera, quale categoria comprende le gare di lunga distanza e di mezzofondo ?
+A > Resistenza *
+B > Cammina
+C > Combinato
+D > Relè
+Anecdote: Negli sport motoristici, l'endurance è una forma di competizione intesa a testare la regolarità dei veicoli su una determinata distanza.
+
+[25 - Expert]
+Question: Qual è il metodo essenziale per segnare punti nel football americano ?
+A > Touchdown *
+B > Scatta
+C > Blitz
+D > Tenendo
+Anecdote: Un touchdown (a volte chiamato TD) viene segnato quando una delle squadre riesce a superare la linea di porta avversaria con la palla.
+
+[26 - Expert]
+Question: Quale svantaggio sportivo può talvolta essere imposto ad un concorrente ?
+A > Disabilità *
+B > Prenota
+C > Penalità
+D > Barriera
+Anecdote: Per consentire a giocatori di diversi livelli di competere, nel gioco del go e dello sh ?gi viene utilizzato un sistema di handicap.
+
+[27 - Expert]
+Question: Quale termine si riferisce alla pratica di sport al di fuori dell'ambiente naturale esterno ?
+A > Interno *
+B > Interno
+C > Attraversamento
+D > Monitorato
+Anecdote: Indoor è anche un termine inglese che designa aeromodelli che operano in uno spazio chiuso come una palestra.
+
+[28 - Expert]
+Question: Nel basket in che periodo si esibiscono i campioni ?
+A > Tempo di denaro *
+B > Tempo di Coppa
+C > Momento perfetto
+D > Tempo di regali
+Anecdote: L'espressione è stata introdotta in Francia da George Eddy, commentatore franco-americano di Canal+ sulle partite della NBA.
+
+[29 - Expert]
+Question: Quale processo viene utilizzato quando l'occhio nudo non è sufficiente all'arrivo ?
+A > Fotofinish *
+B > Testimone
+C > Lepre
+D > Blocco di partenza
+Anecdote: Quando la differenza non si nota ad occhio nudo, scattiamo una serie di foto stampate molto velocemente una dopo l'altra.
+
+[30 - Expert]
+Question: Quale oggetto si passano i compagni di squadra in una staffetta ?
+A > Testimone *
+B > Giurato
+C > Giudice
+D > Avvocato
+Anecdote: L'indicatore è un tubo liscio di circa 50 grammi, di sezione circolare, di metallo o altro materiale rigido.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Op welk nummer staat het nummer dat op de ruggen van atleten op de Olympische Spelen staat geschreven ?
+A > Slab *
+B > Armband
+C > Snaai
+D > Korte broek
+Anecdote: Bij het wegwielrennen draagt \u200b\u200bde ploegleider traditioneel het eerste nummer van de tientallen die aan zijn training zijn gewijd : 1, 11, 21.
+
+[2 - Débutant]
+Question: Wie is bij teamsport de intermediair tussen zijn teamgenoten en de scheidsrechter ?
+A > Kapitein *
+B > Commandant
+C > Luitenant
+D > Sergeant
+Anecdote: Hoewel hij niet per se de beste speler van het team is, heeft een aanvoerder toch een zekere autoriteit binnen de kleedkamer.
+
+[3 - Débutant]
+Question: Welke sportfan gebruikt geweld om het lot van een wedstrijd te beïnvloeden ?
+A > Hooligan *
+B > Mulligan
+C > Vest
+D > Veganistisch
+Anecdote: De term zou verwijzen naar een beruchte Ierse dronkaard uit Londen, Patrick Hooligan, die regelmatig bij gevechten betrokken was.
+
+[4 - Débutant]
+Question: Welk dier wordt soms gebruikt als symbool of embleem voor een sportgroep ?
+A > Mascotte *
+B > Grizzly
+C > Tifo
+D > Beginner
+Anecdote: Mascottes zijn ontworpen voor commerciële of sportieve doeleinden, of om het imago van een bedrijf of software te versterken.
+
+[5 - Débutant]
+Question: Welk klein metalen voorwerp wordt aan de winnaars van sportwedstrijden gegeven ?
+A > Medaille *
+B > embleem
+C > Decoratie
+D > Kamer
+Anecdote: Bij de meeste sporten, vooral Olympische sporten, wordt aan het einde van een competitie een medaille toegekend aan de drie beste finishers.
+
+[6 - Débutant]
+Question: Welke analyse probeert de uitkomst van voetbalwedstrijdresultaten te voorspellen ?
+A > Voorspelling *
+B > Statistieken
+C > Analyse
+D > Retoriek
+Anecdote: Deze analyse, gebaseerd op statistisch onderzoek, heeft het voordeel dat ze de uitkomst van welke gebeurtenis dan ook probeert te voorspellen.
+
+[7 - Débutant]
+Question: Welke manier van spelen in de sport gaat in tegen de geest van het spel ?
+A > Antigaming *
+B > Buitenspel
+C > Uitgave
+D > Middenspel
+Anecdote: De voetbalwedstrijd die anti-gaming het beste illustreert is de beschamende wedstrijd tussen Duitsland en Oostenrijk tijdens de groepsfase van het WK 1982.
+
+[8 - Débutant]
+Question: Welke bevoorrechte ruimte is gereserveerd voor supporters tijdens evenementen ?
+A > Fanzone *
+B > Waaier vierkant
+C > Fangroep
+D > Fanhuis
+Anecdote: Oorspronkelijk werd deze term veelvuldig gebruikt in 1 waar mensen voorafgaand aan een Grand Prix konden genieten van entertainment.
+
+[9 - Débutant]
+Question: Welke voorwaartse beweging in de sport anticipeert op toestemming om te bewegen ?
+A > Valse start *
+B > Buitenspel
+C > Gedempt
+D > Verzenden
+Anecdote: Afhankelijk van de sport kan een valse start resulteren in diskwalificatie, een waarschuwing of een straf voor de atleet en zijn team.
+
+[10 - Débutant]
+Question: Wat is wet 11 van het voetbal die wordt bestraft met een indirecte vrije trap ?
+A > Buitenspel *
+B > Straf
+C > Vrije trap
+D > Hoek
+Anecdote: Een speler die zich in buitenspelpositie bevindt, mag alleen worden bestraft als de speler actief aan het spel begint deel te nemen.
+
+[11 - Confirmé]
+Question: Welke draft is aanwezig in alle Noord-Amerikaanse teamsporten ?
+A > Ontwerp *
+B > Werf
+C > Rijden
+D > Veeg
+Anecdote: Vergelijkbaar met een spelersbeurs selecteren de teams atleten uit de universiteit of soms uit een andere competitie.
+
+[12 - Confirmé]
+Question: Welke term is in de eliminatiefase meestal synoniem met groep ?
+A > Kip *
+B > Haan
+C > Turkije
+D > Pauw
+Anecdote: De term zou zijn overgenomen door paardenrenkringen voordat het een bekend woord werd voor rugby- en voetbalspelers.
+
+[13 - Confirmé]
+Question: Wie is in het kader van de dopingcontrole verantwoordelijk voor het toezicht op een sporter ?
+A > Begeleider *
+B > Officieel
+C > Coach
+D > Vormgever
+Anecdote: Bij wielerwedstrijden wordt het logo met de regenboogstrepen van de International Cycling Union (UCI) op de kleding aangebracht.
+
+[14 - Confirmé]
+Question: Welke term definieert een sportieve ontmoeting tussen twee teams uit dezelfde stad ?
+A > derby *
+B > Ultr
+C > Concurrentie
+D > Uitdaging
+Anecdote: Het komt voor dat de reikwijdte van deze bijeenkomsten enthousiasme opwekt dat verder gaat dan het kader van de sport, vanwege lokaal chauvinisme.
+
+[15 - Confirmé]
+Question: Welke oefening wordt gebruikt om de buik- en rugspieren te versterken ?
+A > Bekleding *
+B > Hurken
+C > Tractie
+D > Flexie
+Anecdote: De belangrijkste vorm is de plank, die bestaat uit het positioneren van jezelf met je gezicht naar de grond, rustend op je tenen en onderarmen.
+
+[16 - Confirmé]
+Question: Hoe heet de laatste in een sportrace of ranglijst ?
+A > Rode Lantaarn *
+B > Backpacker
+C > Groep
+D > Hoofdstuk
+Anecdote: Deze uitdrukking, die vaak in de wielersport wordt gebruikt, verwijst naar het rode licht van het laatste voertuig van een spoorwegkonvooi.
+
+[17 - Confirmé]
+Question: Welke golf- of menigtebeweging lijkt op deining ?
+A > Ola *
+B > Olé
+C > Olivia
+D > Olo
+Anecdote: Het komt vooral voor in stadions tijdens sportevenementen, maar ook bij grote bijeenkomsten.
+
+[18 - Confirmé]
+Question: Welke concurrerende atleet zou ondanks de kansen kunnen winnen ?
+A > Buitenstaander *
+B > Uitdager
+C > Bestel
+D > Pons
+Anecdote: Het beeld van Duimpje wordt wel eens gebruikt als synoniem voor buitenstaander : zo'n team is het Duimpje van de competitie.
+
+[19 - Confirmé]
+Question: Welke wedstrijd spelen de verliezers van de halve finales van bepaalde toernooien ?
+A > Kleine finale *
+B > Korte finale
+C > Valse finale
+D > Laatste finale
+Anecdote: Hiermee kun je bepalen wie de derde en vierde plaats bezetten (respectievelijk de winnaar en verliezer van deze finale).
+
+[20 - Confirmé]
+Question: Welke korte onderbreking van het spel zorgt ervoor dat u bij bepaalde teamsporten kunt herstellen ?
+A > Time-out *
+B > Fulltime
+C > Korte tijd
+D > Hoogtepunten
+Anecdote: In de NBA staat een specifieke regel toe dat de speler die de bal heeft, mogelijk het spel stopt om een \u200b\u200btime-out te starten.
+
+[21 - Expert]
+Question: Wat is het effect van het modereren van een zet om controle te krijgen ?
+A > Gedempt *
+B > Lob
+C > Smash
+D > Aas
+Anecdote: De dropshot is een technisch schot dat het spel vertraagt, een ritmebreuk creëert en dient om de tegenstander vooruit te helpen.
+
+[22 - Expert]
+Question: Welke uitgebreide infrastructuur brengt apparatuur voor sport samen ?
+A > Complex *
+B > Centrum
+C > Kamer
+D > Sportschool
+Anecdote: Sportuitrusting is een ruimtelijke opstelling of constructie die de beoefening van een of meer sporten mogelijk maakt.
+
+[23 - Expert]
+Question: Welke term verwijst naar het doen van verschillende routes tijdens het klimmen of in de bergen ?
+A > Sequentie *
+B > Circuit
+C > Optocht
+D > Serie
+Anecdote: Sommige mensen ketenen routes om zich voor te bereiden op grotere moeilijkheden, maar vaak is het doel om in deze reeksen te slagen.
+
+[24 - Expert]
+Question: Welke categorie omvat in de atletiek de langeafstands- en middellangeafstandsraces ?
+A > Uithoudingsvermogen *
+B > Lopen
+C > Gecombineerd
+D > relais
+Anecdote: In de autosport is uithoudingsvermogen een vorm van competitie bedoeld om de regelmaat van voertuigen over een bepaalde afstand te testen.
+
+[25 - Expert]
+Question: Wat is de essentiële methode om punten te scoren in het American football ?
+A > Touchdown *
+B > Snap
+C > Blitz
+D > Vasthouden
+Anecdote: Een touchdown (ook wel TD genoemd) wordt gescoord wanneer een van de teams erin slaagt de doellijn van de tegenstander met de bal te overschrijden.
+
+[26 - Expert]
+Question: Welk sportief nadeel kan een concurrent soms worden opgelegd ?
+A > Handicap *
+B > Reserveren
+C > Straf
+D > Barrière
+Anecdote: Om spelers van verschillende niveaus te laten concurreren, wordt bij het spel go en sh ?gi een handicapsysteem gebruikt.
+
+[27 - Expert]
+Question: Welke term verwijst naar het beoefenen van sporten buiten de natuurlijke buitenomgeving ?
+A > Binnen *
+B > Intern
+C > Oversteken
+D > Gecontroleerd
+Anecdote: Indoor is ook een Engelse term die modelvliegtuigen aanduidt die in een gesloten ruimte zoals een gymzaal opereren.
+
+[28 - Expert]
+Question: In welke periode presteren kampioenen bij basketbal ?
+A > Geld tijd *
+B > Bekertijd
+C > Perfecte tijd
+D > Cadeautijd
+Anecdote: De uitdrukking werd in Frankrijk geïntroduceerd door George Eddy, Frans-Amerikaanse commentator voor Canal+ over NBA-wedstrijden.
+
+[29 - Expert]
+Question: Welk proces wordt gebruikt als het blote oog bij aankomst niet voldoende is ?
+A > Fotofinish *
+B > Getuige
+C > Haas
+D > Startblok
+Anecdote: Wanneer het verschil niet met het blote oog waarneembaar is, maken we heel snel achter elkaar een serie foto's afgedrukt.
+
+[30 - Expert]
+Question: Welk voorwerp geven teamgenoten aan elkaar door tijdens een estafetteloop ?
+A > Getuige *
+B > Jurylid
+C > Rechter
+D > Advocaat
+Anecdote: De indicator is een gladde buis van ongeveer 50 gram, met een ronde doorsnede, gemaakt van metaal of een ander stijf materiaal.
+
+* = Bonne réponse

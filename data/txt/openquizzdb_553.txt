@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Informatique pro
+** [ Pour les férus de technologie ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Jaubert
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle personne est chargée de l'écriture d'un programme informatique ?
+A > Développeur *
+B > Programmateur
+C > Webmaster
+D > Hacker
+Anecdote: Pour répondre aux besoins d'un client, il établit dans un premier temps un cahier des charges qui détermine les besoins du client.
+
+[2 - Débutant]
+Question: Quelle unité de mesure définit la précision d'une souris optique ?
+A > DPI *
+B > WATT
+C > LUX
+D > OHM
+Anecdote: Plus la valeur est élevée, plus la distance maximum de déplacement du pointeur est élevée par rapport au mouvement effectué.
+
+[3 - Débutant]
+Question: Quel type de connecteur n'a jamais été utilisé pour connecter un clavier ?
+A > MINI-JACK *
+B > USB
+C > PS/2
+D > DIN
+Anecdote: L'appellation jack est utilisée pour désigner plusieurs types de connecteurs, en versions femelle et mâle, d'où confusions.
+
+[4 - Débutant]
+Question: Comment sont les données d'un site internet accessible en HTTPS ?
+A > Chiffrées *
+B > Statiques
+C > Permanentes
+D > Temporaires
+Anecdote: HTTPS permet au visiteur de vérifier l'identité du site web visité grâce à un certificat d'authentification émis par une autorité tierce.
+
+[5 - Débutant]
+Question: Laquelle de ces technologies n'est pas utilisée pour un ordinateur de bureau ?
+A > E-INK *
+B > CRT
+C > LCD
+D > OLED
+Anecdote: Contrairement aux techniques d'affichage classiques, le papier électronique est purement réflectif et utilise la lumière ambiante.
+
+[6 - Débutant]
+Question: Laquelle de ces suites bureautiques ne possède pas d'application de bureau ?
+A > Google Documents *
+B > Libre Office
+C > Open Office
+D > Microsoft 365
+Anecdote: Les trois applications sont disponibles comme applications Web, applications Chrome hors ligne et applications mobiles.
+
+[7 - Débutant]
+Question: En informatique, laquelle de ces dispositions de clavier n'existe pas ?
+A > AZERTEX *
+B > QÜERTY
+C > AZERTY
+D > QWERTZ
+Anecdote: À l'instar du QWERTY, la disposition AZERTY est fréquemment critiquée pour son manque d'ergonomie, d'où les AZERTY étendus.
+
+[8 - Débutant]
+Question: En code ASCII, quelle est l'intervalle de valeur des caractères 0 à 9 ?
+A > 48 à 57 *
+B > 74 à 79
+C > 21 à 36
+D > 121 à 174
+Anecdote: ASCII suffit pour représenter les textes en anglais, mais trop limité pour les autres langues, dont le français et ses lettres accentuées.
+
+[9 - Débutant]
+Question: Que contient un document dont le format de fichier porte l'extension mkv ?
+A > Audio et vidéo *
+B > Musique
+C > Image
+D > E-mail
+Anecdote: Le format Matroska peut regrouper dans un même fichier des flux vidéo, flux audio, ainsi que plusieurs sous-titres et des chapitres.
+
+[10 - Débutant]
+Question: Comment qualifier le mieux un fichier informatique portant l'extension zip ?
+A > Archive *
+B > Tableur
+C > Lien
+D > Exécutable
+Anecdote: Le format a été inventé par Phil Katz pour le logiciel PKZIP, conçu en réponse à un problème de droits entre PKARC et ARC.
+
+[11 - Confirmé]
+Question: Comment traduire le terme « unité de traitement graphique » en anglais ?
+A > GPU *
+B > DPI
+C > USB
+D > DIN
+Anecdote: On parle aussi de processeur vidéo pour désigner un processeur de traitement de signal, utilisé pour le décodage de vidéos.
+
+[12 - Confirmé]
+Question: Quel type d'unité centrale le terme CPU signifie-t-il en français ?
+A > De calcul *
+B > Graphique
+C > Statique
+D > Aléatoire
+Anecdote: Un processeur comporte de nombreux dispositifs électroniques exécutant les instructions machine de logiciels informatiques.
+
+[13 - Confirmé]
+Question: Si ROM désigne la mémoire morte, quel terme désigne la mémoire vive ?
+A > RAM *
+B > RIM
+C > RUM
+D > REM
+Anecdote: La RAM est la mémoire informatique dans laquelle peuvent être enregistrées les informations traitées par un appareil informatique.
+
+[14 - Confirmé]
+Question: Quels disques statiques à semi-conducteurs sont aujourd'hui utilisés ?
+A > SSD *
+B > SATA
+C > RPM
+D > PCI
+Anecdote: Le terme anglais « solid-state » signifie que ce matériel est constitué de mémoires à semi-conducteurs à l'état solide.
+
+[15 - Confirmé]
+Question: Laquelle de ces interfaces d'affichage vidéo est la plus ancienne ?
+A > VGA *
+B > DVI
+C > HDMI
+D > DSP
+Anecdote: La spécification de Microsoft PC 99 a attribué la couleur bleue aux connecteurs VGA, rapidement conformée par les fabricants.
+
+[16 - Confirmé]
+Question: Dans l'URL https://www.openquizzdb.org, quel est le protocole utilisé ?
+A > https *
+B > www
+C > openquizzdb
+D > org
+Anecdote: HTTPS permet au visiteur de vérifier l'identité du site web visité grâce à un certificat d'authentification émis par une autorité tierce.
+
+[17 - Confirmé]
+Question: Dans l'URL https://www.data.gouv.fr, quel est le domaine de premier niveau ?
+A > fr *
+B > www
+C > data
+D > gouv
+Anecdote: Le but d'un nom de domaine est de retenir et communiquer facilement l'adresse d'un ensemble de serveurs (site web, FTP, ...).
+
+[18 - Confirmé]
+Question: Quel modèle d'architecture réseau permet à deux machines de communiquer ?
+A > P2P *
+B > IP
+C > Ethernet
+D > Wifi
+Anecdote: Dans ce modèle d'échange en réseau, chaque entité est à la fois client et serveur, contrairement au modèle client-serveur.
+
+[19 - Confirmé]
+Question: Laquelle de ces interfaces d'affichage vidéo est la plus récente ?
+A > DisplayPort *
+B > HDMI
+C > DVI
+D > VGA
+Anecdote: Les détenteurs d'origine de la technologie DisplayPort sont Hitachi Maxell, Koninklijke Philips, Silicon Image et Sony Corporation.
+
+[20 - Confirmé]
+Question: Que signifie le code 404 que l'on peut retrouver sur certaines pages du web ?
+A > Non trouvée *
+B > En développement
+C > Sous surveillance
+D > Non traduite
+Anecdote: Il existe plusieurs causes possibles à cette erreur, la ressource demandée ayant été supprimée ou placée à une autre adresse.
+
+[21 - Expert]
+Question: En informatique, quel entier équivaut à la valeur hexadécimale F ?
+A > 15 *
+B > 5
+C > 10
+D > 20
+Anecdote: Le système hexadécimal utilise 16 symboles, les chiffres arabes pour les dix premiers chiffres et les lettres A à F pour les six suivants.
+
+[22 - Expert]
+Question: En informatique, quelle valeur hexadécimale équivaut à l'entier 14 ?
+A > E *
+B > A
+C > F
+D > H
+Anecdote: Le système hexadécimal est utilisé notamment en électronique numérique et en informatique car il est particulièrement commode.
+
+[23 - Expert]
+Question: Quel est l'autre nom de la modalité d'accès de mémoire CMR ?
+A > PMR *
+B > TMR
+C > SMR
+D > LMR
+Anecdote: Cette technique est censée offrir une densité de 3 à 10 fois supérieure à un enregistrement classique, sur le même support.
+
+[24 - Expert]
+Question: Sur combien d'octets est codé une adresse internet IPv4 ?
+A > 4 octets *
+B > 8 octets
+C > 16 octets
+D > 1 octet
+Anecdote: La version 4, actuellement la plus utilisée, est représentée en notation décimale avec quatre nombres compris entre 0 et 255.
+
+[25 - Expert]
+Question: Que vaut l'entier 4 si vous choisissez de le coder en binaire ?
+A > 0100 *
+B > 1100
+C > 0101
+D > 1001
+Anecdote: Un code binaire représente un texte, des instructions de processeur ou toute autre donnée utilisant un système à deux symboles.
+
+[26 - Expert]
+Question: Le codage UTF-8 est utilisé pour encoder quel type de données ?
+A > Caractères *
+B > Images
+C > Audio
+D > Vidéo
+Anecdote: Initialement développé par l'ISO dans la norme internationale ISO/CEI 10646, l'UTF-8 est compatible avec le standard Unicode.
+
+[27 - Expert]
+Question: Quel est le système de fichier par défaut de macOS 10.13 et ultérieur ?
+A > APFS *
+B > ExFAT
+C > NTFS
+D > FAT32
+Anecdote: Le système APFS vise à corriger les problèmes du système de fichiers existant HFS+, anciennement utilisé sur ces plateformes.
+
+[28 - Expert]
+Question: Quel protocole de messagerie prend seulement en charge l'envoi d'e-mails ?
+A > SMTP *
+B > IMAP
+C > POP3
+D > IGMP
+Anecdote: SMTP est un protocole de communication utilisé pour transférer le courriel vers les serveurs de messagerie électronique.
+
+[29 - Expert]
+Question: En code ASCII, quelle est la valeur du caractère A majuscule ?
+A > 65 *
+B > 0
+C > 1
+D > 255
+Anecdote: Les caractères de numéro 0 à 31 et le 127 ne sont pas affichables, correspondant à des commandes de contrôle de terminal.
+
+[30 - Expert]
+Question: Quel serveur a en charge la résolution des noms de domaine ?
+A > DNS *
+B > HTTP
+C > FTP
+D > SSH
+Anecdote: DNS est un service distribué qui associe les noms de domaine Internet avec leurs adresses IP ou d'autres types d'enregistrements.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Who is responsible for writing a computer program ?
+A > Developer *
+B > Programmer
+C > webmaster
+D > hacker
+Anecdote: To meet the needs of a client, he first establishes specifications that determine the client's needs.
+
+[2 - Débutant]
+Question: What unit of measurement defines the precision of an optical mouse ?
+A > IPR *
+B > WATT
+C > LUX
+D > OHM
+Anecdote: The higher the value, the greater the maximum distance the pointer can move relative to the movement performed.
+
+[3 - Débutant]
+Question: What type of connector has never been used to connect a keyboard ?
+A > MINI JACK *
+B > USB
+C > PS/2
+D > DIN
+Anecdote: The name jack is used to designate several types of connectors, in female and male versions, hence the confusion.
+
+[4 - Débutant]
+Question: How is the data of a website accessible in HTTPS ?
+A > Encrypted *
+B > Statics
+C > Permanent
+D > Temporary
+Anecdote: HTTPS allows the visitor to verify the identity of the website visited using an authentication certificate issued by a third-party authority.
+
+[5 - Débutant]
+Question: Which of these technologies is not used for a desktop computer ?
+A > E-INK *
+B > CRT
+C > LCD
+D > OLED
+Anecdote: Unlike conventional display techniques, electronic paper is purely reflective and uses ambient light.
+
+[6 - Débutant]
+Question: Which of these office suites does not have a desktop application ?
+A > Google Docs *
+B > LibreOffice
+C > Open Office
+D > Microsoft 365
+Anecdote: All three apps are available as web apps, offline chrome apps, and mobile apps.
+
+[7 - Débutant]
+Question: In computing, which of these keyboard layouts does not exist ?
+A > AZERTEX *
+B > QUERTY
+C > AZERTY
+D > QWERTZ
+Anecdote: Like QWERTY, the AZERTY layout is frequently criticized for its lack of ergonomics, hence the extended AZERTYs.
+
+[8 - Débutant]
+Question: In ASCII code, what is the value range of characters 0 to 9 ?
+A > 48 to 57 *
+B > 74 to 79
+C > 21 to 36
+D > 121 to 174
+Anecdote: ASCII is sufficient to represent texts in English, but too limited for other languages, including French and its accented letters.
+
+[9 - Débutant]
+Question: What does a document whose file format has the extension mkv contain ?
+A > Audio and video *
+B > Music
+C > Picture
+D > Email
+Anecdote: The Matroska format can combine video streams, audio streams, as well as several subtitles and chapters in the same file.
+
+[10 - Débutant]
+Question: How best to qualify a computer file with the zip extension ?
+A > Archive *
+B > Spreadsheet
+C > Link
+D > Executable
+Anecdote: The format was invented by Phil Katz for the PKZIP software, designed in response to a rights issue between PKARC and ARC.
+
+[11 - Confirmé]
+Question: How to translate the term « graphics processing unit » in English ?
+A > GPUs *
+B > IPR
+C > USB
+D > DIN
+Anecdote: We also speak of video processor to designate a signal processing processor, used for the decoding of videos.
+
+[12 - Confirmé]
+Question: What type of central unit does the term CPU mean in French ?
+A > Calculation *
+B > Chart
+C > Static
+D > Random
+Anecdote: A processor consists of many electronic devices that execute the machine instructions of computer software.
+
+[13 - Confirmé]
+Question: If ROM stands for read-only memory, what term stands for RAM ?
+A > RAM *
+B > RIM
+C > RUM
+D > REM
+Anecdote: RAM is the computer memory in which information processed by a computing device can be stored.
+
+[14 - Confirmé]
+Question: What solid-state drives are in use today ?
+A > SSD *
+B > SATA
+C > RPM
+D > PCI
+Anecdote: The English term « solid-state » means that this hardware is made of solid-state semiconductor memories.
+
+[15 - Confirmé]
+Question: Which of these video display interfaces is the oldest ?
+A > VGA *
+B > DVI
+C > HDMI
+D > DSP
+Anecdote: The Microsoft PC 99 specification assigned the color blue to VGA connectors, which manufacturers quickly complied with.
+
+[16 - Confirmé]
+Question: In the URL https://www.openquizzdb.org, what is the protocol used ?
+A > https *
+B > www
+C > openquizzdb
+D > org
+Anecdote: HTTPS allows the visitor to verify the identity of the website visited using an authentication certificate issued by a third-party authority.
+
+[17 - Confirmé]
+Question: In the URL https://www.data.gouv.fr, what is the top level domain ?
+A > fr *
+B > www
+C > data
+D > gouv
+Anecdote: The purpose of a domain name is to easily retain and communicate the address of a set of servers (website, FTP, ...).
+
+[18 - Confirmé]
+Question: Which network architecture model allows two machines to communicate ?
+A > P2P *
+B > IP
+C > Ethernet
+D > Wi-Fi
+Anecdote: In this network exchange model, each entity is both client and server, unlike the client-server model.
+
+[19 - Confirmé]
+Question: Which of these video display interfaces is newer ?
+A > Display Port *
+B > HDMI
+C > DVI
+D > VGA
+Anecdote: The original owners of DisplayPort technology are Hitachi Maxell, Koninklijke Philips, Silicon Image and Sony Corporation.
+
+[20 - Confirmé]
+Question: What does the 404 code that can be found on certain web pages mean ?
+A > Not found *
+B > In development
+C > Under surveillance
+D > Not translated
+Anecdote: There are several possible causes for this error, the requested resource having been deleted or placed at another address.
+
+[21 - Expert]
+Question: In computing, what integer is equivalent to the hexadecimal value F ?
+A > 15 *
+B > 5
+C > 10
+D > 20
+Anecdote: The hexadecimal system uses 16 symbols, Arabic numerals for the first ten digits and the letters A to F for the next six.
+
+[22 - Expert]
+Question: In computing, what hexadecimal value is equivalent to the integer 14 ?
+A > E *
+B > A
+C > F
+D > H
+Anecdote: The hexadecimal system is used in particular in digital electronics and in computing because it is particularly convenient.
+
+[23 - Expert]
+Question: What is another name for the CMR memory access modality ?
+A > PMR *
+B > TMR
+C > RSM
+D > MRL
+Anecdote: This technique is supposed to offer a density of 3 to 10 times higher than a classic recording, on the same medium.
+
+[24 - Expert]
+Question: How many bytes is an IPv4 address encoded ?
+A > 4 bytes *
+B > 8 bytes
+C > 16 bytes
+D > 1 byte
+Anecdote: Version 4, currently the most widely used, is represented in decimal notation with four numbers between 0 and 255.
+
+[25 - Expert]
+Question: What is the integer 4 worth if you choose to encode it in binary ?
+A > 0100 *
+B > 1100
+C > 0101
+D > 1001
+Anecdote: A binary code represents text, processor instructions, or any other data using a two-symbol system.
+
+[26 - Expert]
+Question: UTF-8 encoding is used to encode what type of data ?
+A > Characters *
+B > Pictures
+C > Audio
+D > Video
+Anecdote: Initially developed by ISO in the international standard ISO/IEC 10646, UTF-8 is compatible with the Unicode standard.
+
+[27 - Expert]
+Question: What is the default file system of macOS 10.13 and later ?
+A > APFS *
+B > ExFAT
+C > NTFS
+D > FAT32
+Anecdote: The APFS system aims to correct the problems of the existing HFS+ file system, formerly used on these platforms.
+
+[28 - Expert]
+Question: Which email protocol only supports sending emails ?
+A > SMTP *
+B > IMAP
+C > POP3
+D > IGMP
+Anecdote: SMTP is a communication protocol used to transfer email to email servers.
+
+[29 - Expert]
+Question: In ASCII code, what is the value of the uppercase A character ?
+A > 65 *
+B > 0
+C > 1
+D > 255
+Anecdote: Number characters 0 to 31 and 127 are not displayable, corresponding to terminal control commands.
+
+[30 - Expert]
+Question: Which server is in charge of domain name resolution ?
+A > DNS *
+B > HTTP
+C > FTP
+D > SSH
+Anecdote: DNS is a distributed service that associates Internet domain names with their IP addresses or other types of records.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wer ist für das Schreiben eines Computerprogramms verantwortlich ?
+A > Entwickler *
+B > Programmierer
+C > Webmaster
+D > Hacker
+Anecdote: Um den Bedürfnissen eines Kunden gerecht zu werden, erstellt er zunächst Spezifikationen, die die Bedürfnisse des Kunden ermitteln.
+
+[2 - Débutant]
+Question: Welche Maßeinheit definiert die Präzision einer optischen Maus ?
+A > DPI *
+B > WATT
+C > LUX
+D > OHM
+Anecdote: Je höher der Wert, desto größer ist die maximale Distanz, die der Zeiger relativ zur ausgeführten Bewegung bewegen kann.
+
+[3 - Débutant]
+Question: Welcher Steckertyp wurde noch nie zum Anschließen einer Tastatur verwendet ?
+A > MINIJACK *
+B > USB
+C > PS/2
+D > DIN
+Anecdote: Der Name Buchse wird zur Bezeichnung mehrerer Arten von Steckverbindern verwendet, in weiblicher und männlicher Ausführung, daher die Verwirrung.
+
+[4 - Débutant]
+Question: Wie sind die Daten einer Website in HTTPS zugänglich ?
+A > Verschlüsselt *
+B > Statik
+C > Permanent
+D > Temporär
+Anecdote: HTTPS ermöglicht es dem Besucher, die Identität der besuchten Website mithilfe eines von einer Drittstelle ausgestellten Authentifizierungszertifikats zu überprüfen.
+
+[5 - Débutant]
+Question: Welche dieser Technologien wird nicht für einen Desktop-Computer verwendet ?
+A > E-INK *
+B > CRT
+C > LCD
+D > OLED
+Anecdote: Im Gegensatz zu herkömmlichen Anzeigetechniken ist elektronisches Papier rein reflektierend und nutzt Umgebungslicht.
+
+[6 - Débutant]
+Question: Welche dieser Office-Suiten verfügt nicht über eine Desktop-Anwendung ?
+A > Google Docs *
+B > LibreOffice
+C > Offenes Büro
+D > Microsoft 365
+Anecdote: Alle drei Apps sind als Web-Apps, Offline-Chrome-Apps und mobile Apps verfügbar.
+
+[7 - Débutant]
+Question: Welches dieser Tastaturlayouts gibt es im Computerbereich nicht ?
+A > AZERTEX *
+B > QUERTY
+C > AZERTY
+D > QWERTZ
+Anecdote: Wie QWERTY wird auch das AZERTY-Layout häufig wegen seiner mangelnden Ergonomie kritisiert, daher die erweiterten AZERTYs.
+
+[8 - Débutant]
+Question: Was ist im ASCII-Code der Wertebereich der Zeichen 0 bis 9 ?
+A > 48 bis 57 *
+B > 74 bis 79
+C > 21 bis 36
+D > 121 bis 174
+Anecdote: ASCII reicht aus, um Texte auf Englisch darzustellen, ist jedoch für andere Sprachen, einschließlich Französisch und seine Buchstaben mit Akzent, zu begrenzt.
+
+[9 - Débutant]
+Question: Was enthält ein Dokument, dessen Dateiformat die Erweiterung mkv hat ?
+A > Audio und Video *
+B > Musik
+C > Bild
+D > E-Mail
+Anecdote: Das Matroska-Format kann Videostreams, Audiostreams sowie mehrere Untertitel und Kapitel in derselben Datei kombinieren.
+
+[10 - Débutant]
+Question: Wie qualifiziert man eine Computerdatei am besten mit der Zip-Erweiterung ?
+A > Archiv *
+B > Tabellenkalkulation
+C > Link
+D > Ausführbar
+Anecdote: Das Format wurde von Phil Katz für die PKZIP-Software erfunden und als Reaktion auf eine Rechtefrage zwischen PKARC und ARC entwickelt.
+
+[11 - Confirmé]
+Question: Wie übersetzt man den Begriff « Grafikverarbeitungseinheit » auf Englisch ?
+A > GPUs *
+B > DPI
+C > USB
+D > DIN
+Anecdote: Wir sprechen auch von Videoprozessor, um einen Signalverarbeitungsprozessor zu bezeichnen, der für die Decodierung von Videos verwendet wird.
+
+[12 - Confirmé]
+Question: Welche Art von Zentraleinheit bedeutet der Begriff CPU auf Französisch ?
+A > Berechnung *
+B > Diagramm
+C > Statisch
+D > Zufällig
+Anecdote: Ein Prozessor besteht aus vielen elektronischen Geräten, die die Maschinenanweisungen von Computersoftware ausführen.
+
+[13 - Confirmé]
+Question: Wenn ROM für Nur-Lese-Speicher steht, welcher Begriff steht dann für RAM ?
+A > RAM *
+B > RIM
+C > RUM
+D > REM
+Anecdote: RAM ist der Computerspeicher, in dem von einem Computergerät verarbeitete Informationen gespeichert werden können.
+
+[14 - Confirmé]
+Question: Welche Solid-State-Laufwerke werden heute verwendet ?
+A > SSD *
+B > SATA
+C > RPM
+D > PCI
+Anecdote: Der englische Begriff « solid-state » bedeutet, dass diese Hardware aus Festkörper-Halbleiterspeichern besteht.
+
+[15 - Confirmé]
+Question: Welche dieser Videoanzeigeschnittstellen ist die älteste ?
+A > VGA *
+B > DVI
+C > HDMI
+D > DSP
+Anecdote: Die Microsoft PC 99-Spezifikation ordnete den VGA-Anschlüssen die Farbe Blau zu, was die Hersteller schnell nachkamen.
+
+[16 - Confirmé]
+Question: Welches Protokoll wird in der URL https://www.openquizzdb.org verwendet ?
+A > https *
+B > www
+C > openquizzdb
+D > org
+Anecdote: HTTPS ermöglicht es dem Besucher, die Identität der besuchten Website mithilfe eines von einer Drittstelle ausgestellten Authentifizierungszertifikats zu überprüfen.
+
+[17 - Confirmé]
+Question: Was ist in der URL https://www.data.gouv.fr die Top-Level-Domain ?
+A > fr *
+B > www
+C > data
+D > gouv
+Anecdote: Der Zweck eines Domänennamens besteht darin, die Adresse einer Reihe von Servern (Website, FTP, ...).
+
+[18 - Confirmé]
+Question: Welches Netzwerkarchitekturmodell ermöglicht die Kommunikation zweier Maschinen ?
+A > P2P *
+B > IP
+C > Ethernet
+D > WLAN
+Anecdote: Bei diesem Netzwerkaustauschmodell ist jede Entität sowohl Client als auch Server, anders als beim Client-Server-Modell.
+
+[19 - Confirmé]
+Question: Welche dieser Videoanzeigeschnittstellen ist neuer ?
+A > Display-Port *
+B > HDMI
+C > DVI
+D > VGA
+Anecdote: Die ursprünglichen Eigentümer der DisplayPort-Technologie sind Hitachi Maxell, Koninklijke Philips, Silicon Image und Sony Corporation.
+
+[20 - Confirmé]
+Question: Was bedeutet der 404-Code, der auf bestimmten Webseiten zu finden ist ?
+A > Nicht gefunden *
+B > In Entwicklung
+C > Unter Beobachtung
+D > Nicht übersetzt
+Anecdote: Es gibt mehrere mögliche Ursachen für diesen Fehler : Die angeforderte Ressource wurde gelöscht oder an einer anderen Adresse abgelegt.
+
+[21 - Expert]
+Question: Welche Ganzzahl entspricht beim Rechnen dem Hexadezimalwert F ?
+A > 15 *
+B > 5
+C > 10
+D > 20
+Anecdote: Das Hexadezimalsystem verwendet 16 Symbole, arabische Ziffern für die ersten zehn Ziffern und die Buchstaben A bis F für die nächsten sechs.
+
+[22 - Expert]
+Question: Welcher Hexadezimalwert entspricht in der Informatik der ganzen Zahl 14 ?
+A > E *
+B > A
+C > F
+D > H
+Anecdote: Das Hexadezimalsystem wird vor allem in der digitalen Elektronik und in der Informatik verwendet, weil es besonders praktisch ist.
+
+[23 - Expert]
+Question: Was ist ein anderer Name für die CMR-Speicherzugriffsmodalität ?
+A > PMR *
+B > TMR
+C > RSM
+D > MRL
+Anecdote: Diese Technik soll eine drei- bis zehnmal höhere Dichte als eine klassische Aufnahme auf demselben Medium bieten.
+
+[24 - Expert]
+Question: Wie viele Bytes ist eine IPv4-Adresse kodiert ?
+A > 4 Byte *
+B > 8 Byte
+C > 16 Byte
+D > 1 Byte
+Anecdote: Version 4, die derzeit am weitesten verbreitete, wird in Dezimalschreibweise mit vier Zahlen zwischen 0 und 255 dargestellt.
+
+[25 - Expert]
+Question: Was ist die ganze Zahl 4 wert, wenn Sie sie binär kodieren ?
+A > 0100 *
+B > 1100
+C > 0101
+D > 1001
+Anecdote: Ein Binärcode stellt Text, Prozessoranweisungen oder andere Daten mithilfe eines Zwei-Symbol-Systems dar.
+
+[26 - Expert]
+Question: Welche Art von Daten wird mit der UTF-8-Kodierung kodiert ?
+A > Charaktere *
+B > Bilder
+C > Audio
+D > Video
+Anecdote: UTF-8 wurde ursprünglich von ISO im internationalen Standard ISO/IEC 10646 entwickelt und ist mit dem Unicode-Standard kompatibel.
+
+[27 - Expert]
+Question: Was ist das Standarddateisystem von macOS 10.13 und höher ?
+A > APFS *
+B > ExFAT
+C > NTFS
+D > FAT32
+Anecdote: Das APFS-System zielt darauf ab, die Probleme des bestehenden HFS+-Dateisystems zu beheben, das früher auf diesen Plattformen verwendet wurde.
+
+[28 - Expert]
+Question: Welches E-Mail-Protokoll unterstützt nur den E-Mail-Versand ?
+A > SMTP *
+B > IMAP
+C > POP3
+D > IGMP
+Anecdote: SMTP ist ein Kommunikationsprotokoll, das zur Übertragung von E-Mails an E-Mail-Server verwendet wird.
+
+[29 - Expert]
+Question: Welchen Wert hat im ASCII-Code das Großbuchstabe A ?
+A > 65 *
+B > 0
+C > 1
+D > 255
+Anecdote: Die Zahlenzeichen 0 bis 31 und 127 können nicht angezeigt werden und entsprechen Terminal-Steuerbefehlen.
+
+[30 - Expert]
+Question: Welcher Server ist für die Auflösung von Domainnamen zuständig ?
+A > DNS *
+B > HTTP
+C > FTP
+D > SSH
+Anecdote: DNS ist ein verteilter Dienst, der Internetdomänennamen mit ihren IP-Adressen oder anderen Arten von Datensätzen verknüpft.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Quién es responsable de escribir un programa de computadora ?
+A > Desarrollador *
+B > Programador
+C > webmaster
+D > pirata informático
+Anecdote: Para satisfacer las necesidades de un cliente, primero establece especificaciones que determinan las necesidades del cliente.
+
+[2 - Débutant]
+Question: ¿Qué unidad de medida define la precisión de un ratón óptico ?
+A > DPI *
+B > WATT
+C > LUX
+D > OHM
+Anecdote: Cuanto mayor sea el valor, mayor será la distancia máxima que el puntero puede moverse en relación con el movimiento realizado.
+
+[3 - Débutant]
+Question: ¿Qué tipo de conector no se ha utilizado nunca para conectar un teclado ?
+A > GATO MINI *
+B > USB
+C > PS/2
+D > DIN
+Anecdote: El nombre jack se utiliza para designar varios tipos de conectores, en versión hembra y macho, de ahí la confusión.
+
+[4 - Débutant]
+Question: ¿Cómo se puede acceder a los datos de un sitio web en HTTPS ?
+A > Cifrado *
+B > Estática
+C > Permanente
+D > Temporal
+Anecdote: HTTPS permite al visitante verificar la identidad del sitio web visitado mediante un certificado de autenticación emitido por una autoridad de terceros.
+
+[5 - Débutant]
+Question: ¿Cuál de estas tecnologías no se utiliza para una computadora de escritorio ?
+A > E-INK *
+B > CRT
+C > LCD
+D > OLED
+Anecdote: A diferencia de las técnicas de visualización convencionales, el papel electrónico es puramente reflectante y utiliza luz ambiental.
+
+[6 - Débutant]
+Question: ¿Cuál de estas suites ofimáticas no tiene una aplicación de escritorio ?
+A > Documentos de Google *
+B > LibreOffice
+C > Oficina Abierta
+D > Microsoft 365
+Anecdote: Las tres aplicaciones están disponibles como aplicaciones web, aplicaciones de Chrome sin conexión y aplicaciones móviles.
+
+[7 - Débutant]
+Question: En informática, ¿cuál de estas distribuciones de teclado no existe ?
+A > AZERTEX *
+B > QUERTY
+C > AZERTY
+D > QWERTZ
+Anecdote: Al igual que QWERTY, el diseño AZERTY es frecuentemente criticado por su falta de ergonomía, de ahí los AZERTY extendidos.
+
+[8 - Débutant]
+Question: En código ASCII, ¿cuál es el rango de valores de los caracteres 0 a 9 ?
+A > 48 a 57 *
+B > 74 a 79
+C > 21 a 36
+D > 121 a 174
+Anecdote: ASCII es suficiente para representar textos en inglés, pero demasiado limitado para otros idiomas, incluido el francés y sus letras acentuadas.
+
+[9 - Débutant]
+Question: ¿Qué contiene un documento cuyo formato de archivo tiene la extensión mkv ?
+A > Audio y vídeo *
+B > Música
+C > Imagen
+D > Correo electrónico
+Anecdote: El formato Matroska puede combinar secuencias de video, secuencias de audio, así como varios subtítulos y capítulos en el mismo archivo.
+
+[10 - Débutant]
+Question: ¿Cuál es la mejor manera de calificar un archivo de computadora con la extensión zip ?
+A > Archivo *
+B > Hoja de cálculo
+C > Enlace
+D > ejecutable
+Anecdote: El formato fue inventado por Phil Katz para el software PKZIP, diseñado en respuesta a un problema de derechos entre PKARC y ARC.
+
+[11 - Confirmé]
+Question: ¿Cómo traducir el término « unidad de procesamiento gráfico » al inglés ?
+A > GPU *
+B > DPI
+C > USB
+D > DIN
+Anecdote: También hablamos de procesador de video para designar un procesador de procesamiento de señales, utilizado para la decodificación de videos.
+
+[12 - Confirmé]
+Question: ¿Qué tipo de unidad central significa el término CPU en francés ?
+A > Cálculo *
+B > Gráfico
+C > estática
+D > Aleatorio
+Anecdote: Un procesador consta de muchos dispositivos electrónicos que ejecutan las instrucciones de la máquina del software de computadora.
+
+[13 - Confirmé]
+Question: Si ROM significa memoria de solo lectura, ¿qué término significa RAM ?
+A > RAM *
+B > RIM
+C > RON
+D > REM
+Anecdote: RAM es la memoria de la computadora en la que se puede almacenar la información procesada por un dispositivo informático.
+
+[14 - Confirmé]
+Question: ¿Qué unidades de estado sólido se utilizan actualmente ?
+A > SSD *
+B > SATA
+C > RPM
+D > PCI
+Anecdote: El término inglés « solid-state » significa que este hardware está hecho de memorias semiconductoras de estado sólido.
+
+[15 - Confirmé]
+Question: ¿Cuál de estas interfaces de visualización de video es la más antigua ?
+A > VGA *
+B > DVI
+C > HDMI
+D > DSP
+Anecdote: La especificación Microsoft PC 99 asignó el color azul a los conectores VGA, que los fabricantes cumplieron rápidamente.
+
+[16 - Confirmé]
+Question: En la URL https://www.openquizzdb.org, ¿cuál es el protocolo utilizado ?
+A > https *
+B > www
+C > openquizzdb
+D > org
+Anecdote: HTTPS permite al visitante verificar la identidad del sitio web visitado mediante un certificado de autenticación emitido por una autoridad de terceros.
+
+[17 - Confirmé]
+Question: En la URL https://www.data.gouv.fr, ¿cuál es el dominio de nivel superior ?
+A > fr *
+B > www
+C > data
+D > gouv
+Anecdote: El propósito de un nombre de dominio es retener y comunicar fácilmente la dirección de un conjunto de servidores (sitio web, FTP, ...).
+
+[18 - Confirmé]
+Question: ¿Qué modelo de arquitectura de red permite que dos máquinas se comuniquen ?
+A > P2P *
+B > PI
+C > Ethernet
+D > WiFi
+Anecdote: En este modelo de intercambio de redes, cada entidad es a la vez cliente y servidor, a diferencia del modelo cliente-servidor.
+
+[19 - Confirmé]
+Question: ¿Cuál de estas interfaces de visualización de video es más nueva ?
+A > Puerto de visualización *
+B > HDMI
+C > DVI
+D > VGA
+Anecdote: Los propietarios originales de la tecnología DisplayPort son Hitachi Maxell, Koninklijke Philips, Silicon Image y Sony Corporation.
+
+[20 - Confirmé]
+Question: ¿Qué significa el código 404 que se puede encontrar en determinadas páginas web ?
+A > No encontrado *
+B > En desarrollo
+C > Bajo vigilancia
+D > No traducido
+Anecdote: Hay varias causas posibles para este error, ya que el recurso solicitado se eliminó o se colocó en otra dirección.
+
+[21 - Expert]
+Question: En computación, ¿qué número entero es equivalente al valor hexadecimal F ?
+A > 15 *
+B > 5
+C > 10
+D > 20
+Anecdote: El sistema hexadecimal utiliza 16 símbolos, números arábigos para los primeros diez dígitos y las letras de la A a la F para los siguientes seis.
+
+[22 - Expert]
+Question: En computación, ¿qué valor hexadecimal es equivalente al número entero 14 ?
+A > E *
+B > A
+C > F
+D > H
+Anecdote: El sistema hexadecimal se utiliza en particular en la electrónica digital y en la informática porque es particularmente conveniente.
+
+[23 - Expert]
+Question: ¿Cuál es otro nombre para la modalidad de acceso a la memoria CMR ?
+A > PMR *
+B > RTM
+C > RSM
+D > LMR
+Anecdote: Se supone que esta técnica ofrece una densidad de 3 a 10 veces mayor que una grabación clásica, en el mismo medio.
+
+[24 - Expert]
+Question: ¿Cuántos bytes tiene codificada una dirección IPv4 ?
+A > 4 bytes *
+B > 8 bytes
+C > 16 bytes
+D > 1 byte
+Anecdote: La versión 4, actualmente la más utilizada, se representa en notación decimal con cuatro números entre 0 y 255.
+
+[25 - Expert]
+Question: ¿Cuánto vale el entero 4 si elige codificarlo en binario ?
+A > 0100 *
+B > 1100
+C > 0101
+D > 1001
+Anecdote: Un código binario representa texto, instrucciones del procesador o cualquier otro dato utilizando un sistema de dos símbolos.
+
+[26 - Expert]
+Question: ¿Qué tipo de datos se utiliza para codificar la codificación UTF-8 ?
+A > Personajes *
+B > Fotos
+C > sonido
+D > Vídeo
+Anecdote: Desarrollado inicialmente por ISO en el estándar internacional ISO/IEC 10646, UTF-8 es compatible con el estándar Unicode.
+
+[27 - Expert]
+Question: ¿Cuál es el sistema de archivos predeterminado de macOS 10.13 y versiones posteriores ?
+A > APFS *
+B > ExFAT
+C > NTFS
+D > FAT32
+Anecdote: El sistema APFS tiene como objetivo corregir los problemas del sistema de archivos HFS+ existente, utilizado anteriormente en estas plataformas.
+
+[28 - Expert]
+Question: ¿Qué protocolo de correo electrónico solo admite el envío de correos electrónicos ?
+A > SMTP *
+B > IMAP
+C > POP3
+D > IGMP
+Anecdote: SMTP es un protocolo de comunicación utilizado para transferir correo electrónico a servidores de correo electrónico.
+
+[29 - Expert]
+Question: En código ASCII, ¿cuál es el valor del carácter A mayúscula ?
+A > 65 *
+B > 0
+C > 1
+D > 255
+Anecdote: Los caracteres numéricos del 0 al 31 y el 127 no se pueden mostrar y corresponden a los comandos de control del terminal.
+
+[30 - Expert]
+Question: ¿Qué servidor está a cargo de la resolución de nombres de dominio ?
+A > DNS *
+B > HTTP
+C > FTP
+D > SSH
+Anecdote: DNS es un servicio distribuido que asocia nombres de dominio de Internet con sus direcciones IP u otros tipos de registros.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Chi è responsabile della scrittura di un programma per computer ?
+A > Sviluppatore *
+B > Programmatore
+C > webmaster
+D > hacker
+Anecdote: Per soddisfare le esigenze di un cliente, stabilisce innanzitutto le specifiche che determinano le esigenze del cliente.
+
+[2 - Débutant]
+Question: Quale unità di misura definisce la precisione di un mouse ottico ?
+A > DPI *
+B > WATT
+C > LUX
+D > OHM
+Anecdote: Più alto è il valore, maggiore è la distanza massima che il puntatore può percorrere rispetto al movimento eseguito.
+
+[3 - Débutant]
+Question: Quale tipo di connettore non è mai stato utilizzato per collegare una tastiera ?
+A > MINI JACK *
+B > USB
+C > PS/2
+D > DIN
+Anecdote: Il nome jack viene utilizzato per designare diversi tipi di connettori, in versione femmina e maschio, da qui la confusione.
+
+[4 - Débutant]
+Question: In che modo i dati di un sito Web sono accessibili in HTTPS ?
+A > Crittografato *
+B > Statica
+C > Permanente
+D > Temporaneo
+Anecdote: HTTPS consente al visitatore di verificare l'identità del sito Web visitato utilizzando un certificato di autenticazione rilasciato da un'autorità terza.
+
+[5 - Débutant]
+Question: Quale di queste tecnologie non viene utilizzata per un computer desktop ?
+A > E-INK *
+B > CRT
+C > LCD
+D > OLED
+Anecdote: A differenza delle tecniche di visualizzazione convenzionali, la carta elettronica è puramente riflettente e utilizza la luce ambientale.
+
+[6 - Débutant]
+Question: Quale di queste suite per ufficio non dispone di un'applicazione desktop ?
+A > Google Documenti *
+B > LibreOffice
+C > Ufficio Aperto
+D > Microsoft 365
+Anecdote: Tutte e tre le app sono disponibili come app Web, app Chrome offline e app mobili.
+
+[7 - Débutant]
+Question: In informatica, quale di questi layout di tastiera non esiste ?
+A > AZERTEX *
+B > QUERTY
+C > AZERTY
+D > QWERTZ
+Anecdote: Come QWERTY, il layout AZERTY è spesso criticato per la sua mancanza di ergonomia, da qui gli AZERTY estesi.
+
+[8 - Débutant]
+Question: Nel codice ASCII, qual è l'intervallo di valori dei caratteri da 0 a 9 ?
+A > 48 a 57 *
+B > 74 a 79
+C > 21 a 36
+D > 121 a 174
+Anecdote: ASCII è sufficiente per rappresentare testi in inglese, ma troppo limitato per altre lingue, compreso il francese e le sue lettere accentate.
+
+[9 - Débutant]
+Question: Cosa contiene un documento il cui formato di file ha l'estensione mkv ?
+A > Audio e video *
+B > Musica
+C > Immagine
+D > E-mail
+Anecdote: Il formato Matroska può combinare flussi video, flussi audio, nonché diversi sottotitoli e capitoli nello stesso file.
+
+[10 - Débutant]
+Question: Qual è il modo migliore per qualificare un file di computer con l'estensione zip ?
+A > Archivio *
+B > Foglio di calcolo
+C > Collegamento
+D > Eseguibile
+Anecdote: Il formato è stato inventato da Phil Katz per il software PKZIP, progettato in risposta a una questione di diritti tra PKARC e ARC.
+
+[11 - Confirmé]
+Question: Come tradurre il termine « unità di elaborazione grafica » in inglese ?
+A > GPU *
+B > DPI
+C > USB
+D > DIN
+Anecdote: Parliamo anche di processore video per designare un processore di elaborazione del segnale, utilizzato per la decodifica dei video.
+
+[12 - Confirmé]
+Question: Che tipo di unità centrale significa il termine CPU in francese ?
+A > Calcolo *
+B > Grafico
+C > Statico
+D > Casuale
+Anecdote: Un processore è costituito da molti dispositivi elettronici che eseguono le istruzioni della macchina del software del computer.
+
+[13 - Confirmé]
+Question: Se ROM sta per memoria di sola lettura, quale termine sta per RAM ?
+A > RAM *
+B > RIM
+C > RUM
+D > REMI
+Anecdote: La RAM è la memoria del computer in cui possono essere memorizzate le informazioni elaborate da un dispositivo informatico.
+
+[14 - Confirmé]
+Question: Quali unità a stato solido sono in uso oggi ?
+A > SSD *
+B > SATA
+C > RPM
+D > PCI
+Anecdote: Il termine inglese « solid-state » significa che questo hardware è costituito da memorie a semiconduttore a stato solido.
+
+[15 - Confirmé]
+Question: Quale di queste interfacce di visualizzazione video è la più vecchia ?
+A > VGA *
+B > DVI
+C > HDMI
+D > DPS
+Anecdote: La specifica Microsoft PC 99 ha assegnato il colore blu ai connettori VGA, che i produttori hanno rapidamente rispettato.
+
+[16 - Confirmé]
+Question: Nell'URL https://www.openquizzdb.org, qual è il protocollo utilizzato ?
+A > https *
+B > www
+C > openquizzdb
+D > org
+Anecdote: HTTPS consente al visitatore di verificare l'identità del sito Web visitato utilizzando un certificato di autenticazione rilasciato da un'autorità terza.
+
+[17 - Confirmé]
+Question: Nell'URL https://www.data.gouv.fr, qual è il dominio di primo livello ?
+A > fr *
+B > www
+C > data
+D > gouv
+Anecdote: Lo scopo di un nome di dominio è quello di conservare e comunicare facilmente l'indirizzo di un insieme di server (sito web, FTP, ...).
+
+[18 - Confirmé]
+Question: Quale modello di architettura di rete consente a due macchine di comunicare ?
+A > P2P *
+B > PI
+C > Ethernet
+D > Wi-Fi
+Anecdote: In questo modello di scambio di rete, ogni entità è sia client che server, a differenza del modello client-server.
+
+[19 - Confirmé]
+Question: Quale di queste interfacce di visualizzazione video è più recente ?
+A > Porta di visualizzazione *
+B > HDMI
+C > DVI
+D > VGA
+Anecdote: I proprietari originali della tecnologia DisplayPort sono Hitachi Maxell, Koninklijke Philips, Silicon Image e Sony Corporation.
+
+[20 - Confirmé]
+Question: Cosa significa il codice 404 che si trova su alcune pagine web ?
+A > Non trovato *
+B > In sviluppo
+C > Sotto sorveglianza
+D > Non tradotto
+Anecdote: Esistono diverse possibili cause per questo errore, poiché la risorsa richiesta è stata eliminata o collocata in un altro indirizzo.
+
+[21 - Expert]
+Question: In informatica, quale numero intero è equivalente al valore esadecimale F ?
+A > 15 *
+B > 5
+C > 10
+D > 20
+Anecdote: Il sistema esadecimale utilizza 16 simboli, numeri arabi per le prime dieci cifre e le lettere dalla A alla F per le successive sei.
+
+[22 - Expert]
+Question: In informatica, quale valore esadecimale equivale all'intero 14 ?
+A > E *
+B > A
+C > F
+D > H
+Anecdote: Il sistema esadecimale è utilizzato in particolare nell'elettronica digitale e nell'informatica perché particolarmente comodo.
+
+[23 - Expert]
+Question: Qual è un altro nome per la modalità di accesso alla memoria CMR ?
+A > PMR *
+B > TMR
+C > RSM
+D > LMR
+Anecdote: Questa tecnica dovrebbe offrire una densità da 3 a 10 volte superiore rispetto a una registrazione classica, sullo stesso supporto.
+
+[24 - Expert]
+Question: Quanti byte è codificato un indirizzo IPv4 ?
+A > 4 byte *
+B > 8 byte
+C > 16 byte
+D > 1 byte
+Anecdote: La versione 4, attualmente la più utilizzata, è rappresentata in notazione decimale con quattro numeri compresi tra 0 e 255.
+
+[25 - Expert]
+Question: Quanto vale il numero intero 4 se scegli di codificarlo in binario ?
+A > 0100 *
+B > 1100
+C > 0101
+D > 1001
+Anecdote: Un codice binario rappresenta testo, istruzioni del processore o qualsiasi altro dato utilizzando un sistema a due simboli.
+
+[26 - Expert]
+Question: La codifica UTF-8 viene utilizzata per codificare quale tipo di dati ?
+A > Personaggi *
+B > Immagini
+C > Audio
+D > Filmato
+Anecdote: Inizialmente sviluppato da ISO nello standard internazionale ISO/IEC 10646, UTF-8 è compatibile con lo standard Unicode.
+
+[27 - Expert]
+Question: Qual è il file system predefinito di macOS 10.13 e versioni successive ?
+A > APFS *
+B > ExFAT
+C > NTFS
+D > FAT32
+Anecdote: Il sistema APFS mira a correggere i problemi del file system HFS+ esistente, precedentemente utilizzato su queste piattaforme.
+
+[28 - Expert]
+Question: Quale protocollo e-mail supporta solo l'invio di e-mail ?
+A > SMTP *
+B > IMAP
+C > POP3
+D > IGMP
+Anecdote: SMTP è un protocollo di comunicazione utilizzato per trasferire la posta elettronica ai server di posta elettronica.
+
+[29 - Expert]
+Question: Nel codice ASCII, qual è il valore del carattere A maiuscolo ?
+A > 65 *
+B > 0
+C > 1
+D > 255
+Anecdote: I caratteri numerici da 0 a 31 e 127 non sono visualizzabili, corrispondenti ai comandi di controllo del terminale.
+
+[30 - Expert]
+Question: Quale server è responsabile della risoluzione dei nomi di dominio ?
+A > DNS *
+B > HTTP
+C > FTP
+D > SSH
+Anecdote: Il DNS è un servizio distribuito che associa i nomi di dominio Internet ai loro indirizzi IP o altri tipi di record.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wie is verantwoordelijk voor het schrijven van een computerprogramma ?
+A > Ontwikkelaar *
+B > Programmeur
+C > webmaster
+D > hacker
+Anecdote: Om aan de behoeften van een klant te voldoen, stelt hij eerst specificaties op die de behoeften van de klant bepalen.
+
+[2 - Débutant]
+Question: Welke maateenheid bepaalt de precisie van een optische muis ?
+A > IER *
+B > WAT
+C > LUX
+D > OH
+Anecdote: Hoe hoger de waarde, hoe groter de maximale afstand die de aanwijzer kan verplaatsen ten opzichte van de uitgevoerde beweging.
+
+[3 - Débutant]
+Question: Welk type connector is nog nooit gebruikt om een toetsenbord aan te sluiten ?
+A > MINI JACK *
+B > USB
+C > ps/2
+D > DI
+Anecdote: De naam jack wordt gebruikt om verschillende soorten connectoren aan te duiden, in vrouwelijke en mannelijke versies, vandaar de verwarring.
+
+[4 - Débutant]
+Question: Hoe zijn de gegevens van een website toegankelijk in HTTPS ?
+A > versleuteld *
+B > statica
+C > permanent
+D > Tijdelijk
+Anecdote: Met HTTPS kan de bezoeker de identiteit van de bezochte website verifiëren met behulp van een authenticatiecertificaat dat is uitgegeven door een externe autoriteit.
+
+[5 - Débutant]
+Question: Welke van deze technologieën wordt niet gebruikt voor een desktopcomputer ?
+A > E-inkt *
+B > CRT
+C > LCD-scherm
+D > OLED
+Anecdote: In tegenstelling tot conventionele weergavetechnieken is elektronisch papier puur reflecterend en maakt het gebruik van omgevingslicht.
+
+[6 - Débutant]
+Question: Welke van deze kantoorsuites heeft geen desktoptoepassing ?
+A > Google Documenten *
+B > Libre Office
+C > Kantoor openen
+D > Microsoft 365
+Anecdote: Alle drie de apps zijn beschikbaar als webapps, offline Chrome-apps en mobiele apps.
+
+[7 - Débutant]
+Question: Welke van deze toetsenbordindelingen bestaat niet in computers ?
+A > QWERTEX *
+B > QUERTY
+C > AZERTY
+D > QWERTZ
+Anecdote: Net als QWERTY wordt de AZERTY-indeling vaak bekritiseerd vanwege het gebrek aan ergonomie, vandaar de uitgebreide AZERTY's.
+
+[8 - Débutant]
+Question: Wat is in ASCII-code het waardebereik van de tekens 0 tot en met 9 ?
+A > 48 tot 57 *
+B > 74 tot 79
+C > 21 tot 36
+D > 121 tot 174
+Anecdote: ASCII is voldoende om teksten in het Engels weer te geven, maar te beperkt voor andere talen, waaronder Frans en zijn letters met accenten.
+
+[9 - Débutant]
+Question: Wat bevat een document waarvan het bestandsformaat de extensie mkv heeft ?
+A > Audio en video *
+B > Muziek
+C > Afbeelding
+D > E-mail
+Anecdote: Het Matroska-formaat kan videostreams, audiostreams, evenals verschillende ondertitels en hoofdstukken in hetzelfde bestand combineren.
+
+[10 - Débutant]
+Question: Hoe kwalificeer je een computerbestand met de extensie zip het best ?
+A > Archief *
+B > Spreadsheet
+C > Koppelen
+D > Uitvoerbaar
+Anecdote: Het formaat is uitgevonden door Phil Katz voor de PKZIP-software, ontworpen als reactie op een rechtenkwestie tussen PKARC en ARC.
+
+[11 - Confirmé]
+Question: Hoe vertaal ik de term « grafische verwerkingseenheid » in het Engels ?
+A > GPU's *
+B > IER
+C > USB
+D > DI
+Anecdote: We spreken ook wel van videoprocessor om een signaalverwerkingsprocessor aan te duiden, gebruikt voor het decoderen van video's.
+
+[12 - Confirmé]
+Question: Welk type centrale eenheid betekent de term CPU in het Frans ?
+A > Berekening *
+B > Grafiek
+C > Statisch
+D > Willekeurig
+Anecdote: Een processor bestaat uit veel elektronische apparaten die de machine-instructies van computersoftware uitvoeren.
+
+[13 - Confirmé]
+Question: Als ROM staat voor alleen-lezen geheugen, welke term staat dan voor RAM ?
+A > RAM *
+B > RIM
+C > RUM
+D > REM
+Anecdote: RAM is het computergeheugen waarin informatie die door een computerapparaat is verwerkt, kan worden opgeslagen.
+
+[14 - Confirmé]
+Question: Welke solid-state schijven worden tegenwoordig gebruikt ?
+A > SSD *
+B > SATA
+C > RPM
+D > PGB
+Anecdote: De Engelse term « solid-state » betekent dat deze hardware is gemaakt van solid-state halfgeleidergeheugens.
+
+[15 - Confirmé]
+Question: Welke van deze videoweergave-interfaces is de oudste ?
+A > VGA *
+B > DVI
+C > HDMI
+D > DSP
+Anecdote: De Microsoft PC 99-specificatie kende de kleur blauw toe aan VGA-connectoren, waaraan fabrikanten snel voldeden.
+
+[16 - Confirmé]
+Question: Wat is het gebruikte protocol in de URL https://www.openquizzdb.org ?
+A > https *
+B > www
+C > openquizzdb
+D > org
+Anecdote: Met HTTPS kan de bezoeker de identiteit van de bezochte website verifiëren met behulp van een authenticatiecertificaat dat is uitgegeven door een externe autoriteit.
+
+[17 - Confirmé]
+Question: Wat is het topniveaudomein in de URL https://www.data.gouv.fr ?
+A > fr *
+B > www
+C > data
+D > gouv
+Anecdote: Het doel van een domeinnaam is om gemakkelijk het adres van een reeks servers (website, FTP, ...).
+
+[18 - Confirmé]
+Question: Met welk netwerkarchitectuurmodel kunnen twee machines communiceren ?
+A > P2P *
+B > IP
+C > Ethernet
+D > wifi
+Anecdote: In dit netwerkuitwisselingsmodel is elke entiteit zowel client als server, in tegenstelling tot het client-servermodel.
+
+[19 - Confirmé]
+Question: Welke van deze videoweergave-interfaces is nieuwer ?
+A > Displaypoort *
+B > HDMI
+C > DVI
+D > VGA
+Anecdote: De oorspronkelijke eigenaren van DisplayPort-technologie zijn Hitachi Maxell, Koninklijke Philips, Silicon Image en Sony Corporation.
+
+[20 - Confirmé]
+Question: Wat betekent de 404-code die op bepaalde webpagina's te vinden is ?
+A > Niet gevonden *
+B > In ontwikkeling
+C > Onder toezicht
+D > Niet vertaald
+Anecdote: Er zijn verschillende mogelijke oorzaken voor deze fout, de aangevraagde bron is verwijderd of op een ander adres geplaatst.
+
+[21 - Expert]
+Question: Welk geheel getal is in de informatica gelijk aan de hexadecimale waarde F ?
+A > 15 *
+B > 5
+C > 10
+D > 20
+Anecdote: Het hexadecimale systeem gebruikt 16 symbolen, Arabische cijfers voor de eerste tien cijfers en de letters A tot F voor de volgende zes.
+
+[22 - Expert]
+Question: Welke hexadecimale waarde is in de informatica gelijk aan het gehele getal 14 ?
+A > E *
+B > A
+C > F
+D > H
+Anecdote: Het hexadecimale systeem wordt met name gebruikt in digitale elektronica en informatica omdat het bijzonder handig is.
+
+[23 - Expert]
+Question: Wat is een andere naam voor de CMR-geheugentoegangsmodaliteit ?
+A > PMR *
+B > TMR
+C > RSM
+D > MRL
+Anecdote: Deze techniek zou een densiteit van 3 tot 10 keer hoger moeten bieden dan een klassieke opname, op hetzelfde medium.
+
+[24 - Expert]
+Question: Hoeveel bytes is een IPv4-adres gecodeerd ?
+A > 4 bytes *
+B > 8 bytes
+C > 16 bytes
+D > 1 byte
+Anecdote: Versie 4, momenteel de meest gebruikte, wordt weergegeven in decimale notatie met vier getallen tussen 0 en 255.
+
+[25 - Expert]
+Question: Wat is het gehele getal 4 waard als je ervoor kiest om het binair te coderen ?
+A > 0100 *
+B > 1100
+C > 0101
+D > 1001
+Anecdote: Een binaire code vertegenwoordigt tekst, processorinstructies of andere gegevens met behulp van een systeem met twee symbolen.
+
+[26 - Expert]
+Question: UTF-8-codering wordt gebruikt om welk type gegevens te coderen ?
+A > Karakters *
+B > Foto's
+C > Geluid
+D > Video
+Anecdote: Oorspronkelijk ontwikkeld door ISO in de internationale standaard ISO/IEC 10646, is UTF-8 compatibel met de Unicode-standaard.
+
+[27 - Expert]
+Question: Wat is het standaard bestandssysteem van macOS 10.13 en hoger ?
+A > AFFS *
+B > ExFAT
+C > NTFS
+D > FAT32
+Anecdote: Het APFS-systeem is bedoeld om de problemen op te lossen van het bestaande HFS+-bestandssysteem, dat voorheen op deze platforms werd gebruikt.
+
+[28 - Expert]
+Question: Welk e-mailprotocol ondersteunt alleen het verzenden van e-mails ?
+A > SMTP *
+B > IMAP
+C > POP3
+D > IGMP
+Anecdote: SMTP is een communicatieprotocol dat wordt gebruikt om e-mail naar e-mailservers te verzenden.
+
+[29 - Expert]
+Question: Wat is in ASCII-code de waarde van het hoofdletterteken A ?
+A > 65 *
+B > 0
+C > 1
+D > 255
+Anecdote: Cijfertekens 0 tot 31 en 127 kunnen niet worden weergegeven, wat overeenkomt met terminalbesturingsopdrachten.
+
+[30 - Expert]
+Question: Welke server is verantwoordelijk voor de resolutie van de domeinnaam ?
+A > DNS *
+B > HTTP
+C > FTP
+D > SSH
+Anecdote: DNS is een gedistribueerde service die internetdomeinnamen koppelt aan hun IP-adressen of andere soorten records.
+
+* = Bonne réponse

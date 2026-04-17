@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Noël en chanson
+** [ Il est né le divin enfant ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: À quel endroit font référence les paroles d'« Entre le boeuf et l'âne gris » ?
+A > Crèche *
+B > Presbytère
+C > Église
+D > Cathédrale
+Anecdote: Selon les récits populaires, c'est bien l'haleine des deux animaux (le boeuf et l'âne) qui aurait réchauffé le nouveau-né.
+
+[2 - Débutant]
+Question: Quel grand succès de Noël et de la chanson française doit-on à Tino Rossi ?
+A > « Petit Papa Noël » *
+B > « Vive le vent »
+C > « Mon beau sapin »
+D > « Minuit, chrétiens »
+Anecdote: La chanson répondait aux instructions gouvernementales voulant supprimer les chants religieux promus par le régime de Vichy.
+
+[3 - Débutant]
+Question: D'après la tradition catholique, qui ont chanté les premiers chants de Noël ?
+A > Les Anges *
+B > Les Dieux
+C > Les astres
+D > Les nuages
+Anecdote: Les premiers chants de Noël résonnant  au-dessus de la crèche de Jésus étaient des chants joyeux évoquant la Nativité.
+
+[4 - Débutant]
+Question: Complétez ce chant de Noël français populaire : « Il est né le divin... »
+A > Enfant *
+B > Puant
+C > Géant
+D > Savant
+Anecdote: Cette chanson a été publiée pour la première fois en 1874, dans un recueil d'airs de Noël lorrains.
+
+[5 - Débutant]
+Question: Comment appelle-t-on la période de quatre semaines qui précèdent Noël ?
+A > Avant *
+B > Après
+C > Pendant
+D > Devant
+Anecdote: Dans les Églises au calendrier grégorien, l'Avent débute le quatrième dimanche avant Noël, et marque le début de l'année liturgique.
+
+[6 - Débutant]
+Question: Comment la chanson « Jingle Bells » a-t-elle été traduite en français ?
+A > « Vive le vent » *
+B > « C'est Noël »
+C > « Mon beau sapin »
+D > « Noël ensemble »
+Anecdote: Il fut interprété par Elvis Presley, Carl Perkins, Jerry Lee Lewis et Johnny Cash le 4 décembre 1956 avec le Million Dollar Quartet.
+
+[7 - Débutant]
+Question: Quel film du début des années 1990 a établi « White Christmas » comme classique des fêtes ?
+A > « Home Alone » *
+B > « After Hours »
+C > « Dirty Papy »
+D > « Game Night »
+Anecdote: « Maman, j'ai raté l'avion » (Home Alone) est une comédie familiale américaine réalisée par Chris Columbus, sortie en 1990.
+
+[8 - Débutant]
+Question: Pour quelle cause l'album « Noël ensemble » à vocation caritative a-t-il été vendu ?
+A > Sida *
+B > Mucoviscidose
+C > Restos du Coeur
+D > Sans abri
+Anecdote: L'album, sorti en 2000 chez Mercury Universal, comprend 19 titres chantés par plus de 75 artistes et célébrités francophones.
+
+[9 - Débutant]
+Question: De quelle couleur est le nez du Petit Renne dans un chant de Noël inspiré de Robert May ?
+A > Rouge *
+B > Bleu
+C > Vert
+D > Blanc
+Anecdote: De nombreux artistes ont interprété « Le Petit Renne au nez rouge », dont Nana Mouskouri, Henri Dès et Céline Dion.
+
+[10 - Débutant]
+Question: Qui détient avec « Petit Papa Noël » le record du 45 tours le mieux vendu en France ?
+A > Tino Rossi *
+B > Charles Trenet
+C > Maurice Chevalier
+D > Yves Montand
+Anecdote: Nommé chevalier de la Légion d'honneur par décret du 22 octobre 1952, Tino Rossi sera décoré le 23 décembre à Cassis.
+
+[11 - Confirmé]
+Question: De quel siècle remonte le cantique « Entre le boeuf et l'âne gris » ?
+A > XVIe siècle *
+B > XIVe siècle
+C > XIIe siècle
+D > Xe siècle
+Anecdote: Le plus ancien chant de Noël français ayant subsisté jusqu'à aujourd'hui est le cantique « Entre le boeuf et l'âne gris ».
+
+[12 - Confirmé]
+Question: Dans quel pays fut composée la musique de « Douce nuit, sainte nuit » ?
+A > Autriche *
+B > Belgique
+C > France
+D > Hongrie
+Anecdote: Ce chant a été écrit en 1816 par Joseph Mohr et sa musique composée par l'organiste Franz Xaver Gruber en 1818.
+
+[13 - Confirmé]
+Question: Quel compositeur a repris « La Marche des rois » pour son « Arlésienne » ?
+A > Georges Bizet *
+B > Hector Berlioz
+C > Jules Garcin
+D > Gabriel Fauré
+Anecdote: Alexandre-César-Léopold Bizet a composé « Carmen », l'un des opéras les plus connus et les plus joués au monde.
+
+[14 - Confirmé]
+Question: Un chant populaire chrétien de l'abbé Simon-Joseph Pellegrin s'intitule « Venez divin... »
+A > Messie *
+B > Soucis
+C > Noircis
+D > Durcis
+Anecdote: Ce chant rappelle le temps d'attente du peuple d'Israël avant la naissance du christ, ainsi que son appel dans l'Eucharistie.
+
+[15 - Confirmé]
+Question: À quelle musique l'hymne « Adeste fideles » présente-t-il une tonalité solennelle ?
+A > Baroque *
+B > Médiévale
+C > Romantique
+D > Moderne
+Anecdote: Après une première impression vers 1760, la première partition (en latin) fut publiée à Londres en 1782 par Samuel Webbe.
+
+[16 - Confirmé]
+Question: De quelle région « C'est le jour de la Noël » est-elle une chanson de Noël traditionnelle ?
+A > Auvergne *
+B > Berry
+C > Bretagne
+D > Limousin
+Anecdote: « C'est le jour de la Noël que Jésus est né. Il est né dedans un coin, dessus la paille. Il est né dedans un coin, dessus le foin. »
+
+[17 - Confirmé]
+Question: Quel humoriste français a adapté en français la chanson « Jingle Bells » ?
+A > Francis Blanche *
+B > Raymond Devos
+C > Stéphane Collaro
+D > Thierry Le Luron
+Anecdote: Cette adaptation est très populaire en France et a été interprétée par plusieurs chanteurs, comme Dalida et Mireille Mathieu.
+
+[18 - Confirmé]
+Question: Quelle chanson de Noël a été créée par le chanteur Bing Crosby en décembre 1941 ?
+A > « White Christmas » *
+B > « Happy Xmas »
+C > « Silent night »
+D > « O Christmas tree »
+Anecdote: Il enregistra une version le 29 mai 1942 avec le John Scott Trotter Orchestra et les Ken Darby Singers dans les studios de Decca.
+
+[19 - Confirmé]
+Question: À combien d'exemplaires environ s'est vendu le single « White Christmas » de 1942 ?
+A > 50 millions *
+B > 35 millions
+C > 20 millions
+D > 5 millions
+Anecdote: La chanson fut incluse dans le film « L'amour chante et danse » dans lequel Crosby la chanta en duo avec Marjorie Reynolds.
+
+[20 - Confirmé]
+Question: Avec qui Véronique Sanson a-t-elle chanté en duo sur l'album « Noël ensemble » ?
+A > Eddy Mitchell *
+B > Johnny Hallyday
+C > Jacques Dutronc
+D > Henri Salvador
+Anecdote: Dans le monde francophone, la chanson « White Christmas » a été adaptée par Francis Blanche sous le titre de « Noël blanc ».
+
+[21 - Expert]
+Question: À quel poète savoyard, mort vers 1570, doit-on de nombreux chants de Noël ?
+A > Nicolas Martin *
+B > Didier Le Blanc
+C > Antoine Cartier
+D > Jean Pasquier
+Anecdote: Il publie en 1555 « Noëlz et chansons nouvellement composez tant en vulgaire françoys que savoysien dict patoys ».
+
+[22 - Expert]
+Question: Qui a interprété « Douce nuit, sainte nuit » sur son simple « Joyeux Noël » paru en 1960 ?
+A > Dalida *
+B > Tino Rossi
+C > Mireille Matthieu
+D > Francis Blanche
+Anecdote: Luis Mariano, Ginette Reno, Gérard Lenorman, Céline Dion, Roch Voisine et bien d'autres l'ont également interprété.
+
+[23 - Expert]
+Question: Dans quel film de Didier Kaminka peut-on entendre « Les Anges dans nos campagnes » ?
+A > « Promotion canapé » *
+B > « Force 8 »
+C > « Profil Bas »
+D > « Ripoux 3 »
+Anecdote: Dans le film, un passant chante l'air dans le grand magasin, avec les paroles en latin nettement audibles.
+
+[24 - Expert]
+Question: Quel cantique de Noël est parfois aussi appelé « La Marseillaise religieuse » ?
+A > « Minuit, chrétiens » *
+B > « Noël nouvelet »
+C > « Vive le vent »
+D > « Mon beau sapin »
+Anecdote: À l'origine composé pour soprano et clavier, ce cantique est souvent chanté par un baryton ou un ténor solo accompagné à l'orgue.
+
+[25 - Expert]
+Question: Combien de couplets compte le chant de Noël traditionnel « Dans une étable obscure » ?
+A > 23 *
+B > 16
+C > 31
+D > 44
+Anecdote: Les paroles françaises ont été écrites par Augustin Mahot en 1621 et ne sont pas une traduction du texte original allemand.
+
+[26 - Expert]
+Question: Qui a écrit la musique accompagnant le chant de Noël « Quelle est cette odeur agréable » ?
+A > John Gay *
+B > Henry Fielding
+C > Aaron Hill
+D > Charles Johnson
+Anecdote: « Quelle est cette odeur agréable » est un chant de Noël traditionnel écrit au XVIIe siècle traitant de la Nativité chrétienne.
+
+[27 - Expert]
+Question: En quelle année est sorti « Céline Dion chante Noël », deuxième album de la chanteuse ?
+A > 1981 *
+B > 1991
+C > 2001
+D > 2011
+Anecdote: Distribué exclusivement au Québec, aucun single n'en a été extrait et il est le seul de sa discographie à ne pas avoir été certifié.
+
+[28 - Expert]
+Question: Quel chant de Noël est aussi l'hymne officiel de l'État du Maryland aux États-Unis ?
+A > « Mon beau sapin » *
+B > « C'est Noël »
+C > « Vive le vent »
+D > « White Christmas »
+Anecdote: La première version connue des paroles date de 1550, une autre version a été composée en 1615 par Melchior Franck.
+
+[29 - Expert]
+Question: Quel titre Fernandel chante-t-il sur le 45 tours extrait du film « Honoré de Marseille » ?
+A > « C'est Noël » *
+B > « Petit Papa Noël »
+C > « Mon beau sapin »
+D > « Vive le vent »
+Anecdote: « C'est Noël » était une des quatre chansons que Fernandel chante dans le film, mais la scène a été coupée au montage.
+
+[30 - Expert]
+Question: Quel chant de John Lennon est une chanson protestataire contre la guerre du Viêt Nam ?
+A > « Happy Xmas » *
+B > « O Christmas tree »
+C > « White Christmas »
+D > « Silent night »
+Anecdote: Il tire son origine d'une campagne publicitaire contre la guerre du Viêt Nam que John Lennon et Yoko Ono avaient lancée en 1969.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Where do the words of « Between the Ox and the Gray Ass » refer ?
+A > Nursery *
+B > Presbytery
+C > Church
+D > Cathedral
+Anecdote: According to popular accounts, it is the breath of the two animals (the ox and the donkey) that would have warmed the newborn.
+
+[2 - Débutant]
+Question: What great Christmas and French song success do we owe to Tino Rossi ?
+A > « Little Papa Christmas » *
+B > « Long live the wind »
+C > « My beautiful Christmas tree »
+D > « Midnight, Christians »
+Anecdote: The song responded to government instructions to suppress religious songs promoted by the Vichy regime.
+
+[3 - Débutant]
+Question: According to Catholic tradition, who sang the first Christmas carols ?
+A > The Angels *
+B > The Gods
+C > The stars
+D > The clouds
+Anecdote: The first Christmas carols resounding above Jesus' manger were joyful carols of the Nativity.
+
+[4 - Débutant]
+Question: Complete this popular French Christmas carol: « He was born the divine ... »
+A > Child *
+B > Stinky
+C > Giant
+D > Scholar
+Anecdote: This song was first published in 1874, in a collection of Lorraine Christmas arias.
+
+[5 - Débutant]
+Question: What is the four week period leading up to Christmas called ?
+A > Before *
+B > After
+C > During
+D > In front of
+Anecdote: In the churches with the Gregorian calendar, Advent begins on the fourth Sunday before Christmas, and marks the beginning of the liturgical year.
+
+[6 - Débutant]
+Question: How was the song « Jingle Bells » translated into French ?
+A > « Long live the wind » *
+B > « It's Christmas »
+C > « My beautiful Christmas tree »
+D > « Christmas together »
+Anecdote: It was performed by Elvis Presley, Carl Perkins, Jerry Lee Lewis and Johnny Cash on December 4, 1956 with the Million Dollar Quartet.
+
+[7 - Débutant]
+Question: Which movie from the early 1990s established « White Christmas » as a holiday classic ?
+A > « Home Alone » *
+B > « After Hours »
+C > « Dirty Papy »
+D > « Game Night »
+Anecdote: « Mom, I Missed the Plane » (Home Alone) is an American family comedy movie directed by Chris Columbus, released in 1990.
+
+[8 - Débutant]
+Question: Why was the charitable « Christmas Together » album sold ?
+A > AIDS *
+B > Cystic Fibrosis
+C > Restos du Coeur
+D > Homeless
+Anecdote: The album, released in 2000 by Mercury Universal, includes 19 tracks sung by more than 75 French-speaking artists and celebrities.
+
+[9 - Débutant]
+Question: What color is the nose of the Little Reindeer in a Christmas carol inspired by Robert May ?
+A > Red *
+B > Blue
+C > Green
+D > White
+Anecdote: Many artists have performed « Le Petit Renne au nez rouge », including Nana Mouskouri, Henri Dé and Céline Dion.
+
+[10 - Débutant]
+Question: With « Petit Papa Noël », who holds the record for the best-selling 45 rpm in France ?
+A > Tino Rossi *
+B > Charles Trenet
+C > Maurice Chevalier
+D > Yves Montand
+Anecdote: Appointed Knight of the Legion of Honor by decree of October 22, 1952, Tino Rossi will be decorated on December 23 in Cassis.
+
+[11 - Confirmé]
+Question: What century does the song « Between the Ox and the Gray Donkey » go back to ?
+A > 16th century *
+B > 14th century
+C > 12th century
+D > 10th century
+Anecdote: The oldest French Christmas carol that has survived to this day is the cantique « Entre le boeuf et l'âne gris ».
+
+[12 - Confirmé]
+Question: In which country was the music for « Sweet Night, Holy Night » composed ?
+A > Austria *
+B > Austria
+C > France
+D > Hungary
+Anecdote: This song was written in 1816 by Joseph Mohr and his music composed by organist Franz Xaver Gruber in 1818.
+
+[13 - Confirmé]
+Question: Which composer took over « La Marche des rois » for his « Arlésienne » ?
+A > Georges Bizet *
+B > Hector Berlioz
+C > Jules Garcin
+D > Gabriel Fauré
+Anecdote: Alexandre-César-Léopold Bizet composed « Carmen », one of the most famous and performed operas in the world.
+
+[14 - Confirmé]
+Question: A popular Christian song by Father Simon-Joseph Pellegrin is entitled « Come divine ... »
+A > Messiah *
+B > Concerns
+C > Blackened
+D > Hardened
+Anecdote: This song recalls the waiting time of the people of Israel before the birth of Christ, as well as their call in the Eucharist.
+
+[15 - Confirmé]
+Question: To what music does the « Adeste fideles » hymn present a solemn tone ?
+A > Baroque *
+B > Medieval
+C > Romantic
+D > Modern
+Anecdote: After a first printing around 1760, the first score (in Latin) was published in London in 1782 by Samuel Webbe.
+
+[16 - Confirmé]
+Question: What region is « It's Christmas Day » a traditional Christmas song from ?
+A > Auvergne *
+B > Berry
+C > Brittany
+D > Limousin
+Anecdote: « It was on Christmas Day that Jesus was born. He was born in a corner, over the straw. He was born in a corner, on top of the hay. »
+
+[17 - Confirmé]
+Question: Which French humorist adapted the song « Jingle Bells » into French ?
+A > Francis Blanche *
+B > Raymond Devos
+C > Stéphane Collaro
+D > Thierry Le Luron
+Anecdote: This adaptation is very popular in France and has been performed by several singers, such as Dalida and Mireille Mathieu.
+
+[18 - Confirmé]
+Question: What Christmas song was created by singer Bing Crosby in December 1941 ?
+A > « White Christmas » *
+B > « Happy Xmas »
+C > « Silent night »
+D > « O Christmas tree »
+Anecdote: He recorded a version on May 29, 1942 with the John Scott Trotter Orchestra and the Ken Darby Singers in the studios of Decca.
+
+[19 - Confirmé]
+Question: Approximately how many copies were sold of the 1942 single « White Christmas » ?
+A > 50 million *
+B > 35 million
+C > 20 million
+D > 5 million
+Anecdote: The song was included in the movie « Love Sings and Dances » in which Crosby sang it in duet with Marjorie Reynolds.
+
+[20 - Confirmé]
+Question: With whom did Véronique Sanson sing a duet on the album « Noël ensemble » ?
+A > Eddy Mitchell *
+B > Johnny Hallyday
+C > Jacques Dutronc
+D > Henri Salvador
+Anecdote: In the French-speaking world, the song « White Christmas » was adapted by Francis Blanche under the title « Noël blanc ».
+
+[21 - Expert]
+Question: To which Savoyard poet who died around 1570 do we owe many Christmas carols ?
+A > Nicolas Martin *
+B > Didier Le Blanc
+C > Antoine Cartier
+D > Jean Pasquier
+Anecdote: In 1555 he published « Noëlz and newly composed songs in both vulgar françoys and savoysien dict patoys ».
+
+[22 - Expert]
+Question: Who interpreted « Douce nuit, sainte nuit » on his simple « Merry Christmas » published in 1960 ?
+A > Dalida *
+B > Tino Rossi
+C > Mireille Matthieu
+D > Francis Blanche
+Anecdote: Luis Mariano, Ginette Reno, Gérard Lenorman, Céline Dion, Roch Voisine and many others also performed it.
+
+[23 - Expert]
+Question: In which film by Didier Kaminka can we hear « The Angels in our countryside » ?
+A > « Sofa promotion » *
+B > « Force 8 »
+C > « Low Profile »
+D > « Ripoux 3 »
+Anecdote: In the film, a passer-by sings the tune in the department store, with the Latin lyrics clearly audible.
+
+[24 - Expert]
+Question: Which Christmas carol is sometimes also called « La Marseillaise Religieuse » ?
+A > « Midnight, Christians » *
+B > « New Christmas »
+C > « Long live the wind »
+D > « My beautiful Christmas tree »
+Anecdote: Originally composed for soprano and keyboard, this hymn is often sung by a baritone or tenor solo accompanied on the organ.
+
+[25 - Expert]
+Question: How many verses does the traditional « In a Dark Stable » Christmas carol have ?
+A > 23 *
+B > 16
+C > 31
+D > 44
+Anecdote: The French lyrics were written by Augustin Mahot in 1621 and are not a translation of the original German text.
+
+[26 - Expert]
+Question: Who wrote the music for the Christmas carol « What is that pleasant smell » ?
+A > John Gay *
+B > Henry Fielding
+C > Aaron Hill
+D > Charles Johnson
+Anecdote: « What is that pleasant smell » is a traditional Christmas carol written in the 17th century dealing with the Christian Nativity.
+
+[27 - Expert]
+Question: In what year was « Céline Dion sings Christmas » released, the singer's second album ?
+A > 1981 *
+B > 1991
+C > 2001
+D > 2011
+Anecdote: Distributed exclusively in Quebec, no single was extracted from it and it is the only one of its discography not to have been certified.
+
+[28 - Expert]
+Question: Which Christmas carol is also the official anthem of the state of Maryland in the United States ?
+A > « My beautiful Christmas tree » *
+B > « It's Christmas »
+C > « Long live the wind »
+D > « White Christmas »
+Anecdote: The first known version of the lyrics dates from 1550, another version was composed in 1615 by Melchior Franck.
+
+[29 - Expert]
+Question: What title does Fernandel sing on the 45 rpm extract from the film « Honoré de Marseille » ?
+A > « It's Christmas » *
+B > « Little Papa Christmas »
+C > « My beautiful Christmas tree »
+D > « Long live the wind »
+Anecdote: « It's Christmas » was one of the four songs Fernandel sings in the film, but the scene was cut in the edit.
+
+[30 - Expert]
+Question: Which song by John Lennon is a protest song against the Vietnam War ?
+A > « Happy Xmas » *
+B > « O Christmas tree »
+C > « White Christmas »
+D > « Silent night »
+Anecdote: It originates from an advertising campaign against the Vietnam War that John Lennon and Yoko Ono launched in 1969.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Worauf beziehen sich die Worte von « Zwischen dem Büffel und dem grauen Esel » ?
+A > Kindergarten *
+B > Presbyterium
+C > Kirche
+D > Kathedrale
+Anecdote: Nach populären Berichten wäre es der Atem der beiden Tiere (des Ochsen und des Esels), der das Neugeborene gewärmt hätte.
+
+[2 - Débutant]
+Question: Welchen großen Erfolg bei Weihnachtsliedern und französischen Liedern haben wir Tino Rossi zu verdanken ?
+A > « Little Papa Christmas » *
+B > « Es lebe der Wind »
+C > « Mein schöner Weihnachtsbaum »
+D > « Mitternacht, Christen »
+Anecdote: Das Lied reagierte auf die Anweisungen der Regierung, religiöse Lieder zu unterdrücken, die vom Vichy-Regime gefördert wurden.
+
+[3 - Débutant]
+Question: Wer hat nach katholischer Tradition die ersten Weihnachtslieder gesungen ?
+A > Die Engel *
+B > Die Götter
+C > Die Sterne
+D > Die Wolken
+Anecdote: Die ersten Weihnachtslieder, die über der Krippe Jesu erklangen, waren fröhliche Weihnachtslieder.
+
+[4 - Débutant]
+Question: Vervollständige dieses beliebte französische Weihnachtslied: « Er wurde als Göttlicher geboren ... »
+A > Kind *
+B > Stinkende
+C > Riese
+D > Gelehrter
+Anecdote: Dieses Lied wurde erstmals 1874 in einer Sammlung lothringischer Weihnachtsarien veröffentlicht.
+
+[5 - Débutant]
+Question: Wie heißt die vierwöchige Zeit vor Weihnachten ?
+A > Vor *
+B > Nach
+C > Während
+D > Vor
+Anecdote: In den Kirchen mit Gregorianischem Kalender beginnt der Advent am vierten Sonntag vor Weihnachten und markiert den Beginn des liturgischen Jahres.
+
+[6 - Débutant]
+Question: Wie wurde das Lied « Jingle Bells » ins Französische übersetzt ?
+A > « Es lebe der Wind » *
+B > « Es ist Weihnachten »
+C > « Mein schöner Weihnachtsbaum »
+D > « Weihnachten zusammen »
+Anecdote: Es wurde am 4. Dezember 1956 von Elvis Presley, Carl Perkins, Jerry Lee Lewis und Johnny Cash mit dem Million Dollar Quartet aufgeführt.
+
+[7 - Débutant]
+Question: Welcher Film aus den frühen 1990er Jahren etablierte « White Christmas » als Weihnachtsklassiker ?
+A > « Allein zu Hause » *
+B > « Außerhalb der Geschäftszeiten »
+C > « Dirty Papy »
+D > « Spieleabend »
+Anecdote: « Mom, I Missed the Plane » (Home Alone) ist eine US-amerikanische Familienkomödie unter der Regie von Chris Columbus, die 1990 veröffentlicht wurde.
+
+[8 - Débutant]
+Question: Warum wurde das gemeinnützige Album « Christmas Together » verkauft ?
+A > AIDS *
+B > Mukoviszidose
+C > Restos du Coeur
+D > Obdachlos
+Anecdote: Das im Jahr 2000 von Mercury Universal veröffentlichte Album enthält 19 Tracks, die von mehr als 75 französischsprachigen Künstlern und Prominenten gesungen wurden.
+
+[9 - Débutant]
+Question: Welche Farbe hat die Nase des kleinen Rentiers in einem von Robert May inspirierten Weihnachtslied ?
+A > Rot *
+B > Blau
+C > Grün
+D > Weiß
+Anecdote: Viele Künstler haben « Le Petit Renne au nez rouge » aufgeführt, darunter Nana Mouskouri, Henri Dé und Céline Dion.
+
+[10 - Débutant]
+Question: Wer hält mit « Petit Papa Noël » den Rekord für die meistverkauften 45 U/min in Frankreich ?
+A > Tino Rossi *
+B > Charles Trenet
+C > Maurice Chevalier
+D > Yves Montand
+Anecdote: Durch Dekret vom 22. Oktober 1952 zum Ritter der Ehrenlegion ernannt, wird Tino Rossi am 23. Dezember in Cassis ausgezeichnet.
+
+[11 - Confirmé]
+Question: Auf welches Jahrhundert geht das Lied « Between the Ox and the Grey Donkey » zurück ?
+A > 16. Jahrhundert *
+B > 14. Jahrhundert
+C > 12. Jahrhundert
+D > 10. Jahrhundert
+Anecdote: Das älteste bis heute erhaltene französische Weihnachtslied ist die Cantique « Entre le boeuf et l'âne gris ».
+
+[12 - Confirmé]
+Question: In welchem Land wurde die Musik für « Sweet Night, Holy Night » komponiert ?
+A > Österreich *
+B > Österreich
+C > Frankreich
+D > Ungarn
+Anecdote: Dieses Lied wurde 1816 von Joseph Mohr geschrieben und seine Musik 1818 vom Organisten Franz Xaver Gruber komponiert.
+
+[13 - Confirmé]
+Question: Welcher Komponist hat « La Marche des rois » für seine « Arlésienne » übernommen ?
+A > Georges Bizet *
+B > Hector Berlioz
+C > Jules Garcin
+D > Gabriel Fauré
+Anecdote: Alexandre-César-Léopold Bizet komponierte « Carmen », eine der berühmtesten und meistgespielten Opern der Welt.
+
+[14 - Confirmé]
+Question: Ein beliebtes christliches Lied von Pater Simon-Joseph Pellegrin trägt den Titel « Komm göttlich ... »
+A > Messias *
+B > Bedenken
+C > geschwärzt
+D > gehärtet
+Anecdote: Dieses Lied erinnert an die Wartezeit des Volkes Israel vor der Geburt Christi sowie an ihren Ruf in der Eucharistie.
+
+[15 - Confirmé]
+Question: Zu welcher Musik hat die Hymne « Adeste fideles » einen feierlichen Ton ?
+A > Barock *
+B > Mittelalter
+C > Romantisch
+D > Modern
+Anecdote: Nach einem Erstdruck um 1760 wurde die erste Partitur (in lateinischer Sprache) 1782 in London von Samuel Webbe veröffentlicht.
+
+[16 - Confirmé]
+Question: Aus welcher Region stammt « It's Christmas Day » ein traditionelles Weihnachtslied ?
+A > Auvergne *
+B > Beere
+C > Bretagne
+D > Limousine
+Anecdote: « Es war am Weihnachtstag, an dem Jesus geboren wurde. Er wurde in einer Ecke geboren, über dem Stroh. Er wurde in einer Ecke auf dem Heu geboren. »
+
+[17 - Confirmé]
+Question: Welcher französische Humorist hat das Lied « Jingle Bells » ins Französische adaptiert ?
+A > Francis Blanche *
+B > Raymond Devos
+C > Stéphane Collaro
+D > Thierry Le Luron
+Anecdote: Diese Adaption ist in Frankreich sehr beliebt und wurde von mehreren Sängern wie Dalida und Mireille Mathieu aufgeführt.
+
+[18 - Confirmé]
+Question: Welches Weihnachtslied kreierte Sänger Bing Crosby im Dezember 1941 ?
+A > « Weiße Weihnachten » *
+B > « Frohe Weihnachten »
+C > « Stille Nacht »
+D > « O Weihnachtsbaum »
+Anecdote: Eine Version nahm er am 29. Mai 1942 mit dem John Scott Trotter Orchestra und den Ken Darby Singers in den Studios von Decca auf.
+
+[19 - Confirmé]
+Question: Wie viele Exemplare wurden von der Single « White Christmas » von 1942 ungefähr verkauft ?
+A > 50 Millionen *
+B > 35 Millionen
+C > 20 Millionen
+D > 5 Millionen
+Anecdote: Das Lied wurde in den Film « Love Sings and Dances » aufgenommen, in dem Crosby es im Duett mit Marjorie Reynolds sang.
+
+[20 - Confirmé]
+Question: Mit wem hat Véronique Sanson auf dem Album « Noël ensemble » ein Duett gesungen ?
+A > Eddy Mitchell *
+B > Johnny Hallyday
+C > Jacques Dutronc
+D > Henri Salvador
+Anecdote: Im französischsprachigen Raum wurde das Lied « White Christmas » von Francis Blanche unter dem Titel « Noël blanc » adaptiert.
+
+[21 - Expert]
+Question: Welchem savoyischen Dichter, der um 1570 starb, verdanken wir viele Weihnachtslieder ?
+A > Nicolas Martin *
+B > Didier Le Blanc
+C > Antoine Cartier
+D > Jean Pasquier
+Anecdote: 1555 veröffentlichte er « Noëlz und neu komponierte Lieder sowohl in vulgärer Françoys als auch in savoyischen dict patoys ».
+
+[22 - Expert]
+Question: Wer hat « Douce nuit, sainte nuit » in seinem 1960 veröffentlichten einfachen « Frohe Weihnachten » interpretiert ?
+A > Dalida *
+B > Tino Rossi
+C > Mireille Matthieu
+D > Francis Blanche
+Anecdote: Luis Mariano, Ginette Reno, Gérard Lenorman, Céline Dion, Roch Voisine und viele andere führten es ebenfalls auf.
+
+[23 - Expert]
+Question: In welchem Film von Didier Kaminka können wir « Die Engel in unserem Land » hören ?
+A > « Sofa-Werbung » *
+B > « 8 erzwingen »
+C > « Unauffällig »
+D > « Ripoux 3 »
+Anecdote: Im Film singt ein Passant die Melodie im Kaufhaus, wobei der lateinische Text deutlich hörbar ist.
+
+[24 - Expert]
+Question: Welches Weihnachtslied wird manchmal auch « La Marseillaise Religieuse » genannt ?
+A > « Mitternacht, Christen » *
+B > « Neues Weihnachten »
+C > « Es lebe der Wind »
+D > « Mein schöner Weihnachtsbaum »
+Anecdote: Ursprünglich für Sopran und Keyboard komponiert, wird diese Hymne oft von einem Bariton- oder Tenor-Solo mit Orgelbegleitung gesungen.
+
+[25 - Expert]
+Question: Wie viele Verse hat das traditionelle Weihnachtslied « In a Dark Stable » ?
+A > 23 *
+B > 16
+C > 31
+D > 44
+Anecdote: Der französische Text wurde 1621 von Augustin Mahot geschrieben und ist keine Übersetzung des deutschen Originaltextes.
+
+[26 - Expert]
+Question: Wer hat die Musik für das Weihnachtslied geschrieben « Was ist das für ein angenehmer Geruch » ?
+A > John Gay *
+B > Henry Fielding
+C > Aaron Hill
+D > Charles Johnson
+Anecdote: « Was ist das für ein angenehmer Geruch » ist ein traditionelles Weihnachtslied aus dem 17.
+
+[27 - Expert]
+Question: In welchem Jahr wurde « Céline Dion singt Weihnachten » veröffentlicht, das zweite Album der Sängerin ?
+A > 1981 *
+B > 1991
+C > 2001
+D > 2011
+Anecdote: Ausschließlich in Quebec vertrieben, wurde keine Single daraus extrahiert und es ist die einzige ihrer Diskographie, die nicht zertifiziert wurde.
+
+[28 - Expert]
+Question: Welches Weihnachtslied ist auch die offizielle Hymne des Bundesstaates Maryland in den USA ?
+A > « Mein schöner Weihnachtsbaum » *
+B > « Es ist Weihnachten »
+C > « Es lebe der Wind »
+D > « Weiße Weihnachten »
+Anecdote: Die erste bekannte Fassung des Liedtextes stammt aus dem Jahr 1550, eine weitere Fassung wurde 1615 von Melchior Franck komponiert.
+
+[29 - Expert]
+Question: Welchen Titel singt Fernandel auf dem 45 U/min-Auszug aus dem Film « Honoré de Marseille » ?
+A > « Es ist Weihnachten » *
+B > « Weihnachtspapa »
+C > « Mein schöner Weihnachtsbaum »
+D > « Es lebe der Wind »
+Anecdote: « It's Christmas » war eines der vier Lieder, die Fernandel im Film singt, aber die Szene wurde im Schnitt gekürzt.
+
+[30 - Expert]
+Question: Welches Lied von John Lennon ist ein Protestlied gegen den Vietnamkrieg ?
+A > « Frohe Weihnachten » *
+B > « O Weihnachtsbaum »
+C > « Weiße Weihnachten »
+D > « Stille Nacht »
+Anecdote: Es stammt aus einer Werbekampagne gegen den Vietnamkrieg, die 1969 von John Lennon und Yoko Ono gestartet wurde.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿A dónde se refieren las palabras de « Entre el Buey y el Asno Gris » ?
+A > Vivero *
+B > Presbiterio
+C > Iglesia
+D > Catedral
+Anecdote: Según los relatos populares, es el aliento de los dos animales (el buey y el burro) lo que habría calentado al recién nacido.
+
+[2 - Débutant]
+Question: ¿Qué gran éxito navideño y de la canción francesa le debemos a Tino Rossi ?
+A > « Little Papa Christmas » *
+B > « Viva el viento »
+C > « Mi hermoso árbol de Navidad »
+D > « Medianoche, cristianos »
+Anecdote: La canción respondió a las instrucciones del gobierno de suprimir las canciones religiosas promovidas por el régimen de Vichy.
+
+[3 - Débutant]
+Question: Según la tradición católica, ¿quién cantó los primeros villancicos ?
+A > Los ángeles *
+B > Los dioses
+C > Las estrellas
+D > Las nubes
+Anecdote: Los primeros villancicos que resonaron sobre el pesebre de Jesús fueron villancicos alegres de la Natividad.
+
+[4 - Débutant]
+Question: Completa este popular villancico francés: « Nació el divino ... »
+A > Niño *
+B > Apestoso
+C > Gigante
+D > Académico
+Anecdote: Esta canción se publicó por primera vez en 1874, en una colección de melodías navideñas de Lorena.
+
+[5 - Débutant]
+Question: ¿Cómo se llama el período de cuatro semanas previo a la Navidad ?
+A > Antes *
+B > Después
+C > Durante
+D > Delante de
+Anecdote: En las iglesias con calendario gregoriano, el Adviento comienza el cuarto domingo antes de Navidad y marca el comienzo del año litúrgico.
+
+[6 - Débutant]
+Question: ¿Cómo se tradujo al francés la canción « Jingle Bells » ?
+A > « Viva el viento » *
+B > « Es Navidad »
+C > « Mi hermoso árbol de Navidad »
+D > « Navidad juntos »
+Anecdote: Fue interpretada por Elvis Presley, Carl Perkins, Jerry Lee Lewis y Johnny Cash el 4 de diciembre de 1956 con el Million Dollar Quartet.
+
+[7 - Débutant]
+Question: ¿Qué película de principios de la década de 1990 estableció « White Christmas » como un clásico navideño ?
+A > « Solo en casa » *
+B > « Fuera de horario »
+C > « Dirty Papy »
+D > « Noche de juegos »
+Anecdote: « Mom, I Missed the Plane » (Solo en casa) es una película de comedia familiar estadounidense dirigida por Chris Columbus, estrenada en 1990.
+
+[8 - Débutant]
+Question: ¿Por qué se vendió el álbum benéfico « Christmas Together » ?
+A > SIDA *
+B > Fibrosis quística
+C > Restos du Coeur
+D > Sin hogar
+Anecdote: El álbum, lanzado en 2000 por Mercury Universal, incluye 19 pistas cantadas por más de 75 artistas y celebridades de habla francesa.
+
+[9 - Débutant]
+Question: ¿De qué color es la nariz del pequeño reno en un villancico inspirado en Robert May ?
+A > Rojo *
+B > Azul
+C > Verde
+D > Blanco
+Anecdote: Muchos artistas han interpretado « Le Petit Renne au nez rouge », incluidos Nana Mouskouri, Henri Dé y Céline Dion.
+
+[10 - Débutant]
+Question: Con « Petit Papa Noël », ¿quién ostenta el récord de las 45 rpm más vendidas en Francia ?
+A > Tino Rossi *
+B > Charles Trenet
+C > Maurice Chevalier
+D > Yves Montand
+Anecdote: Nombrado Caballero de la Legión de Honor por decreto del 22 de octubre de 1952, Tino Rossi será condecorado el 23 de diciembre en Cassis.
+
+[11 - Confirmé]
+Question: ¿A qué siglo se remonta la canción « Entre el buey y el burro gris » ?
+A > Siglo 16 *
+B > Siglo 14
+C > Siglo 12
+D > Siglo 10
+Anecdote: El villancico francés más antiguo que ha sobrevivido hasta nuestros días es el cantique « Entre le boeuf et l'âne gris ».
+
+[12 - Confirmé]
+Question: ¿En qué país se compuso la música de « Sweet Night, Holy Night » ?
+A > Austria *
+B > Austria
+C > Francia
+D > Hungría
+Anecdote: Esta canción fue escrita en 1816 por Joseph Mohr y su música fue compuesta por el organista Franz Xaver Gruber en 1818.
+
+[13 - Confirmé]
+Question: ¿Qué compositor se hizo cargo de « La Marche des rois » por su « Arlésienne » ?
+A > Georges Bizet *
+B > Hector Berlioz
+C > Jules Garcin
+D > Gabriel Fauré
+Anecdote: Alexandre-César-Léopold Bizet compuso « Carmen », una de las óperas más famosas y representadas del mundo.
+
+[14 - Confirmé]
+Question: Una popular canción cristiana del padre Simon-Joseph Pellegrin se titula « Ven divino ... »
+A > Mesías *
+B > Preocupaciones
+C > Ennegrecido
+D > Endurecido
+Anecdote: Esta canción recuerda el tiempo de espera del pueblo de Israel antes del nacimiento de Cristo, así como su llamado en la Eucaristía.
+
+[15 - Confirmé]
+Question: ¿A qué música presenta un tono solemne el himno « Adeste fideles » ?
+A > Barroco *
+B > Medieval
+C > Romántico
+D > Moderno
+Anecdote: Después de una primera impresión alrededor de 1760, la primera partitura (en latín) fue publicada en Londres en 1782 por Samuel Webbe.
+
+[16 - Confirmé]
+Question: ¿De qué región es « Es el día de Navidad » una canción navideña tradicional ?
+A > Auvernia *
+B > Berry
+C > Bretaña
+D > Lemosín
+Anecdote: « Fue el día de Navidad que nació Jesús. Nació en un rincón, sobre la paja. Nació en un rincón, encima del heno. »
+
+[17 - Confirmé]
+Question: ¿Qué humorista francés adaptó la canción « Jingle Bells » al francés ?
+A > Francis Blanche *
+B > Raymond Devos
+C > Stéphane Collaro
+D > Thierry Le Luron
+Anecdote: Esta adaptación es muy popular en Francia y ha sido interpretada por varios cantantes, como Dalida y Mireille Mathieu.
+
+[18 - Confirmé]
+Question: ¿Qué canción navideña creó el cantante Bing Crosby en diciembre de 1941 ?
+A > « Blanca Navidad » *
+B > « Feliz Navidad »
+C > « Noche de paz »
+D > « O árbol de Navidad »
+Anecdote: Grabó una versión el 29 de mayo de 1942 con la John Scott Trotter Orchestra y los Ken Darby Singers en los estudios de Decca.
+
+[19 - Confirmé]
+Question: ¿Aproximadamente cuántas copias se vendieron del sencillo de 1942 « White Christmas » ?
+A > 50 millones *
+B > 35 millones
+C > 20 millones
+D > 5 millones
+Anecdote: La canción fue incluida en la película « Love Sings and Dances » en la que Crosby la cantó a dúo con Marjorie Reynolds.
+
+[20 - Confirmé]
+Question: ¿Con quién cantó Véronique Sanson a dúo en el álbum « Noël ensemble » ?
+A > Eddy Mitchell *
+B > Johnny Hallyday
+C > Jacques Dutronc
+D > Henri Salvador
+Anecdote: En el mundo francófono, la canción « White Christmas » fue adaptada por Francis Blanche bajo el título « Noël blanc ».
+
+[21 - Expert]
+Question: ¿A qué poeta saboyano muerto hacia 1570 le debemos muchos villancicos ?
+A > Nicolas Martin *
+B > Didier Le Blanc
+C > Antoine Cartier
+D > Jean Pasquier
+Anecdote: En 1555 publicó « Noëlz y canciones de nueva composición tanto en vulgar françoys como en savoysien dict patoys ».
+
+[22 - Expert]
+Question: ¿Quién interpretó « Douce nuit, sainte nuit » en su sencillo « Feliz Navidad » publicado en 1960 ?
+A > Dalida *
+B > Tino Rossi
+C > Mireille Matthieu
+D > Francis Blanche
+Anecdote: Luis Mariano, Ginette Reno, Gérard Lenorman, Céline Dion, Roch Voisine y muchos otros también la interpretaron.
+
+[23 - Expert]
+Question: ¿En qué película de Didier Kaminka podemos escuchar « Los ángeles en nuestro campo » ?
+A > « Promoción de sofás » *
+B > « Fuerza 8 »
+C > « Perfil bajo »
+D > « Ripoux 3 »
+Anecdote: En la película, un transeúnte canta la melodía en los grandes almacenes, con la letra en latín claramente audible.
+
+[24 - Expert]
+Question: ¿Qué villancico a veces también se llama « La Marseillaise Religieuse » ?
+A > « Medianoche, cristianos » *
+B > « Nueva Navidad »
+C > « Viva el viento »
+D > « Mi hermoso árbol de Navidad »
+Anecdote: Originalmente compuesto para soprano y teclado, este himno suele ser cantado por un solo de barítono o tenor acompañado de órgano.
+
+[25 - Expert]
+Question: ¿Cuántos versos tiene el villancico tradicional « En un establo oscuro » ?
+A > 23 *
+B > 16
+C > 31
+D > 44
+Anecdote: La letra en francés fue escrita por Augustin Mahot en 1621 y no es una traducción del texto original en alemán.
+
+[26 - Expert]
+Question: ¿Quién escribió la música del villancico « Qué es ese olor agradable » ?
+A > John Gay *
+B > Henry Fielding
+C > Aaron Hill
+D > Charles Johnson
+Anecdote: « ¿Qué es ese olor agradable ? » es un villancico tradicional escrito en el siglo XVII que trata sobre la Natividad cristiana.
+
+[27 - Expert]
+Question: ¿En qué año se lanzó « Céline Dion canta Navidad », el segundo álbum de la cantante ?
+A > 1981 *
+B > 1991
+C > 2001
+D > 2011
+Anecdote: Distribuido exclusivamente en Quebec, no se extrajo ningún single de él y es el único de su discografía que no ha sido certificado.
+
+[28 - Expert]
+Question: ¿Qué villancico es también el himno oficial del estado de Maryland en los Estados Unidos ?
+A > « Mi hermoso árbol de Navidad » *
+B > « Es Navidad »
+C > « Viva el viento »
+D > « Blanca Navidad »
+Anecdote: La primera versión conocida de la letra data de 1550, otra versión fue compuesta en 1615 por Melchior Franck.
+
+[29 - Expert]
+Question: ¿Qué título canta Fernandel en el extracto de 45 rpm de la película « Honoré de Marseille » ?
+A > « Es Navidad » *
+B > « Little Papa Christmas »
+C > « Mi hermoso árbol de Navidad »
+D > « Viva el viento »
+Anecdote: « It's Christmas » fue una de las cuatro canciones que canta Fernandel en la película, pero la escena se cortó en la edición.
+
+[30 - Expert]
+Question: ¿Qué canción de John Lennon es una canción de protesta contra la guerra de Vietnam ?
+A > « Feliz Navidad » *
+B > « Oh árbol de Navidad »
+C > « Blanca Navidad »
+D > « Noche de paz »
+Anecdote: Tiene su origen en una campaña publicitaria contra la guerra de Vietnam que John Lennon y Yoko Ono lanzaron en 1969.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Dove si riferiscono le parole di « Tra il bue e l'asino grigio » ?
+A > Asilo nido *
+B > Presbiterio
+C > Chiesa
+D > Cattedrale
+Anecdote: Secondo i racconti popolari, sarebbe stato il respiro dei due animali (il bue e l'asino) a riscaldare il neonato.
+
+[2 - Débutant]
+Question: Quale grande successo natalizio e della canzone francese dobbiamo a Tino Rossi ?
+A > « Papà Natale » *
+B > « Viva il vento »
+C > « Il mio bellissimo albero di Natale »
+D > « Mezzanotte, Cristiani »
+Anecdote: La canzone ha risposto alle istruzioni del governo di sopprimere i canti religiosi promossi dal regime di Vichy.
+
+[3 - Débutant]
+Question: Secondo la tradizione cattolica, chi ha cantato i primi canti natalizi ?
+A > Gli angeli *
+B > Gli dei
+C > Le stelle
+D > Le nuvole
+Anecdote: I primi canti natalizi che risuonavano sopra la mangiatoia di Gesù erano canti gioiosi della Natività.
+
+[4 - Débutant]
+Question: Completa questo popolare canto natalizio francese: « È nato il divino ... »
+A > Bambino *
+B > Puzzolente
+C > Gigante
+D > Studioso
+Anecdote: Questa canzone è stata pubblicata per la prima volta nel 1874, in una raccolta di arie natalizie lorenesi.
+
+[5 - Débutant]
+Question: Come si chiama il periodo di quattro settimane che precede il Natale ?
+A > Prima *
+B > Dopo
+C > Durante
+D > Davanti a
+Anecdote: Nelle chiese con calendario gregoriano, l'Avvento inizia la quarta domenica prima di Natale e segna l'inizio dell'anno liturgico.
+
+[6 - Débutant]
+Question: Come è stata tradotta in francese la canzone « Jingle Bells » ?
+A > « Viva il vento » *
+B > « È Natale »
+C > « Il mio bellissimo albero di Natale »
+D > « Natale insieme »
+Anecdote: Fu eseguita da Elvis Presley, Carl Perkins, Jerry Lee Lewis e Johnny Cash il 4 dicembre 1956 con il Million Dollar Quartet.
+
+[7 - Débutant]
+Question: Quale film dei primi anni '90 ha reso « White Christmas » un classico delle feste ?
+A > « A casa da solo » *
+B > « Fuori orario »
+C > « Papy sporco »
+D > « Serata di gioco »
+Anecdote: « Mamma, ho perso l'aereo » (Home Alone) è un film commedia per famiglie americano diretto da Chris Columbus, uscito nel 1990.
+
+[8 - Débutant]
+Question: Perché è stato venduto l'album di beneficenza « Christmas Together » ?
+A > AIDS *
+B > Fibrosi Cistica
+C > Restos du Coeur
+D > Senzatetto
+Anecdote: L'album, pubblicato nel 2000 da Mercury Universal, include 19 brani cantati da più di 75 artisti e celebrità di lingua francese.
+
+[9 - Débutant]
+Question: Di che colore è il naso della Renna in un canto natalizio ispirato a Robert May ?
+A > Rosso *
+B > Blu
+C > Verde
+D > Bianco
+Anecdote: Molti artisti hanno eseguito « Le Petit Renne au nez rouge », tra cui Nana Mouskouri, Henri Dé e Céline Dion.
+
+[10 - Débutant]
+Question: Con « Petit Papa Noël », chi detiene il record del 45 giri più venduto in Francia ?
+A > Tino Rossi *
+B > Charles Trenet
+C > Maurice Chevalier
+D > Yves Montand
+Anecdote: Nominato Cavaliere della Legion d'Onore con decreto del 22 ottobre 1952, Tino Rossi sarà decorato il 23 dicembre a Cassis.
+
+[11 - Confirmé]
+Question: A che secolo risale la canzone « Tra il bue e l'asino grigio » ?
+A > XVI secolo *
+B > XIV secolo
+C > XII secolo
+D > X secolo
+Anecdote: Il più antico canto natalizio francese sopravvissuto fino ad oggi è il cantique « Entre le boeuf et l'âne gris ».
+
+[12 - Confirmé]
+Question: In quale paese è stata composta la musica di « Sweet Night, Holy Night » ?
+A > Austria *
+B > Austria
+C > Francia
+D > Ungheria
+Anecdote: Questa canzone è stata scritta nel 1816 da Joseph Mohr e la sua musica composta dall'organista Franz Xaver Gruber nel 1818.
+
+[13 - Confirmé]
+Question: Quale compositore ha rilevato « La Marche des rois » per il suo « Arlésienne » ?
+A > Georges Bizet *
+B > Hector Berlioz
+C > Jules Garcin
+D > Gabriel Fauré
+Anecdote: Alexandre-César-Léopold Bizet ha composto « Carmen », una delle opere più famose e rappresentate al mondo.
+
+[14 - Confirmé]
+Question: Una popolare canzone cristiana di padre Simon-Joseph Pellegrin si intitola « Vieni divino ... »
+A > Messia *
+B > Preoccupazioni
+C > annerito
+D > Indurito
+Anecdote: Questo canto ricorda il tempo di attesa del popolo d'Israele prima della nascita di Cristo, così come la sua chiamata nell'Eucaristia.
+
+[15 - Confirmé]
+Question: A quale musica l'inno « Adeste fideles » presenta un tono solenne ?
+A > Barocco *
+B > Medievale
+C > Romantico
+D > Moderno
+Anecdote: Dopo una prima stampa intorno al 1760, la prima partitura (in latino) fu pubblicata a Londra nel 1782 da Samuel Webbe.
+
+[16 - Confirmé]
+Question: In quale regione è « È il giorno di Natale » una tradizionale canzone natalizia ?
+A > Alvernia *
+B > Bacca
+C > Bretagna
+D > Limosino
+Anecdote: « Fu il giorno di Natale che nacque Gesù. È nato in un angolo, sopra la paglia. È nato in un angolo, sopra il fieno. »
+
+[17 - Confirmé]
+Question: Quale umorista francese ha adattato in francese la canzone « Jingle Bells » ?
+A > Francis Blanche *
+B > Raymond Devos
+C > Stéphane Collaro
+D > Thierry Le Luron
+Anecdote: Questo adattamento è molto popolare in Francia ed è stato eseguito da diversi cantanti, come Dalida e Mireille Mathieu.
+
+[18 - Confirmé]
+Question: Quale canzone di Natale è stata creata dal cantante Bing Crosby nel dicembre 1941 ?
+A > « Bianco Natale » *
+B > « Buon Natale »
+C > « Notte silenziosa »
+D > « O albero di Natale »
+Anecdote: Ne registrò una versione il 29 maggio 1942 con la John Scott Trotter Orchestra e i Ken Darby Singers negli studi della Decca.
+
+[19 - Confirmé]
+Question: Quante copie furono vendute approssimativamente del singolo del 1942 « White Christmas » ?
+A > 50 milioni *
+B > 35 milioni
+C > 20 milioni
+D > 5 milioni
+Anecdote: La canzone è stata inclusa nel film « Love Sings and Dances » in cui Crosby l'ha cantata in duetto con Marjorie Reynolds.
+
+[20 - Confirmé]
+Question: Con chi Véronique Sanson ha cantato un duetto nell'album « Noël ensemble » ?
+A > Eddy Mitchell *
+B > Johnny Hallyday
+C > Jacques Dutronc
+D > Henri Salvador
+Anecdote: Nel mondo francofono, la canzone « White Christmas » è stata adattata da Francis Blanche con il titolo « Noël blanc ».
+
+[21 - Expert]
+Question: A quale poeta sabaudo morto intorno al 1570 dobbiamo molti canti natalizi ?
+A > Nicolas Martin *
+B > Didier Le Blanc
+C > Antoine Cartier
+D > Jean Pasquier
+Anecdote: Nel 1555 pubblicò « Noëlz e canzoni di nuova composizione sia in volgare françoys che in savoysien dict patoys ».
+
+[22 - Expert]
+Question: Chi ha interpretato « Douce nuit, sainte nuit » nel suo semplice « Buon Natale » pubblicato nel 1960 ?
+A > Dalida *
+B > Tino Rossi
+C > Mireille Matthieu
+D > Francis Blanche
+Anecdote: Anche Luis Mariano, Ginette Reno, Gérard Lenorman, Céline Dion, Roch Voisine e molti altri lo hanno eseguito.
+
+[23 - Expert]
+Question: In quale film di Didier Kaminka possiamo ascoltare « Gli angeli nelle nostre campagne » ?
+A > « Promozione divano » *
+B > « Forza 8 »
+C > « Basso profilo »
+D > « Ripoux 3 »
+Anecdote: Nel film, un passante canta la melodia nel grande magazzino, con i testi in latino chiaramente udibili.
+
+[24 - Expert]
+Question: Quale canto natalizio viene talvolta chiamato anche « La Marsigliese Religieuse » ?
+A > « Mezzanotte, Cristiani » *
+B > « Nuovo Natale »
+C > « Viva il vento »
+D > « Il mio bellissimo albero di Natale »
+Anecdote: Originariamente composto per soprano e tastiera, questo inno è spesso cantato da un baritono o da un tenore solista accompagnato all'organo.
+
+[25 - Expert]
+Question: Quanti versi ha il tradizionale canto natalizio « In a Dark Stable » ?
+A > 23 *
+B > 16
+C > 31
+D > 44
+Anecdote: I testi francesi sono stati scritti da Augustin Mahot nel 1621 e non sono una traduzione del testo originale tedesco.
+
+[26 - Expert]
+Question: Chi ha scritto la musica per il canto di Natale « Che cos'è quell'odore gradevole » ?
+A > John Gay *
+B > Henry Fielding
+C > Aaron Hill
+D > Charles Johnson
+Anecdote: « Che cos'è quell'odore gradevole » è un tradizionale canto natalizio scritto nel XVII secolo che tratta della Natività cristiana.
+
+[27 - Expert]
+Question: In che anno è uscito « Céline Dion canta il Natale », il secondo album della cantante ?
+A > 1981 *
+B > 1991
+C > 2001
+D > 2011
+Anecdote: Distribuito esclusivamente in Quebec, non ne è stato estratto nessun singolo ed è l'unico della sua discografia a non essere stato certificato.
+
+[28 - Expert]
+Question: Quale canto natalizio è anche l'inno ufficiale dello stato del Maryland negli Stati Uniti ?
+A > « Il mio bellissimo albero di Natale » *
+B > « È Natale »
+C > « Viva il vento »
+D > « Bianco Natale »
+Anecdote: La prima versione conosciuta dei testi risale al 1550, un'altra versione fu composta nel 1615 da Melchior Franck.
+
+[29 - Expert]
+Question: Quale titolo canta Fernandel nell'estratto 45 giri del film « Honoré de Marseille » ?
+A > « È Natale » *
+B > « Papà Natale »
+C > « Il mio bellissimo albero di Natale »
+D > « Viva il vento »
+Anecdote: « It's Christmas » era una delle quattro canzoni che Fernandel canta nel film, ma la scena è stata tagliata durante il montaggio.
+
+[30 - Expert]
+Question: Quale canzone di John Lennon è una canzone di protesta contro la guerra del Vietnam ?
+A > « Buon Natale » *
+B > « O albero di Natale »
+C > « Bianco Natale »
+D > « Notte silenziosa »
+Anecdote: Nasce da una campagna pubblicitaria contro la guerra del Vietnam che John Lennon e Yoko Ono lanciarono nel 1969.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Waar verwijzen de woorden van « Between the Ox and the Grey Ass » naar ?
+A > Kwekerij *
+B > pastorie
+C > Kerk
+D > Kathedraal
+Anecdote: Volgens populaire verhalen is het de adem van de twee dieren (de os en de ezel) die de pasgeborene zouden hebben verwarmd.
+
+[2 - Débutant]
+Question: Welk groot succes met kerst en Franse liedjes hebben we te danken aan Tino Rossi ?
+A > « Kleine Papa Kerst » *
+B > « Lang leve de wind »
+C > « Mijn mooie kerstboom »
+D > « middernacht, christenen »
+Anecdote: Het lied reageerde op instructies van de regering om religieuze liederen te onderdrukken die door het Vichy-regime werden gepromoot.
+
+[3 - Débutant]
+Question: Wie zong volgens de katholieke traditie de eerste kerstliederen ?
+A > De engelen *
+B > De Goden
+C > De sterren
+D > De wolken
+Anecdote: De eerste kerstliederen die boven de kribbe van Jezus weerklonken, waren vrolijke kerstliederen.
+
+[4 - Débutant]
+Question: Voltooi dit populaire Franse kerstlied: « Hij werd geboren als de goddelijke ... »
+A > Kind *
+B > Stinkend
+C > Reus
+D > Geleerde
+Anecdote: Dit lied werd voor het eerst gepubliceerd in 1874, in een verzameling Lorraine kerstaria's.
+
+[5 - Débutant]
+Question: Hoe heet de periode van vier weken voorafgaand aan Kerstmis ?
+A > Voor *
+B > na
+C > Tijdens
+D > Voor
+Anecdote: In de kerken met de Gregoriaanse kalender begint de advent op de vierde zondag voor Kerstmis en markeert het het begin van het liturgische jaar.
+
+[6 - Débutant]
+Question: Hoe is het nummer « Jingle Bells » in het Frans vertaald ?
+A > « Lang leve de wind » *
+B > « Het is Kerstmis »
+C > « Mijn mooie kerstboom »
+D > « Samen Kerst »
+Anecdote: Het werd uitgevoerd door Elvis Presley, Carl Perkins, Jerry Lee Lewis en Johnny Cash op 4 december 1956 met het Million Dollar Quartet.
+
+[7 - Débutant]
+Question: Welke film uit het begin van de jaren negentig maakte van « White Christmas » een klassieker voor de feestdagen ?
+A > « Alleen thuis » *
+B > « Na sluitingstijd »
+C > « Vuile papy »
+D > « Spelavond »
+Anecdote: « Mom, I Missed the Plane » (Home Alone) is een Amerikaanse familiekomedie, geregisseerd door Chris Columbus, uitgebracht in 1990.
+
+[8 - Débutant]
+Question: Waarom is het liefdadigheidsalbum « Christmas Together » verkocht ?
+A > AIDS *
+B > Cystische fibrose
+C > Restos du Coeur
+D > Dakloos
+Anecdote: Het album, in 2000 uitgebracht door Mercury Universal, bevat 19 nummers die zijn gezongen door meer dan 75 Franstalige artiesten en beroemdheden.
+
+[9 - Débutant]
+Question: Welke kleur heeft de neus van het kleine rendier in een kerstlied geïnspireerd door Robert May ?
+A > Rood *
+B > Blauw
+C > Groen
+D > Wit
+Anecdote: Veel artiesten hebben « Le Petit Renne au nez rouge » uitgevoerd, waaronder Nana Mouskouri, Henri Dé en Céline Dion.
+
+[10 - Débutant]
+Question: Met « Petit Papa Noël », wie heeft het record voor de best verkochte 45 toeren in Frankrijk ?
+A > Tino Rossi *
+B > Charles Trenet
+C > Maurice Chevalier
+D > Yves Montand
+Anecdote: Benoemd tot Ridder in het Legioen van Eer bij decreet van 22 oktober 1952, zal Tino Rossi worden onderscheiden op 23 december in Cassis.
+
+[11 - Confirmé]
+Question: Naar welke eeuw gaat het nummer « Between the Ox and the Grey Donkey » terug ?
+A > 16e eeuw *
+B > 14e eeuw
+C > 12e eeuw
+D > 10e eeuw
+Anecdote: Het oudste Franse kerstlied dat tot op de dag van vandaag bewaard is gebleven, is de cantique « Entre le boeuf et l'âne gris ».
+
+[12 - Confirmé]
+Question: In welk land werd de muziek voor « Sweet Night, Holy Night » gecomponeerd ?
+A > Oostenrijk *
+B > Oostenrijk
+C > Frankrijk
+D > Hongarije
+Anecdote: Dit lied werd in 1816 geschreven door Joseph Mohr en zijn muziek gecomponeerd door organist Franz Xaver Gruber in 1818.
+
+[13 - Confirmé]
+Question: Welke componist nam « La Marche des rois » over voor zijn « Arlésienne » ?
+A > Georges Bizet *
+B > Hector Berlioz
+C > Jules Garcin
+D > Gabriël Fauré
+Anecdote: Alexandre-César-Léopold Bizet componeerde « Carmen », een van de beroemdste en meest uitgevoerde opera's ter wereld.
+
+[14 - Confirmé]
+Question: Een populair christelijk lied van pater Simon-Joseph Pellegrin is getiteld « Come Divine ... »
+A > Messias *
+B > Bezorgdheid
+C > Zwartgeblakerd
+D > gehard
+Anecdote: Dit lied herinnert aan de wachttijd van het volk Israël voor de geboorte van Christus, evenals aan hun oproep in de Eucharistie.
+
+[15 - Confirmé]
+Question: Op welke muziek brengt de hymne « Adeste fideles » een plechtige toon ?
+A > Barok *
+B > Middeleeuws
+C > Romantisch
+D > Modern
+Anecdote: Na een eerste druk omstreeks 1760 werd de eerste partituur (in het Latijn) in 1782 in Londen uitgegeven door Samuel Webbe.
+
+[16 - Confirmé]
+Question: Uit welke regio komt « Het is eerste kerstdag » een traditioneel kerstlied ?
+A > Auvergne *
+B > Bes
+C > Bretagne
+D > Limousin
+Anecdote: « Het was op eerste kerstdag dat Jezus werd geboren. Hij werd geboren in een hoek, over het stro. Hij is geboren in een hoek, bovenop het hooi. »
+
+[17 - Confirmé]
+Question: Welke Franse humorist heeft het nummer « Jingle Bells » aangepast in het Frans ?
+A > Francis Blanche *
+B > Raymond Devos
+C > Stéphane Collaro
+D > Thierry Le Luron
+Anecdote: Deze bewerking is erg populair in Frankrijk en is uitgevoerd door verschillende zangeressen, zoals Dalida en Mireille Mathieu.
+
+[18 - Confirmé]
+Question: Welk kerstlied werd in december 1941 door zanger Bing Crosby gemaakt ?
+A > « Witte Kerst » *
+B > « Fijne kerstdagen »
+C > « Stille nacht »
+D > « O kerstboom »
+Anecdote: Hij nam op 29 mei 1942 een versie op met het John Scott Trotter Orchestra en de Ken Darby Singers in de studio's van Decca.
+
+[19 - Confirmé]
+Question: Hoeveel exemplaren zijn er ongeveer verkocht van de single « White Christmas » uit 1942 ?
+A > 50 miljoen *
+B > 35 miljoen
+C > 20 miljoen
+D > 5 miljoen
+Anecdote: Het nummer is opgenomen in de film « Love Sings and Dances » waarin Crosby het in duet met Marjorie Reynolds zong.
+
+[20 - Confirmé]
+Question: Met wie zong Véronique Sanson een duet op het album « Noël ensemble » ?
+A > Eddy Mitchell *
+B > Johnny Hallyday
+C > Jacques Dutronc
+D > Henri Salvador
+Anecdote: In de Franstalige wereld werd het lied « White Christmas » bewerkt door Francis Blanche onder de titel « Noël blanc ».
+
+[21 - Expert]
+Question: Aan welke Savoyaardse dichter die omstreeks 1570 stierf hebben we veel kerstliederen te danken ?
+A > Nicolas Martin *
+B > Didier Le Blanc
+C > Antoine Cartier
+D > Jean Pasquier
+Anecdote: In 1555 publiceerde hij « Noëlz en nieuw gecomponeerde liederen in zowel vulgaire françoys als savoysien dict patoys ».
+
+[22 - Expert]
+Question: Wie interpreteerde « Douce nuit, sainte nuit » op zijn eenvoudige « Merry Christmas » gepubliceerd in 1960 ?
+A > Dalida *
+B > Tino Rossi
+C > Mireille Matthieu
+D > Francis Blanche
+Anecdote: Luis Mariano, Ginette Reno, Gérard Lenorman, Céline Dion, Roch Voisine en vele anderen voerden het ook uit.
+
+[23 - Expert]
+Question: In welke film van Didier Kaminka kunnen we « The Angels in our country » horen ?
+A > « Bankpromotie » *
+B > « Kracht 8 »
+C > « Laag profiel »
+D > « Ripoux 3 »
+Anecdote: In de film zingt een voorbijganger het deuntje in het warenhuis, waarbij de Latijnse tekst duidelijk hoorbaar is.
+
+[24 - Expert]
+Question: Welk kerstlied wordt soms ook wel « La Marseillaise Religieuse » genoemd ?
+A > « middernacht, christenen » *
+B > « Nieuwe kerst »
+C > « Lang leve de wind »
+D > « Mijn mooie kerstboom »
+Anecdote: Oorspronkelijk gecomponeerd voor sopraan en keyboard, wordt deze hymne vaak gezongen door een bariton of tenorsolo, begeleid op het orgel.
+
+[25 - Expert]
+Question: Hoeveel verzen heeft het traditionele kerstlied « In a Dark Stable » ?
+A > 23 *
+B > 16
+C > 31
+D > 44
+Anecdote: De Franse teksten zijn geschreven door Augustin Mahot in 1621 en zijn geen vertaling van de originele Duitse tekst.
+
+[26 - Expert]
+Question: Wie schreef de muziek voor het kerstlied « Wat is die aangename geur » ?
+A > John Gay *
+B > Henry Fielding
+C > Aaron Hill
+D > Charles Johnson
+Anecdote: « Wat is die aangename geur » is een traditioneel kerstlied, geschreven in de 17e eeuw, over de christelijke geboorte.
+
+[27 - Expert]
+Question: In welk jaar werd « Céline Dion sings Christmas » uitgebracht, het tweede album van de zangeres ?
+A > 1981 *
+B > 1991
+C > 2001
+D > 2011
+Anecdote: Exclusief gedistribueerd in Quebec, er is geen single uit gehaald en het is de enige van zijn discografie die niet is gecertificeerd.
+
+[28 - Expert]
+Question: Welk kerstlied is ook het officiële volkslied van de staat Maryland in de Verenigde Staten ?
+A > « Mijn mooie kerstboom » *
+B > « Het is Kerstmis »
+C > « Lang leve de wind »
+D > « Witte Kerst »
+Anecdote: De eerste bekende versie van de tekst dateert uit 1550, een andere versie werd in 1615 gecomponeerd door Melchior Franck.
+
+[29 - Expert]
+Question: Welke titel zingt Fernandel op het 45-toeren fragment uit de film « Honoré de Marseille » ?
+A > « Het is Kerstmis » *
+B > « Kleine Papa Kerst »
+C > « Mijn mooie kerstboom »
+D > « Lang leve de wind »
+Anecdote: « It's Christmas » was een van de vier liedjes die Fernandel in de film zingt, maar de scène is tijdens de montage geknipt.
+
+[30 - Expert]
+Question: Welk nummer van John Lennon is een protestlied tegen de oorlog in Vietnam ?
+A > « Fijne kerstdagen » *
+B > « O kerstboom »
+C > « Witte Kerst »
+D > « Stille nacht »
+Anecdote: Het komt voort uit een reclamecampagne tegen de oorlog in Vietnam die John Lennon en Yoko Ono in 1969 lanceerden.
+
+* = Bonne réponse

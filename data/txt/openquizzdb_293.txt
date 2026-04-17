@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Android
+** [ La meilleure affaire de Google ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Sur quel noyau le système d'exploitation mobile Android est-il basé ?
+A > Linux *
+B > BSD
+C > Accent
+D > Windows NT
+Anecdote: Le noyau Linux est un logiciel libre développé essentiellement en langage C par des milliers de bénévoles sur Internet.
+
+[2 - Débutant]
+Question: Par quelle société le système Android est-il actuellement développé ?
+A > Google *
+B > Apple
+C > Microsoft
+D > HP
+Anecdote: Le système d'exploitation Android fut lancé en juin 2007 à la suite du rachat par Google en 2005 de la startup du même nom.
+
+[3 - Débutant]
+Question: Quel petit robot vert est utilisé par Google pour présenter son système Android ?
+A > Bugdroid *
+B > Tux
+C > Archie
+D > Woody
+Anecdote: Bugdroid, le logo d'Android, serait en fait un personnage d'un jeu des années 1990 sur Atari : « Gauntlet: The Third Encounter ».
+
+[4 - Débutant]
+Question: Quelle boutique en ligne permet l'achat d'applications pour Android ?
+A > Google Play *
+B > App Store
+C > Impulse
+D > Steam
+Anecdote: Bien que non inclus dans les sources d'Android, Google Play joue un rôle essentiel pour la popularité d'Android.
+
+[5 - Débutant]
+Question: Comment est nommé le navigateur web intégré par défaut à Android ?
+A > Internet *
+B > Web
+C > Surfeur
+D > Galerie
+Anecdote: Android AOSP (code source) comporte de nombreuses applications incorporées : Téléphone, Contacts, E-Mail, Agenda, ...
+
+[6 - Débutant]
+Question: Sur quel type de carte pouvez-vous déplacer des applications Android ?
+A > MicroSD *
+B > Graphique
+C > Wi-Fi
+D > Réseau
+Anecdote: Cette possibilité repose sur les permissions et paramètres contenus dans le fichier manifeste de l'application qui l'autorise.
+
+[7 - Débutant]
+Question: Quel téléphone de Google fut le premier à bénéficier d'Android 2.2 (Froyo) ?
+A > Nexus One *
+B > Nexus S
+C > Nexus Galaxy
+D > Nexus Pixel
+Anecdote: Ses ventes ne furent pas exceptionnelles avec seulement environ 20 000 exemplaires vendus la semaine de sa sortie.
+
+[8 - Débutant]
+Question: Quel modèle Samsung est devenu une référence en matière de tablettes Android ?
+A > Galaxy Tab *
+B > Padphone
+C > Nook
+D > GamePad
+Anecdote: À l'origine livrée sous Android 2.2, deux mois après sa sortie, la Samsung Galaxy Tab fut vendue à plus de 600 000 exemplaires.
+
+[9 - Débutant]
+Question: Quel nom a été donné à la version 8 du système d'exploitation Android ?
+A > Oreo *
+B > Nougat
+C > Marshmallow
+D > Lollipop
+Anecdote: Cette version du système Android est disponible depuis le 21 août 2017 et porte le nom de la marque de biscuits Oreo.
+
+[10 - Débutant]
+Question: Quel pourcentage environ d'applications du Google Play sont gratuites ?
+A > 65 % *
+B > 55 %
+C > 45 %
+D > 35 %
+Anecdote: Google Play permet de télécharger des applications, des livres, des films ou de la musique, payants ou non.
+
+[11 - Confirmé]
+Question: Avant mars 2012, quel était le précédent nom donné au Google Play Store ?
+A > Android Market *
+B > Zeebo
+C > 3DSWare
+D > Galaxy Apps
+Anecdote: Début 2013, Google Play était fort de 800 000 applications, ce qui en faisait déjà le plus gros magasin d'applications au monde.
+
+[12 - Confirmé]
+Question: Quel smartphone fut commercialisé dans le monde sous le nom de Motorola Milestone ?
+A > Droid *
+B > Nexus
+C > Galaxy S
+D > Xperia
+Anecdote: Premier téléphone muni de la version 2.0 d'Android, l'appareil trouva 250 000 acheteurs une semaine après son lancement.
+
+[13 - Confirmé]
+Question: Que faut-il dans son smartphone pour accéder au magasin d'applications Tegra ?
+A > Puce Tegra *
+B > Bitcoins
+C > iOS
+D > Clé SSL
+Anecdote: Ce magasin permet notamment de télécharger des applications très haute définition (THD) dédiées aux téléphones sous Tegra.
+
+[14 - Confirmé]
+Question: Quel service d'applications libres a été créé par la Free Software Foundation ?
+A > F-Droid *
+B > Appslib
+C > Android Market
+D > Zeebo
+Anecdote: Les applications peuvent être installées via l'application F-Droid, mais peuvent également être chargées depuis le site web.
+
+[15 - Confirmé]
+Question: En France, quelle société a commercialisé le premier mobile sous Android ?
+A > Orange *
+B > SFR
+C > Bouygues Telecom
+D > Free Mobile
+Anecdote: Après le HTC Dream, le HTC Magic est arrivé début mai 2009 chez SFR, suivi par le Samsung Galaxy (ou i7500) chez Bouygues.
+
+[16 - Confirmé]
+Question: Quel smartphone proposé en octobre 2011, fut le premier fonctionnant sous Android 4 ?
+A > Galaxy Nexus *
+B > Moto E
+C > Xperia Play
+D > Xiaomi Mi 4
+Anecdote: Celui-ci intègre le déverrouillage par reconnaissance faciale, les boutons virtuels et une reconnaissance vocale avancée.
+
+[17 - Confirmé]
+Question: Quelle version d'Android pouvait-on retrouver sur le Nexus 6 de Google ?
+A > Lollipop *
+B > KitKat
+C > Jelly Bean
+D > Honeycomb
+Anecdote: Les changements les plus importants d'Android 5.0 sont sa disponibilité sur les plateformes Android TV et Android Auto.
+
+[18 - Confirmé]
+Question: En quelle année fut dévoilée la première télévision sous Android ?
+A > 2010 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Scandinavia, développée par l'entreprise suédoise People of Lava, possédait un navigateur Web ainsi qu'un client de messagerie.
+
+[19 - Confirmé]
+Question: Quel smartphone Google, équipé d'Android 4.4, fut le premier à supporter la 4G ?
+A > Nexus 5 *
+B > Nexus 4
+C > Nexus 5X
+D > Nexus 6P
+Anecdote: Succédant au Nexus 4, le Nexus 5 est l'un des deux modèles de la gamme Nexus 2013 de Google, avec la tablette Nexus 7.
+
+[20 - Confirmé]
+Question: Comment se nomme la première tablette de Google en partenariat avec Asus ?
+A > Nexus 7 *
+B > Galaxy Tab 7
+C > Xperia 7
+D > Nook 7
+Anecdote: Elle coûtait, en 2012, 199 euros TTC dans sa version 16 Go et 249 euros toutes taxes comprises pour la version 32 Go.
+
+[21 - Expert]
+Question: Quel ancien CEO de Danger Inc est aussi le cofondateur du système Android ?
+A > Andy Rubin *
+B > Chad Hurley
+C > John Doerr
+D > Matt Cutts
+Anecdote: En mai 2017, la société Essential Products créée par Andy Rubin a annoncé la sortie du smartphone Essential PH-1.
+
+[22 - Expert]
+Question: Quelle machine virtuelle était incluse jusqu'à la version 4.4 d'Android ?
+A > Dalvik *
+B > Pugs
+C > Beam
+D > Parrot
+Anecdote: C'est une machine virtuelle conçue dès le départ pour les appareils mobiles et leurs ressources réduites.
+
+[23 - Expert]
+Question: Quel service indépendant de chez Arkos permet de télécharger des apps Android ?
+A > Appslib *
+B > F-Droid
+C > App Store
+D > Galaxy Apps
+Anecdote: Appslib permet ainsi à Archos de ne pas remplir les critères de Google autorisant l'intégration de Google Play à un appareil.
+
+[24 - Expert]
+Question: Avec quel système la société HP a-t-elle concurrencé Android jusqu'en août 2011 ?
+A > webOS *
+B > iOS
+C > Symbian
+D > Firefox OS
+Anecdote: Depuis 2013, suite à une position quasi dominante de Google, HP utilise aussi Android sur sa gamme de tablettes Slate.
+
+[25 - Expert]
+Question: Quel droit faut-il avoir pour installer une version alternative d'Android ?
+A > Root *
+B > Next
+C > Flac
+D > Join
+Anecdote: Entraînant généralement un risque de perte de garantie, l'Union européenne a voté des directives protectrices à ce sujet.
+
+[26 - Expert]
+Question: Quelle ROM Android était précédemment connue sous le nom de CyanogenMod ?
+A > LineageOS *
+B > Baidu
+C > Wear OS
+D > Oreo
+Anecdote: Compatible avec de nombreux modèles du marché, LineageOS offre une alternative épurée de certaines fonctionnalités malveillantes.
+
+[27 - Expert]
+Question: Quel environnement d'exécution a remplacé la machine virtuelle Dalvik ?
+A > ART *
+B > APK
+C > ALE
+D > AVO
+Anecdote: Avec ART, contrairement à la machine virtuelle java, les fichiers .apk ne sont plus lancés directement mais décompressés.
+
+[28 - Expert]
+Question: Quel fut le tout premier téléphone commercialisé sous Android ?
+A > HTC G1/Dream *
+B > LG G3
+C > Sony Arc
+D > Xiaomi Mi
+Anecdote: Produit par la firme Taïwanaise HTC, le HTC G1 fut lancé aux États-Unis sur le réseau T-Mobile le 22 octobre 2008.
+
+[29 - Expert]
+Question: Quelle ROM Android, orientée 100 % libre, ne contient aucun paquet propriétaire ?
+A > Replicant *
+B > Iconia
+C > Timescape
+D > OmniROM
+Anecdote: Soutenu par la Free Software Foundation, le nom Replicant est tiré des androïdes du même nom dans le film « Blade Runner ».
+
+[30 - Expert]
+Question: Quelle console de jeu portable fabriquée par Nvidia tourne sous Android ?
+A > Nvidia Shield *
+B > Pandora
+C > SupaBoy
+D > Tapwave
+Anecdote: Outre des caractéristiques de premier ordre, un de ses principaux atouts consiste en sa capacité à diffuser les jeux d'un PC.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What kernel is the Android mobile operating system based on ?
+A > Linux *
+B > BSD
+C > Accent
+D > Windows NT
+Anecdote: The Linux kernel is free software developed primarily in the C language by thousands of volunteers on the Internet.
+
+[2 - Débutant]
+Question: By which company is the Android system currently developed ?
+A > Google *
+B > Apple
+C > Microsoft
+D > HP
+Anecdote: The Android operating system was launched in June 2007 following the takeover by Google in 2005 of the startup of the same name.
+
+[3 - Débutant]
+Question: Which little green robot is used by Google to present its Android system ?
+A > Bugdroid *
+B > Tux
+C > Archie
+D > Woody
+Anecdote: Bugdroid, the logo of Android, is actually a character from a game from the 1990s on Atari : « Gauntlet : The Third Encounter ».
+
+[4 - Débutant]
+Question: Which online store allows the purchase of applications for Android ?
+A > Google Play *
+B > App Store
+C > Impulse
+D > Steam
+Anecdote: Although not included in the Android sources, Google Play plays a vital role in the popularity of Android.
+
+[5 - Débutant]
+Question: What is the name of the default built-in web browser in Android ?
+A > Internet *
+B > Web
+C > Surfer
+D > Gallery
+Anecdote: Android AOSP (source code) has many built-in applications : Phone, Contacts, E-Mail, Calendar, ...
+
+[6 - Débutant]
+Question: What type of card can you move Android apps to ?
+A > MicroSD *
+B > Graphic
+C > Wi-Fi
+D > Network
+Anecdote: This possibility is based on the permissions and parameters contained in the manifest file of the application which authorizes it.
+
+[7 - Débutant]
+Question: Which Google phone was the first to benefit from Android 2.2 (Froyo) ?
+A > Nexus One *
+B > Nexus S
+C > Nexus Galaxy
+D > Nexus Pixel
+Anecdote: Its sales were not exceptional with only around 20,000 copies sold the week of its release.
+
+[8 - Débutant]
+Question: Which Samsung model has become a benchmark for Android tablets ?
+A > Galaxy Tab *
+B > Padphone
+C > Nook
+D > GamePad
+Anecdote: Originally delivered under Android 2.2, two months after its release, the Samsung Galaxy Tab was sold over 600,000 copies.
+
+[9 - Débutant]
+Question: What name has version 8 of the Android operating system been given ?
+A > Oreo *
+B > Nougat
+C > Marshmallow
+D > Lollipop
+Anecdote: This version of the Android system has been available since August 21, 2017 and bears the name of the Oreo cookie brand.
+
+[10 - Débutant]
+Question: Approximately what percentage of Google Play apps are free ?
+A > 65% *
+B > 55%
+C > 45%
+D > 35%
+Anecdote: Google Play allows you to download applications, books, movies or music, paid or not.
+
+[11 - Confirmé]
+Question: Before March 2012, what was the previous name given to the Google Play Store ?
+A > Android Market *
+B > Zeebo
+C > 3DSWare
+D > Galaxy Apps
+Anecdote: At the start of 2013, Google Play had 800,000 applications strong, which already made it the largest application store in the world.
+
+[12 - Confirmé]
+Question: What smartphone was marketed in the world under the name Motorola Milestone ?
+A > Droid *
+B > Nexus
+C > Galaxy S
+D > Xperia
+Anecdote: The first phone equipped with version 2.0 of Android, the device found 250,000 buyers a week after its launch.
+
+[13 - Confirmé]
+Question: What do you need in your smartphone to access the Tegra app store ?
+A > Tegra chip *
+B > Bitcoins
+C > iOS
+D > SSL key
+Anecdote: This store makes it possible in particular to download very high definition (THD) applications dedicated to telephones running Tegra.
+
+[14 - Confirmé]
+Question: What free applications service was created by the Free Software Foundation ?
+A > F-Droid *
+B > Appslib
+C > Android Market
+D > Zeebo
+Anecdote: The apps can be installed through the F-Droid app, but can also be loaded from the website.
+
+[15 - Confirmé]
+Question: In France, which company marketed the first Android mobile ?
+A > Orange *
+B > SFR
+C > Bouygues Telecom
+D > Free Mobile
+Anecdote: After the HTC Dream, the HTC Magic arrived in early May 2009 at SFR, followed by the Samsung Galaxy (or i7500) at Bouygues.
+
+[16 - Confirmé]
+Question: Which smartphone offered in October 2011 was the first to run Android 4 ?
+A > Galaxy Nexus *
+B > Moto E
+C > Xperia Play
+D > Xiaomi Mi 4
+Anecdote: It incorporates facial recognition unlocking, virtual buttons and advanced voice recognition.
+
+[17 - Confirmé]
+Question: What version of Android could we find on the Google Nexus 6 ?
+A > Lollipop *
+B > KitKat
+C > Jelly Bean
+D > Honeycomb
+Anecdote: The most significant changes in Android 5.0 are its availability on the Android TV and Android Auto platforms.
+
+[18 - Confirmé]
+Question: In what year was the first Android TV unveiled ?
+A > 2010 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Scandinavia, developed by the Swedish company People of Lava, had a web browser and an email client.
+
+[19 - Confirmé]
+Question: Which Google smartphone, equipped with Android 4.4, was the first to now support 4G ?
+A > Nexus 5 *
+B > Nexus 4
+C > Nexus 5X
+D > Nexus 6P
+Anecdote: The successor to the Nexus 4, the Nexus 5 is one of two models in Google's 2013 Nexus range, along with the Nexus 7 tablet.
+
+[20 - Confirmé]
+Question: What is the name of the first Google tablet in partnership with Asus ?
+A > Nexus 7 *
+B > Galaxy Tab 7
+C > Xperia 7
+D > Nook 7
+Anecdote: In 2012, it cost euros 199 all taxes included in its 16 GB version and euros 249 all taxes included for the 32 GB version.
+
+[21 - Expert]
+Question: Which former CEO of Danger Inc is also the co-founder of the Android system ?
+A > Andy Rubin *
+B > Chad Hurley
+C > John Doerr
+D > Matt Cutts
+Anecdote: In May 2017, the Essential Products company created by Andy Rubin announced the release of the Essential PH-1 smartphone.
+
+[22 - Expert]
+Question: Which virtual machine was included until Android version 4.4 ?
+A > Dalvik *
+B > Pugs
+C > Beam
+D > Parrot
+Anecdote: It's a virtual machine designed from the ground up for mobile devices and their limited resources.
+
+[23 - Expert]
+Question: Which independent service from Arkos allows you to download Android applications ?
+A > Appslib *
+B > F-Droid
+C > App Store
+D > Galaxy Apps
+Anecdote: Appslib thus allows Archos not to meet Google's criteria authorizing the integration of Google Play into a device.
+
+[24 - Expert]
+Question: With which system did the HP company compete with Android until August 2011 ?
+A > webOS *
+B > iOS
+C > Symbian
+D > Firefox OS
+Anecdote: Since 2013, following a near dominant position by Google, HP has also been using Android on its Slate range of tablets.
+
+[25 - Expert]
+Question: What rights do I have to have to install an alternative version of Android ?
+A > Root *
+B > Next
+C > Flac
+D > Join
+Anecdote: Usually involving a risk of loss of warranty, the European Union has passed protective directives on this subject.
+
+[26 - Expert]
+Question: Which Android ROM was previously known as CyanogenMod ?
+A > LineageOS *
+B > Baidu
+C > Wear OS
+D > Oreo
+Anecdote: Compatible with many models on the market, LineageOS offers a clean alternative to some malicious features.
+
+[27 - Expert]
+Question: Which runtime environment replaced the Dalvik virtual machine ?
+A > ART *
+B > APK
+C > ALE
+D > AVO
+Anecdote: With ART, unlike the java virtual machine, the .apk files are no longer launched directly but are decompressed.
+
+[28 - Expert]
+Question: What was the very first phone released for Android ?
+A > HTC G1 / Dream *
+B > LG G3
+C > Sony Arc
+D > Xiaomi Mi
+Anecdote: Produced by the Taiwanese company HTC, the HTC G1 was launched in the United States on the T-Mobile network on October 22, 2008.
+
+[29 - Expert]
+Question: Which 100% free-oriented Android ROM does not contain any proprietary packages ?
+A > Replicant *
+B > Iconia
+C > Timescape
+D > OmniROM
+Anecdote: Supported by the Free Software Foundation, the name Replicant is taken from the androids of the same name in the movie « Blade Runner ».
+
+[30 - Expert]
+Question: Which portable game console manufactured by Nvidia runs on Android ?
+A > Nvidia Shield *
+B > Pandora
+C > SupaBoy
+D > Tapwave
+Anecdote: Besides top-notch features, one of its main strengths is its ability to stream games from a PC.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Auf welchem Kernel basiert das mobile Android-Betriebssystem ?
+A > Linux *
+B > BSD
+C > Akzent
+D > Windows NT
+Anecdote: Der Linux-Kernel ist freie Software, die hauptsächlich in der Sprache C von Tausenden von Freiwilligen im Internet entwickelt wurde.
+
+[2 - Débutant]
+Question: Von welchem Unternehmen wird das Android-System derzeit entwickelt ?
+A > Google *
+B > Apfel
+C > Microsoft
+D > PS
+Anecdote: Das Betriebssystem Android wurde im Juni 2007 nach der Übernahme des gleichnamigen Startups durch Google im Jahr 2005 auf den Markt gebracht.
+
+[3 - Débutant]
+Question: Mit welchem kleinen grünen Roboter präsentiert Google sein Android-System ?
+A > Bugdroid *
+B > Smoking
+C > Archie
+D > Holzig
+Anecdote: Bugdroid, das Logo von Android, ist eigentlich ein Charakter aus einem Spiel aus den 1990er Jahren auf Atari : « Gauntlet : The Third Encounter ».
+
+[4 - Débutant]
+Question: Welcher Online-Shop ermöglicht den Kauf von Anwendungen für Android ?
+A > Google Play *
+B > App Store
+C > Impulse
+D > Steam
+Anecdote: Obwohl es nicht in den Android-Quellen enthalten ist, spielt Google Play eine entscheidende Rolle für die Popularität von Android.
+
+[5 - Débutant]
+Question: Wie heißt der standardmäßig integrierte Webbrowser in Android ?
+A > Internet *
+B > Web
+C > Surfer
+D > Galerie
+Anecdote: Android AOSP (Quellcode) hat viele integrierte Anwendungen : Telefon, Kontakte, E-Mail, Kalender, ...
+
+[6 - Débutant]
+Question: Auf welchen Kartentyp können Sie Android-Apps verschieben ?
+A > MicroSD *
+B > Grafik
+C > WLAN
+D > Netzwerk
+Anecdote: Diese Möglichkeit basiert auf den Berechtigungen und Parametern, die in der Manifestdatei der Anwendung enthalten sind, die sie autorisiert.
+
+[7 - Débutant]
+Question: Welches Google-Handy hat als erstes von Android 2.2 (Froyo) profitiert ?
+A > Nexus One *
+B > Nexus S
+C > Nexus Galaxy
+D > Nexus-Pixel
+Anecdote: Die Verkaufszahlen waren mit nur rund 20.000 verkauften Exemplaren in der Woche der Veröffentlichung nicht außergewöhnlich.
+
+[8 - Débutant]
+Question: Welches Samsung-Modell hat sich zum Maßstab für Android-Tablets entwickelt ?
+A > Galaxy-Tab *
+B > Padphone
+C > Nook
+D > GamePad
+Anecdote: Ursprünglich unter Android 2.2 ausgeliefert, wurde das Samsung Galaxy Tab zwei Monate nach seiner Veröffentlichung über 600.000 Mal verkauft.
+
+[9 - Débutant]
+Question: Wie heißt die Version 8 des Android-Betriebssystems ?
+A > Oreo *
+B > Nougat
+C > Marshmallow
+D > Lutscher
+Anecdote: Diese Version des Android-Systems ist seit dem 21. August 2017 verfügbar und trägt den Namen der Cookie-Marke Oreo.
+
+[10 - Débutant]
+Question: Wie viel Prozent der Google Play-Apps sind ungefähr kostenlos ?
+A > 65% *
+B > 55%
+C > 45%
+D > 35%
+Anecdote: Mit Google Play können Sie kostenpflichtige oder nicht kostenpflichtige Anwendungen, Bücher, Filme oder Musik herunterladen.
+
+[11 - Confirmé]
+Question: Wie hieß der Google Play Store vor März 2012 ?
+A > Android Market *
+B > Zeebo
+C > 3DSWare
+D > Galaxy-Apps
+Anecdote: Anfang 2013 hatte Google Play 800.000 Anwendungen und war damit bereits der größte App Store der Welt.
+
+[12 - Confirmé]
+Question: Welches Smartphone wurde weltweit unter dem Namen Motorola Milestone vermarktet ?
+A > Droide *
+B > Nexus
+C > Galaxie S
+D > Xperia
+Anecdote: Das erste Telefon, das mit der Android-Version 2.0 ausgestattet war, fand eine Woche nach seiner Einführung 250.000 Käufer.
+
+[13 - Confirmé]
+Question: Was benötigen Sie in Ihrem Smartphone, um auf den Tegra App Store zuzugreifen ?
+A > Tegra-Chip *
+B > Bitcoins
+C > iOS
+D > SSL-Schlüssel
+Anecdote: Dieser Shop ermöglicht es insbesondere, Anwendungen mit sehr hoher Auflösung (THD) für Telefone mit Tegra herunterzuladen.
+
+[14 - Confirmé]
+Question: Welcher kostenlose Anwendungsdienst wurde von der Free Software Foundation erstellt ?
+A > F-Droide *
+B > Appslib
+C > Android Market
+D > Zeebo
+Anecdote: Die Apps können über die F-Droid-App installiert, aber auch von der Website geladen werden.
+
+[15 - Confirmé]
+Question: Welches Unternehmen hat in Frankreich das erste Android-Handy auf den Markt gebracht ?
+A > Orange *
+B > SFR
+C > Bouygues Telekom
+D > Free Mobile
+Anecdote: Nach dem HTC Dream kam Anfang Mai 2009 das HTC Magic bei SFR an, gefolgt vom Samsung Galaxy (bzw. i7500) bei Bouygues.
+
+[16 - Confirmé]
+Question: Welches Smartphone, das im Oktober 2011 angeboten wurde, war das erste mit Android 4 ?
+A > Galaxy Nexus *
+B > Moto E
+C > Xperia Play
+D > Xiaomi Mi 4
+Anecdote: Es enthält Gesichtserkennungs-Entsperrung, virtuelle Tasten und erweiterte Spracherkennung.
+
+[17 - Confirmé]
+Question: Welche Android-Version konnten wir auf dem Google Nexus 6 finden ?
+A > Lollipop *
+B > KitKat
+C > Jelly Bean
+D > Honeycomb
+Anecdote: Die wichtigsten Änderungen in Android 5.0 sind die Verfügbarkeit auf den Plattformen Android TV und Android Auto.
+
+[18 - Confirmé]
+Question: In welchem Jahr wurde das erste Android TV vorgestellt ?
+A > 2010 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Scandinavia, entwickelt von der schwedischen Firma People of Lava, verfügte über einen Webbrowser und einen E-Mail-Client.
+
+[19 - Confirmé]
+Question: Welches Google-Smartphone, ausgestattet mit Android 4.4, war das erste, das jetzt 4G unterstützte ?
+A > Nexus 5 *
+B > Nexus 4
+C > Nexus 5X
+D > Nexus 6P
+Anecdote: Der Nachfolger des Nexus 4, das Nexus 5, ist neben dem Nexus 7 Tablet eines von zwei Modellen in der 2013er Nexus-Reihe von Google.
+
+[20 - Confirmé]
+Question: Wie heißt das erste Google-Tablet in Zusammenarbeit mit Asus ?
+A > Nexus 7 *
+B > Galaxy Tab 7
+C > Xperia 7
+D > Nook 7
+Anecdote: Im Jahr 2012 kostete es in der 16-GB-Version 199 euros inklusive Steuern und 249 euros inklusive aller Steuern in der 32-GB-Version.
+
+[21 - Expert]
+Question: Welcher ehemalige CEO von Danger Inc ist auch Mitbegründer des Android-Systems ?
+A > Andy Rubin *
+B > Chad Hurley
+C > John Doerr
+D > Matt Cutts
+Anecdote: Im Mai 2017 kündigte das von Andy Rubin gegründete Unternehmen Essential Products die Veröffentlichung des Smartphones Essential PH-1 an.
+
+[22 - Expert]
+Question: Welche virtuelle Maschine war bis Android 4.4 enthalten ?
+A > Dalvik *
+B > Pugs
+C > Beam
+D > Parrot
+Anecdote: Es ist eine virtuelle Maschine, die von Grund auf für mobile Geräte und deren begrenzte Ressourcen entwickelt wurde.
+
+[23 - Expert]
+Question: Mit welchem unabhängigen Dienst von Arkos können Sie Android-Anwendungen herunterladen ?
+A > Appslib *
+B > F-Droide
+C > App Store
+D > Galaxy-Apps
+Anecdote: Appslib erlaubt es Archos somit, die Kriterien von Google nicht zu erfüllen, die die Integration von Google Play in ein Gerät erlauben.
+
+[24 - Expert]
+Question: Mit welchem System hat die Firma HP bis August 2011 mit Android konkurriert ?
+A > webOS *
+B > iOS
+C > Symbian
+D > Firefox OS
+Anecdote: Seit 2013 nutzt HP nach einer nahezu marktbeherrschenden Stellung von Google auch Android auf seiner Slate-Tablet-Reihe.
+
+[25 - Expert]
+Question: Welche Rechte benötige ich, um eine alternative Android-Version zu installieren ?
+A > Wurzel *
+B > Weiter
+C > Flach
+D > Beitreten
+Anecdote: In der Regel mit dem Risiko des Garantieverlustes verbunden, hat die Europäische Union zu diesem Thema Schutzrichtlinien erlassen.
+
+[26 - Expert]
+Question: Welches Android-ROM war früher als CyanogenMod bekannt ?
+A > LineageOS *
+B > Baidu
+C > Wear OS
+D > Oreo
+Anecdote: LineageOS ist mit vielen Modellen auf dem Markt kompatibel und bietet eine saubere Alternative zu einigen bösartigen Funktionen.
+
+[27 - Expert]
+Question: Welche Laufzeitumgebung hat die virtuelle Maschine von Dalvik ersetzt ?
+A > ART *
+B > APK
+C > ALE
+D > AVO
+Anecdote: Bei ART werden im Gegensatz zur Java Virtual Machine die .apk-Dateien nicht mehr direkt gestartet, sondern dekomprimiert.
+
+[28 - Expert]
+Question: Was war das allererste Telefon, das für Android veröffentlicht wurde ?
+A > HTC G1 / Traum *
+B > LG G3
+C > Sony Arc
+D > Xiaomi Mi
+Anecdote: Das von der taiwanesischen Firma HTC produzierte HTC G1 wurde am 22. Oktober 2008 in den USA im T-Mobile-Netz eingeführt.
+
+[29 - Expert]
+Question: Welches 100% frei orientierte Android-ROM enthält keine proprietären Pakete ?
+A > Replikant *
+B > Iconia
+C > Zeitlandschaft
+D > OmniROM
+Anecdote: Der Name Replicant wird von der Free Software Foundation unterstützt und stammt von den gleichnamigen Androiden aus dem Film « Blade Runner ».
+
+[30 - Expert]
+Question: Welche tragbare Spielekonsole von Nvidia läuft auf Android ?
+A > Nvidia-Schild *
+B > Pandora
+C > SupaBoy
+D > Tapwave
+Anecdote: Neben erstklassigen Funktionen ist eine seiner Hauptstärken die Fähigkeit, Spiele von einem PC zu streamen.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿En qué kernel se basa el sistema operativo móvil Android ?
+A > Linux *
+B > BSD
+C > Acento
+D > Windows NT
+Anecdote: El kernel de Linux es un software gratuito desarrollado principalmente en lenguaje C por miles de voluntarios en Internet.
+
+[2 - Débutant]
+Question: ¿Qué empresa desarrolla actualmente el sistema Android ?
+A > Google *
+B > Apple
+C > Microsoft
+D > HP
+Anecdote: El sistema operativo Android se lanzó en junio de 2007 tras la adquisición por parte de Google en 2005 de la puesta en marcha del mismo nombre.
+
+[3 - Débutant]
+Question: ¿Qué pequeño robot verde utiliza Google para presentar su sistema Android ?
+A > Bugdroid *
+B > Tux
+C > Archie
+D > Woody
+Anecdote: Bugdroid, el logotipo de Android, es en realidad un personaje de un juego de la década de 1990 en Atari : « Gauntlet : The Third Encounter ».
+
+[4 - Débutant]
+Question: ¿Qué tienda online permite la compra de aplicaciones para Android ?
+A > Google Play *
+B > App Store
+C > Impulse
+D > Steam
+Anecdote: Aunque no se incluye en las fuentes de Android, Google Play juega un papel vital en la popularidad de Android.
+
+[5 - Débutant]
+Question: ¿Cuál es el nombre del navegador web integrado predeterminado en Android ?
+A > Internet *
+B > Web
+C > Surfista
+D > Galería
+Anecdote: Android AOSP (código fuente) tiene muchas aplicaciones integradas : teléfono, contactos, correo electrónico, calendario, ...
+
+[6 - Débutant]
+Question: ¿A qué tipo de tarjeta puedes mover aplicaciones de Android ?
+A > MicroSD *
+B > Gráfico
+C > Wi-Fi
+D > Red
+Anecdote: Esta posibilidad se basa en los permisos y parámetros contenidos en el archivo de manifiesto de la aplicación que lo autoriza.
+
+[7 - Débutant]
+Question: ¿Qué teléfono de Google fue el primero en beneficiarse de Android 2.2 (Froyo) ?
+A > Nexus One *
+B > Nexus S
+C > Nexus Galaxy
+D > Nexus Pixel
+Anecdote: Sus ventas no fueron excepcionales con solo alrededor de 20,000 copias vendidas la semana de su lanzamiento.
+
+[8 - Débutant]
+Question: ¿Qué modelo de Samsung se ha convertido en un referente para las tablets Android ?
+A > Galaxy Tab *
+B > Padphone
+C > Nook
+D > GamePad
+Anecdote: Entregado originalmente con Android 2.2, dos meses después de su lanzamiento, el Samsung Galaxy Tab se vendió más de 600.000 copias.
+
+[9 - Débutant]
+Question: ¿Qué nombre se le ha dado a la versión 8 del sistema operativo Android ?
+A > Oreo *
+B > Turrón
+C > Malvavisco
+D > Lollipop
+Anecdote: Esta versión del sistema Android está disponible desde el 21 de agosto de 2017 y lleva el nombre de la marca de galletas Oreo.
+
+[10 - Débutant]
+Question: Aproximadamente, ¿qué porcentaje de las aplicaciones de Google Play son gratuitas ?
+A > 65% *
+B > 55%
+C > 45%
+D > 35%
+Anecdote: Google Play te permite descargar aplicaciones, libros, películas o música, pagas o no.
+
+[11 - Confirmé]
+Question: Antes de marzo de 2012, ¿cuál era el nombre anterior que se le daba a Google Play Store ?
+A > Android Market *
+B > Zeebo
+C > 3DSWare
+D > Aplicaciones Galaxy
+Anecdote: A principios de 2013, Google Play tenía 800.000 aplicaciones sólidas, lo que ya la convertía en la tienda de aplicaciones más grande del mundo.
+
+[12 - Confirmé]
+Question: ¿Qué teléfono inteligente se comercializó en el mundo con el nombre Motorola Milestone ?
+A > Droid *
+B > Nexus
+C > Galaxy S
+D > Xperia
+Anecdote: El primer teléfono equipado con la versión 2.0 de Android, el dispositivo encontró 250.000 compradores una semana después de su lanzamiento.
+
+[13 - Confirmé]
+Question: ¿Qué necesita en su teléfono inteligente para acceder a la tienda de aplicaciones de Tegra ?
+A > Chip Tegra *
+B > Bitcoins
+C > iOS
+D > Clave SSL
+Anecdote: Esta tienda permite, en particular, descargar aplicaciones de muy alta definición (THD) dedicadas a teléfonos con Tegra.
+
+[14 - Confirmé]
+Question: ¿Qué servicio de aplicaciones gratuitas creó la Free Software Foundation ?
+A > F-Droid *
+B > Appslib
+C > Android Market
+D > Zeebo
+Anecdote: Las aplicaciones se pueden instalar a través de la aplicación F-Droid, pero también se pueden cargar desde el sitio web.
+
+[15 - Confirmé]
+Question: En Francia, ¿qué empresa comercializó el primer móvil Android ?
+A > Orange *
+B > SFR
+C > Bouygues Telecom
+D > Free Mobile
+Anecdote: Después del HTC Dream, el HTC Magic llegó a principios de mayo de 2009 a SFR, seguido del Samsung Galaxy (o i7500) en Bouygues.
+
+[16 - Confirmé]
+Question: ¿Qué teléfono inteligente ofrecido en octubre de 2011 fue el primero en ejecutar Android 4 ?
+A > Galaxy Nexus *
+B > Moto E
+C > Xperia Play
+D > Xiaomi Mi 4
+Anecdote: Incorpora desbloqueo por reconocimiento facial, botones virtuales y reconocimiento de voz avanzado.
+
+[17 - Confirmé]
+Question: ¿Qué versión de Android podríamos encontrar en el Google Nexus 6 ?
+A > Lollipop *
+B > KitKat
+C > Jelly Bean
+D > Honeycomb
+Anecdote: Los cambios más significativos en Android 5.0 son su disponibilidad en las plataformas Android TV y Android Auto.
+
+[18 - Confirmé]
+Question: ¿En qué año se presentó el primer Android TV ?
+A > 2010 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Escandinavia, desarrollado por la empresa sueca People of Lava, tenía un navegador web y un cliente de correo electrónico.
+
+[19 - Confirmé]
+Question: ¿Qué teléfono inteligente de Google, equipado con Android 4.4, fue el primero en admitir 4G ?
+A > Nexus 5 *
+B > Nexus 4
+C > Nexus 5X
+D > Nexus 6P
+Anecdote: El sucesor del Nexus 4, el Nexus 5 es uno de los dos modelos de la gama Nexus 2013 de Google, junto con la tableta Nexus 7.
+
+[20 - Confirmé]
+Question: ¿Cómo se llama la primera tableta de Google en asociación con Asus ?
+A > Nexus 7 *
+B > Galaxy Tab 7
+C > Xperia 7
+D > Nook 7
+Anecdote: En 2012, costó 199 euros todos los impuestos incluidos en su versión de 16 GB y 249 euros todos los impuestos incluidos para la versión de 32 GB.
+
+[21 - Expert]
+Question: ¿Qué ex CEO de Danger Inc es también cofundador del sistema Android ?
+A > Andy Rubin *
+B > Chad Hurley
+C > John Doerr
+D > Matt Cutts
+Anecdote: En mayo de 2017, la compañía Essential Products creada por Andy Rubin anunció el lanzamiento del teléfono inteligente Essential PH-1.
+
+[22 - Expert]
+Question: ¿Qué máquina virtual se incluyó hasta la versión 4.4 de Android ?
+A > Dalvik *
+B > Pugs
+C > Beam
+D > Parrot
+Anecdote: Es una máquina virtual diseñada desde cero para dispositivos móviles y sus recursos limitados.
+
+[23 - Expert]
+Question: ¿Qué servicio independiente de Arkos te permite descargar aplicaciones de Android ?
+A > Appslib *
+B > F-Droid
+C > Tienda de aplicaciones
+D > Aplicaciones Galaxy
+Anecdote: Appslib permite así que Archos no cumpla con los criterios de Google que autorizan la integración de Google Play en un dispositivo.
+
+[24 - Expert]
+Question: ¿Con qué sistema compitió la empresa HP con Android hasta agosto de 2011 ?
+A > webOS *
+B > iOS
+C > Symbian
+D > Firefox OS
+Anecdote: Desde 2013, tras una posición casi dominante de Google, HP también ha estado utilizando Android en su gama de tabletas Slate.
+
+[25 - Expert]
+Question: ¿Qué derechos debo tener para instalar una versión alternativa de Android ?
+A > Raíz *
+B > Siguiente
+C > Flac
+D > Únete
+Anecdote: Por lo general, implica un riesgo de pérdida de garantía, la Unión Europea ha aprobado directivas de protección sobre este tema.
+
+[26 - Expert]
+Question: ¿Qué ROM de Android se conocía anteriormente como CyanogenMod ?
+A > LineageOS *
+B > Baidu
+C > Wear OS
+D > Oreo
+Anecdote: Compatible con muchos modelos del mercado, LineageOS ofrece una alternativa limpia a algunas funciones maliciosas.
+
+[27 - Expert]
+Question: ¿Qué entorno de ejecución reemplazó a la máquina virtual Dalvik ?
+A > ART *
+B > APK
+C > ALE
+D > AVO
+Anecdote: Con ART, a diferencia de la máquina virtual java, los archivos .apk ya no se ejecutan directamente, sino que se descomprimen.
+
+[28 - Expert]
+Question: ¿Cuál fue el primer teléfono lanzado para Android ?
+A > HTC G1 / Dream *
+B > LG G3
+C > Sony Arc
+D > Xiaomi Mi
+Anecdote: Producido por la empresa taiwanesa HTC, el HTC G1 fue lanzado en los Estados Unidos en la red T-Mobile el 22 de octubre de 2008.
+
+[29 - Expert]
+Question: ¿Qué ROM de Android 100% libre y orientada no contiene ningún paquete propietario ?
+A > Replicante *
+B > Iconia
+C > Timescape
+D > OmniROM
+Anecdote: Con el apoyo de la Free Software Foundation, el nombre Replicant se toma de los androides del mismo nombre en la película « Blade Runner ».
+
+[30 - Expert]
+Question: ¿Qué consola de juegos portátil fabricada por Nvidia funciona con Android ?
+A > Escudo de Nvidia *
+B > Pandora
+C > SupaBoy
+D > Tapwave
+Anecdote: Además de las características de primer nivel, una de sus principales fortalezas es su capacidad para transmitir juegos desde una PC.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Su quale kernel si basa il sistema operativo mobile Android ?
+A > Linux *
+B > BSD
+C > Accento
+D > Windows NT
+Anecdote: Il kernel Linux è un software libero sviluppato principalmente in linguaggio C da migliaia di volontari su Internet.
+
+[2 - Débutant]
+Question: Da quale azienda è attualmente sviluppato il sistema Android ?
+A > Google *
+B > mela
+C > Microsoft
+D > HP
+Anecdote: Il sistema operativo Android è stato lanciato nel giugno 2007 in seguito all'acquisizione da parte di Google nel 2005 dell'omonima startup.
+
+[3 - Débutant]
+Question: Quale robottino verde viene utilizzato da Google per presentare il suo sistema Android ?
+A > Bugdroid *
+B > Tux
+C > Archie
+D > legnoso
+Anecdote: Bugdroid, il logo di Android, è in realtà un personaggio di un gioco degli anni '90 su Atari : « Gauntlet : The Third Encounter ».
+
+[4 - Débutant]
+Question: Quale negozio online consente l'acquisto di applicazioni per Android ?
+A > Google Play *
+B > App Store
+C > Impulse
+D > Steam
+Anecdote: Sebbene non sia incluso nelle fonti Android, Google Play svolge un ruolo fondamentale nella popolarità di Android.
+
+[5 - Débutant]
+Question: Qual è il nome del browser Web predefinito predefinito in Android ?
+A > Internet *
+B > Web
+C > Surfista
+D > Galleria
+Anecdote: Android AOSP (codice sorgente) ha molte applicazioni integrate : telefono, contatti, e-mail, calendario, ...
+
+[6 - Débutant]
+Question: Su quale tipo di carta puoi spostare le app Android ?
+A > MicroSD *
+B > Grafica
+C > Wi-Fi
+D > Rete
+Anecdote: Questa possibilità si basa sui permessi e sui parametri contenuti nel file manifest dell'applicazione che lo autorizza.
+
+[7 - Débutant]
+Question: Quale telefono Google è stato il primo a beneficiare di Android 2.2 (Froyo) ?
+A > Nexus One *
+B > Nexus S
+C > Nexus Galaxy
+D > Nexus Pixel
+Anecdote: Le sue vendite non sono state eccezionali con solo circa 20.000 copie vendute la settimana della sua uscita.
+
+[8 - Débutant]
+Question: Quale modello Samsung è diventato un punto di riferimento per i tablet Android ?
+A > Galaxy Tab *
+B > Padphone
+C > Nook
+D > GamePad
+Anecdote: Consegnato originariamente con Android 2.2, due mesi dopo il suo rilascio, il Samsung Galaxy Tab è stato venduto oltre 600.000 copie.
+
+[9 - Débutant]
+Question: Che nome è stato dato alla versione 8 del sistema operativo Android ?
+A > Oreo *
+B > Torrone
+C > Marshmallow
+D > Lecca-lecca
+Anecdote: Questa versione del sistema Android è disponibile dal 21 agosto 2017 e porta il nome del marchio di biscotti Oreo.
+
+[10 - Débutant]
+Question: Qual è approssimativamente la percentuale di app di Google Play gratuite ?
+A > 65% *
+B > 55%
+C > 45%
+D > 35%
+Anecdote: Google Play ti consente di scaricare applicazioni, libri, film o musica, a pagamento o meno.
+
+[11 - Confirmé]
+Question: Prima di marzo 2012, qual era il nome precedente dato al Google Play Store ?
+A > Mercato Android *
+B > Zeebo
+C > 3DSWare
+D > App Galaxy
+Anecdote: All'inizio del 2013, Google Play disponeva di 800.000 applicazioni, il che lo rendeva già il più grande negozio di applicazioni al mondo.
+
+[12 - Confirmé]
+Question: Quale smartphone è stato commercializzato nel mondo con il nome Motorola Milestone ?
+A > Droide *
+B > Nexus
+C > Galaxy S
+D > Xperia
+Anecdote: Il primo telefono dotato della versione 2.0 di Android, il dispositivo ha trovato 250.000 acquirenti una settimana dopo il suo lancio.
+
+[13 - Confirmé]
+Question: Di cosa hai bisogno nel tuo smartphone per accedere all'app store Tegra ?
+A > Chip Tegra *
+B > Bitcoin
+C > iOS
+D > Chiave SSL
+Anecdote: Questo negozio permette in particolare di scaricare applicazioni ad altissima definizione (THD) dedicate ai telefoni con Tegra.
+
+[14 - Confirmé]
+Question: Quale servizio di applicazioni gratuite è stato creato dalla Free Software Foundation ?
+A > F-Droid *
+B > Appslib
+C > Mercato Android
+D > Zeebo
+Anecdote: Le app possono essere installate tramite l'app F-Droid, ma possono anche essere caricate dal sito web.
+
+[15 - Confirmé]
+Question: In Francia, quale azienda ha commercializzato il primo cellulare Android ?
+A > Orange *
+B > SFR
+C > Bouygues Telecom
+D > Free Mobile
+Anecdote: Dopo l'HTC Dream, l'HTC Magic è arrivato all'inizio di maggio 2009 a SFR, seguito dal Samsung Galaxy (o i7500) a Bouygues.
+
+[16 - Confirmé]
+Question: Quale smartphone offerto nell'ottobre 2011 è stato il primo a eseguire Android 4 ?
+A > Nexus di Galassia *
+B > Moto E
+C > Xperia Play
+D > Xiaomi Mi 4
+Anecdote: Incorpora lo sblocco del riconoscimento facciale, pulsanti virtuali e riconoscimento vocale avanzato.
+
+[17 - Confirmé]
+Question: Quale versione di Android potremmo trovare sul Google Nexus 6 ?
+A > Lollipop *
+B > KitKat
+C > Jelly Bean
+D > Honeycomb
+Anecdote: I cambiamenti più significativi in  ? ?Android 5.0 sono la sua disponibilità sulle piattaforme Android TV e Android Auto.
+
+[18 - Confirmé]
+Question: In che anno è stato presentato il primo Android TV ?
+A > 2010 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Scandinavia, sviluppato dalla società svedese People of Lava, disponeva di un browser Web e di un client di posta elettronica.
+
+[19 - Confirmé]
+Question: Quale smartphone Google, dotato di Android 4.4, è stato il primo a supportare ora il 4G ?
+A > Nexus 5 *
+B > Nexus 4
+C > Nexus 5X
+D > Nexus 6P
+Anecdote: Il successore del Nexus 4, il Nexus 5 è uno dei due modelli della gamma Nexus 2013 di Google, insieme al tablet Nexus 7.
+
+[20 - Confirmé]
+Question: Come si chiama il primo tablet Google in collaborazione con Asus ?
+A > Nexus 7 *
+B > Galaxy Tab 7
+C > Xperia 7
+D > Nook 7
+Anecdote: Nel 2012 costava euros 199 tasse incluse per la versione da 16 GB e 249 euros tasse incluse per la versione da 32 GB.
+
+[21 - Expert]
+Question: Quale ex CEO di Danger Inc è anche il co-fondatore del sistema Android ?
+A > Andy Rubin *
+B > Chad Hurley
+C > John Doerr
+D > Matt Cutts
+Anecdote: Nel maggio 2017, la società Essential Products creata da Andy Rubin ha annunciato il rilascio dello smartphone Essential PH-1.
+
+[22 - Expert]
+Question: Quale macchina virtuale era inclusa fino alla versione 4.4 di Android ?
+A > Dalvik *
+B > Pugs
+C > Beam
+D > Parrot
+Anecdote: È una macchina virtuale progettata da zero per i dispositivi mobili e le loro risorse limitate.
+
+[23 - Expert]
+Question: Quale servizio indipendente da Arkos ti permette di scaricare applicazioni Android ?
+A > Appslib *
+B > F-Droid
+C > App Store
+D > App Galaxy
+Anecdote: Appslib consente quindi ad Archos di non soddisfare i criteri di Google che autorizzano l'integrazione di Google Play in un dispositivo.
+
+[24 - Expert]
+Question: Con quale sistema l'azienda HP ha gareggiato con Android fino ad agosto 2011 ?
+A > webOS *
+B > iOS
+C > Symbian
+D > Firefox OS
+Anecdote: Dal 2013, a seguito di una posizione quasi dominante di Google, HP utilizza Android anche sulla sua gamma di tablet Slate.
+
+[25 - Expert]
+Question: Quali diritti devo avere per installare una versione alternativa di Android ?
+A > Radice *
+B > Successivo
+C > Flac
+D > Iscriviti
+Anecdote: Di solito comportando un rischio di perdita della garanzia, l'Unione Europea ha approvato direttive protettive su questo argomento.
+
+[26 - Expert]
+Question: Quale ROM Android era precedentemente nota come CyanogenMod ?
+A > LineageOS *
+B > Baidu
+C > Wear OS
+D > Oreo
+Anecdote: Compatibile con molti modelli sul mercato, LineageOS offre un'alternativa pulita ad alcune funzionalità dannose.
+
+[27 - Expert]
+Question: Quale ambiente di runtime ha sostituito la macchina virtuale Dalvik ?
+A > ART *
+B > APK
+C > ALE
+D > AVO
+Anecdote: Con ART, a differenza della java virtual machine, i file .apk non vengono più lanciati direttamente ma vengono decompressi.
+
+[28 - Expert]
+Question: Qual è stato il primo telefono rilasciato per Android ?
+A > HTC G1 / Sogno *
+B > LG G3
+C > Sony Arc
+D > Xiaomi Mi
+Anecdote: Prodotto dalla società taiwanese HTC, l'HTC G1 è stato lanciato negli Stati Uniti sulla rete T-Mobile il 22 ottobre 2008.
+
+[29 - Expert]
+Question: Quale ROM Android 100% free-oriented non contiene alcun pacchetto proprietario ?
+A > Replicante *
+B > Iconia
+C > Timescape
+D > OmniROM
+Anecdote: Supportato dalla Free Software Foundation, il nome Replicant è preso dagli androidi con lo stesso nome nel film « Blade Runner ».
+
+[30 - Expert]
+Question: Quale console di gioco portatile prodotta da Nvidia funziona su Android ?
+A > Scudo Nvidia *
+B > Pandora
+C > SupaBoy
+D > Tapwave
+Anecdote: Oltre alle funzionalità di prim'ordine, uno dei suoi principali punti di forza è la capacità di eseguire lo streaming di giochi da un PC.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Op welke kernel is het mobiele Android-besturingssysteem gebaseerd ?
+A > Linux *
+B > BSD
+C > Accent
+D > Windows NT
+Anecdote: De Linux-kernel is gratis software die voornamelijk in de C-taal is ontwikkeld door duizenden vrijwilligers op internet.
+
+[2 - Débutant]
+Question: Door welk bedrijf wordt het Android-systeem momenteel ontwikkeld ?
+A > Google *
+B > Appel
+C > Microsoft
+D > HP
+Anecdote: Het Android-besturingssysteem werd in juni 2007 gelanceerd na de overname door Google in 2005 van de gelijknamige startup.
+
+[3 - Débutant]
+Question: Welke kleine groene robot gebruikt Google om zijn Android-systeem te presenteren ?
+A > Bugdroid *
+B > Tux
+C > Archie
+D > Houtachtig
+Anecdote: Bugdroid, het logo van Android, is eigenlijk een personage uit een game uit de jaren 90 op Atari : « Gauntlet : The Third Encounter ».
+
+[4 - Débutant]
+Question: In welke online winkel kunnen applicaties voor Android worden gekocht ?
+A > Google Play *
+B > App Store
+C > Impulse
+D > Steam
+Anecdote: Hoewel niet opgenomen in de Android-bronnen, speelt Google Play een cruciale rol in de populariteit van Android.
+
+[5 - Débutant]
+Question: Wat is de naam van de standaard ingebouwde webbrowser in Android ?
+A > internet *
+B > Web
+C > Surfer
+D > Galerij
+Anecdote: Android AOSP (broncode) heeft veel ingebouwde applicaties : telefoon, contacten, e-mail, agenda, ...
+
+[6 - Débutant]
+Question: Naar welk type kaart kun je Android-apps verplaatsen ?
+A > MicroSD *
+B > Grafisch
+C > Wifi
+D > Netwerk
+Anecdote: Deze mogelijkheid is gebaseerd op de machtigingen en parameters in het manifestbestand van de toepassing die het autoriseert.
+
+[7 - Débutant]
+Question: Welke Google-telefoon profiteerde als eerste van Android 2.2 (Froyo) ?
+A > Nexus One *
+B > Nexus S
+C > Nexus Galaxy
+D > Nexus-pixel
+Anecdote: De verkoop was niet uitzonderlijk met slechts ongeveer 20.000 verkochte exemplaren in de week van de release.
+
+[8 - Débutant]
+Question: Welk Samsung-model is een benchmark geworden voor Android-tablets ?
+A > Galaxy Tab *
+B > Padphone
+C > Nook
+D > GamePad
+Anecdote: Oorspronkelijk geleverd onder Android 2.2, twee maanden na de release, werden meer dan 600.000 exemplaren van de Samsung Galaxy Tab verkocht.
+
+[9 - Débutant]
+Question: Welke naam heeft versie 8 van het Android-besturingssysteem gekregen ?
+A > Oreo *
+B > Nougat
+C > Heemst
+D > Lolly
+Anecdote: Deze versie van het Android-systeem is sinds 21 augustus 2017 beschikbaar en draagt \u200b\u200bde naam van het cookie-merk Oreo.
+
+[10 - Débutant]
+Question: Hoeveel procent van de Google Play-apps is ongeveer gratis ?
+A > 65% *
+B > 55%
+C > 45%
+D > 35%
+Anecdote: Met Google Play kun je applicaties, boeken, films of muziek downloaden, al dan niet betaald.
+
+[11 - Confirmé]
+Question: Wat was de vorige naam die vóór maart 2012 aan de Google Play Store werd gegeven ?
+A > Android Markt *
+B > Zeebo
+C > 3DSWare
+D > Galaxy-apps
+Anecdote: Begin 2013 telde Google Play 800.000 applicaties, waarmee het al de grootste applicatiewinkel ter wereld was.
+
+[12 - Confirmé]
+Question: Welke smartphone werd er in de wereld op de markt gebracht onder de naam Motorola Milestone ?
+A > Droid *
+B > Nexus
+C > Galaxy S
+D > Xperia
+Anecdote: De eerste telefoon uitgerust met versie 2.0 van Android, vond een week na de lancering 250.000 kopers.
+
+[13 - Confirmé]
+Question: Wat heb je nodig op je smartphone om toegang te krijgen tot de Tegra app store ?
+A > Tegra-chip *
+B > Bitcoins
+C > iOS
+D > SSL-sleutel
+Anecdote: Deze winkel maakt het in het bijzonder mogelijk om zeer hoge definitie (THD) applicaties te downloaden die speciaal zijn bedoeld voor telefoons met Tegra.
+
+[14 - Confirmé]
+Question: Welke gratis applicatieservice is gemaakt door de Free Software Foundation ?
+A > F-Droid *
+B > Appslib
+C > Android Markt
+D > Zeebo
+Anecdote: De apps zijn te installeren via de F-Droid app, maar kunnen ook vanaf de website geladen worden.
+
+[15 - Confirmé]
+Question: Welk bedrijf bracht in Frankrijk de eerste Android-mobiel op de markt ?
+A > Orange *
+B > SFR
+C > Bouygues Telecom
+D > Free Mobile
+Anecdote: Na de HTC Dream arriveerde begin mei 2009 de HTC Magic bij SFR, gevolgd door de Samsung Galaxy (of i7500) bij Bouygues.
+
+[16 - Confirmé]
+Question: Welke smartphone die in oktober 2011 werd aangeboden, was de eerste met Android 4 ?
+A > Galaxy Nexus *
+B > Moto E
+C > Xperia Spelen
+D > Xiaomi Mi 4
+Anecdote: Het bevat ontgrendeling van gezichtsherkenning, virtuele knoppen en geavanceerde spraakherkenning.
+
+[17 - Confirmé]
+Question: Welke versie van Android konden we vinden op de Google Nexus 6 ?
+A > Lollipop *
+B > KitKat
+C > Jelly Bean
+D > Honeycomb
+Anecdote: De belangrijkste wijzigingen in Android 5.0 zijn de beschikbaarheid op de Android TV- en Android Auto-platforms.
+
+[18 - Confirmé]
+Question: In welk jaar werd de eerste Android TV onthuld ?
+A > 2010 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Scandinavië, ontwikkeld door het Zweedse bedrijf People of Lava, had een webbrowser en een e-mailclient.
+
+[19 - Confirmé]
+Question: Welke Google-smartphone, uitgerust met Android 4.4, ondersteunde nu als eerste 4G ?
+A > Nexus 5 *
+B > Nexus 4
+C > Nexus 5X
+D > Nexus 6P
+Anecdote: De opvolger van de Nexus 4, de Nexus 5, is een van de twee modellen in Google's Nexus-reeks van 2013, samen met de Nexus 7-tablet.
+
+[20 - Confirmé]
+Question: Wat is de naam van de eerste Google-tablet in samenwerking met Asus ?
+A > Nexus 7 *
+B > Galaxy Tab 7
+C > Xperia 7
+D > Nook 7
+Anecdote: In 2012 kostte het euros 199 alle belastingen inbegrepen in de 16 GB-versie en euros 249 alle belastingen inbegrepen voor de 32 GB-versie.
+
+[21 - Expert]
+Question: Welke voormalig CEO van Danger Inc is ook de mede-oprichter van het Android-systeem ?
+A > Andy Rubin *
+B > Chad Hurley
+C > John Doerr
+D > Matt Cutts
+Anecdote: In mei 2017 kondigde het bedrijf Essential Products, opgericht door Andy Rubin, de release van de Essential PH-1-smartphone aan.
+
+[22 - Expert]
+Question: Welke virtuele machine was inbegrepen tot Android-versie 4.4 ?
+A > Dalvik *
+B > Pugs
+C > Beam
+D > Parrot
+Anecdote: Het is een virtuele machine die vanaf het begin is ontworpen voor mobiele apparaten en hun beperkte middelen.
+
+[23 - Expert]
+Question: Met welke onafhankelijke service van Arkos kunt u Android-applicaties downloaden ?
+A > Appslib *
+B > F-Droid
+C > App Store
+D > Galaxy-apps
+Anecdote: Met Appslib kan Archos dus niet voldoen aan de criteria van Google die de integratie van Google Play in een apparaat toestaan.
+
+[24 - Expert]
+Question: Met welk systeem concurreerde het HP-bedrijf tot augustus 2011 met Android ?
+A > webOS *
+B > iOS
+C > Symbian
+D > Firefox OS
+Anecdote: Sinds 2013 gebruikt HP, na een bijna dominante positie van Google, ook Android op zijn Slate-reeks tablets.
+
+[25 - Expert]
+Question: Welke rechten moet ik hebben om een alternatieve versie van Android te installeren ?
+A > Wortel *
+B > Volgende
+C > Flac
+D > Doe mee
+Anecdote: Meestal met een risico op verlies van garantie, heeft de Europese Unie beschermende richtlijnen over dit onderwerp aangenomen.
+
+[26 - Expert]
+Question: Welke Android-ROM was voorheen bekend als CyanogenMod ?
+A > LineageOS *
+B > Baidu
+C > Wear OS
+D > Oreo
+Anecdote: LineageOS is compatibel met veel modellen op de markt en biedt een schoon alternatief voor sommige kwaadaardige functies.
+
+[27 - Expert]
+Question: Welke runtime-omgeving verving de virtuele Dalvik-machine ?
+A > ART *
+B > APK
+C > ALE
+D > AVO
+Anecdote: Met ART worden de .apk-bestanden, in tegenstelling tot de virtuele java-machine, niet langer rechtstreeks gestart, maar gedecomprimeerd.
+
+[28 - Expert]
+Question: Wat was de allereerste telefoon die voor Android werd uitgebracht ?
+A > HTC G1 / Droom *
+B > LG G3
+C > Sony Arc
+D > Xiaomi Mi
+Anecdote: Geproduceerd door het Taiwanese bedrijf HTC, werd de HTC G1 op 22 oktober 2008 in de Verenigde Staten gelanceerd op het T-Mobile-netwerk.
+
+[29 - Expert]
+Question: Welke 100% gratis georiënteerde Android ROM bevat geen propriëtaire pakketten ?
+A > Replicant *
+B > Iconia
+C > Tijdlandschap
+D > OmniROM
+Anecdote: Ondersteund door de Free Software Foundation, is de naam Replicant ontleend aan de androïden met dezelfde naam in de film « Blade Runner ».
+
+[30 - Expert]
+Question: Welke draagbare gameconsole van Nvidia draait op Android ?
+A > Nvidia-schild *
+B > Pandora
+C > SupaBoy
+D > Tapgolf
+Anecdote: Naast eersteklas functies, is een van de belangrijkste sterke punten de mogelijkheid om games vanaf een pc te streamen.
+
+* = Bonne réponse

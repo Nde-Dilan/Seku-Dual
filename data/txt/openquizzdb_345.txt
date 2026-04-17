@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Gagnants Eurovision
+** [ La Belgique : 12 points ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 5 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle chanteuse a remporté le Concours en 2018 pour l'Israël ?
+A > Netta Barzilai *
+B > Aya Korem
+C > Carmela Corren
+D > Tamar Giladi
+Anecdote: L'une des caractéristiques des prestations de Netta est l'utilisation du looper, interdit par les lois de l'Eurovision sur la concurrence.
+
+[2 - Débutant]
+Question: Quel vainqueur du Concours en 2017 a battu un record historique ?
+A > Salvador Sobral *
+B > Rui Bandeira
+C > Armando Gama
+D > Carlos Paiao
+Anecdote: Salvador Sobral a ainsi offert au Portugal sa première victoire à l'Eurovision depuis la première participation du pays en 1964.
+
+[3 - Débutant]
+Question: Sous quel nom Susana Jamaladinova est-elle plus connue ?
+A > Jamala *
+B > Gaitana
+C > Alyosha
+D > Ruslana
+Anecdote: Cette chanteuse ukrainienne a remporté le Concours Eurovision en 2016 avec le titre « 1944 », chanté en anglais et en tatar de Crimée.
+
+[4 - Débutant]
+Question: Quel suédois a remporté avec « Heroes » le Concours en 2015 ?
+A > Mans Zelmerlow *
+B > John Lundvik
+C > Benjamin Ingrosso
+D > Eric Saade
+Anecdote: Né en 1986, Mans Zelmerlow est auteur-compositeur-interprète, chanteur, musicien, acteur, mannequin, danseur et animateur télé.
+
+[5 - Débutant]
+Question: Quel drag queen autrichien a remporté le concours Eurovision en 2014 ?
+A > Conchita Wurst *
+B > Willam Belli
+C > Bianca Del Rio
+D > Lady Bunny
+Anecdote: Par la suite, Conchita sera demandée à travers le monde, lors des Golden Globes, du Life Ball de Vienne ou des Prides d'Amsterdam.
+
+[6 - Débutant]
+Question: Pour quel pays Emmelie de Forest a-t-elle remporté le Concours en 2013 ?
+A > Danemark *
+B > Ukraine
+C > Suède
+D > Suisse
+Anecdote: Accompagnée de ses choristes et deux membres du groupe Copenhagen Drummers, elle remporte la finale avec 281 points.
+
+[7 - Débutant]
+Question: Quelle maroco-suédoise a pulvérisé les records au Concours de 2012 ?
+A > Loreen *
+B > Oum
+C > Wallen
+D > Aziza
+Anecdote: Lors de la finale à Bakou, en Azerbaïdjan, Loreen, ultra-favorite du Concours, a obtenu 18 fois le score maximal de 12 points.
+
+[8 - Débutant]
+Question: Combien de chanteurs ont gagné le Concours en 2011 pour l'Azerbaïdjan ?
+A > Deux *
+B > Trois
+C > Quatre
+D > Cinq
+Anecdote: Ell et Nikki est un duo musical formé spécialement pour le Concours, composé d'Eldar Qasimov et de Nigar Camal.
+
+[9 - Débutant]
+Question: Quelle gagnante de l'Eurovision est la est la petite-fille d'un ambassadeur ?
+A > Lena *
+B > Manga
+C > Paula
+D > Safura
+Anecdote: Lena sera déclarée vainqueur pour l'Allemagne lors du Concours de 2010 qu'elle remporte avec la chanson « Satellite » et 246 points.
+
+[10 - Débutant]
+Question: Qui a représenté la Norvège à l'Eurovision à la fois en 2009 et en 2018 ?
+A > Alexander Rybak *
+B > Wig Wam
+C > Guri Schanke
+D > Carl Espen
+Anecdote: Alexander Rybak a remporté le Concours en 2009 pour la Norvège à Moscou avec sa chanson « Fairytale » qui a obtenu 387 points.
+
+[11 - Confirmé]
+Question: Qui a chanté pour la Russie auprès d'Evgeni Plushenko et d'Edvin Marton ?
+A > Dima Bilan *
+B > Sergueï Lazarev
+C > Polina Gagarina
+D > Dina Garipova
+Anecdote: En 2012, Dima Bilan tentera à nouveau sa chance pour représenter la Russie aux côtés de Yulia Volkova, mais sans succès.
+
+[12 - Confirmé]
+Question: Quelle serbe a remporté le Concours en 2007 avec une chanson d'amour ?
+A > Marija Serifovic *
+B > Lepa Brena
+C > Anica Dobra
+D > Bojana Stamenov
+Anecdote: Marija, qui n'a jamais caché son homosexualité, est d'ailleurs en tant que lesbienne militante dans un mouvement Gay et Lesbien.
+
+[13 - Confirmé]
+Question: Quel groupe de heavy metal finlandais a dynamité le Concours en 2006 ?
+A > Lordi *
+B > Kilpi
+C > Hevein
+D > Tarot
+Anecdote: Le groupe possède un genre musical propre du fait qu'il développe une esthétique particulière en rapport à la thématique des monstres.
+
+[14 - Confirmé]
+Question: Quelle gréco-suédoise a remporté le Concours en 2005 avec « My Number One » ?
+A > Elena Paparizou *
+B > Anna Vissi
+C > Marianna Zorba
+D > Sophia Vossou
+Anecdote: Son premier groupe nommé Antique participa au Concours en 2001 avec le titre « Die For You », terminant troisième.
+
+[15 - Confirmé]
+Question: Quelle femme politique ukrainienne a gagné le Concours en 2004 ?
+A > Ruslana *
+B > Ani Lorak
+C > Tina Karol
+D > Svetlana Lodoba
+Anecdote: Ruslana est mariée depuis 1995 avec le producteur Oleksandr Ksenofontov avec qui elle dirige le Studio Luxen depuis 1993.
+
+[16 - Confirmé]
+Question: Quelle gagnante du Concours possède un tessiture sur cinq octaves ?
+A > Sertab Erener *
+B > Sedat Yüce
+C > Ajda Pekkan
+D > Semiha Yanki
+Anecdote: Elle est connue en Europe pour avoir remporté le Concours Eurovision de la chanson 2003 avec la chanson « Everyway That I Can ».
+
+[17 - Confirmé]
+Question: Quelle gagnante a présenté le concours l'année suivante en direct de Riga ?
+A > Marie N *
+B > Laura Bicane
+C > Kristine Opolais
+D > Laura Rizzotto
+Anecdote: Marija Naumova créera la surprise par son jeu de scène où elle débutera en tailleur pantalon blanc et terminera en robe rouge.
+
+[18 - Confirmé]
+Question: Quel estonien a remporté le concours en 2001 avec le groupe 2XL ?
+A > Dave Benton *
+B > Tanel Padar
+C > Georg Ots
+D > Ivo Linna
+Anecdote: Dave Benton a fait carrière dans la musique en Europe, participant à la version allemande de la comédie musicale « City Lights ».
+
+[19 - Confirmé]
+Question: Quel duo danois a remporté le Concours Eurovision en 2000 ?
+A > Olsen Brothers *
+B > Safri Duo
+C > Junior Senior
+D > Laid Back
+Anecdote: En 2005, ils participèrent à nouveau aux présélections danoises mais terminèrent deuxième derrière Jakob Sveistrup.
+
+[20 - Confirmé]
+Question: Sous quel nom Charlotte Perrelli a-t-elle remporté le Concours en 1999 ?
+A > Charlotte Nilsson *
+B > Jill Johnson
+C > Marie Bergman
+D > Malena Ernman
+Anecdote: Charlotte Nilsson s'est mariée à Nicola Ingrosso, puis, à la suite d'une querelle familiale, le couple décida d'adopter le nom Perrelli.
+
+[21 - Expert]
+Question: Quelle gagnante du Concours a été opérée pour une modification de sexe ?
+A > Dana International *
+B > Tracey Norman
+C > Chelsea Manning
+D > Leslie Feinberg
+Anecdote: En plus d'un succès personnel, cette victoire est un symbole. Le single sera distribué en Europe où il connaîtra un vif succès.
+
+[22 - Expert]
+Question: En quelle année le groupe Katrina and the Waves remporta-t-il le Concours ?
+A > 1997 *
+B > 2000
+C > 2003
+D > 2006
+Anecdote: La chanson se classa à la troisième place du hit parade anglais. Malgré ce succès, Katrina Leskanich quittera le groupe en 1999.
+
+[23 - Expert]
+Question: Quel duo de musique celtique a remporté le Concours en 1995 ?
+A > Secret Garden *
+B > Avalanche
+C > Solefald
+D > Röyksopp
+Anecdote: Rolf Lovland est aussi le premier interprète de la chanson « You Raise Me Up », reprise et popularisée ensuite par Josh Groban.
+
+[24 - Expert]
+Question: Quelle chanteuse irlandaise a représenté deux fois l'Irlande au Concours ?
+A > Niamh Kavanagh *
+B > Rita Connolly
+C > Cathy Davey
+D > Molly Sterling
+Anecdote: Niamh Kavanagh a remporté en 1993 le Concours Eurovision avec « In Your Eyes », titre le plus vendu en Irlande pour cette même année.
+
+[25 - Expert]
+Question: Quelle artiste s'est le plus souvent présenté aux éliminatoires irlandaises ?
+A > Linda Martin *
+B > Muriel Day
+C > Nadine Coyle
+D > Janet Devlin
+Anecdote: En 2005, la chanteuse a participé à l'émission Congratulations célébrant les 50 ans de l'Eurovision à Copenhague au Danemark.
+
+[26 - Expert]
+Question: Qui est arrivée ex-aequo en première place avec la France au Concours 1991 ?
+A > Carola *
+B > Regina
+C > Victoria
+D > Pandora
+Anecdote: Le règlement prévoit dans ce cas que le prix sera attribué au pays ayant obtenu le plus souvent le nombre de points maximum (12).
+
+[27 - Expert]
+Question: Qui a remporté l'Eurovision en 1992 avec le titre « Insieme » ?
+A > Toto Cutugno *
+B > Umberto Tozzi
+C > Al Bano
+D > Riccardo Fogli
+Anecdote: Toto Cutugno présentera avec Gigliola Cinquetti le Concours l'année suivante qui, en conséquence de cette victoire, eut lieu à Rome.
+
+[28 - Expert]
+Question: Pour quel pays Céline Dion a-t-elle remporté le Concours en 1988 ?
+A > Suisse *
+B > Luxembourg
+C > France
+D > Canada
+Anecdote: Céline Dion a acquis sa première renommée internationale en gagnant le Concours Eurovision avec « Ne partez pas sans moi ».
+
+[29 - Expert]
+Question: Quelle jeune belge a remporté le Concours à seulement 13 ans ?
+A > Sandra Kim *
+B > Emly Starr
+C > Barbara Dex
+D > Mélanie Cohl
+Anecdote: En 1990, le règlement de l'Eurovision a changé pour imposer un âge minimum de 16 ans. De ce fait, elle restera la plus jeune gagnante.
+
+[30 - Expert]
+Question: Quelle gagnante allemande a connu une courte carrière francophone ?
+A > Nicole *
+B > Wanda
+C > Gudrun
+D > Doro
+Anecdote: Nicole Seibert, née Hohloch le 25 octobre 1964 à Sarrebruck, est une chanteuse allemande connue sous le nom de scène de Nicole.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What singer won the competition in 2018 for Israel ?
+A > Netta Barzilai *
+B > Aya Korem
+C > Carmela Cornen
+D > Tamar Giladi
+Anecdote: One of the characteristics of NetTA services is the use of looper, prohibited by the laws of Eurovision on competition.
+
+[2 - Débutant]
+Question: Which competition winner in 2017 broke a historic record ?
+A > Salvador Sobral *
+B > Rui Bandeira
+C > Armando Gama
+D > Carlos Paiao
+Anecdote: Salvador Sobral thus offered his first victory in Eurovision in Portugal since the country's first participation in 1964.
+
+[3 - Débutant]
+Question: Under what name Susana Jamaladinova is better known ?
+A > Jamala *
+B > Gaitana
+C > Alyosha
+D > Ruslana
+Anecdote: This Ukrainian singer won the Eurovision competition in 2016 with the title « 1944 », sung in English and in Crimea Tatar.
+
+[4 - Débutant]
+Question: Which Swedish won with « Heroes » the competition in 2015 ?
+A > Mans Zelmerlow *
+B > John Lundvik
+C > Benjamin Ingrosso
+D > Eric Saade
+Anecdote: Born in 1986, Mans Zelmerlow is a singer-songwriter, singer, musician, actor, model, dancer and TV host.
+
+[5 - Débutant]
+Question: Which Austrian drag queen won the Eurovision competition in 2014 ?
+A > Conchita Wurst *
+B > Willam Belli
+C > Bianca Del Rio
+D > Lady Bunny
+Anecdote: Subsequently, Conchita will be requested around the world, during the Golden Globes, the Life Ball of Vienna or the Prides of Amsterdam.
+
+[6 - Débutant]
+Question: For which country Emmelie de Forest did she win the competition in 2013 ?
+A > Denmark *
+B > Ukraine
+C > Sweden
+D > Switzerland
+Anecdote: Accompanied by her choristers and two members of the Copenhagen Drummers group, she won the final with 281 points.
+
+[7 - Débutant]
+Question: What Moroccan-Swedish has swelled records in the 2012 competition ?
+A > Loreen *
+B > Oum
+C > Wallen
+D > Aziza
+Anecdote: During the final in Baku, Azerbaijan, Loreen, ultra-favorite competition, obtained the maximum score of 12 points 18 times.
+
+[8 - Débutant]
+Question: How many singers won the competition in 2011 for Azerbaijan ?
+A > Two *
+B > Three
+C > Four
+D > Five
+Anecdote: Ell and Nikki is a musical duo formed specially for the competition, composed of Eldar Qasimov and Nigar Camal.
+
+[9 - Débutant]
+Question: What winner of Eurovision is the granddaughter of an ambassador ?
+A > Lena *
+B > Manga
+C > Paula
+D > Safura
+Anecdote: Lena will be declared winner for Germany in the 2010 competition she won with the song « Satellite » and 246 points.
+
+[10 - Débutant]
+Question: Who represented Norway at Eurovision both in 2009 and 2018 ?
+A > Alexander Rybak *
+B > Wig Wam
+C > Guri Schanke
+D > Carl Espen
+Anecdote: Alexander Rybak won the competition in 2009 for Norway in Moscow with his song « Fairytale » which obtained 387 points.
+
+[11 - Confirmé]
+Question: Who sang for Russia with Evgeni Plushenko and Edvin Marton ?
+A > Dima Bilan *
+B > Sergueï Lazarev
+C > Polina Gagarina
+D > Dina Garipova
+Anecdote: In 2012, Dima Bilan will once again try its luck to represent Russia alongside Yulia Volkova, but without success.
+
+[12 - Confirmé]
+Question: What Serbian won the competition in 2007 with a love song ?
+A > Marija Serifovic *
+B > Lepa Brena
+C > Anica Dobra
+D > Bojana Stamenov
+Anecdote: Marija, who has never hidden her homosexuality, is also as a militant lesbian in a gay and lesbian movement.
+
+[13 - Confirmé]
+Question: What group of Finnish Heavy Metal energized the competition in 2006 ?
+A > Lordi *
+B > Kilpi
+C > Hevein
+D > Tarot
+Anecdote: The group has its own musical genre because it develops a particular aesthetic in relation to the theme of monsters.
+
+[14 - Confirmé]
+Question: What Gréco-Suédoise won the competition in 2005 with « My Number One » ?
+A > Elena Paparizou *
+B > Anna Vissi
+C > Marianna Zorba
+D > Sophia Vossou
+Anecdote: His first group named ancient participated in the competition in 2001 with the title « Die For You », finishing third.
+
+[15 - Confirmé]
+Question: Which Ukrainian politician won the competition in 2004 ?
+A > Ruslana *
+B > Ani Lorak
+C > Tina Karol
+D > Svetlana Lodoba
+Anecdote: Ruslana has been married since 1995 to producer Oleksandr Ksenofontov with whom she has run the Luxen studio since 1993.
+
+[16 - Confirmé]
+Question: Which competition winner has a range on five octaves ?
+A > Sertab Erener *
+B > Sedat Yüce
+C > Ajda Pekkan
+D > Semiha Yanki
+Anecdote: She is known in Europe for winning the 2003 Eurovision song competition with the song « Everyway That I Can ».
+
+[17 - Confirmé]
+Question: What winner presented the competition the following year live from Riga ?
+A > Marie N *
+B > Laura Bicane
+C > Kristine Opolais
+D > Laura Rizzotto
+Anecdote: Marija Naumoa will create the surprise with her stage game where she will start in white pants suit and finish in a red dress.
+
+[18 - Confirmé]
+Question: What Estonian won the competition in 2001 with the 2xL group ?
+A > Dave Benton *
+B > Tanel Padar
+C > Georg Ots
+D > Ivo Linna
+Anecdote: Dave Benton had a career in music in Europe, participating in the German version of the musical « City Lights ».
+
+[19 - Confirmé]
+Question: What Danish duo won the Eurovision competition in 2000 ?
+A > Olsen Brothers *
+B > Safri Duo
+C > Junior Senior
+D > Laid Back
+Anecdote: In 2005, they again participated in the Danish presets but finished second behind Jakob Sveistrup.
+
+[20 - Confirmé]
+Question: Under what name did Charlotte Perrelli win the competition in 1999 ?
+A > Charlotte Nilsson *
+B > Jill Johnson
+C > Marie Bergman
+D > Malena Ernman
+Anecdote: Charlotte Nilsson married Nicola Ingrosso, then, following a family quarrel, the couple decided to adopt the name Perrelli.
+
+[21 - Expert]
+Question: What winner of the competition was made for a sex modification ?
+A > Dana International *
+B > Tracey Norman
+C > Chelsea Manning
+D > Leslie Feinberg
+Anecdote: In addition to being a personal success, this victory is a symbol. The single will be distributed across Europe, where it will achieve great success.
+
+[22 - Expert]
+Question: In what year does the Katrina and the Waves group win the competition ?
+A > 1997 *
+B > 2000
+C > 2003
+D > 2006
+Anecdote: The song reached third place on the UK charts. Despite this success, Katrina Leskanich left the band in 1999.
+
+[23 - Expert]
+Question: Which Celtic music duo won the competition in 1995 ?
+A > Secret Garden *
+B > Avalanche
+C > Solefald
+D > Röyksopp
+Anecdote: Rolf Løvland is also the original performer of the song « You Raise Me Up », later covered and popularized by Josh Groban.
+
+[24 - Expert]
+Question: What Irish singer represented Ireland twice in the competition ?
+A > Niamh Kavanagh *
+B > Rita Connolly
+C > Cathy Davey
+D > Molly Sterling
+Anecdote: Niamh Kavanagh won the Eurovision Song Contest in 1993 with « In Your Eyes », the best-selling single in Ireland that year.
+
+[25 - Expert]
+Question: What artist was most often introduced to the Irish qualifiers ?
+A > Linda Martin *
+B > Muriel Day
+C > Nadine Coyle
+D > Janet Devlin
+Anecdote: In 2005, the singer took part in the Congratulations show celebrating 50 years of Eurovision in Copenhagen, Denmark.
+
+[26 - Expert]
+Question: Who arrived ex-aequo in first place with France in the 1991 competition ?
+A > Carola *
+B > Regina
+C > Victoria
+D > Pandora
+Anecdote: The rules state that in such a case, the prize will be awarded to the country that received the maximum score of 12 points the most times.
+
+[27 - Expert]
+Question: Who won Eurovision in 1992 with the title « Insieme » ?
+A > Toto Cutugno *
+B > Umberto Tozzi
+C > Al Bano
+D > Riccardo Fogli
+Anecdote: Toto Cutugno co-hosted the Contest the following year with Gigliola Cinquetti, which, as a result of this victory, was held in Rome.
+
+[28 - Expert]
+Question: For which country did Céline Dion win the competition in 1988 ?
+A > Switzerland *
+B > Luxembourg
+C > France
+D > Canada
+Anecdote: Céline Dion gained her first international fame by winning the Eurovision Song Contest with « Ne partez pas sans moi ».
+
+[29 - Expert]
+Question: What young Belgian won the competition at only 13 years old ?
+A > Sandra Kim *
+B > Emly Starr
+C > Barbara Dex
+D > Mélanie Cohl
+Anecdote: In 1990, the Eurovision rules changed to impose a minimum age of 16. As a result, she will remain the youngest winner.
+
+[30 - Expert]
+Question: What German winner has had a short French -speaking career ?
+A > Nicole *
+B > Wanda
+C > Gudrun
+D > Doro
+Anecdote: Nicole Seibert, born Hohloch on October 25, 1964 in Saarbrücken, is a German singer known by the stage name Nicole.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welchen Sänger hat 2018 den Wettbewerb für Israel gewonnen ?
+A > Netta Barzilai *
+B > Aya Korem
+C > Carmela Cornen
+D > Tamar Giladi
+Anecdote: Eines der Merkmale von Netta -Diensten ist die Verwendung von Looper, die durch die Gesetze der Eurovision zum Wettbewerb verboten ist.
+
+[2 - Débutant]
+Question: Welcher Wettbewerbsieger im Jahr 2017 hat einen historischen Rekord gebrochen ?
+A > Salvador Sobral *
+B > Rui Bandeira
+C > Armando Gama
+D > Carlos Paiao
+Anecdote: Salvador Sobral bot somit seinen ersten Sieg in Eurovision in Portugal seit der ersten Teilnahme des Landes im Jahr 1964 an.
+
+[3 - Débutant]
+Question: Unter welchen Namen ist Susana Jamaladinova besser bekannt ?
+A > Jamala *
+B > Gaitana
+C > Alyosha
+D > Ruslana
+Anecdote: Dieser ukrainische Sänger gewann 2016 den Eurovision -Wettbewerb mit dem Titel « 1944 », gesungen in englischer Sprache und auf der Krimtatar.
+
+[4 - Débutant]
+Question: Welchen Schwedisch gewann mit « Heroes » den Wettbewerb im Jahr 2015 ?
+A > Mans Zelmerlow *
+B > John Lundvik
+C > Benjamin Ingrosso
+D > Eric Saade
+Anecdote: Mans Zelmerlow wurde 1986 geboren und ist Singer-Songwriter, Sänger, Musiker, Schauspieler, Model, Tänzer und Fernsehgereiter.
+
+[5 - Débutant]
+Question: Welche österreichische Drag Queen gewann 2014 den Eurovision -Wettbewerb ?
+A > Conchita Wurst *
+B > Willam Belli
+C > Bianca Del Rio
+D > Lady Bunny
+Anecdote: Anschließend wird Conchita weltweit, während der Golden Globes, dem Lebensball von Wien oder den Stolz von Amsterdam angefordert.
+
+[6 - Débutant]
+Question: Für welches Land hat sie Emmelie de Forest 2013 den Wettbewerb gewonnen ?
+A > Denmark *
+B > Ukraine
+C > Wildleder
+D > 
+Anecdote: Sie wurde von ihren Choristern und zwei Mitgliedern der Kopenhagen -Schlagzeugergruppe begleitet und gewann das Finale mit 281 Punkten.
+
+[7 - Débutant]
+Question: Welcher marokkanisch-wedisch hat im Wettbewerb 2012 Rekorde anschwollen ?
+A > Loreen *
+B > Oum
+C > Wallen
+D > Aziza
+Anecdote: Während des Finales in Baku erhielt Aserbaidschan, Loreen, der ultra-bevorzugte Wettbewerb 18 Mal die maximale Punktzahl von 12 Punkten.
+
+[8 - Débutant]
+Question: Wie viele Sänger haben den Wettbewerb 2011 für Aserbaidschan gewonnen ?
+A > Zwei *
+B > Drei
+C > Vier
+D > Fünf
+Anecdote: Ell und Nikki sind ein musikalisches Duo, das speziell für den Wettbewerb gegründet wurde und aus Eldar Qasimov und Nigar Camal besteht.
+
+[9 - Débutant]
+Question: Welcher Gewinner von Eurovision ist die Enkelin eines Botschafters ?
+A > Lena *
+B > Manga
+C > Paula
+D > Safura
+Anecdote: Lena wird bei dem Wettbewerb 2010 mit dem Song « Satellite » und 246 Punkten zum Sieger für Deutschland erklärt.
+
+[10 - Débutant]
+Question: Wer hat Norwegen bei Eurovision sowohl 2009 als auch 2018 vertreten ?
+A > Alexander Rybak *
+B > Wig Wam
+C > Guri Schanke
+D > Carl Espen
+Anecdote: Alexander Rybak gewann den Wettbewerb 2009 mit seinem Song « Fairytale », der 387 Punkte erzielte.
+
+[11 - Confirmé]
+Question: Wer hat mit Evgeni Plushenko und Edvin Marton nach Russland gesungen ?
+A > Dima Bilan *
+B > Sergueï Lazarev
+C > Polina Gagarina
+D > Dina Garipova
+Anecdote: Im Jahr 2012 wird Dima Bilan erneut sein Glück versuchen, Russland neben Yulia Volkova zu vertreten, jedoch ohne Erfolg.
+
+[12 - Confirmé]
+Question: Welchen Serbianer gewann den Wettbewerb 2007 mit einem Liebeslied ?
+A > Marija Serifovic *
+B > Lepa Brena
+C > Anica Dobra
+D > Bojana Stamenov
+Anecdote: Marija, die ihre Homosexualität noch nie versteckt hat, ist auch eine militante Lesbe in einer schwulen und lesbischen Bewegung.
+
+[13 - Confirmé]
+Question: Welche Gruppe von finnischem Schwermetall hat den Wettbewerb 2006 mit Energie versorgt ?
+A > Lordi *
+B > Kilpi
+C > Hevein
+D > Tarot
+Anecdote: Die Gruppe hat ein eigenes musikalisches Genre, weil sie eine bestimmte Ästhetik in Bezug auf das Thema von Monstern entwickelt.
+
+[14 - Confirmé]
+Question: Welches Gréco-Suédoise hat den Wettbewerb 2005 mit « My Nummer eins » gewonnen ?
+A > Elena Paparizou *
+B > Anna Vissi
+C > Marianna Zorba
+D > Sophia Vossou
+Anecdote: Seine erste Gruppe namens Ancient nahm 2001 am Wettbewerb mit dem Titel « für You » teil, der den dritten Platz wurde.
+
+[15 - Confirmé]
+Question: Welcher ukrainische Politiker gewann den Wettbewerb 2004 ?
+A > Ruslana *
+B > Ani Lorak
+C > Tina Karol
+D > Svetlana Lodoba
+Anecdote: Ruslana ist seit 1995 mit dem Produzenten Oleksandr Ksenofontov verheiratet, mit dem sie das Luxen -Studio seit 1993 betreibt.
+
+[16 - Confirmé]
+Question: Welcher Wettbewerbssieger hat eine Reichweite für fünf Oktaven ?
+A > Sertab Erener *
+B > Sedat Yüce
+C > Ajda Pekkan
+D > Semiha Yanki
+Anecdote: Sie ist in Europa dafür bekannt, dass sie den Eurovision -Song -Wettbewerb 2003 mit dem Song « Everyway That I Can ».
+
+[17 - Confirmé]
+Question: Welcher Gewinner präsentierte den Wettbewerb im folgenden Jahr live von Riga ?
+A > Marie N *
+B > Laura Bicane
+C > Kristine Opolais
+D > Laura Rizzotto
+Anecdote: Marija Naumoa wird die Überraschung mit ihrem Bühnenspiel schaffen, in dem sie in White Hosenanzug anfängt und in einem roten Kleid endet.
+
+[18 - Confirmé]
+Question: Welchen Estnian gewann den Wettbewerb 2001 mit der 2XL -Gruppe ?
+A > Dave Benton *
+B > Tanel Padar
+C > Georg Ots
+D > Ivo Linna
+Anecdote: Dave Benton hatte eine Karriere in der Musik in Europa und nahm an der deutschen Version der Musical « City Lights » teil.
+
+[19 - Confirmé]
+Question: Welches dänische Duo hat den Eurovision -Wettbewerb im Jahr 2000 gewonnen ?
+A > Olsen Brothers *
+B > Safri Duo
+C > Junior Senior
+D > Laid Back
+Anecdote: Im Jahr 2005 nahmen sie erneut an den dänischen Presets teil, belegten jedoch den zweiten Platz hinter Jakob Sveirup.
+
+[20 - Confirmé]
+Question: Unter welchem Namen hat Charlotte Perrelli 1999 den Wettbewerb gewonnen ?
+A > Charlotte Nilsson *
+B > Jill Johnson
+C > Marie Bergman
+D > Malena Ernman
+Anecdote: Charlotte Nilsson heiratete Nicola Ingrosso. Nach einem Streit nach der Familie beschloss das Paar, den Namen Perrelli zu adoptieren.
+
+[21 - Expert]
+Question: Welcher Gewinner des Wettbewerbs wurde für eine Sexualänderung gemacht ?
+A > Dana International *
+B > Tracey Norman
+C > Chelsea Manning
+D > Leslie Feinberg
+Anecdote: Neben einem persönlichen Erfolg ist dieser Sieg auch ein Symbol. Die Single wird in ganz Europa veröffentlicht und großen Erfolg haben.
+
+[22 - Expert]
+Question: In welchem Jahr gewinnt die Katrina und die Waves Group den Wettbewerb ?
+A > 1997 *
+B > 2000
+C > 2003
+D > 2006
+Anecdote: Das Lied erreichte den dritten Platz in den britischen Charts. Trotz dieses Erfolgs verließ Katrina Leskanich die Band im Jahr 1999.
+
+[23 - Expert]
+Question: Welches keltische Musik -Duo gewann den Wettbewerb 1995 ?
+A > Secret Garden *
+B > Avalanche
+C > Solefald
+D > Röyksopp
+Anecdote: Rolf Løvland ist auch der erste Interpret des Liedes « You Raise Me Up », das später von Josh Groban gecovert und bekannt gemacht wurde.
+
+[24 - Expert]
+Question: Welcher irische Sänger vertrat Irland zweimal im Wettbewerb ?
+A > Niamh Kavanagh *
+B > Rita Connolly
+C > Cathy Davey
+D > Molly Sterling
+Anecdote: Niamh Kavanagh gewann 1993 den Eurovision Song Contest mit « In Your Eyes », dem meistverkauften Titel in Irland in diesem Jahr.
+
+[25 - Expert]
+Question: Welcher Künstler wurde am häufigsten den irischen Qualifikationsgebern vorgestellt ?
+A > Linda Martin *
+B > Muriel Day
+C > Nadine Coyle
+D > Janet Devlin
+Anecdote: Im Jahr 2005 nahm die Sängerin an der Sendung Congratulations teil, die das 50-jährige Jubiläum des Eurovision Song Contest in Kopenhagen, Dänemark, feierte.
+
+[26 - Expert]
+Question: Wer ist beim Wettbewerb von 1991 an erster Stelle mit Frankreich angekommen ?
+A > Carola *
+B > Regina
+C > Victoria
+D > Pandora
+Anecdote: Die Regeln sehen in diesem Fall vor, dass der Preis an das Land vergeben wird, das am häufigsten die Höchstpunktzahl von 12 Punkten erhalten hat.
+
+[27 - Expert]
+Question: Wer hat Eurovision 1992 mit dem Titel « Insieme » gewonnen ?
+A > Toto Cutugno *
+B > Umberto Tozzi
+C > Al Bano
+D > Riccardo Fogli
+Anecdote: Toto Cutugno moderierte den Wettbewerb im folgenden Jahr zusammen mit Gigliola Cinquetti, der infolge dieses Sieges in Rom stattfand.
+
+[28 - Expert]
+Question: Für welches Land hat Céline Dion 1988 den Wettbewerb gewonnen ?
+A > Schweiz *
+B > Luxemburg
+C > Frankreich
+D > Kanada
+Anecdote: Céline Dion erlangte ihren ersten internationalen Ruhm, als sie den Eurovision Song Contest mit « Ne partez pas sans moi » gewann.
+
+[29 - Expert]
+Question: Welcher junge Belgier gewann den Wettbewerb mit nur 13 Jahren ?
+A > Sandra Kim *
+B > Emly Starr
+C > Barbara Dex
+D > Mélanie Cohl
+Anecdote: 1990 wurden die Regeln des Eurovision Song Contest geändert, um ein Mindestalter von 16 Jahren festzulegen. Daher bleibt sie die jüngste Gewinnerin.
+
+[30 - Expert]
+Question: Welcher deutsche Gewinner hatte eine kurze französischsprachige Karriere ?
+A > Nicole *
+B > Wanda
+C > Gudrun
+D > Doro
+Anecdote: Nicole Seibert, geborene Hohloch, wurde am 25. Oktober 1964 in Saarbrücken geboren und ist eine deutsche Sängerin, bekannt unter dem Künstlernamen Nicole.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué cantante ganó la competencia en 2018 para Israel ?
+A > Netta Barzilai *
+B > Aya Korem
+C > Carmela Cornen
+D > Tamar Giladi
+Anecdote: Una de las características de los servicios de Netta es el uso de Looper, prohibido por las leyes de Eurovisión sobre la competencia.
+
+[2 - Débutant]
+Question: ¿Qué ganador de la competencia en 2017 rompió un récord histórico ?
+A > Salvador Sobral *
+B > Rui Bandeira
+C > Armando Gama
+D > Carlos Paiao
+Anecdote: Salvador Sobral ofreció así su primera victoria en Eurovisión en Portugal desde la primera participación del país en 1964.
+
+[3 - Débutant]
+Question: ¿Con qué nombre Susana Jamaladinova es mejor conocido ?
+A > Jamala *
+B > Gaitana
+C > Alyosha
+D > Ruslana
+Anecdote: Este cantante ucraniano ganó la competencia de Eurovisión en 2016 con el título « 1944 », cantado en inglés y en Crimea Tatar.
+
+[4 - Débutant]
+Question: ¿Qué sueco ganó con « Heroes » la competencia en 2015 ?
+A > Mans Zelmerlow *
+B > John Lundvik
+C > Benjamin Ingrosso
+D > Eric Saade
+Anecdote: Nacido en 1986, Mans Zelmerlow es un cantante y compositor, cantante, músico, actor, modelo, bailarín y presentador de televisión.
+
+[5 - Débutant]
+Question: ¿Qué drag queen austria ganó la competencia de Eurovisión en 2014 ?
+A > Conchita Wurst *
+B > Willam Belli
+C > Bianca Del Rio
+D > Lady Bunny
+Anecdote: Posteriormente, Conchita se solicitará en todo el mundo, durante los Globos de Oro, la Bola Life de Viena o los Prididos de Amsterdam.
+
+[6 - Débutant]
+Question: ¿Para qué país Emmelie de Forest ganó la competencia en 2013 ?
+A > Denmark *
+B > Ukraine
+C > Ante
+D > Suizo
+Anecdote: Acompañada por sus coristas y dos miembros del grupo de bateristas de Copenhague, ganó la final con 281 puntos.
+
+[7 - Débutant]
+Question: ¿Qué marroquí-sueco ha aumentado los récords en la competencia de 2012 ?
+A > Loreen *
+B > Oum
+C > Wallen
+D > Aziza
+Anecdote: Durante la final en Bakú, Azerbaiyán, Loreen, competencia ultra favorita, obtuvo el puntaje máximo de 12 puntos 18 veces.
+
+[8 - Débutant]
+Question: ¿Cuántos cantantes ganaron la competencia en 2011 por Azerbaiyán ?
+A > Dos *
+B > Tres
+C > Cuatro
+D > Cinco
+Anecdote: Ell y Nikki es un dúo musical formado especialmente para la competencia, compuesto por Eldar Qasimov y Nigar Camal.
+
+[9 - Débutant]
+Question: ¿Qué ganador de Eurovisión es la nieta de un embajador ?
+A > Lena *
+B > Manga
+C > Paula
+D > Safura
+Anecdote: Lena será declarada ganadora de Alemania en la competencia de 2010 que ganó con la canción « Satélite » y 246 puntos.
+
+[10 - Débutant]
+Question: ¿Quién representó a Noruega en Eurovisión tanto en 2009 como en 2018 ?
+A > Alexander Rybak *
+B > Wig Wam
+C > Guri Schanke
+D > Carl Espen
+Anecdote: Alexander Rybak ganó la competencia en 2009 por Noruega en Moscú con su canción « Fairytale » que obtuvo 387 puntos.
+
+[11 - Confirmé]
+Question: ¿Quién cantó para Rusia con Evgeni Plushenko y Edvin Marton ?
+A > Dima Bilan *
+B > Sergueï Lazarev
+C > Polina Gagarina
+D > Dina Garipova
+Anecdote: En 2012, Dima Bilan intentará una vez más su suerte de representar a Rusia junto a Yulia Volkova, pero sin éxito.
+
+[12 - Confirmé]
+Question: ¿Qué serbio ganó la competencia en 2007 con una canción de amor ?
+A > Marija Serifovic *
+B > Lepa Brena
+C > Anica Dobra
+D > Bojana Stamenov
+Anecdote: Marija, que nunca ha escondido su homosexualidad, también es una lesbiana militante en un movimiento gay y lesbiana.
+
+[13 - Confirmé]
+Question: ¿Qué grupo de heavy metal finlandés energizó la competencia en 2006 ?
+A > Lordi *
+B > Kilpi
+C > Hevein
+D > Tarot
+Anecdote: El grupo tiene su propio género musical porque desarrolla una estética particular en relación con el tema de los monstruos.
+
+[14 - Confirmé]
+Question: ¿Qué Gréco-Suédoise ganó la competencia en 2005 con « Mi número uno » ?
+A > Elena Paparizou *
+B > Anna Vissi
+C > Marianna Zorba
+D > Sophia Vossou
+Anecdote: Su primer grupo llamado Ancient participó en la competencia en 2001 con el título « Die For You », terminando tercero.
+
+[15 - Confirmé]
+Question: ¿Qué político ucraniano ganó la competencia en 2004 ?
+A > Ruslana *
+B > Ani Lorak
+C > Tina Karol
+D > Svetlana Lodoba
+Anecdote: Ruslana ha estado casada desde 1995 con el productor Oleksandr Ksenofontov con quien ha dirigido el Luxen Studio desde 1993.
+
+[16 - Confirmé]
+Question: ¿Qué ganador de la competencia tiene un rango en cinco octavas ? | SERTAB ERENER | Sedat Yüce | Ajda Pekkan | Semiha Yanki | Ella es conocida en Europa por ganar la competencia de Eurovision Song 2003 con la canción « COMO PUEDE que puedo »
+A > Sertab Erener *
+B > Sedat Yüce
+C > Ajda Pekkan
+D > Semiha Yanki
+Anecdote: Ella es conocida en Europa por ganar la competencia de Eurovision Song 2003 con la canción « Everyway That I Can ».
+
+[17 - Confirmé]
+Question: ¿Qué ganador presentó la competencia al año siguiente en vivo desde Riga ?
+A > Marie N *
+B > Laura Bicane
+C > Kristine Opolais
+D > Laura Rizzotto
+Anecdote: Marija Naumoa creará la sorpresa con su juego escénico donde comenzará con traje de pantalones blancos y terminará con un vestido rojo.
+
+[18 - Confirmé]
+Question: ¿Qué Estonian ganó la competencia en 2001 con el grupo 2XL ?
+A > Dave Benton *
+B > Tanel Padar
+C > Georg Ots
+D > Ivo Linna
+Anecdote: Dave Benton tuvo una carrera en música en Europa, participando en la versión alemana de las luces musicales « City Lights ».
+
+[19 - Confirmé]
+Question: ¿Qué dúo danés ganó la competencia Eurovisión en 2000 ?
+A > Olsen Brothers *
+B > Safri Duo
+C > Junior Senior
+D > Laid Back
+Anecdote: En 2005, nuevamente participaron en los preajustes daneses, pero terminaron segundo detrás de Jakob Sveistrup.
+
+[20 - Confirmé]
+Question: ¿Bajo qué nombre Charlotte Perrelli ganó la competencia en 1999 ?
+A > Charlotte Nilsson *
+B > Jill Johnson
+C > Marie Bergman
+D > Malena Ernman
+Anecdote: Charlotte Nilsson se casó con Nicola Ingrosso, luego, luego de una disputa familiar, la pareja decidió adoptar el nombre de Perrelli.
+
+[21 - Expert]
+Question: ¿Qué ganador de la competencia se hizo para una modificación sexual ?
+A > Dana International *
+B > Tracey Norman
+C > Chelsea Manning
+D > Leslie Feinberg
+Anecdote: Además de un éxito personal, esta victoria es un símbolo. El single se distribuirá en Europa, donde tendrá un gran éxito.
+
+[22 - Expert]
+Question: ¿En qué año el Grupo Katrina y Waves gana la competencia ?
+A > 1997 *
+B > 2000
+C > 2003
+D > 2006
+Anecdote: La canción alcanzó el tercer puesto en las listas de éxitos del Reino Unido. A pesar de este éxito, Katrina Leskanich dejó el grupo en 1999.
+
+[23 - Expert]
+Question: ¿Qué dúo de música celta ganó la competencia en 1995 ?
+A > Secret Garden *
+B > Avalanche
+C > Solefald
+D > Röyksopp
+Anecdote: Rolf Løvland es también el primer intérprete de la canción « You Raise Me Up », versionada y popularizada posteriormente por Josh Groban.
+
+[24 - Expert]
+Question: ¿Qué cantante irlandés representó a Irlanda dos veces en la competencia ? | Niamh Kavanagh | Rita Connolly | Cathy Davey | Molly Sterling | Niamh Kavanagh ganó la competencia Eurovisión en 1993 con « en tus ojos », el mejor título de venta en Irlanda pa
+A > Niamh Kavanagh *
+B > Rita Connolly
+C > Cathy Davey
+D > Molly Sterling
+Anecdote: Niamh Kavanagh ganó el Festival de Eurovisión en 1993 con « In Your Eyes », el sencillo más vendido en Irlanda ese mismo año.
+
+[25 - Expert]
+Question: ¿Qué artista se introdujo con mayor frecuencia a los clasificatorios irlandeses ? | Linda Martin | Día de Muriel | Nadine Coyle | Janet Devlin | En 2005, el cantante participó en el programa de felicitaciones que celebró el 50 aniversario de Eurovisión en 
+A > Linda Martin *
+B > Muriel Day
+C > Nadine Coyle
+D > Janet Devlin
+Anecdote: En 2005, la cantante participó en el programa Congratulations, que celebraba los 50 años de Eurovisión en Copenhague, Dinamarca.
+
+[26 - Expert]
+Question: ¿Quién llegó ex-aequo en primer lugar con Francia en la competencia de 1991 ?
+A > Carola *
+B > Regina
+C > Victoria
+D > Pandora
+Anecdote: El reglamento establece que, en ese caso, el premio se otorgará al país que haya recibido más veces la puntuación máxima de 12 puntos.
+
+[27 - Expert]
+Question: ¿Quién ganó Eurovisión en 1992 con el título « Insieme » ?
+A > Toto Cutugno *
+B > Umberto Tozzi
+C > Al Bano
+D > Riccardo Fogli
+Anecdote: Toto Cutugno presentó el Festival al año siguiente junto con Gigliola Cinquetti, que, como resultado de esta victoria, tuvo lugar en Roma.
+
+[28 - Expert]
+Question: ¿Para qué país ganó Cénline Dion la competencia en 1988 ?
+A > Suiza *
+B > Luxemburgo
+C > Francia
+D > Canadá
+Anecdote: Céline Dion alcanzó su primera fama internacional al ganar el Festival de Eurovisión con « Ne partez pas sans moi ».
+
+[29 - Expert]
+Question: ¿Qué joven belga ganó la competencia con solo 13 años ?
+A > Sandra Kim *
+B > Emly Starr
+C > Barbara Dex
+D > Mélanie Cohl
+Anecdote: En 1990, el reglamento de Eurovisión cambió para imponer una edad mínima de 16 años. Por lo tanto, seguirá siendo la ganadora más joven.
+
+[30 - Expert]
+Question: ¿Qué ganador alemán ha tenido una corta carrera de habla francesa ?
+A > Nicole *
+B > Wanda
+C > Gudrun
+D > Doro
+Anecdote: Nicole Seibert, nacida Hohloch el 25 de octubre de 1964 en Sarrebruck, es una cantante alemana conocida por su nombre artístico Nicole.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale cantante ha vinto il concorso nel 2018 per Israele ?
+A > Netta Barzilai *
+B > Aya Korem
+C > Carmela Cornen
+D > Tamar Giladi
+Anecdote: Una delle caratteristiche dei servizi Netta è l'uso di Looper, vietato dalle leggi di Eurovision sulla concorrenza.
+
+[2 - Débutant]
+Question: Quale vincitore della competizione nel 2017 ha battuto un record storico ?
+A > Salvador Sobral *
+B > Rui Bandeira
+C > Armando Gama
+D > Carlos Paiao
+Anecdote: Salvador Sobral ha così offerto la sua prima vittoria in Eurovision in Portogallo dalla prima partecipazione del paese nel 1964.
+
+[3 - Débutant]
+Question: Sotto quale nome Susana Jamaladinova è meglio conosciuta ?
+A > Jamala *
+B > Gaitana
+C > Alyosha
+D > Ruslana
+Anecdote: Questo cantante ucraino ha vinto il concorso Eurovision nel 2016 con il titolo « 1944 », cantato in inglese e in Crimea Tatar.
+
+[4 - Débutant]
+Question: Quale svedese ha vinto con « eroi » la competizione nel 2015 ?
+A > Mans Zelmerlow *
+B > John Lundvik
+C > Benjamin Ingrosso
+D > Eric Saade
+Anecdote: Nato nel 1986, Mans Zelmerlow è cantautore, cantante, musicista, attore, modello, ballerino e conduttore televisivo.
+
+[5 - Débutant]
+Question: Quale drag queen austriaca ha vinto il concorso Eurovision nel 2014 ?
+A > Conchita Wurst *
+B > Willam Belli
+C > Bianca Del Rio
+D > Lady Bunny
+Anecdote: Successivamente, Conchita sarà richiesta in tutto il mondo, durante i Golden Globes, il pallone della vita di Vienna o l'orgoglio di Amsterdam.
+
+[6 - Débutant]
+Question: Per quale paese Emmelie de Forest ha vinto la competizione nel 2013 ?
+A > Denmark *
+B > Ukraine
+C > Pelle scamosciata
+D > 
+Anecdote: Accompagnata dai suoi corristi e due membri del gruppo di batteristi di Copenaghen, ha vinto la finale con 281 punti.
+
+[7 - Débutant]
+Question: Cosa ha gonfiato marocchino-sweedish nella competizione del 2012 ?
+A > Loreen *
+B > Oum
+C > Wallen
+D > Aziza
+Anecdote: Durante la finale di Baku, l'Azerbaigian, Loreen, la competizione ultra-preferita, ha ottenuto il punteggio massimo di 12 punti 18 volte.
+
+[8 - Débutant]
+Question: Quanti cantanti hanno vinto il concorso nel 2011 per l'Azerbaigian ?
+A > Due *
+B > Tre
+C > Quattro
+D > Cinque
+Anecdote: Ell e Nikki è un duo musicale formato appositamente per la competizione, composto da Eldar Qasimov e Nigar Camal.
+
+[9 - Débutant]
+Question: Quale vincitore di Eurovision è la nipote di un ambasciatore ?
+A > Lena *
+B > Manga
+C > Paula
+D > Safura
+Anecdote: Lena sarà dichiarata vincitrice per la Germania nella competizione 2010 che ha vinto con la canzone « Satellite » e 246 punti.
+
+[10 - Débutant]
+Question: Chi ha rappresentato la Norvegia a Eurovision sia nel 2009 che nel 2018 ?
+A > Alexander Rybak *
+B > Wig Wam
+C > Guri Schanke
+D > Carl Espen
+Anecdote: Alexander Rybak ha vinto la competizione nel 2009 per la Norvegia a Mosca con la sua canzone « Fairytale » che ha ottenuto 387 punti.
+
+[11 - Confirmé]
+Question: Chi ha cantato per la Russia con Evgeni Plushenko ed Edvin Marton ?
+A > Dima Bilan *
+B > Sergueï Lazarev
+C > Polina Gagarina
+D > Dina Garipova
+Anecdote: Nel 2012, Dima Bilan proverà ancora una volta la fortuna per rappresentare la Russia insieme a Yulia Volkova, ma senza successo.
+
+[12 - Confirmé]
+Question: Quale serbo ha vinto il concorso nel 2007 con una canzone d'amore ?
+A > Marija Serifovic *
+B > Lepa Brena
+C > Anica Dobra
+D > Bojana Stamenov
+Anecdote: Marija, che non ha mai nascosto la sua omosessualità, è anche una lesbica militante in un movimento gay e lesbico.
+
+[13 - Confirmé]
+Question: Quale gruppo di metalli pesanti finlandesi ha eccitato la competizione nel 2006 ?
+A > Lordi *
+B > Kilpi
+C > Hevein
+D > Tarot
+Anecdote: Il gruppo ha il suo genere musicale perché sviluppa un'estetica particolare in relazione al tema dei mostri.
+
+[14 - Confirmé]
+Question: Cosa Gréco-Suédoise ha vinto la competizione nel 2005 con « Il mio numero uno » ?
+A > Elena Paparizou *
+B > Anna Vissi
+C > Marianna Zorba
+D > Sophia Vossou
+Anecdote: Il suo primo gruppo di nome Ancient ha partecipato alla competizione nel 2001 con il titolo « Die For You », finendo terzo.
+
+[15 - Confirmé]
+Question: Quale politico ucraino ha vinto il concorso nel 2004 ?
+A > Ruslana *
+B > Ani Lorak
+C > Tina Karol
+D > Svetlana Lodoba
+Anecdote: Ruslana è sposato dal 1995 con il produttore Oleksandr Ksenofontov con il quale gestisce il Luxen Studio dal 1993.
+
+[16 - Confirmé]
+Question: Quale vincitore della competizione ha una gamma su cinque ottave ?
+A > Sertab Erener *
+B > Sedat Yüce
+C > Ajda Pekkan
+D > Semiha Yanki
+Anecdote: È conosciuta in Europa per aver vinto il concorso Eurovision Song del 2003 con la canzone « Everyway That I Can ».
+
+[17 - Confirmé]
+Question: Quale vincitore ha presentato la competizione l'anno successivo in diretta da Riga ?
+A > Marie N *
+B > Laura Bicane
+C > Kristine Opolais
+D > Laura Rizzotto
+Anecdote: Marija Naumoa creerà la sorpresa con il suo gioco da palcoscenico in cui inizierà con i pantaloni bianchi e finirà in un abito rosso.
+
+[18 - Confirmé]
+Question: Quale estone ha vinto la competizione nel 2001 con il gruppo 2XL ?
+A > Dave Benton *
+B > Tanel Padar
+C > Georg Ots
+D > Ivo Linna
+Anecdote: Dave Benton ha avuto una carriera in musica in Europa, partecipando alla versione tedesca del musical « City Lights ».
+
+[19 - Confirmé]
+Question: Quale duo danese ha vinto il concorso Eurovision nel 2000 ?
+A > Olsen Brothers *
+B > Safri Duo
+C > Junior Senior
+D > Laid Back
+Anecdote: Nel 2005, hanno partecipato nuovamente ai preset danesi ma sono arrivati secondi dietro Jakob Sveistrup.
+
+[20 - Confirmé]
+Question: Sotto quale nome Charlotte Perrelli ha vinto la competizione nel 1999 ?
+A > Charlotte Nilsson *
+B > Jill Johnson
+C > Marie Bergman
+D > Malena Ernman
+Anecdote: Charlotte Nilsson sposò Nicola Ingrosso, quindi, a seguito di una lite di famiglia, la coppia decise di adottare il nome Perrelli.
+
+[21 - Expert]
+Question: Quale vincitore della competizione è stato realizzato per una modifica del sesso ?
+A > Dana International *
+B > Tracey Norman
+C > Chelsea Manning
+D > Leslie Feinberg
+Anecdote: Oltre a essere un successo personale, questa vittoria è un simbolo. Il singolo sarà distribuito in tutta Europa, dove riscuoterà un grande successo.
+
+[22 - Expert]
+Question: In che anno vincono la competizione di Katrina e Waves ?
+A > 1997 *
+B > 2000
+C > 2003
+D > 2006
+Anecdote: La canzone raggiunse il terzo posto nelle classifiche britanniche. Nonostante questo successo, Katrina Leskanich lasciò il gruppo nel 1999.
+
+[23 - Expert]
+Question: Quale duo musicale celtico ha vinto il concorso nel 1995 ?
+A > Secret Garden *
+B > Avalanche
+C > Solefald
+D > Röyksopp
+Anecdote: Rolf Løvland è anche il primo interprete della canzone « You Raise Me Up », successivamente reinterpretata e resa famosa da Josh Groban.
+
+[24 - Expert]
+Question: Quale cantante irlandese rappresentava l'Irlanda due volte nella competizione ?
+A > Niamh Kavanagh *
+B > Rita Connolly
+C > Cathy Davey
+D > Molly Sterling
+Anecdote: Niamh Kavanagh vinse l'Eurovision Song Contest nel 1993 con « In Your Eyes », il singolo più venduto in Irlanda in quell'anno.
+
+[25 - Expert]
+Question: Quale artista veniva spesso introdotto alle qualificazioni irlandesi ?
+A > Linda Martin *
+B > Muriel Day
+C > Nadine Coyle
+D > Janet Devlin
+Anecdote: Nel 2005, la cantante ha partecipato al programma Congratulations, che celebrava i 50 anni dell'Eurovision a Copenaghen, in Danimarca.
+
+[26 - Expert]
+Question: Chi è arrivato ex-aequo al primo posto con la Francia nella competizione del 1991 ?
+A > Carola *
+B > Regina
+C > Victoria
+D > Pandora
+Anecdote: Il regolamento prevede che, in tal caso, il premio venga assegnato al paese che ha ricevuto il punteggio massimo di 12 punti più volte.
+
+[27 - Expert]
+Question: Chi ha vinto Eurovision nel 1992 con il titolo « Insieme » ?
+A > Toto Cutugno *
+B > Umberto Tozzi
+C > Al Bano
+D > Riccardo Fogli
+Anecdote: Toto Cutugno presentò il Concorso l'anno successivo insieme a Gigliola Cinquetti, che, in seguito a questa vittoria, si tenne a Roma.
+
+[28 - Expert]
+Question: Per quale paese Céline Dion ha vinto la competizione nel 1988 ?
+A > Svizzera *
+B > Lussemburgo
+C > Francia
+D > Canada
+Anecdote: Céline Dion ha ottenuto la sua prima fama internazionale vincendo l'Eurovision Song Contest con « Ne partez pas sans moi ».
+
+[29 - Expert]
+Question: Quale giovane belga ha vinto la competizione a soli 13 anni ?
+A > Sandra Kim *
+B > Emly Starr
+C > Barbara Dex
+D > Mélanie Cohl
+Anecdote: Nel 1990, il regolamento dell'Eurovision cambiò per imporre un'età minima di 16 anni. Di conseguenza, resterà la vincitrice più giovane.
+
+[30 - Expert]
+Question: Quale vincitore tedesco ha avuto una breve carriera francese ?
+A > Nicole *
+B > Wanda
+C > Gudrun
+D > Doro
+Anecdote: Nicole Seibert, nata Hohloch il 25 ottobre 1964 a Saarbrücken, è una cantante tedesca conosciuta con il nome d'arte Nicole.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke zanger won de competitie in 2018 voor Israël ?
+A > Netta Barzilai *
+B > Aya Korem
+C > Carmela Cornen
+D > Tamar Giladi
+Anecdote: Een van de kenmerken van Netta Services is het gebruik van Looper, verboden door de wetten van Eurovisie over concurrentie.
+
+[2 - Débutant]
+Question: Welke winnaar van de competitie in 2017 verbrak een historisch record ?
+A > Salvador Sobral *
+B > Rui Bandeira
+C > Armando Gama
+D > Carlos Paiao
+Anecdote: Salvador Sobral bood aldus zijn eerste overwinning in Eurovisie in Portugal sinds de eerste deelname van het land in 1964.
+
+[3 - Débutant]
+Question: Onder welke naam is Susana Jamaladinova beter bekend ?
+A > Jamala *
+B > Gaitana
+C > Alyosha
+D > Ruslana
+Anecdote: Deze Oekraïense zangeres won de Eurovisie -competitie in 2016 met de titel « 1944 », gezongen in het Engels en in de Krim Tatar.
+
+[4 - Débutant]
+Question: Welke Zweedse won met « helden » de competitie in 2015 ?
+A > Mans Zelmerlow *
+B > John Lundvik
+C > Benjamin Ingrosso
+D > Eric Saade
+Anecdote: Mans Zelmerlow, geboren in 1986, is een singer-songwriter, zanger, muzikant, acteur, model, danseres en tv-gastheer.
+
+[5 - Débutant]
+Question: Welke Oostenrijkse drag queen won de Eurovisie -competitie in 2014 ?
+A > Conchita Wurst *
+B > Willam Belli
+C > Bianca Del Rio
+D > Lady Bunny
+Anecdote: Vervolgens zal Conchita over de hele wereld worden aangevraagd, tijdens de Golden Globes, de Life Ball of Wenen of de trots van Amsterdam.
+
+[6 - Débutant]
+Question: Voor welk land Emmelie de Forest heeft ze de competitie in 2013 gewonnen ?
+A > Denmark *
+B > Ukraine
+C > Suède
+D > 
+Anecdote: Begeleid door haar koor en twee leden van de Kopenhagen Drummers -groep won ze de finale met 281 punten.
+
+[7 - Débutant]
+Question: Welke Marokkaans-Swedish heeft in de wedstrijd 2012 opgezwollen ?
+A > Loreen *
+B > Oum
+C > Wallen
+D > Aziza
+Anecdote: Tijdens de finale in Baku behaalde Azerbeidzjan, Loreen, ultra-favoriete concurrentie, de maximale score van 12 punten 18 keer.
+
+[8 - Débutant]
+Question: Hoeveel zangers hebben de competitie in 2011 gewonnen voor Azerbeidzjan ?
+A > Twee *
+B > Drie
+C > Vier
+D > Vijf
+Anecdote: Ell en Nikki is een muzikaal duo dat speciaal is gevormd voor de competitie, samengesteld uit Eldar Qasimov en Nigar Camal.
+
+[9 - Débutant]
+Question: Welke winnaar van Eurovisie is de kleindochter van een ambassadeur ?
+A > Lena *
+B > Manga
+C > Paula
+D > Safura
+Anecdote: Lena wordt winnaar voor Duitsland uitgeroepen in de competitie van 2010 die ze won met het nummer « Satelliet » en 246 punten.
+
+[10 - Débutant]
+Question: Wie vertegenwoordigde Noorwegen bij Eurovisie zowel in 2009 als in 2018 ?
+A > Alexander Rybak *
+B > Wig Wam
+C > Guri Schanke
+D > Carl Espen
+Anecdote: Alexander Rybak won de competitie in 2009 voor Noorwegen in Moskou met zijn lied « Fairytale » dat 387 punten behaalde.
+
+[11 - Confirmé]
+Question: Wie zong voor Rusland met Evgeni Plushenko en Edvin Marton ?
+A > Dima Bilan *
+B > Sergueï Lazarev
+C > Polina Gagarina
+D > Dina Garipova
+Anecdote: In 2012 zal Dima Bilan opnieuw zijn geluk proberen om Rusland te vertegenwoordigen naast Yulia Volkova, maar zonder succes.
+
+[12 - Confirmé]
+Question: Welke Serviër won de competitie in 2007 met een liefdeslied ?
+A > Marija Serifovic *
+B > Lepa Brena
+C > Anica Dobra
+D > Bojana Stamenov
+Anecdote: Mariha, die haar homoseksualiteit nooit heeft verborgen, is ook als een militante lesbienne in een homo- en lesbische beweging.
+
+[13 - Confirmé]
+Question: Welke groep Finse heavy metal heeft de concurrentie in 2006 bekrachtigd ?
+A > Lordi *
+B > Kilpi
+C > Hevein
+D > Tarot
+Anecdote: De groep heeft zijn eigen muzikale genre omdat het een bepaalde esthetiek ontwikkelt in relatie tot het thema van monsters.
+
+[14 - Confirmé]
+Question: Welke Gréco-Suédoise won de competitie in 2005 met « Mijn nummer één » ?
+A > Elena Paparizou *
+B > 
+C > Marianna Zorba
+D > Sophia Vossou
+Anecdote: Zijn eerste groep genaamd Ancient nam in 2001 deel aan de competitie met de titel « Die voor jou » en eindigde als derde.
+
+[15 - Confirmé]
+Question: Welke Oekraïense politicus won de wedstrijd in 2004 ?
+A > Ruslana *
+B > Ani Lorak
+C > Tina Karol
+D > Svetlana Lodoba
+Anecdote: Ruslana is sinds 1995 getrouwd met producent Oleksandr Ksenofontov met wie ze sinds 1993 de Luxen -studio heeft gerund.
+
+[16 - Confirmé]
+Question: Welke winnaar van de competitie heeft een bereik op vijf octaven ?
+A > Sertab Erener *
+B > Sedat Yüce
+C > Ajda Pekkan
+D > Semiha Yanki
+Anecdote: Ze staat in Europa bekend om het winnen van de Eurovisie -songcompetitie van 2003 met het nummer « Everyway That I Can ».
+
+[17 - Confirmé]
+Question: Welke winnaar presenteerde de competitie het volgende jaar live van Riga ?
+A > Marie N *
+B > Laura Bicane
+C > Kristine Opolais
+D > Laura Rizzotto
+Anecdote: Mariha Naumoa zal de verrassing creëren met haar toneelspel waar ze in een witte broekpak begint en in een rode jurk zal eindigen.
+
+[18 - Confirmé]
+Question: Wat Estland won de competitie in 2001 met de 2XL -groep ?
+A > Dave Benton *
+B > Tanel Padar
+C > Georg Ots
+D > Ivo Linna
+Anecdote: Dave Benton had een carrière in muziek in Europa en nam deel aan de Duitse versie van de musical « City Lights ».
+
+[19 - Confirmé]
+Question: Welk Deense duo won de Eurovisie -competitie in 2000 ?
+A > Olsen Brothers *
+B > Safri Duo
+C > Junior Senior
+D > Laid Back
+Anecdote: In 2005 namen ze opnieuw deel aan de Deense presets, maar eindigden tweede achter Jakob SveIstrup.
+
+[20 - Confirmé]
+Question: Onder welke naam won Charlotte Perrelli de competitie in 1999 ?
+A > Charlotte Nilsson *
+B > Jill Johnson
+C > Marie Bergman
+D > Malena Ernman
+Anecdote: Charlotte Nilsson trouwde met Nicola Ingrosso, en vervolgens, na een familie -ruzie, besloot het paar de naam Perrelli te adopteren.
+
+[21 - Expert]
+Question: Welke winnaar van de competitie is gemaakt voor een seksuele aanpassing ?
+A > Dana International *
+B > Tracey Norman
+C > Chelsea Manning
+D > Leslie Feinberg
+Anecdote: Naast een persoonlijk succes is deze overwinning ook een symbool. De single zal in heel Europa worden uitgebracht en veel succes kennen.
+
+[22 - Expert]
+Question: In welk jaar winnen de Katrina en de Waves -groep de competitie ?
+A > 1997 *
+B > 2000
+C > 2003
+D > 2006
+Anecdote: Het lied bereikte de derde plaats in de Britse hitlijsten. Ondanks dit succes verliet Katrina Leskanich de band in 1999.
+
+[23 - Expert]
+Question: Welk Celtic Music Duo won de competitie in 1995 ?
+A > Secret Garden *
+B > Avalanche
+C > Solefald
+D > Röyksopp
+Anecdote: Rolf Løvland is ook de eerste uitvoerder van het lied « You Raise Me Up », later gecoverd en populair gemaakt door Josh Groban.
+
+[24 - Expert]
+Question: Welke Ierse zangeres vertegenwoordigde Ierland twee keer in de competitie ?
+A > Niamh Kavanagh *
+B > Rita Connolly
+C > Cathy Davey
+D > Molly Sterling
+Anecdote: Niamh Kavanagh won in 1993 het Eurovisiesongfestival met « In Your Eyes », het bestverkochte nummer in Ierland dat jaar.
+
+[25 - Expert]
+Question: Welke kunstenaar werd meestal geïntroduceerd aan de Ierse kwalificaties ?
+A > Linda Martin *
+B > Muriel Day
+C > Nadine Coyle
+D > Janet Devlin
+Anecdote: In 2005 nam de zangeres deel aan het programma Congratulations, ter gelegenheid van 50 jaar Eurovisie in Kopenhagen, Denemarken.
+
+[26 - Expert]
+Question: Wie is er in de eerste plaats met Frankrijk aangekomen in de wedstrijd van 1991 ?
+A > Carola *
+B > Regina
+C > Victoria
+D > Pandora
+Anecdote: Volgens het reglement wordt in dat geval de prijs toegekend aan het land dat het vaakst het maximumaantal van 12 punten heeft gekregen.
+
+[27 - Expert]
+Question: Wie won Eurovision in 1992 met de titel « Insieme » ?
+A > Toto Cutugno *
+B > Umberto Tozzi
+C > Al Bano
+D > Riccardo Fogli
+Anecdote: Toto Cutugno presenteerde het Songfestival het jaar daarna samen met Gigliola Cinquetti, dat als gevolg van deze overwinning in Rome plaatsvond.
+
+[28 - Expert]
+Question: Voor welk land won Céline Dion de competitie in 1988 ?
+A > Zwitserland *
+B > Luxemburg
+C > Frankrijk
+D > Canada
+Anecdote: Céline Dion verwierf haar eerste internationale bekendheid door het Eurovisiesongfestival te winnen met « Ne partez pas sans moi ».
+
+[29 - Expert]
+Question: Welke Young Belg won de competitie op slechts 13 jaar oud ?
+A > Sandra Kim *
+B > Emly Starr
+C > Barbara Dex
+D > Mélanie Cohl
+Anecdote: In 1990 werden de regels van het Eurovisiesongfestival gewijzigd om een minimumleeftijd van 16 jaar in te stellen. Daardoor blijft zij de jongste winnares.
+
+[30 - Expert]
+Question: Welke Duitse winnaar heeft een korte Franse pakkende carrière gehad ?
+A >  *
+B > Wanda
+C > Gudrun
+D > Doro
+Anecdote: Nicole Seibert, geboren als Hohloch op 25 oktober 1964 in Saarbrücken, is een Duitse zangeres die bekendstaat onder de artiestennaam Nicole.
+
+* = Bonne réponse

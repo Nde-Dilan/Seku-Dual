@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Stats internet 2018
+** [ En une minute sur le web ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Combien de connexions à Facebook sont réalisées en une minute ?
+A > 973 000 *
+B > 784 000
+C > 596 000
+D > 345 000
+Anecdote: Troisième site web le plus visité au monde, Facebook a franchi en juin 2017 le nombre de 2 milliards d'utilisateurs actifs.
+
+[2 - Débutant]
+Question: Combien de vidéos sont regardées sur YouTube toutes les minutes ?
+A > 4.3 millions *
+B > 3.7 millions
+C > 2.9 millions
+D > 5.1 millions
+Anecdote: Créé par trois anciens employés de PayPal, YouTube fut racheté par Google en octobre 2006 pour 1,65 milliard de dollars.
+
+[3 - Débutant]
+Question: Quel pourcentage de la population mondiale utilisait Internet en 2018 ?
+A > 54 % *
+B > 66 %
+C > 72 %
+D > 83 %
+Anecdote: C'est le 1er janvier 1983 que le nom « Internet », déjà en usage pour désigner l'ensemble d'ARPANET, est devenu officiel.
+
+[4 - Débutant]
+Question: Combien de tweets environ sont envoyés en une minute via le web ?
+A > 481 000 *
+B > 372 000
+C > 285 000
+D > 132 000
+Anecdote: Twitter permet à un utilisateur d'envoyer gratuitement de brefs messages sur internet par messagerie instantanée.
+
+[5 - Débutant]
+Question: Combien d'e-mails, incluant les spams, sont envoyés en une minute ?
+A > 187 millions *
+B > 142 millions
+C > 107 millions
+D > 74 millions
+Anecdote: Pour émettre ou recevoir des e-mails, il faut disposer d'une adresse électronique ainsi que d'un client de messagerie.
+
+[6 - Débutant]
+Question: Combien de requêtes de recherches Google sont effectuées en une minute ?
+A > 3.7 millions *
+B > 2.6 millions
+C > 4.9 millions
+D > 5.2 millions
+Anecdote: Google est une entreprise américaine fondée en 1998 par Larry Page et Sergueï Brin, créateurs du moteur de recherche « Google ».
+
+[7 - Débutant]
+Question: Quel pourcentage des Français avaient accès à Internet en 2018 ?
+A > 88 % *
+B > 78 %
+C > 98 %
+D > 68 %
+Anecdote: C'est l'AFNIC qui est responsable des noms de domaines en .fr (France), .re (île de La Réunion) et .pm (Saint-Pierre-et-Miquelon).
+
+[8 - Débutant]
+Question: Combien d'appels « Skype » sont réalisés en une minute sur le web ?
+A > 176 000 *
+B > 146 000
+C > 116 000
+D > 206 000
+Anecdote: Les appels d'utilisateur à utilisateur sont gratuits, tandis que ceux vers les lignes téléphoniques fixes sont payants.
+
+[9 - Débutant]
+Question: Combien de nouvelles photos sont postées chaque minute sur Instagram ?
+A > 49 400 *
+B > 37 200
+C > 28 600
+D > 17 800
+Anecdote: Instagram fut fondée et lancée par l'Américain Kevin Systrom et le Brésilien Michel Mike Krieger en octobre 2010.
+
+[10 - Débutant]
+Question: À quel pourcentage le moteur de recherche de Google est-il mondialement utilisé ?
+A > 90 % *
+B > 80 %
+C > 70 %
+D > 60 %
+Anecdote: Le nom Google vient du mot Gogol, nom donné au nombre 10 exposant 100, évoquant la grande quantité de données.
+
+[11 - Confirmé]
+Question: Combien d'heures de vidéos Netflix sont vues sur le web en une minute ?
+A > 266 000 *
+B > 133 000
+C > 399 000
+D > 488 000
+Anecdote: La société fut introduite en bourse le 22 mai 2002, pour la vente de 5 500 000 actions ordinaires au prix de 15 $ par action.
+
+[12 - Confirmé]
+Question: Combien d'applications Android et iOS sont téléchargées sur une minute ?
+A > 375 000 *
+B > 285 000
+C > 174 000
+D > 443 000
+Anecdote: En 2015, Android était le système d'exploitation mobile le plus utilisé dans le monde avec plus de 80 % de parts de marché.
+
+[13 - Confirmé]
+Question: Combien de messages sont envoyés chaque minute sur WhatsApp ?
+A > 38 millions *
+B > 27 millions
+C > 14 millions
+D > 49 millions
+Anecdote: L'entreprise fondée en 2009 par Jan Koum et Brian Acton, anciens ingénieurs de Yahoo!, a pour but de remplacer le SMS.
+
+[14 - Confirmé]
+Question: Combien de nouveaux comptes sont créés chaque minute sur LinkedIn ?
+A > 120 *
+B > 240
+C > 360
+D > 480
+Anecdote: Le 13 juin 2016, Microsoft a racheté le réseau social pour un montant de 26,2 milliards de dollars, soit 23,3 milliards d'euros.
+
+[15 - Confirmé]
+Question: Quel pourcentage de la population mondiale est inscrite sur les réseaux sociaux ?
+A > 44 % *
+B > 55 %
+C > 66 %
+D > 77 %
+Anecdote: Ces applications sont pointées du doigt du fait de l'exploitation commerciale de données personnelles et de l'impact psychologique.
+
+[16 - Confirmé]
+Question: Combien de voyages Uber sont validés chaque minute sur internet ?
+A > 1 400 *
+B > 2 800
+C > 3 500
+D > 4 300
+Anecdote: Engagée dans un développement rapide, la société Uber a vu son activité interdite dans plusieurs villes ou pays du monde.
+
+[17 - Confirmé]
+Question: Combien de colis sont envoyés chaque minute par Amazon depuis les commandes web ?
+A > 1 111 *
+B > 2 222
+C > 3 333
+D > 4 444
+Anecdote: La spécialité initiale d'Amazon était la vente de livres, mais elle s'est diversifiée vers la vente d'autres produits et services.
+
+[18 - Confirmé]
+Question: Quel pourcentage d'utilisation le navigateur Chrome occupe-t-il en 2018 ?
+A > 60 % *
+B > 50 %
+C > 70 %
+D > 80 %
+Anecdote: Il fut annoncé le 1er septembre 2008 dans une bande dessinée de Scott McCloud, la veille de la sortie de la première version beta.
+
+[19 - Confirmé]
+Question: Combien de swipes de rencontre sont lancés sur Tinder à chaque minute ?
+A > 1 100 000 *
+B > 800 000
+C > 650 000
+D > 430 000
+Anecdote: Le 19 novembre 2015, Match Group qui possède Tinder a annoncé son entrée en bourse avec une action cotée à 12 dollars.
+
+[20 - Confirmé]
+Question: Combien de Snapchat sont créés sur Internet en une minute seulement ?
+A > 2.4 millions *
+B > 1.8 million
+C > 3.2 millions
+D > 4.6 millions
+Anecdote: La particularité de cette application est l'existence d'une limite de temps de visualisation du média envoyé à ses destinataires.
+
+[21 - Expert]
+Question: Combien de messages texte sont envoyés via le web en une minute ?
+A > 18 millions *
+B > 24 millions
+C > 7 millions
+D > 32 millions
+Anecdote: Aujourd'hui, le SMS est disponible dans le monde entier sur de multiples réseaux, y compris sur les réseaux mobiles 3G et 4G.
+
+[22 - Expert]
+Question: Combien de défilements vers le bas sont effectués sur Instagram en une minute ?
+A > 174 000 *
+B > 265 000
+C > 332 000
+D > 487 000
+Anecdote: Instagram revendique plus d'un milliard d'utilisateurs à travers le monde, dont 75 % d'utilisateurs en dehors des États-Unis.
+
+[23 - Expert]
+Question: Combien de dollars sont dépensés en achat en ligne en une minute ?
+A > 863 000 *
+B > 694 000
+C > 476 000
+D > 235 000
+Anecdote: Dans le cadre du commerce inter-entreprises, on utilise des réseaux de type Échange de données informatisé (EDI).
+
+[24 - Expert]
+Question: Combien de vues sont faites sur Twitch en une minute seulement ?
+A > 936 000 *
+B > 722 000
+C > 587 000
+D > 399 000
+Anecdote: Le site a été créé afin d'avoir un site dédié à la branche jeux vidéo de Justin.tv, qui était la partie la plus populaire du service.
+
+[25 - Expert]
+Question: Combien d'images sont envoyées via Messenger en une minute ?
+A > 25 000 *
+B > 18 000
+C > 37 000
+D > 41 000
+Anecdote: Depuis 2015, les applications mobile de Facebook redirigent la messagerie sur l'application Facebook Messenger.
+
+[26 - Expert]
+Question: Quel pourcentage des Français utilisent un smartphone pour aller sur le web ?
+A > 71 % *
+B > 51 %
+C > 91 %
+D > 31 %
+Anecdote: La saisie des données se fait le plus souvent par le biais d'un écran tactile ou, plus rarement, d'un clavier ou d'un stylet.
+
+[27 - Expert]
+Question: Combien de nouveaux Bitcoin sont générés numériquement chaque minute ?
+A > 1.25 *
+B > 2.50
+C > 3.75
+D > 5.00
+Anecdote: En tant que moyen de paiement, le bitcoin est accepté par un nombre croissant de commerçants, incités par des frais réduits.
+
+[28 - Expert]
+Question: Combien Reddit reçoit-il de nouveaux commentaires chaque minute sur son site ?
+A > 1 950 *
+B > 2 720
+C > 3 640
+D > 4 890
+Anecdote: Une particularité de Reddit est que son modèle d'interactions sociales en ligne semble particulièrement addictif et chronophage.
+
+[29 - Expert]
+Question: Combien de posts sont publiés sur Tumblr en une minute sur internet ?
+A > 79 750 *
+B > 57 750
+C > 42 750
+D > 96 750
+Anecdote: En mai 2013, Yahoo! a racheté Tumblr à l'entrepreneur américain David Karp pour 1,1 milliard de dollars américains.
+
+[30 - Expert]
+Question: Combien d'images .GIF le site « Giphy » propose-t-il chaque minute aux internautes ?
+A > 1 389 000 *
+B > 1 187 000
+C > 932 000
+D > 748 000
+Anecdote: En mars 2018, Instagram et Snapchat ont temporairement suspendu leur accès à Giphy à cause d'un gif raciste.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: How many Facebook connections are made in a minute ?
+A > 973,000 *
+B > 784,000
+C > 596,000
+D > 345,000
+Anecdote: The third most visited website in the world, Facebook crossed the number of 2 billion active users in June 2017.
+
+[2 - Débutant]
+Question: How many videos are watched on YouTube every minute ?
+A > 4.3 million *
+B > 3.7 million
+C > 2.9 million
+D > 5.1 million
+Anecdote: Created by three former Paypal employees, YouTube was bought by Google in October 2006 for $ 1.65 billion.
+
+[3 - Débutant]
+Question: What percentage of the world's population uses the internet in 2018 ?
+A > 54% *
+B > 66%
+C > 72%
+D > 83%
+Anecdote: It was on January 1, 1983 that the Internet name, already in use to designate the whole ARPANET, became official.
+
+[4 - Débutant]
+Question: Approximately how many tweets are sent in a minute via the web ?
+A > 481,000 *
+B > 372,000
+C > 285,000
+D > 132,000
+Anecdote: Twitter allows a user to send short messages over the Internet by instant messaging for free.
+
+[5 - Débutant]
+Question: How many emails, including spam, are sent in a minute ?
+A > 187 million *
+B > 142 million
+C > 107 million
+D > 74 million
+Anecdote: To send or receive e-mails, you must have an e-mail address as well as an e-mail client.
+
+[6 - Débutant]
+Question: How many Google search queries are made in a minute ?
+A > 3.7 million *
+B > 2.6 million
+C > 4.9 million
+D > 5.2 million
+Anecdote: Google is an American company founded in 1998 by Larry Page and Sergueï Brin, creators of the « Google » search engine.
+
+[7 - Débutant]
+Question: What percentage of French people have access to the Internet in 2018 ?
+A > 88% *
+B > 78%
+C > 98%
+D > 68%
+Anecdote: AFNIC is responsible for domain names in .
+
+[8 - Débutant]
+Question: How many « Skype » calls are made in one minute on the web ?
+A > 176,000 *
+B > 146,000
+C > 116,000
+D > 206,000
+Anecdote: User-to-user calls are free, while calls to landlines are chargeable.
+
+[9 - Débutant]
+Question: How many new photos are posted on Instagram every minute ?
+A > 49,400 *
+B > 37,200
+C > 28,600
+D > 17,800
+Anecdote: Instagram was founded and launched by American Kevin Systrom and Brazilian Michel Mike Krieger in October 2010.
+
+[10 - Débutant]
+Question: What percentage of Google's search engine is used globally ?
+A > 90% *
+B > 80%
+C > 70%
+D > 60%
+Anecdote: The name Google comes from the word Gogol, name given to the number 10 exponent 100, evoking the large amount of data.
+
+[11 - Confirmé]
+Question: How many hours of Netflix video are viewed on the web in one minute ?
+A > 266,000 *
+B > 133,000
+C > 399,000
+D > 488,000
+Anecdote: The company went public on May 22, 2002, for the sale of 5,500,000 common shares at a price of $ 15 per share.
+
+[12 - Confirmé]
+Question: How many Android and iOS apps are downloaded in a minute ?
+A > 375,000 *
+B > 285,000
+C > 174,000
+D > 443,000
+Anecdote: In 2015, Android was the most widely used mobile operating system in the world with over 80% market share.
+
+[13 - Confirmé]
+Question: How many messages are sent every minute on WhatsApp ?
+A > 38 million *
+B > 27 million
+C > 14 million
+D > 49 million
+Anecdote: The company founded in 2009 by Jan Koum and Brian Acton, former engineers at Yahoo !, aims to replace SMS.
+
+[14 - Confirmé]
+Question: How many new accounts are created every minute on LinkedIn ?
+A > 120 *
+B > 240
+C > 360
+D > 480
+Anecdote: On June 13, 2016, Microsoft bought the social network for $ 26.2 billion, or 23.3 billion euros.
+
+[15 - Confirmé]
+Question: What percentage of the world's population is registered on social networks ?
+A > 44% *
+B > 55%
+C > 66%
+D > 77%
+Anecdote: These applications are singled out for the commercial exploitation of personal data and the psychological impact.
+
+[16 - Confirmé]
+Question: How many Uber trips are validated every minute on the internet ?
+A > 1,400 *
+B > 2,800
+C > 3,500
+D > 4,300
+Anecdote: Engaged in rapid development, the Uber company has seen its activity banned in several cities and countries around the world.
+
+[17 - Confirmé]
+Question: How many packages are sent per minute by Amazon from web orders ?
+A > 1,111 *
+B > 2 222
+C > 3,333
+D > 4,444
+Anecdote: Amazon's original specialty was selling books, but it branched out into selling other products and services.
+
+[18 - Confirmé]
+Question: What percentage of use does the Chrome browser occupy in 2018 ?
+A > 60% *
+B > 50%
+C > 70%
+D > 80%
+Anecdote: It was announced on September 1, 2008 in a Scott McCloud comic, the day before the first beta version was released.
+
+[19 - Confirmé]
+Question: How many dating swipes are launched on Tinder every minute ?
+A > 1,100,000 *
+B > 800,000
+C > 650,000
+D > 430,000
+Anecdote: On November 19, 2015, Match Group, which owns Tinder, announced its IPO with one share listed at $ 12.
+
+[20 - Confirmé]
+Question: How many Snapchat are created on the internet in just one minute ?
+A > 2.4 million *
+B > 1.8 million
+C > 3.2 million
+D > 4.6 million
+Anecdote: The particularity of this application is the existence of a time limit for viewing the media sent to its recipients.
+
+[21 - Expert]
+Question: How many text messages are sent over the web in a minute ?
+A > 18 million *
+B > 24 million
+C > 7 million
+D > 32 million
+Anecdote: Today, SMS is available worldwide on multiple networks, including 3G and 4G mobile networks.
+
+[22 - Expert]
+Question: How many scrolls down are done on Instagram in a minute ?
+A > 174,000 *
+B > 265,000
+C > 332,000
+D > 487,000
+Anecdote: Instagram claims more than a billion users worldwide, with 75% of them outside the United States.
+
+[23 - Expert]
+Question: How many dollars are spent buying online in a minute ?
+A > 863,000 *
+B > 694,000
+C > 476,000
+D > 235,000
+Anecdote: In the context of business-to-business commerce, electronic data interchange (EDI) type networks are used.
+
+[24 - Expert]
+Question: How many views are taken on Twitch in just one minute ?
+A > 936,000 *
+B > 722,000
+C > 587,000
+D > 399,000
+Anecdote: The site was created to have a site dedicated to the Video Games branch of Justin.tv, which was the most popular part of the service.
+
+[25 - Expert]
+Question: How many images are sent via Messenger in a minute ?
+A > 25,000 *
+B > 18,000
+C > 37,000
+D > 41,000
+Anecdote: Since 2015, Facebook's mobile applications have redirected messaging to the Facebook Messenger application.
+
+[26 - Expert]
+Question: What percentage of French people use a smartphone to go on the web ?
+A > 71% *
+B > 51%
+C > 91%
+D > 31%
+Anecdote: Data entry is most often done through a touch screen or, more rarely, a keyboard or stylus.
+
+[27 - Expert]
+Question: How many new Bitcoin are digitally generated every minute ?
+A > 1.25 *
+B > 2.50
+C > 3.75
+D > 5.00
+Anecdote: As a means of payment, bitcoin is accepted by a growing number of traders, prompted by reduced fees.
+
+[28 - Expert]
+Question: How many new comments does Reddit get on its site every minute ?
+A > 1,950 *
+B > 2,720
+C > 3,640
+D > 4,890
+Anecdote: A special thing about Reddit is that its model of online social interactions seems particularly addicting and time consuming.
+
+[29 - Expert]
+Question: How many posts are published on Tumblr in a minute on the internet ?
+A > 79,750 *
+B > 57,750
+C > 42,750
+D > 96,750
+Anecdote: In May 2013, Yahoo! bought Tumblr from American entrepreneur David Karp for US $ 1.1 billion.
+
+[30 - Expert]
+Question: How many .GIF images does the « Giphy » site offer Internet users every minute ?
+A > 1,389,000 *
+B > 1,187,000
+C > 932,000
+D > 748,000
+Anecdote: In March 2018, Instagram and Snapchat temporarily suspended their access to Giphy due to a racist gif.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wie viele Facebook-Verbindungen werden in einer Minute hergestellt ?
+A > 973.000 *
+B > 784.000
+C > 596.000
+D > 345.000
+Anecdote: Facebook, die dritthäufigste Website der Welt, hat im Juni 2017 die Zahl von 2 Milliarden aktiven Nutzern überschritten.
+
+[2 - Débutant]
+Question: Wie viele Videos werden pro Minute auf YouTube angesehen ?
+A > 4,3 Millionen *
+B > 3,7 Millionen
+C > 2,9 Millionen
+D > 5,1 Millionen
+Anecdote: YouTube wurde von drei ehemaligen PayPal-Mitarbeitern gegründet und im Oktober 2006 von Google für 1,65 Milliarden US-Dollar übernommen.
+
+[3 - Débutant]
+Question: Wie viel Prozent der Weltbevölkerung nutzt 2018 das Internet ?
+A > 54% *
+B > 66%
+C > 72%
+D > 83%
+Anecdote: Es war der 1. Januar 1983, dass der bereits im Set von Arpanet-Set benutzte Internetname offiziell wurde.
+
+[4 - Débutant]
+Question: Wie viele Tweets werden ungefähr in einer Minute über das Internet gesendet ?
+A > 481.000 *
+B > 372.000
+C > 285.000
+D > 132.000
+Anecdote: Mit Twitter kann ein Benutzer Kurznachrichten kostenlos über das Internet per Instant Messaging senden.
+
+[5 - Débutant]
+Question: Wie viele E-Mails, einschließlich Spam, werden pro Minute gesendet ?
+A > 187 Millionen *
+B > 142 Millionen
+C > 107 Millionen
+D > 74 Millionen
+Anecdote: Um E-Mails senden oder empfangen zu können, müssen Sie eine E-Mail-Adresse sowie einen E-Mail-Client haben.
+
+[6 - Débutant]
+Question: Wie viele Google-Suchanfragen werden pro Minute gestellt ?
+A > 3,7 Millionen *
+B > 2,6 Millionen
+C > 4,9 Millionen
+D > 5,2 Millionen
+Anecdote: Google ist ein amerikanisches Unternehmen, das 1998 von Larry Page und Sergueï Brin, den Entwicklern der Suchmaschine « Google », gegründet wurde.
+
+[7 - Débutant]
+Question: Wie viel Prozent der Franzosen haben 2018 Zugang zum Internet ?
+A > 88% *
+B > 78%
+C > 98%
+D > 68%
+Anecdote: AFNIC ist verantwortlich für Domainnamen in .
+
+[8 - Débutant]
+Question: Wie viele « Skype » -Anrufe werden in einer Minute im Web getätigt ?
+A > 176.000 *
+B > 146.000
+C > 116.000
+D > 206.000
+Anecdote: Benutzer-zu-Benutzer-Anrufe sind kostenlos, während Anrufe ins Festnetz kostenpflichtig sind.
+
+[9 - Débutant]
+Question: Wie viele neue Fotos werden pro Minute auf Instagram gepostet ?
+A > 49.400 *
+B > 37.200
+C > 28.600
+D > 17.800
+Anecdote: Instagram wurde im Oktober 2010 von dem Amerikaner Kevin Systrom und dem Brasilianer Michel Mike Krieger gegründet und ins Leben gerufen.
+
+[10 - Débutant]
+Question: Wie viel Prozent der Google-Suchmaschine wird weltweit verwendet ?
+A > 90% *
+B > 80%
+C > 70%
+D > 60%
+Anecdote: Der Name Google stammt von dem Wort Gogol, dem Namen des Exponenten 100 mit der Nummer 10, der an die große Datenmenge erinnert.
+
+[11 - Confirmé]
+Question: Wie viele Stunden Netflix-Video werden in einer Minute im Web angezeigt ?
+A > 266.000 *
+B > 133.000
+C > 399.000
+D > 488.000
+Anecdote: Das Unternehmen ging am 22. Mai 2002 an die Börse und verkaufte 5.500.000 Stammaktien zu einem Preis von 15 USD je Aktie.
+
+[12 - Confirmé]
+Question: Wie viele Android- und iOS-Apps werden pro Minute heruntergeladen ?
+A > 375.000 *
+B > 285.000
+C > 174.000
+D > 443.000
+Anecdote: Im Jahr 2015 war Android mit einem Marktanteil von über 80% das weltweit am häufigsten verwendete mobile Betriebssystem.
+
+[13 - Confirmé]
+Question: Wie viele Nachrichten werden pro Minute auf WhatsApp gesendet ?
+A > 38 Millionen *
+B > 27 Millionen
+C > 14 Millionen
+D > 49 Millionen
+Anecdote: Das 2009 von Jan Koum und Brian Acton, ehemalige Ingenieure bei Yahoo!, gegründete Unternehmen will SMS ersetzen.
+
+[14 - Confirmé]
+Question: Wie viele neue Konten werden pro Minute auf LinkedIn erstellt ?
+A > 120 *
+B > 240
+C > 360
+D > 480
+Anecdote: Am 13. Juni 2016 kaufte Microsoft das soziale Netzwerk für 26,2 Milliarden US-Dollar oder 23,3 Milliarden Euro.
+
+[15 - Confirmé]
+Question: Wie viel Prozent der Weltbevölkerung sind in sozialen Netzwerken registriert ?
+A > 44% *
+B > 55%
+C > 66%
+D > 77%
+Anecdote: Diese Anwendungen sind für die kommerzielle Nutzung personenbezogener Daten und die psychologischen Auswirkungen bestimmt.
+
+[16 - Confirmé]
+Question: Wie viele Uber-Reisen werden pro Minute im Internet validiert ?
+A > 1.400 *
+B > 2.800
+C > 3.500
+D > 4.300
+Anecdote: Das Unternehmen Uber, das sich rasant weiterentwickelt, hat seine Aktivitäten in mehreren Städten und Ländern auf der ganzen Welt verboten.
+
+[17 - Confirmé]
+Question: Wie viele Pakete werden pro Minute von Amazon aus Webbestellungen verschickt ?
+A > 1.111 *
+B > 2 222
+C > 3,333
+D > 4,444
+Anecdote: Die ursprüngliche Spezialität von Amazon war der Verkauf von Büchern, aber der Verkauf anderer Produkte und Dienstleistungen.
+
+[18 - Confirmé]
+Question: Wie viel Prozent der Nutzung belegt der Chrome-Browser im Jahr 2018 ?
+A > 60% *
+B > 50%
+C > 70%
+D > 80%
+Anecdote: Es wurde am 1. September 2008 in einem Scott McCloud-Comic angekündigt, einen Tag bevor die erste Beta-Version veröffentlicht wurde.
+
+[19 - Confirmé]
+Question: Wie viele Dating-Swipes werden pro Minute auf Tinder gestartet ?
+A > 1.100.000 *
+B > 800.000
+C > 650.000
+D > 430.000
+Anecdote: Am 19. November 2015 gab die Match Group, der Tinder gehört, ihren Börsengang mit einer Aktie bekannt, die bei 12 USD notiert ist.
+
+[20 - Confirmé]
+Question: Wie viele Snapchat werden in nur einer Minute im Internet erstellt ?
+A > 2,4 Millionen *
+B > 1,8 Millionen
+C > 3,2 Millionen
+D > 4,6 Millionen
+Anecdote: Die Besonderheit dieser Anwendung ist das Bestehen einer Frist für die Anzeige der an ihre Empfänger gesendeten Medien.
+
+[21 - Expert]
+Question: Wie viele Textnachrichten werden pro Minute über das Internet gesendet ?
+A > 18 Millionen *
+B > 24 Millionen
+C > 7 Millionen
+D > 32 Millionen
+Anecdote: Heute ist SMS weltweit in mehreren Netzen verfügbar, einschließlich 3G- und 4G-Mobilfunknetzen.
+
+[22 - Expert]
+Question: Wie viele Schriftrollen werden in einer Minute auf Instagram ausgeführt ?
+A > 174.000 *
+B > 265.000
+C > 332.000
+D > 487.000
+Anecdote: Instagram behauptet mehr als eine Milliarde Nutzer weltweit, 75% davon außerhalb der USA.
+
+[23 - Expert]
+Question: Wie viele Dollar werden in einer Minute für den Online-Kauf ausgegeben ?
+A > 863.000 *
+B > 694.000
+C > 476.000
+D > 235.000
+Anecdote: Im Rahmen des Business-to-Business-Handels werden EDI-Netzwerke (Electronic Data Interchange) verwendet.
+
+[24 - Expert]
+Question: Wie viele Ansichten werden in nur einer Minute auf Twitch aufgenommen ?
+A > 936.000 *
+B > 722.000
+C > 587.000
+D > 399.000
+Anecdote: Der Standort wurde erstellt, um eine Website der Videospiele der Videospiele von Justin.tv zu haben, die der beliebteste Teil des Dienstes war.
+
+[25 - Expert]
+Question: Wie viele Bilder werden pro Minute über Messenger gesendet ?
+A > 25.000 *
+B > 18.000
+C > 37.000
+D > 41.000
+Anecdote: Seit 2015 leiten die mobilen Anwendungen von Facebook Nachrichten an die Facebook Messenger-Anwendung weiter.
+
+[26 - Expert]
+Question: Wie viel Prozent der Franzosen nutzen ein Smartphone, um ins Internet zu gehen ?
+A > 71% *
+B > 51%
+C > 91%
+D > 31%
+Anecdote: Die Dateneingabe erfolgt meist über einen Touchscreen oder seltener über eine Tastatur oder einen Stift.
+
+[27 - Expert]
+Question: Wie viele neue Bitcoin werden pro Minute digital generiert ?
+A > 1,25 *
+B > 2,50
+C > 3,75
+D > 5,00
+Anecdote: Als Zahlungsmittel wird Bitcoin von einer wachsenden Anzahl von Händlern akzeptiert, was auf reduzierte Gebühren zurückzuführen ist.
+
+[28 - Expert]
+Question: Wie viele neue Kommentare erhält Reddit pro Minute auf seiner Website ?
+A > 1.950 *
+B > 2.720
+C > 3,640
+D > 4.890
+Anecdote: Das Besondere an Reddit ist, dass sein Modell der sozialen Online-Interaktion besonders süchtig und zeitaufwändig erscheint.
+
+[29 - Expert]
+Question: Wie viele Beiträge werden in einer Minute auf Tumblr im Internet veröffentlicht ?
+A > 79.750 *
+B > 57.750
+C > 42.750
+D > 96.750
+Anecdote: Im Mai 2013 hat Yahoo! kaufte Tumblr vom amerikanischen Unternehmer David Karp für 1,1 Milliarden US-Dollar.
+
+[30 - Expert]
+Question: Wie viele .GIF-Bilder bietet die Website « Giphy » Internetnutzern pro Minute ?
+A > 1.389.000 *
+B > 1.187.000
+C > 932.000
+D > 748.000
+Anecdote: Im März 2018 haben Instagram und Snapchat ihren Zugang zu Giphy aufgrund eines rassistischen Gifs vorübergehend gesperrt.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Cuántas conexiones de Facebook se realizan en un minuto ?
+A > 973,000 *
+B > 784,000
+C > 596,000
+D > 345,000
+Anecdote: El tercer sitio web más visitado del mundo, Facebook superó la cifra de 2 mil millones de usuarios activos en junio de 2017.
+
+[2 - Débutant]
+Question: ¿Cuántos videos se miran en YouTube por minuto ?
+A > 4,3 millones *
+B > 3,7 millones
+C > 2,9 millones
+D > 5,1 millones
+Anecdote: YouTube, creado por tres ex empleados de PayPal, fue adquirido por Google en octubre de 2006 por $ 1,650 millones.
+
+[3 - Débutant]
+Question: ¿Qué porcentaje de la población mundial utiliza Internet en 2018 ?
+A > 54% *
+B > 66%
+C > 72%
+D > 83%
+Anecdote: Fue el 1 de enero de 1983 cuando se oficializó el nombre de Internet, ya en uso para designar a todo ARPANET.
+
+[4 - Débutant]
+Question: ¿Aproximadamente cuántos tweets se envían en un minuto a través de la web ?
+A > 481,000 *
+B > 372,000
+C > 285,000
+D > 132,000
+Anecdote: Twitter permite a un usuario enviar mensajes cortos a través de Internet mediante mensajería instantánea de forma gratuita.
+
+[5 - Débutant]
+Question: ¿Cuántos correos electrónicos, incluido el spam, se envían en un minuto ?
+A > 187 millones *
+B > 142 millones
+C > 107 millones
+D > 74 millones
+Anecdote: Para enviar o recibir correos electrónicos, debe tener una dirección de correo electrónico y un cliente de correo electrónico.
+
+[6 - Débutant]
+Question: ¿Cuántas consultas de búsqueda de Google se realizan en un minuto ?
+A > 3,7 millones *
+B > 2,6 millones
+C > 4,9 millones
+D > 5,2 millones
+Anecdote: Google es una empresa estadounidense fundada en 1998 por Larry Page y Sergueï Brin, creadores del motor de búsqueda « Google ».
+
+[7 - Débutant]
+Question: ¿Qué porcentaje de franceses tiene acceso a Internet en 2018 ?
+A > 88% *
+B > 78%
+C > 98%
+D > 68%
+Anecdote: AFNIC es responsable de los nombres de dominio en .
+
+[8 - Débutant]
+Question: ¿Cuántas llamadas de « Skype » se realizan en un minuto en la web ?
+A > 176.000 *
+B > 146,000
+C > 116,000
+D > 206,000
+Anecdote: Las llamadas de usuario a usuario son gratuitas, mientras que las llamadas a teléfonos fijos son de pago.
+
+[9 - Débutant]
+Question: ¿Cuántas fotos nuevas se publican en Instagram cada minuto ?
+A > 49,400 *
+B > 37,200
+C > 28,600
+D > 17,800
+Anecdote: Instagram fue fundada y lanzada por el estadounidense Kevin Systrom y el brasileño Michel Mike Krieger en octubre de 2010.
+
+[10 - Débutant]
+Question: ¿Qué porcentaje del motor de búsqueda de Google se utiliza a nivel mundial ?
+A > 90% *
+B > 80%
+C > 70%
+D > 60%
+Anecdote: El nombre Google proviene de la palabra Gogol, nombre que se le da al exponente número 10 100, evocando la gran cantidad de datos.
+
+[11 - Confirmé]
+Question: ¿Cuántas horas de video de Netflix se ven en la web en un minuto ?
+A > 266,000 *
+B > 133,000
+C > 399,000
+D > 488,000
+Anecdote: La compañía salió a bolsa el 22 de mayo de 2002 por la venta de 5.500.000 acciones ordinarias a un precio de $ 15 por acción.
+
+[12 - Confirmé]
+Question: ¿Cuántas aplicaciones de Android e iOS se descargan en un minuto ?
+A > 375,000 *
+B > 285,000
+C > 174.000
+D > 443,000
+Anecdote: En 2015, Android fue el sistema operativo móvil más utilizado en el mundo con más del 80% de participación de mercado.
+
+[13 - Confirmé]
+Question: ¿Cuántos mensajes se envían cada minuto en WhatsApp ?
+A > 38 millones *
+B > 27 millones
+C > 14 millones
+D > 49 millones
+Anecdote: La empresa fundada en 2009 por Jan Koum y Brian Acton, ex ingenieros de Yahoo !, tiene como objetivo reemplazar los SMS.
+
+[14 - Confirmé]
+Question: ¿Cuántas cuentas nuevas se crean cada minuto en LinkedIn ?
+A > 120 *
+B > 240
+C > 360
+D > 480
+Anecdote: El 13 de junio de 2016, Microsoft compró la red social por $ 26,2 mil millones, o 23,3 mil millones de euros.
+
+[15 - Confirmé]
+Question: ¿Qué porcentaje de la población mundial está registrada en las redes sociales ?
+A > 44% *
+B > 55%
+C > 66%
+D > 77%
+Anecdote: Estas aplicaciones se destacan por la explotación comercial de datos personales y el impacto psicológico.
+
+[16 - Confirmé]
+Question: ¿Cuántos viajes Uber se validan cada minuto en Internet ?
+A > 1.400 *
+B > 2,800
+C > 3,500
+D > 4,300
+Anecdote: Comprometida con un rápido desarrollo, la compañía Uber ha visto prohibida su actividad en varias ciudades y países de todo el mundo.
+
+[17 - Confirmé]
+Question: ¿Cuántos paquetes envía Amazon por minuto desde pedidos web ?
+A > 1,111 *
+B > 2 222
+C > 3,333
+D > 4.444
+Anecdote: La especialidad original de Amazon era vender libros, pero se diversificó para vender otros productos y servicios.
+
+[18 - Confirmé]
+Question: ¿Qué porcentaje de uso ocupa el navegador Chrome en 2018 ?
+A > 60% *
+B > 50%
+C > 70%
+D > 80%
+Anecdote: Se anunció el 1 de septiembre de 2008 en un cómic de Scott McCloud, el día antes de que se lanzara la primera versión beta.
+
+[19 - Confirmé]
+Question: ¿Cuántos deslizamientos de citas se lanzan en Tinder cada minuto ?
+A > 1,100,000 *
+B > 800,000
+C > 650,000
+D > 430,000
+Anecdote: El 19 de noviembre de 2015, Match Group, propietario de Tinder, anunció su oferta pública inicial con una acción listada a $ 12.
+
+[20 - Confirmé]
+Question: ¿Cuántos Snapchat se crean en Internet en solo un minuto ?
+A > 2,4 millones *
+B > 1,8 millones
+C > 3,2 millones
+D > 4,6 millones
+Anecdote: La particularidad de esta aplicación es la existencia de un límite de tiempo para la visualización de los medios enviados a sus destinatarios.
+
+[21 - Expert]
+Question: ¿Cuántos mensajes de texto se envían a través de la web en un minuto ?
+A > 18 millones *
+B > 24 millones
+C > 7 millones
+D > 32 millones
+Anecdote: Hoy en día, los SMS están disponibles en todo el mundo en múltiples redes, incluidas las redes móviles 3G y 4G.
+
+[22 - Expert]
+Question: ¿Cuántos desplazamientos hacia abajo se realizan en Instagram en un minuto ?
+A > 174.000 *
+B > 265,000
+C > 332,000
+D > 487,000
+Anecdote: Instagram cuenta con más de mil millones de usuarios en todo el mundo, el 75% de ellos fuera de los Estados Unidos.
+
+[23 - Expert]
+Question: ¿Cuántos dólares se gastan comprando online en un minuto ?
+A > 863,000 *
+B > 694,000
+C > 476,000
+D > 235,000
+Anecdote: En el contexto del comercio de empresa a empresa, se utilizan redes del tipo de intercambio electrónico de datos (EDI).
+
+[24 - Expert]
+Question: ¿Cuántas vistas se obtienen en Twitch en solo un minuto ?
+A > 936,000 *
+B > 722,000
+C > 587,000
+D > 399,000
+Anecdote: El sitio fue creado para tener un sitio dedicado a la sucursal de los videojuegos de Justin.TV, que fue la parte más popular del servicio.
+
+[25 - Expert]
+Question: ¿Cuántas imágenes se envían a través de Messenger en un minuto ?
+A > 25,000 *
+B > 18.000
+C > 37,000
+D > 41,000
+Anecdote: Desde 2015, las aplicaciones móviles de Facebook han redirigido los mensajes a la aplicación Facebook Messenger.
+
+[26 - Expert]
+Question: ¿Qué porcentaje de franceses utiliza un teléfono inteligente para conectarse a la web ?
+A > 71% *
+B > 51%
+C > 91%
+D > 31%
+Anecdote: La entrada de datos se realiza con mayor frecuencia a través de una pantalla táctil o, más raramente, un teclado o un lápiz.
+
+[27 - Expert]
+Question: ¿Cuántos Bitcoin nuevos se generan digitalmente cada minuto ?
+A > 1,25 *
+B > 2,50
+C > 3,75
+D > 5,00
+Anecdote: Como medio de pago, bitcoin es aceptado por un número creciente de comerciantes, impulsado por tarifas reducidas.
+
+[28 - Expert]
+Question: ¿Cuántos comentarios nuevos recibe Reddit en su sitio cada minuto ?
+A > 1,950 *
+B > 2,720
+C > 3,640
+D > 4.890
+Anecdote: Algo especial de Reddit es que su modelo de interacciones sociales en línea parece particularmente adictivo y requiere mucho tiempo.
+
+[29 - Expert]
+Question: ¿Cuántas publicaciones se publican en Tumblr en un minuto en Internet ?
+A > 79,750 *
+B > 57,750
+C > 42,750
+D > 96,750
+Anecdote: En mayo de 2013, Yahoo! compró Tumblr al empresario estadounidense David Karp por 1.100 millones de dólares.
+
+[30 - Expert]
+Question: ¿Cuántas imágenes .GIF ofrece el sitio « Giphy » a los usuarios de Internet por minuto ?
+A > 1,389,000 *
+B > 1,187,000
+C > 932,000
+D > 748,000
+Anecdote: En marzo de 2018, Instagram y Snapchat suspendieron temporalmente su acceso a Giphy debido a un gif racista.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quante connessioni Facebook vengono effettuate in un minuto ?
+A > 973.000 *
+B > 784.000
+C > 596.000
+D > 345.000
+Anecdote: Il terzo sito web più visitato al mondo, Facebook ha superato il numero di 2 miliardi di utenti attivi nel giugno 2017.
+
+[2 - Débutant]
+Question: Quanti video vengono guardati su YouTube ogni minuto ?
+A > 4,3 milioni *
+B > 3,7 milioni
+C > 2,9 milioni
+D > 5,1 milioni
+Anecdote: Creato da tre ex dipendenti PayPal, YouTube è stato acquisito da Google nell'ottobre 2006 per 1,65 miliardi di dollari.
+
+[3 - Débutant]
+Question: Quale percentuale della popolazione mondiale utilizza Internet nel 2018 ?
+A > 54% *
+B > 66%
+C > 72%
+D > 83%
+Anecdote: Fu il 1 ° gennaio 1983 che il nome Internet, già utilizzato per designare l'intero ARPANET, divenne ufficiale.
+
+[4 - Débutant]
+Question: Quanti tweet vengono inviati approssimativamente in un minuto tramite il web ?
+A > 481.000 *
+B > 372.000
+C > 285.000
+D > 132.000
+Anecdote: Twitter consente a un utente di inviare brevi messaggi su Internet tramite la messaggistica istantanea gratuitamente.
+
+[5 - Débutant]
+Question: Quante email, incluso lo spam, vengono inviate in un minuto ?
+A > 187 milioni *
+B > 142 milioni
+C > 107 milioni
+D > 74 milioni
+Anecdote: Per inviare o ricevere messaggi di posta elettronica, è necessario disporre di un indirizzo di posta elettronica e di un client di posta elettronica.
+
+[6 - Débutant]
+Question: Quante query di ricerca Google vengono effettuate in un minuto ?
+A > 3,7 milioni *
+B > 2,6 milioni
+C > 4,9 milioni
+D > 5,2 milioni
+Anecdote: Google è un'azienda americana fondata nel 1998 da Larry Page e Sergueï Brin, creatori del motore di ricerca « Google ».
+
+[7 - Débutant]
+Question: Quale percentuale di francesi ha accesso a Internet nel 2018 ?
+A > 88% *
+B > 78%
+C > 98%
+D > 68%
+Anecdote: AFNIC è responsabile dei nomi di dominio in .
+
+[8 - Débutant]
+Question: Quante chiamate « Skype » vengono effettuate in un minuto sul Web ?
+A > 176.000 *
+B > 146.000
+C > 116.000
+D > 206.000
+Anecdote: Le chiamate da utente a utente sono gratuite, mentre le chiamate verso telefoni fissi sono a pagamento.
+
+[9 - Débutant]
+Question: Quante nuove foto vengono pubblicate su Instagram ogni minuto ?
+A > 49.400 *
+B > 37.200
+C > 28.600
+D > 17.800
+Anecdote: Instagram è stato fondato e lanciato dall'americano Kevin Systrom e dal brasiliano Michel Mike Krieger nell'ottobre 2010.
+
+[10 - Débutant]
+Question: Quale percentuale del motore di ricerca di Google viene utilizzata a livello globale ?
+A > 90% *
+B > 80%
+C > 70%
+D > 60%
+Anecdote: Il nome Google deriva dalla parola Gogol, nome dato all'esponente numero 10 100, che evoca la grande mole di dati.
+
+[11 - Confirmé]
+Question: Quante ore di video Netflix vengono visualizzate sul Web in un minuto ?
+A > 266.000 *
+B > 133.000
+C > 399.000
+D > 488.000
+Anecdote: La società è stata quotata in borsa il 22 maggio 2002, per la vendita di 5.500.000 azioni ordinarie al prezzo di $ 15 per azione.
+
+[12 - Confirmé]
+Question: Quante app Android e iOS vengono scaricate in un minuto ?
+A > 375.000 *
+B > 285.000
+C > 174.000
+D > 443.000
+Anecdote: Nel 2015, Android era il sistema operativo mobile più utilizzato al mondo con una quota di mercato superiore all'80%.
+
+[13 - Confirmé]
+Question: Quanti messaggi vengono inviati ogni minuto su WhatsApp ?
+A > 38 milioni *
+B > 27 milioni
+C > 14 milioni
+D > 49 milioni
+Anecdote: L'azienda fondata nel 2009 da Jan Koum e Brian Acton, ex ingegneri di Yahoo !, mira a sostituire gli SMS.
+
+[14 - Confirmé]
+Question: Quanti nuovi account vengono creati ogni minuto su LinkedIn ?
+A > 120 *
+B > 240
+C > 360
+D > 480
+Anecdote: Il 13 giugno 2016, Microsoft ha acquistato il social network per $ 26,2 miliardi, o 23,3 miliardi di euro.
+
+[15 - Confirmé]
+Question: Quale percentuale della popolazione mondiale è registrata sui social network ?
+A > 44% *
+B > 55%
+C > 66%
+D > 77%
+Anecdote: Queste applicazioni sono selezionate per lo sfruttamento commerciale dei dati personali e l'impatto psicologico.
+
+[16 - Confirmé]
+Question: Quanti viaggi Uber vengono convalidati ogni minuto su Internet ?
+A > 1.400 *
+B > 2.800
+C > 3.500
+D > 4.300
+Anecdote: Impegnata in un rapido sviluppo, la società Uber ha visto la sua attività bandita in diverse città e paesi in tutto il mondo.
+
+[17 - Confirmé]
+Question: Quanti pacchi vengono inviati al minuto da Amazon dagli ordini web ?
+A > 1,111 *
+B > 2 222
+C > 3.333
+D > 4.444
+Anecdote: La specialità originale di Amazon era la vendita di libri, ma si è estesa alla vendita di altri prodotti e servizi.
+
+[18 - Confirmé]
+Question: Quale percentuale di utilizzo occupa il browser Chrome nel 2018 ?
+A > 60% *
+B > 50%
+C > 70%
+D > 80%
+Anecdote: È stato annunciato il 1 settembre 2008 in un fumetto di Scott McCloud, il giorno prima del rilascio della prima versione beta.
+
+[19 - Confirmé]
+Question: Quanti passaggi di appuntamenti vengono lanciati su Tinder ogni minuto ?
+A > 1.100.000 *
+B > 800.000
+C > 650.000
+D > 430.000
+Anecdote: Il 19 novembre 2015, Match Group, che possiede Tinder, ha annunciato la sua IPO con una quota quotata a $ 12.
+
+[20 - Confirmé]
+Question: Quanti Snapchat vengono creati su Internet in un solo minuto ?
+A > 2,4 milioni *
+B > 1,8 milioni
+C > 3,2 milioni
+D > 4,6 milioni
+Anecdote: La particolarità di questa applicazione è l'esistenza di un limite di tempo per la visione dei media inviati ai suoi destinatari.
+
+[21 - Expert]
+Question: Quanti messaggi di testo vengono inviati sul Web in un minuto ?
+A > 18 milioni *
+B > 24 milioni
+C > 7 milioni
+D > 32 milioni
+Anecdote: Oggi, gli SMS sono disponibili in tutto il mondo su più reti, comprese le reti mobili 3G e 4G.
+
+[22 - Expert]
+Question: Quanti scroll si fanno su Instagram in un minuto ?
+A > 174.000 *
+B > 265.000
+C > 332.000
+D > 487.000
+Anecdote: Instagram rivendica più di un miliardo di utenti in tutto il mondo, di cui il 75% al di fuori degli Stati Uniti.
+
+[23 - Expert]
+Question: Quanti dollari vengono spesi per l'acquisto online in un minuto ?
+A > 863.000 *
+B > 694.000
+C > 476.000
+D > 235.000
+Anecdote: Nel contesto del commercio business-to-business, vengono utilizzate reti di tipo EDI (Electronic Data Interchange).
+
+[24 - Expert]
+Question: Quante visualizzazioni vengono ottenute su Twitch in un solo minuto ?
+A > 936.000 *
+B > 722.000
+C > 587.000
+D > 399.000
+Anecdote: Il sito è stato creato per avere un sito dedicato alla filiale dei videogiochi di Justin.tv, che era la parte più popolare del servizio.
+
+[25 - Expert]
+Question: Quante immagini vengono inviate tramite Messenger in un minuto ?
+A > 25.000 *
+B > 18.000
+C > 37.000
+D > 41.000
+Anecdote: Dal 2015, le applicazioni mobili di Facebook hanno reindirizzato la messaggistica all'applicazione Facebook Messenger.
+
+[26 - Expert]
+Question: Quale percentuale di francesi usa uno smartphone per navigare sul web ?
+A > 71% *
+B > 51%
+C > 91%
+D > 31%
+Anecdote: L'inserimento dei dati avviene molto spesso tramite un touch screen o, più raramente, una tastiera o uno stilo.
+
+[27 - Expert]
+Question: Quanti nuovi Bitcoin vengono generati digitalmente ogni minuto ?
+A > 1.25 *
+B > 2.50
+C > 3.75
+D > 5.00
+Anecdote: Come mezzo di pagamento, il bitcoin è accettato da un numero crescente di trader, spinto da commissioni ridotte.
+
+[28 - Expert]
+Question: Quanti nuovi commenti riceve Reddit sul suo sito ogni minuto ?
+A > 1.950 *
+B > 2,720
+C > 3.640
+D > 4.890
+Anecdote: Una cosa speciale di Reddit è che il suo modello di interazioni sociali online sembra particolarmente avvincente e richiede tempo.
+
+[29 - Expert]
+Question: Quanti post vengono pubblicati su Tumblr in un minuto su Internet ?
+A > 79,750 *
+B > 57.750
+C > 42,750
+D > 96,750
+Anecdote: Nel maggio 2013, Yahoo! ha acquistato Tumblr dall'imprenditore americano David Karp per 1,1 miliardi di dollari.
+
+[30 - Expert]
+Question: Quante immagini .GIF offre il sito « Giphy » agli utenti di Internet ogni minuto ?
+A > 1.389.000 *
+B > 1.187.000
+C > 932.000
+D > 748.000
+Anecdote: Nel marzo 2018, Instagram e Snapchat hanno sospeso temporaneamente il loro accesso a Giphy a causa di una gif razzista.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Hoeveel Facebook-verbindingen worden er in een minuut gemaakt ?
+A > 973.000 *
+B > 784.000
+C > 596.000
+D > 345.000
+Anecdote: De op twee na meest bezochte website ter wereld, Facebook, overschreed in juni 2017 het aantal van 2 miljard actieve gebruikers.
+
+[2 - Débutant]
+Question: Hoeveel video's worden er elke minuut op YouTube bekeken ?
+A > 4,3 miljoen *
+B > 3,7 miljoen
+C > 2,9 miljoen
+D > 5,1 miljoen
+Anecdote: YouTube, gemaakt door drie voormalige PayPal-medewerkers, werd in oktober 2006 door Google overgenomen voor $ 1,65 miljard.
+
+[3 - Débutant]
+Question: Welk percentage van de wereldbevolking gebruikt internet in 2018 ?
+A > 54% *
+B > 66%
+C > 72%
+D > 83%
+Anecdote: Het was op 1 januari 1983 dat de internetnaam, die al in gebruik was om het hele ARPANET aan te duiden, officieel werd.
+
+[4 - Débutant]
+Question: Hoeveel tweets worden er in een minuut ongeveer via internet verzonden ?
+A > 481.000 *
+B > 372.000
+C > 285.000
+D > 132.000
+Anecdote: Twitter stelt een gebruiker in staat om gratis korte berichten via internet te verzenden door middel van instant messaging.
+
+[5 - Débutant]
+Question: Hoeveel e-mails, inclusief spam, worden er in een minuut verzonden ?
+A > 187 miljoen *
+B > 142 miljoen
+C > 107 miljoen
+D > 74 miljoen
+Anecdote: Om e-mails te kunnen verzenden of ontvangen, moet u zowel een e-mailadres als een e-mailclient hebben.
+
+[6 - Débutant]
+Question: Hoeveel Google-zoekopdrachten worden er in een minuut uitgevoerd ?
+A > 3,7 miljoen *
+B > 2,6 miljoen
+C > 4,9 miljoen
+D > 5,2 miljoen
+Anecdote: Google is een Amerikaans bedrijf dat in 1998 is opgericht door Larry Page en Sergueï Brin, makers van de « Google » -zoekmachine.
+
+[7 - Débutant]
+Question: Welk percentage van de Fransen heeft in 2018 toegang tot internet ?
+A > 88% *
+B > 78%
+C > 98%
+D > 68%
+Anecdote: AFNIC is verantwoordelijk voor domeinnamen in .
+
+[8 - Débutant]
+Question: Hoeveel « Skype » -gesprekken worden er in één minuut op internet geplaatst ?
+A > 176.000 *
+B > 146.000
+C > 116.000
+D > 206.000
+Anecdote: Gesprekken van gebruiker naar gebruiker zijn gratis, terwijl oproepen naar vaste lijnen worden betaald.
+
+[9 - Débutant]
+Question: Hoeveel nieuwe foto's worden er elke minuut op Instagram geplaatst ?
+A > 49.400 *
+B > 37.200
+C > 28.600
+D > 17.800
+Anecdote: Instagram is in oktober 2010 opgericht en gelanceerd door de Amerikaan Kevin Systrom en de Braziliaan Michel Mike Krieger.
+
+[10 - Débutant]
+Question: Welk percentage van de zoekmachine van Google wordt wereldwijd gebruikt ?
+A > 90% *
+B > 80%
+C > 70%
+D > 60%
+Anecdote: De naam Google komt van het woord Gogol, naam gegeven aan het getal 10 exponent 100, wat de grote hoeveelheid gegevens oproept.
+
+[11 - Confirmé]
+Question: Hoeveel uur Netflix-video wordt er in één minuut op internet bekeken ?
+A > 266.000 *
+B > 133.000
+C > 399.000
+D > 488.000
+Anecdote: Het bedrijf ging op 22 mei 2002 naar de beurs voor de verkoop van 5.500.000 gewone aandelen tegen een prijs van $ 15 per aandeel.
+
+[12 - Confirmé]
+Question: Hoeveel Android- en iOS-apps worden er in een minuut gedownload ?
+A > 375.000 *
+B > 285.000
+C > 174.000
+D > 443.000
+Anecdote: In 2015 was Android het meest gebruikte mobiele besturingssysteem ter wereld met een marktaandeel van meer dan 80%.
+
+[13 - Confirmé]
+Question: Hoeveel berichten worden er per minuut verzonden op WhatsApp ?
+A > 38 miljoen *
+B > 27 miljoen
+C > 14 miljoen
+D > 49 miljoen
+Anecdote: Het bedrijf dat in 2009 werd opgericht door Jan Koum en Brian Acton, voormalige ingenieurs bij Yahoo!, heeft tot doel SMS te vervangen.
+
+[14 - Confirmé]
+Question: Hoeveel nieuwe accounts worden er elke minuut aangemaakt op LinkedIn ?
+A > 120 *
+B > 240
+C > 360
+D > 480
+Anecdote: Op 13 juni 2016 kocht Microsoft het sociale netwerk voor $ 26,2 miljard, oftewel 23,3 miljard euro.
+
+[15 - Confirmé]
+Question: Welk percentage van de wereldbevolking is geregistreerd op sociale netwerken ?
+A > 44% *
+B > 55%
+C > 66%
+D > 77%
+Anecdote: Deze toepassingen zijn speciaal bedoeld voor de commerciële exploitatie van persoonsgegevens en de psychologische impact.
+
+[16 - Confirmé]
+Question: Hoeveel Uber-ritten worden er elke minuut op internet gevalideerd ?
+A > 1.400 *
+B > 2800
+C > 3.500
+D > 4300
+Anecdote: Het bedrijf Uber is bezig met een snelle ontwikkeling en heeft gezien dat zijn activiteiten in verschillende steden en landen over de hele wereld verboden zijn.
+
+[17 - Confirmé]
+Question: Hoeveel pakketten verstuurt Amazon per minuut via webbestellingen ?
+A > 1111 *
+B > 2222
+C > 3.333
+D > 4444
+Anecdote: De oorspronkelijke specialiteit van Amazon was het verkopen van boeken, maar het groeide uit tot de verkoop van andere producten en diensten.
+
+[18 - Confirmé]
+Question: Welk percentage van gebruik bezet de Chrome-browser in 2018 ?
+A > 60% *
+B > 50%
+C > 70%
+D > 80%
+Anecdote: Het werd aangekondigd op 1 september 2008 in een Scott McCloud-strip, de dag voordat de eerste bètaversie werd uitgebracht.
+
+[19 - Confirmé]
+Question: Hoeveel dating-swipes worden er elke minuut op Tinder gelanceerd ?
+A > 1.100.000 *
+B > 800.000
+C > 650.000
+D > 430.000
+Anecdote: Op 19 november 2015 kondigde Match Group, eigenaar van Tinder, zijn beursintroductie aan met één aandeel genoteerd op $ 12.
+
+[20 - Confirmé]
+Question: Hoeveel Snapchat worden er in slechts één minuut op internet gemaakt ?
+A > 2,4 miljoen *
+B > 1,8 miljoen
+C > 3,2 miljoen
+D > 4,6 miljoen
+Anecdote: Het bijzondere van deze applicatie is het bestaan van een tijdslimiet voor het bekijken van de media die naar de ontvangers zijn verzonden.
+
+[21 - Expert]
+Question: Hoeveel sms-berichten worden er per minuut via internet verzonden ?
+A > 18 miljoen *
+B > 24 miljoen
+C > 7 miljoen
+D > 32 miljoen
+Anecdote: Tegenwoordig is sms wereldwijd beschikbaar op meerdere netwerken, waaronder mobiele 3G- en 4G-netwerken.
+
+[22 - Expert]
+Question: Hoeveel scrollt naar beneden worden er op Instagram in een minuut gedaan ?
+A > 174.000 *
+B > 265.000
+C > 332.000
+D > 487.000
+Anecdote: Instagram claimt wereldwijd meer dan een miljard gebruikers, waarvan 75% buiten de Verenigde Staten.
+
+[23 - Expert]
+Question: Hoeveel dollars worden er in een minuut online gekocht ?
+A > 863.000 *
+B > 694.000
+C > 476.000
+D > 235.000
+Anecdote: In de context van business-to-business-handel worden netwerken van het type elektronische gegevensuitwisseling (EDI) gebruikt.
+
+[24 - Expert]
+Question: Hoeveel views worden er in slechts één minuut op Twitch gemaakt ?
+A > 936.000 *
+B > 722.000
+C > 587.000
+D > 399.000
+Anecdote: De site is gemaakt om een  ? ?site te hebben gewijd aan de tak van de videogames van Justin.TV, het populairste deel van de service.
+
+[25 - Expert]
+Question: Hoeveel afbeeldingen worden er per minuut via Messenger verzonden ?
+A > 25.000 *
+B > 18.000
+C > 37.000
+D > 41.000
+Anecdote: Sinds 2015 hebben de mobiele applicaties van Facebook berichten omgeleid naar de Facebook Messenger-applicatie.
+
+[26 - Expert]
+Question: Welk percentage van de Fransen gebruikt een smartphone om op internet te gaan ?
+A > 71% *
+B > 51%
+C > 91%
+D > 31%
+Anecdote: Gegevensinvoer gebeurt meestal via een aanraakscherm of, zeldzamer, een toetsenbord of stylus.
+
+[27 - Expert]
+Question: Hoeveel nieuwe Bitcoin worden er elke minuut digitaal gegenereerd ?
+A > 1,25 *
+B > 2,50
+C > 3,75
+D > 5,00
+Anecdote: Als betaalmiddel wordt bitcoin door een groeiend aantal handelaren geaccepteerd, ingegeven door lagere vergoedingen.
+
+[28 - Expert]
+Question: Hoeveel nieuwe reacties krijgt Reddit elke minuut op zijn site ?
+A > 1.950 *
+B > 2720
+C > 3640
+D > 4890
+Anecdote: Bijzonder aan Reddit is dat het model van online sociale interacties bijzonder verslavend en tijdrovend lijkt.
+
+[29 - Expert]
+Question: Hoeveel posts worden er in een minuut op internet op Tumblr gepubliceerd ?
+A > 79.750 *
+B > 57.750
+C > 42.750
+D > 96.750
+Anecdote: In mei 2013 heeft Yahoo! kocht Tumblr van de Amerikaanse ondernemer David Karp voor $ 1,1 miljard.
+
+[30 - Expert]
+Question: Hoeveel .GIF-afbeeldingen biedt de « Giphy » -site internetgebruikers per minuut ?
+A > 1.389.000 *
+B > 1.187.000
+C > 932.000
+D > 748.000
+Anecdote: In maart 2018 hebben Instagram en Snapchat hun toegang tot Giphy tijdelijk opgeschort vanwege een racistische gif.
+
+* = Bonne réponse

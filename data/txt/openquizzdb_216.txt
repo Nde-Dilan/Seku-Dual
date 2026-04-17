@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Snapchat
+** [ L'application aux messages éphémères ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Que représente le logo de l'application mobile Snapchat ?
+A > Fantôme *
+B > Ours
+C > Appareil photo
+D > Singe
+Anecdote: Snapchat permet d'être visible par n'importe qui, pour ses amis uniquement ou pour personne (ce qu'on appelle le mode fantôme).
+
+[2 - Débutant]
+Question: Quel outil de Snapchat permet depuis 2014 d'envoyer de l'argent ?
+A > Snapcash *
+B > Snapcoin
+C > Snapmoney
+D > Snapsend
+Anecdote: La volonté de Snapchat étant de fidéliser ses utilisateurs, de nombreux services associés ont été proposés ces derniers temps.
+
+[3 - Débutant]
+Question: Quelle est la tranche d'âge de 85 % des utilisateurs de Snapchat ?
+A > 13 à 34 ans *
+B > 35 à 46 ans
+C > 47 à 59 ans
+D > 60 à 78 ans
+Anecdote: Le côté éphémère et rapide de l'utilisation des options de Snapchat attire plus les jeunes que les utilisateurs plus âgés.
+
+[4 - Débutant]
+Question: Quel est le nouveau nom de l'entreprise chargée de gérer Snapchat ?
+A > Snap Inc. *
+B > Celestia
+C > Brady
+D > Enbridge
+Anecdote: L'entreprise Snapchat Inc. fut créée en septembre 2011, mois qui marqua le lancement de Snapchat sur l'App Store.
+
+[5 - Débutant]
+Question: Quel élément de Snapchat a été modifié début février 2018 ?
+A > Interface *
+B > Prix
+C > Publicité
+D > PDG
+Anecdote: Une pétition regroupant plus d'un million de signatures fut même lancée pour réclamer le retour à l'ancienne version.
+
+[6 - Débutant]
+Question: Sous quels environnements l'application Snapchat est-elle disponible ?
+A > IOS et Android *
+B > Windows et IOS
+C > Palm et Windows
+D > IOS et Palm
+Anecdote: Suite au piratage dont Snapchat a été victime le 31 décembre 2013, l'application n'est plus disponible sous Windows Phone.
+
+[7 - Débutant]
+Question: Quelle couleur est généralement associée à Snapchat ?
+A > Jaune *
+B > Vert
+C > Rouge
+D > Bleu
+Anecdote: Le fantôme sur fond jaune permet d'immédiatement identifier un utilisateur qui se connecte au réseau social Snapchat.
+
+[8 - Débutant]
+Question: Dans quel État des États-Unis l'application Snapchat a-t-elle été développée ?
+A > Californie *
+B > Montana
+C > Texas
+D > Ohio
+Anecdote: L'économie de la Californie représente 13 % du PIB des États-Unis et serait à elle seule la sixième puissance économique mondiale.
+
+[9 - Débutant]
+Question: Quelle est la durée minimale d'une publication sur Snapchat ?
+A > 1 seconde *
+B > 6 secondes
+C > 10 secondes
+D > 15 secondes
+Anecdote: Cette période de temps va en fait d'une à dix secondes, mais aussi, depuis récemment, sans limite de durée.
+
+[10 - Débutant]
+Question: Sur quelle plateforme Snapchat a-t-il été lancé en premier ?
+A > Apple Store *
+B > Google Play
+C > F-Droid
+D > Ovi Store
+Anecdote: L'application Snapchat a été lancée en septembre 2011 sur l'App Store d'Apple, puis en novembre 2012 sur Android.
+
+[11 - Confirmé]
+Question: Quel est l'âge requis pour télécharger et utiliser l'application Snapchat ?
+A > 13 ans *
+B > 15 ans
+C > 17 ans
+D > 21 ans
+Anecdote: La particularité de cette application est l'existence d'une limite de temps de visualisation du média envoyé à ses destinataires.
+
+[12 - Confirmé]
+Question: Combien de snaps environ sont échangés chaque jour dans le monde ?
+A > 350 millions *
+B > 250 millions
+C > 150 millions
+D > 450 millions
+Anecdote: Depuis 2014, un chat a été inséré dans l'application ainsi qu'un détecteur de présence pour discuter en direct via caméra interposée.
+
+[13 - Confirmé]
+Question: Quelle moyenne de temps les utilisateurs passent-ils chaque jour sur Snapchat ?
+A > 30 minutes *
+B > 1 heure
+C > 2 heures
+D > 3 heures
+Anecdote: Snapchat possède des fonctionnalités ludiques et interactives qui font que les snapchateurs utilisent le réseau social tous les jours.
+
+[14 - Confirmé]
+Question: Qui est devenu milliardaire à l'âge de 24 ans grâce à Snapchat ?
+A > Evan Spiegel *
+B > Jeff Bezos
+C > Paul Allen
+D > Tom Golisano
+Anecdote: Evan Thomas Spiegel est en couple avec le mannequin Miranda Kerr depuis 2015, avec qui il a déjà deux enfants.
+
+[15 - Confirmé]
+Question: Quelle somme Facebook a-t-il proposé pour le rachat de Snapchat ?
+A > 3 milliards *
+B > 5 milliards
+C > 1 milliard
+D > 7 milliards
+Anecdote: Snapchat aurait également rejeté deux offres de 4 milliards de dollars, une du chinois Tencent, l'autre de Google.
+
+[16 - Confirmé]
+Question: Combien de millions d'abonnés actifs à Snapchat comptait-on en 2015 ?
+A > 200 *
+B > 150
+C > 100
+D > 50
+Anecdote: En 2015, Snapchat connaît sa plus forte évolution en affichant +55 % de progression, surtout boostée par la publicité des annonceurs.
+
+[17 - Confirmé]
+Question: Quelle fonctionnalité permet de stocker des snaps dans un espace privé ?
+A > Memories *
+B > iCloud
+C > Snapme
+D > Mysnap
+Anecdote: Le contenu ainsi sauvegardé peut être recherché par date ou en utilisant un système de reconnaissance d'objets local.
+
+[18 - Confirmé]
+Question: Depuis quelle année la Snap Map permet-elle de localiser ses amis ?
+A > 2017 *
+B > 2016
+C > 2015
+D > 2018
+Anecdote: Les amis sont symbolisés par leur représentation en Actionmoji (ou un personnage standard s'il n'ont pas créé de Bitmoji).
+
+[19 - Confirmé]
+Question: Quel était le nombre d'utilisateurs moyen par jour de Snapchat en 2017 ?
+A > 166 millions *
+B > 146 millions
+C > 126 millions
+D > 106 millions
+Anecdote: Les applications de réseaux sociaux sont souvent pointées du doigt du fait de l'exploitation commerciale de données personnelles.
+
+[20 - Confirmé]
+Question: Quel moment de la journée génère une hausse d'utilisation de Snapchat ?
+A > Fin de journée *
+B > Matinée
+C > Midi
+D > Nuit
+Anecdote: 35 % des utilisateurs de Snapchat ne se retrouvent pas le même jour sur une discussion instantanée d'un autre réseau.
+
+[21 - Expert]
+Question: Pour quel pourcentage des revenus de Snapchat les États-Unis interviennent-ils ?
+A > 95 % *
+B > 85 %
+C > 75 %
+D > 65 %
+Anecdote: Les revenus liés à la publicité de Snapchat ont atteint les 366 millions de dollars en 2016 et devraient encore augmenter.
+
+[22 - Expert]
+Question: Avec quel service de paiement Snapchat est-il associé depuis 2014 ?
+A > Square *
+B > PayPal
+C > O-Secure
+D > Bitcoin
+Anecdote: Il propose aux utilisateurs du service de messages éphémères un outil leur permettant de s'envoyer de l'argent entre eux : Snapcash.
+
+[23 - Expert]
+Question: Quelle paire de lunettes de soleil connectées a été lancée par Snap Inc. ?
+A > Spectacles *
+B > Odyssey
+C > Connect Eyes
+D > Mobisun
+Anecdote: Connectées en bluetooth avec caméra intégrée, ces lunettes permettent de prendre des vidéos avec un angle de 115 degrés.
+
+[24 - Expert]
+Question: Dans quel langage de programmation est principalement écrit Snapchat ?
+A > Java *
+B > Jquery
+C > JSON
+D > Jupyter
+Anecdote: Java est un langage de programmation orienté objet créé par deux employés de Sun Microsystems, James Gosling et Patrick Naughton.
+
+[25 - Expert]
+Question: Quelle plateforme Snapchat héberge des chaînes propres à l'application ?
+A > Discover *
+B > Memories
+C > Spectacles
+D > Picaboo
+Anecdote: Onze premiers partenaires tels que MTV, CNN ou National Geographic alimentent des chaînes avec des contenus exclusifs.
+
+[26 - Expert]
+Question: En quelle année Snapchat a-t-il été victime d'un important piratage le 31 décembre ?
+A > 2013 *
+B > 2014
+C > 2015
+D > 2016
+Anecdote: À la suite de ces attaques, Snapchat a décidé de faire supprimer toutes les applications tierces des stores (6snap, SaveMySnap, ...).
+
+[27 - Expert]
+Question: Comment était initialement appelée l'application Snapchat ?
+A > Picaboo *
+B > Ester
+C > Sigrid
+D > Paola
+Anecdote: Alors étudiant en design à Stanford, Evan Thomas propose Snapchat, à l'origine, un projet de classe dont il deviendra CEO.
+
+[28 - Expert]
+Question: Qui complète le trio Snapchat aux côtés d'Evan Spiegel et de Bobby Murphy ?
+A > Reggie Brown *
+B > Jim Walton
+C > Mark Cuban
+D > Gabe Newell
+Anecdote: Franck Reginald Brown est le premier qui a eu l'idée à l'origine de créer une application permettant d'envoyer des photos éphémères.
+
+[29 - Expert]
+Question: Quelle application permettant de réserver des sorties a été rachetée par Snapchat ?
+A > Vurb *
+B > Next
+C > Park
+D > Sign
+Anecdote: C'est en août 2016 que Snapchat a racheté pour 110 millions l'application Vurb qui permet de réserver des services de proximité.
+
+[30 - Expert]
+Question: À quelle somme l'entreprise Snapchat était-elle valorisée en 2017 ?
+A > 24 milliards *
+B > 14 milliards
+C > 4 milliards
+D > 34 milliards
+Anecdote: L'un des premiers moteurs de performance de Snapchat est tout d'abord son chiffre d'affaires élevé, calculé en millions de dollars.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What is the logo of the Snapchat mobile app ?
+A > Fantême *
+B > Bear
+C > Camera
+D > Monkey
+Anecdote: Snapchat can be seen by anyone, for friends only or for anyone (the so-called ghost mode).
+
+[2 - Débutant]
+Question: Which Snapchat tool has been used since 2014 to send money ?
+A > Snapcash *
+B > Snapcoin
+C > Snapmoney
+D > Snapsend
+Anecdote: The will of Snapchat to keep its users, many associated services have been proposed lately.
+
+[3 - Débutant]
+Question: What is the age range of 85 % of Snapchat users ?
+A > 13 to 34 years *
+B > 35 to 46 years
+C > 47 to 59 years
+D > 60 to 78 years
+Anecdote: The quick and fast use of Snapchat's options attracts more young people than older users.
+
+[4 - Débutant]
+Question: What is the new name of the company responsible for managing Snapchat ?
+A > Snap Inc. *
+B > Celestia
+C > Brady
+D > Enbridge
+Anecdote: Snapchat Inc. was established in September 2011, the month that launched Snapchat on the App Store.
+
+[5 - Débutant]
+Question: What element of Snapchat was changed early February 2018 ?
+A > Interface *
+B > Price
+C > Publicity
+D > CEO
+Anecdote: A petition with more than one million signatures was launched to claim the return to the old version.
+
+[6 - Débutant]
+Question: In which environments is the Snapchat application available ?
+A > IOS and Android *
+B > Windows and IOS
+C > Android and Windows
+D > IOS and Palm
+Anecdote: Following the hacking that Snapchat suffered on December 31, 2013, the application is no longer available under Windows Phone.
+
+[7 - Débutant]
+Question: What color is most often associated with Snapchat ?
+A > Yellow *
+B > Green
+C > Red
+D > Blue
+Anecdote: The ghost on a yellow background makes it possible to immediately identify a user who connects to the Snapchat social network.
+
+[8 - Débutant]
+Question: In what state of the United States has the Snapchat app been developed ?
+A > California *
+B > Montana
+C > Texas
+D > Ohio
+Anecdote: California's economy accounts for 13 percent of US GDP and is believed to be the world's sixth-largest economy.
+
+[9 - Débutant]
+Question: What is the minimum duration of a Snapchat post ?
+A > 1 second *
+B > 6 seconds
+C > 10 seconds
+D > 10 seconds
+Anecdote: This period of time is actually one to ten seconds, but also, since recently, no time limit.
+
+[10 - Débutant]
+Question: Which Snapchat platform was launched first ?
+A > Apple Store *
+B > Google Play
+C > F-Droid
+D > Ovi Store
+Anecdote: The Snapchat app was launched in September 2011 on the Apple App Store and in November 2012 on Android.
+
+[11 - Confirmé]
+Question: What is the age required to download and use the Snapchat app ?
+A > 13 years old *
+B > 15 years old
+C > 17 years old
+D > 21 years old
+Anecdote: The peculiarity of this application is the existence of a time limit for viewing the media sent to its recipients.
+
+[12 - Confirmé]
+Question: How many snaps are exchanged each day in the world ?
+A > 350 million *
+B > 250 million
+C > 150 million
+D > 450 million
+Anecdote: Since 2014, a chat has been inserted in the application as well as a presence detector to chat live via camera.
+
+[13 - Confirmé]
+Question: How much time do users spend each day on Snapchat ?
+A > 30 minutes *
+B > 1 hour
+C > 2 hours
+D > 3 hours
+Anecdote: Snapchat has fun and interactive features that make it easy for social bookers to use the social network every day.
+
+[14 - Confirmé]
+Question: Who became a billionaire at the age of 24 thanks to Snapchat ?
+A > Evan Spiegel *
+B > Jeff Bezos
+C > Paul Allen
+D > Tom Golisano
+Anecdote: Evan Thomas Spiegel is in a relationship with model Miranda Kerr since 2015, with whom he will soon be dad.
+
+[15 - Confirmé]
+Question: How much Facebook has he proposed for the acquisition of Snapchat ?
+A > 3 billion *
+B > 5 billion
+C > 1 billion
+D > 7 billion
+Anecdote: Snapchat is also reported to have rejected two $ 4 billion offers, one from Tencent, the other from Google.
+
+[16 - Confirmé]
+Question: How many millions of active subscribers was Snapchat counted in 2015 ?
+A > 200 *
+B > 150
+C > 100
+D > 50
+Anecdote: In 2015, Snapchat experienced its strongest growth, posting 55 % growth, especially boosted by advertiser advertising.
+
+[17 - Confirmé]
+Question: What functionality can store snaps in a private space ?
+A > Memories *
+B > iCloud
+C > Snapme
+D > Mysnap
+Anecdote: The content thus saved can be searched by date or by using a local object recognition system.
+
+[18 - Confirmé]
+Question: Since when has Snap Map been able to locate friends ?
+A > 2017 *
+B > 2016
+C > 2015
+D > 2018
+Anecdote: Friends are symbolized by their representation in Actionmoji (or a standard character if they have not created Bitmoji).
+
+[19 - Confirmé]
+Question: What was the average number of users per day of Snapchat in 2017 ?
+A > 166 million *
+B > 146 million
+C > 126 million
+D > 106 million
+Anecdote: Social networking applications are often singled out for commercial exploitation of personal data.
+
+[20 - Confirmé]
+Question: What time of day generates a rise in Snapchat usage ?
+A > End of day *
+B > Morning
+C > Midi
+D > Night
+Anecdote: 35 % of Snapchat users do not end up on the same day on an instant chat from another network.
+
+[21 - Expert]
+Question: What percentage of Snapchat's revenues does the US contribute to ?
+A > 95 % *
+B > 85 %
+C > 75 %
+D > 65 %
+Anecdote: Snapchat's advertising revenues reached $ 366 million in 2016 and are expected to increase further.
+
+[22 - Expert]
+Question: With which payment service is Snapchat associated since 2014 ?
+A > Square *
+B > PayPal
+C > O-Secure
+D > Bitcoin
+Anecdote: It offers users of the e-mail service a tool to send money to each other : Snapcash.
+
+[23 - Expert]
+Question: What pair of connected sunglasses was launched by Snap Inc. ?
+A > Shows *
+B > Odyssey
+C > Connect Eyes
+D > Mobisun
+Anecdote: Connected in bluetooth with built-in camcorder, these glasses can take videos with an angle of 115 degrees.
+
+[24 - Expert]
+Question: In which programming language is mainly written Snapchat ?
+A > Java *
+B > HTML
+C > Delphi
+D > Cobol
+Anecdote: Java is an object-oriented programming language created by two Sun Microsystems employees, James Gosling and Patrick Naughton.
+
+[25 - Expert]
+Question: Which Snapchat platform hosts application-specific channels ?
+A > Discover *
+B > Memories
+C > Shows
+D > Picaboo
+Anecdote: Eleven top partners such as MTV, CNN or National Geographic feed channels with exclusive content.
+
+[26 - Expert]
+Question: In which year did Snapchat become a victim of significant hacking on December 31st ?
+A > 2013 *
+B > 2014
+C > 2015
+D > 2016
+Anecdote: As a result of these attacks, Snapchat has decided to have all third-party applications removed from the stores (6snap, SaveMySnap, ...).
+
+[27 - Expert]
+Question: How was the Snapchat app originally called ?
+A > Picaboo *
+B > Ester
+C > Sigrid
+D > Paola
+Anecdote: While a student of design at Stanford, Evan Thomas offers Snapchat, originally a class project of which he will become CEO.
+
+[28 - Expert]
+Question: Who completes the Snapchat trio alongside Evan Spiegel and Bobby Murphy ?
+A > Reggie Brown *
+B > Jim Walton
+C > Mark Cuban
+D > Gabe Newell
+Anecdote: Franck Reginald Brown is the first one who originally thought of creating an application that would allow you to send ephemeral photos.
+
+[29 - Expert]
+Question: Which application to book outings has been purchased by Snapchat ?
+A > Vurb *
+B > Next
+C > Park
+D > Sign
+Anecdote: In August 2016, Snapchat bought the Vurb app for $ 110 million, which makes it possible to reserve local services.
+
+[30 - Expert]
+Question: How much was the Snapchat business valued in 2017 ?
+A > 24 billion *
+B > 14 billion
+C > 4 billion
+D > 34 billion
+Anecdote: One of Snapchat's first performance drivers is its high turnover, calculated in millions of dollars.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Was ist das Logo der Snapchat Mobile App ?
+A > Fantême *
+B > Bär
+C > Kamera
+D > Affe
+Anecdote: Snapchat kann von jedem gesehen werden, nur für Freunde oder für jeden (der sogenannte Ghost-Modus).
+
+[2 - Débutant]
+Question: Mit welchem Snapchat-Tool wurde seit 2014 Geld verschickt ?
+A > Snapcash *
+B > Snapcoin
+C > Snapmoney
+D > Snapsend
+Anecdote: Dem Willen von Snapchat, seine Nutzer zu halten, sind in letzter Zeit viele damit verbundene Dienste vorgeschlagen worden.
+
+[3 - Débutant]
+Question: Was ist die Altersspanne von 85 % der Snapchat-Nutzer ?
+A > 13 bis 34 Jahre *
+B > 35 bis 46 Jahre
+C > 47 bis 59 Jahre
+D > 60 bis 78 Jahre
+Anecdote: Die schnelle und schnelle Nutzung der Optionen von Snapchat zieht mehr junge Menschen als ältere Nutzer an.
+
+[4 - Débutant]
+Question: Wie lautet der neue Name des Unternehmens, das für die Verwaltung von Snapchat verantwortlich ist ?
+A > Snap Inc. *
+B > Celestia
+C > Brady
+D > Enbridge
+Anecdote: Snapchat Inc. wurde im September 2011 gegründet, dem Monat, in dem Snapchat im App Store eingeführt wurde.
+
+[5 - Débutant]
+Question: Welches Element von Snapchat wurde Anfang Februar 2018 geändert ?
+A > Schnittstelle *
+B > Preis
+C > Werbung
+D > CEO
+Anecdote: Eine Petition mit mehr als einer Million Unterschriften wurde eingereicht, um die Rückkehr zur alten Version zu fordern.
+
+[6 - Débutant]
+Question: In welchen Umgebungen ist die Snapchat-Anwendung verfügbar ?
+A > IOS und Android *
+B > Windows und IOS
+C > Android und Windows
+D > IOS und Palm
+Anecdote: Nach dem Hacking, dem Snapchat am 31. Dezember 2013 zum Opfer fiel, ist die Anwendung unter Windows Phone nicht mehr verfügbar.
+
+[7 - Débutant]
+Question: Welche Farbe wird am häufigsten mit Snapchat in Verbindung gebracht ?
+A > Gelb *
+B > Grün
+C > Rot
+D > Blau
+Anecdote: Mit dem Geist auf gelbem Hintergrund können Sie sofort einen Benutzer identifizieren, der sich mit dem sozialen Netzwerk von Snapchat verbindet.
+
+[8 - Débutant]
+Question: In welchem Bundesstaat der USA wurde die Snapchat-App entwickelt ?
+A > Kalifornien *
+B > Montana
+C > Texas
+D > Ohio
+Anecdote: Kaliforniens Wirtschaft macht 13 Prozent des US-BIP aus und gilt als die sechstgrößte Volkswirtschaft der Welt.
+
+[9 - Débutant]
+Question: Wie lange dauert ein Snapchat-Beitrag mindestens ?
+A > 1 Sekunde *
+B > 6 Sekunden
+C > 10 Sekunden
+D > 10 Sekunden
+Anecdote: Diese Zeitspanne beträgt tatsächlich ein bis zehn Sekunden, aber auch seit kurzem keine zeitliche Begrenzung.
+
+[10 - Débutant]
+Question: Welche Snapchat-Plattform wurde zuerst gestartet ?
+A > Apple Store *
+B > Google Play
+C > F-Droid
+D > Ovi Store
+Anecdote: Die Snapchat-App wurde im September 2011 im Apple App Store und im November 2012 auf Android gestartet.
+
+[11 - Confirmé]
+Question: In welchem Alter kann die Snapchat-App heruntergeladen und verwendet werden ?
+A > 13 Jahre alt *
+B > 15 Jahre alt
+C > 17 Jahre alt
+D > 21 Jahre alt
+Anecdote: Die Besonderheit dieser Anwendung ist das Vorhandensein einer Frist für die Anzeige der an die Empfänger gesendeten Medien.
+
+[12 - Confirmé]
+Question: Wie viele Schnappschüsse werden täglich auf der Welt ausgetauscht ?
+A > 350 Millionen *
+B > 250 Millionen
+C > 150 Millionen
+D > 450 Millionen
+Anecdote: Seit 2014 ist in der Anwendung ein Chat sowie ein Präsenzmelder zum Live-Chatten mit der Kamera eingefügt.
+
+[13 - Confirmé]
+Question: Wie viel Zeit verbringen Benutzer täglich mit Snapchat ?
+A > 30 Minuten *
+B > 1 Stunde
+C > 2 Stunden
+D > 3 Stunden
+Anecdote: Snapchat bietet unterhaltsame und interaktive Funktionen, die es Social Bookern erleichtern, das soziale Netzwerk jeden Tag zu nutzen.
+
+[14 - Confirmé]
+Question: Wer wurde im Alter von 24 Jahren dank Snapchat Milliardär ?
+A > Evan Spiegel *
+B > Jeff Bezos
+C > Paul Allen
+D > Tom Golisano
+Anecdote: Evan Thomas Spiegel steht seit 2015 in einer Beziehung mit Model Miranda Kerr, mit der er bald Vater sein wird.
+
+[15 - Confirmé]
+Question: Wie viel Facebook hat er für die Akquisition von Snapchat vorgeschlagen ?
+A > 3 Milliarden *
+B > 5 Milliarden
+C > 1 Milliarde
+D > 7 milliarden
+Anecdote: Von Snapchat wird auch berichtet, dass er zwei 4-Milliarden-Dollar-Angebote abgelehnt hat, eines von Tencent und eines von Google.
+
+[16 - Confirmé]
+Question: Wie viele Millionen aktive Abonnenten wurden 2015 von Snapchat gezählt ?
+A > 200 *
+B > 150
+C > 100
+D > 50
+Anecdote: Im Jahr 2015 verzeichnete Snapchat das stärkste Wachstum und verzeichnete ein Wachstum von 55 %, insbesondere dank der Werbung für Werbetreibende.
+
+[17 - Confirmé]
+Question: Welche Funktionen können Schnappschüsse in einem privaten Bereich speichern ?
+A > Erinnerungen *
+B > iCloud
+C > Snapme
+D > Mysnap
+Anecdote: Der so gespeicherte Inhalt kann nach Datum oder unter Verwendung eines lokalen Objekterkennungssystems durchsucht werden.
+
+[18 - Confirmé]
+Question: Seit wann kann Snap Map Freunde finden ?
+A > 2017 *
+B > 2016
+C > 2015
+D > 2018
+Anecdote: Freunde werden durch ihre Darstellung in Actionmoji symbolisiert (oder durch einen Standardcharakter, wenn sie kein Bitmoji erstellt haben).
+
+[19 - Confirmé]
+Question: Wie viele Nutzer hat Snapchat im Jahr 2017 durchschnittlich pro Tag ?
+A > 166 Millionen *
+B > 146 Millionen
+C > 126 Millionen
+D > 106 Millionen
+Anecdote: Social-Networking-Anwendungen werden häufig für die kommerzielle Nutzung personenbezogener Daten ausgewählt.
+
+[20 - Confirmé]
+Question: Zu welcher Tageszeit steigt die Nutzung von Snapchat ?
+A > Ende des Tages *
+B > Morgen
+C > Midi
+D > Nacht
+Anecdote: 35 % der Snapchat-Nutzer landen nicht am selben Tag in einem Sofort-Chat eines anderen Netzwerks.
+
+[21 - Expert]
+Question: Zu wie viel Prozent der Einnahmen von Snapchat tragen die USA bei ?
+A > 95 % *
+B > 85 %
+C > 75 %
+D > 65 %
+Anecdote: Die Werbeeinnahmen von Snapchat beliefen sich 2016 auf 366 Millionen US-Dollar und werden voraussichtlich weiter steigen.
+
+[22 - Expert]
+Question: Mit welchem Zahlungsdienst ist Snapchat seit 2014 verbunden ?
+A > Platz *
+B > PayPal
+C > O-Secure
+D > Bitcoin
+Anecdote: Es bietet Benutzern des E-Mail-Dienstes ein Tool zum gegenseitigen Senden von Geldern : Snapcash.
+
+[23 - Expert]
+Question: Welche verbundene Sonnenbrille wurde von Snap Inc. auf den Markt gebracht ?
+A > Shows *
+B > Odyssee
+C > Augen verbinden
+D > Mobisun
+Anecdote: Diese Brille ist über Bluetooth mit einem eingebauten Camcorder verbunden und kann Videos mit einem Winkel von 115 Grad aufnehmen.
+
+[24 - Expert]
+Question: In welcher Programmiersprache ist hauptsächlich Snapchat geschrieben ?
+A > Java *
+B > HTML
+C > Delphi
+D > Cobol
+Anecdote: Java ist eine objektorientierte Programmiersprache, die von den beiden Sun Microsystems-Mitarbeitern James Gosling und Patrick Naughton entwickelt wurde.
+
+[25 - Expert]
+Question: Welche Snapchat-Plattform hostet anwendungsspezifische Kanäle ?
+A > Entdecken Sie *
+B > Erinnerungen
+C > Shows
+D > Picaboo
+Anecdote: Elf Top-Partner wie MTV, CNN oder National Geographic mit exklusiven Inhalten.
+
+[26 - Expert]
+Question: In welchem Jahr wurde Snapchat am 31. Dezember Opfer erheblicher Hackerangriffe ?
+A > 2013 *
+B > 2014
+C > 2015
+D > 2016
+Anecdote: Als Ergebnis dieser Angriffe hat Snapchat beschlossen, alle Anwendungen von Drittanbietern aus den Stores zu entfernen (6snap, SaveMySnap, ...).
+
+[27 - Expert]
+Question: Wie hieß die Snapchat-App ursprünglich ?
+A > Picaboo *
+B > Ester
+C > Sigrid
+D > Paola
+Anecdote: Als Designstudent bei Stanford bietet Evan Thomas Snapchat an, ursprünglich ein Klassenprojekt, dessen CEO er werden wird.
+
+[28 - Expert]
+Question: Wer komplettiert das Snapchat-Trio neben Evan Spiegel und Bobby Murphy ?
+A > Reggie Brown *
+B > Jim Walton
+C > Mark Cuban
+D > Gabe Newell
+Anecdote: Franck Reginald Brown ist der erste, der ursprünglich daran gedacht hat, eine Anwendung zu erstellen, mit der Sie kurzlebige Fotos senden können.
+
+[29 - Expert]
+Question: Welche Anwendung zur Buchung von Ausflügen wurde von Snapchat gekauft ?
+A > Vurb *
+B > Nächste
+C > Park
+D > Zeichen
+Anecdote: Im August 2016 kaufte Snapchat die Vurb-App für 110 Millionen US-Dollar, mit der lokale Dienste reserviert werden können.
+
+[30 - Expert]
+Question: Wie viel wurde das Snapchat-Geschäft im Jahr 2017 geschätzt ?
+A > 24 Milliarden *
+B > 14 Milliarden
+C > 4 Milliarden
+D > 34 Milliarden
+Anecdote: Einer der ersten Leistungstreiber von Snapchat ist der hohe Umsatz in Millionen Dollar.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Cuál es el logo de la aplicación móvil Snapchat ?
+A > Fantême *
+B > Oso
+C > Cámara
+D > Mono
+Anecdote: Snapchat puede ser visto por cualquiera, solo para amigos o para cualquiera (el llamado modo fantasma).
+
+[2 - Débutant]
+Question: ¿Qué herramienta de Snapchat se ha usado desde 2014 para enviar dinero ?
+A > Snapcash *
+B > Snapcoin
+C > Snapmoney
+D > Snapsend
+Anecdote: La voluntad de Snapchat de mantener a sus usuarios, muchos servicios asociados se han propuesto recientemente.
+
+[3 - Débutant]
+Question: ¿Cuál es el rango de edad del 85 % de los usuarios de Snapchat ?
+A > 13 a 34 años *
+B > 35 a 46 años
+C > 47 a 59 años
+D > 60 a 78 años
+Anecdote: El uso rápido y rápido de las opciones de Snapchat atrae a más jóvenes que usuarios mayores.
+
+[4 - Débutant]
+Question: ¿Cuál es el nuevo nombre de la empresa responsable de administrar Snapchat ?
+A > Snap Inc. *
+B > Celestia
+C > Brady
+D > Enbridge
+Anecdote: Snapchat Inc. se estableció en septiembre de 2011, el mes en que se lanzó Snapchat en la App Store.
+
+[5 - Débutant]
+Question: ¿Qué elemento de Snapchat cambió a principios de febrero de 2018 ?
+A > Interfaz *
+B > Precio
+C > Publicidad
+D > CEO
+Anecdote: Se lanzó una petición con más de un millón de firmas para reclamar el regreso a la versión anterior.
+
+[6 - Débutant]
+Question: ¿En qué entornos está disponible la aplicación Snapchat ?
+A > IOS y Android *
+B > Windows e IOS
+C > Android y Windows
+D > IOS y Palm
+Anecdote: Tras el pirateo que sufrió Snapchat el 31 de diciembre de 2013, la aplicación ya no está disponible en Windows Phone.
+
+[7 - Débutant]
+Question: ¿Qué color se asocia más a menudo con Snapchat ?
+A > Amarillo *
+B > Verde
+C > Rojo
+D > Azul
+Anecdote: El fantasma sobre un fondo amarillo permite identificar inmediatamente a un usuario que se conecta a la red social Snapchat.
+
+[8 - Débutant]
+Question: ¿En qué estado de los Estados Unidos se ha desarrollado la aplicación Snapchat ?
+A > California *
+B > Montana
+C > Texas
+D > Ohio
+Anecdote: La economía de California representa el 13 por ciento del PIB de los EE. UU. Y se cree que es la sexta economía más grande del mundo.
+
+[9 - Débutant]
+Question: ¿Cuál es la duración mínima de una publicación de Snapchat ?
+A > 1 segundo *
+B > 6 segundos
+C > 10 segundos
+D > 10 segundos
+Anecdote: Este período de tiempo es en realidad de uno a diez segundos, pero también, desde hace poco, no hay límite de tiempo.
+
+[10 - Débutant]
+Question: ¿Qué plataforma de Snapchat se lanzó primero ?
+A > Apple Store *
+B > Google Play
+C > F-Droid
+D > Tienda Ovi
+Anecdote: La aplicación Snapchat se lanzó en septiembre de 2011 en Apple App Store y en noviembre de 2012 en Android.
+
+[11 - Confirmé]
+Question: ¿Cuál es la edad requerida para descargar y usar la aplicación Snapchat ?
+A > 13 años de edad *
+B > 15 años de edad
+C > 17 años de edad
+D > 21 años de edad
+Anecdote: La peculiaridad de esta aplicación es la existencia de un límite de tiempo para ver los medios enviados a sus destinatarios.
+
+[12 - Confirmé]
+Question: ¿Cuántas instantáneas se intercambian cada día en el mundo ?
+A > 350 millones *
+B > 250 millones
+C > 150 millones
+D > 450 millones
+Anecdote: Desde 2014, se ha insertado un chat en la aplicación, así como un detector de presencia para chatear en vivo a través de la cámara.
+
+[13 - Confirmé]
+Question: ¿Cuánto tiempo pasan los usuarios cada día en Snapchat ?
+A > 30 minutos *
+B > 1 hora
+C > 2 horas
+D > 3 horas
+Anecdote: Snapchat tiene funciones divertidas e interactivas que facilitan el uso de las redes sociales todos los días.
+
+[14 - Confirmé]
+Question: ¿Quién se convirtió en multimillonario a los 24 años gracias a Snapchat ?
+A > Evan Spiegel *
+B > Jeff Bezos
+C > Paul Allen
+D > Tom Golisano
+Anecdote: Evan Thomas Spiegel está en una relación con la modelo Miranda Kerr desde 2015, con quien pronto será papá.
+
+[15 - Confirmé]
+Question: ¿Cuánto ha propuesto Facebook para la adquisición de Snapchat ?
+A > 3 mil millones *
+B > 5 mil millones
+C > Mil millones
+D > 7 mil millones
+Anecdote: También se informa que Snapchat rechazó dos ofertas de $ 4 mil millones, una de Tencent y la otra de Google.
+
+[16 - Confirmé]
+Question: ¿Cuántos millones de suscriptores activos se contó Snapchat en 2015 ?
+A > 200 *
+B > 150
+C > 100
+D > 50
+Anecdote: En 2015, Snapchat experimentó su mayor crecimiento, publicando un crecimiento de 55 %, especialmente impulsado por la publicidad del anunciante.
+
+[17 - Confirmé]
+Question: ¿Qué funcionalidad puede almacenar instantáneas en un espacio privado ?
+A > Recuerdos *
+B > iCloud
+C > Snapme
+D > Mysnap
+Anecdote: El contenido así guardado se puede buscar por fecha o mediante un sistema local de reconocimiento de objetos.
+
+[18 - Confirmé]
+Question: ¿Desde cuándo Snap Map ha podido localizar amigos ?
+A > 2017 *
+B > 2016
+C > 2015
+D > 2018
+Anecdote: Los amigos están simbolizados por su representación en Actionmoji (o un personaje estándar si no han creado Bitmoji).
+
+[19 - Confirmé]
+Question: ¿Cuál fue el número promedio de usuarios por día de Snapchat en 2017 ?
+A > 166 millones *
+B > 146 millones
+C > 126 millones
+D > 106 millones
+Anecdote: Las aplicaciones de redes sociales a menudo se seleccionan para la explotación comercial de datos personales.
+
+[20 - Confirmé]
+Question: ¿A qué hora del día se genera un aumento en el uso de Snapchat ?
+A > Fin del día *
+B > Mañana
+C > Midi
+D > Noche
+Anecdote: El 35 % de los usuarios de Snapchat no terminan el mismo día en un chat instantáneo desde otra red.
+
+[21 - Expert]
+Question: ¿A qué porcentaje de los ingresos de Snapchat contribuye Estados Unidos ?
+A > 95 % *
+B > 85 %
+C > 75 %
+D > 65 %
+Anecdote: Los ingresos publicitarios de Snapchat alcanzaron los $ 366 millones en 2016 y se espera que aumenten aún más.
+
+[22 - Expert]
+Question: ¿Con qué servicio de pago está asociado Snapchat desde 2014 ?
+A > Plaza *
+B > PayPal
+C > O-Secure
+D > Bitcoin
+Anecdote: Ofrece a los usuarios del servicio de correo electrónico una herramienta para enviarse dinero : Snapcash.
+
+[23 - Expert]
+Question: ¿Qué par de gafas de sol conectadas fue lanzado por Snap Inc. ?
+A > Muestra *
+B > Odisea
+C > Conectar los ojos
+D > Mobisun
+Anecdote: Conectadas en bluetooth con videocámara incorporada, estas gafas pueden grabar videos con un ángulo de 115 grados.
+
+[24 - Expert]
+Question: ¿En qué lenguaje de programación se escribe principalmente Snapchat ?
+A > Java *
+B > HTML
+C > Delphi
+D > Cobol
+Anecdote: Java es un lenguaje de programación orientado a objetos creado por dos empleados de Sun Microsystems, James Gosling y Patrick Naughton.
+
+[25 - Expert]
+Question: ¿Qué plataforma de Snapchat aloja canales específicos de la aplicación ?
+A > Descubrir *
+B > Recuerdos
+C > Muestra
+D > Picaboo
+Anecdote: Once socios principales como MTV, CNN o canales de alimentación de National Geographic con contenido exclusivo.
+
+[26 - Expert]
+Question: ¿En qué año se convirtió Snapchat en víctima de piratería significativa el 31 de diciembre ?
+A > 2013 *
+B > 2014
+C > 2015
+D > 2016
+Anecdote: Como resultado de estos ataques, Snapchat ha decidido eliminar todas las aplicaciones de terceros de las tiendas (6snap, SaveMySnap, ...).
+
+[27 - Expert]
+Question: ¿Cómo se llamó originalmente la aplicación Snapchat ?
+A > Picaboo *
+B > Éster
+C > Sigrid
+D > Paola
+Anecdote: Mientras estudiaba diseño en Stanford, Evan Thomas ofrece Snapchat, originalmente un proyecto de clase del cual se convertirá en CEO.
+
+[28 - Expert]
+Question: ¿Quién completa el trío de Snapchat junto a Evan Spiegel y Bobby Murphy ?
+A > Reggie Brown *
+B > Jim Walton
+C > Mark Cuban
+D > Gabe Newell
+Anecdote: Franck Reginald Brown es el primero que originalmente pensó en crear una aplicación que le permitiera enviar fotos efímeras.
+
+[29 - Expert]
+Question: ¿Qué aplicación para reservar salidas ha sido comprada por Snapchat ?
+A > Vurb *
+B > Siguiente
+C > Parque
+D > Signo
+Anecdote: En agosto de 2016, Snapchat compró la aplicación Vurb por $ 110 millones, lo que permite reservar servicios locales.
+
+[30 - Expert]
+Question: ¿Cuánto se valoró el negocio de Snapchat en 2017 ?
+A > 24 mil millones *
+B > 14 mil millones
+C > 4 mil millones
+D > 34 mil millones
+Anecdote: Uno de los primeros impulsores de rendimiento de Snapchat es su alta rotación, calculada en millones de dólares.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Qual è il logo dell'app mobile Snapchat ?
+A > Fantême *
+B > Orso
+C > Fotocamera
+D > Scimmia
+Anecdote: Snapchat può essere visto da chiunque, solo per amici o per chiunque (la cosiddetta modalità fantasma).
+
+[2 - Débutant]
+Question: Quale strumento Snapchat è stato utilizzato dal 2014 per inviare denaro ?
+A > Snapcash *
+B > Snapcoin
+C > Snapmoney
+D > Snapsend
+Anecdote: La volontà di Snapchat di mantenere i suoi utenti, molti servizi associati sono stati proposti di recente.
+
+[3 - Débutant]
+Question: Qual è la fascia di età dell 85 % degli utenti di Snapchat ?
+A > 13 a 34 anni *
+B > 35 a 46 anni
+C > 47 a 59 anni
+D > 60 a 78 anni
+Anecdote: L'uso rapido e veloce delle opzioni di Snapchat attira più giovani che utenti più anziani.
+
+[4 - Débutant]
+Question: Qual è il nuovo nome dell'azienda responsabile della gestione di Snapchat ?
+A > Snap Inc. *
+B > Celestia
+C > Brady
+D > Enbridge
+Anecdote: Snapchat Inc. è stata fondata a settembre 2011, il mese che ha lanciato Snapchat su App Store.
+
+[5 - Débutant]
+Question: Quale elemento di Snapchat è stato modificato all'inizio di febbraio 2018 ?
+A > Interfaccia *
+B > Prezzo
+C > Pubblicità
+D > CEO
+Anecdote: È stata lanciata una petizione con oltre un milione di firme per rivendicare il ritorno alla vecchia versione.
+
+[6 - Débutant]
+Question: In quali ambienti è disponibile l'applicazione Snapchat ?
+A > IOS e Android *
+B > Windows e IOS
+C > Android e Windows
+D > IOS e Palm
+Anecdote: A seguito dell'hacking subito da Snapchat il 31 dicembre 2013, l'applicazione non è più disponibile su Windows Phone.
+
+[7 - Débutant]
+Question: Di che colore è più spesso associato a Snapchat ?
+A > Giallo *
+B > Verde
+C > Rosso
+D > Blu
+Anecdote: Il fantasma su uno sfondo giallo consente di identificare immediatamente un utente che si connette al social network Snapchat.
+
+[8 - Débutant]
+Question: In quale stato degli Stati Uniti è stata sviluppata l'app Snapchat ?
+A > California *
+B > Montana
+C > Texas
+D > Ohio
+Anecdote: L'economia della California rappresenta il 13 percento del PIL degli Stati Uniti e si ritiene che sia la sesta economia del mondo.
+
+[9 - Débutant]
+Question: Qual è la durata minima di un post su Snapchat ?
+A > 1 secondo *
+B > 6 secondi
+C > 10 secondi
+D > 10 secondi
+Anecdote: Questo periodo di tempo è in realtà da uno a dieci secondi, ma anche, da poco tempo, nessun limite di tempo.
+
+[10 - Débutant]
+Question: Quale piattaforma Snapchat è stata lanciata per prima ?
+A > Apple Store *
+B > Google Play
+C > F-Droid
+D > Negozio Ovi
+Anecdote: L'app Snapchat è stata lanciata nel settembre 2011 sull'App Store di Apple e nel novembre 2012 su Android.
+
+[11 - Confirmé]
+Question: Qual è l'età richiesta per scaricare e utilizzare l'app Snapchat ?
+A > 13 anni *
+B > 15 anni
+C > 17 anni
+D > 21 anni
+Anecdote: La particolarità di questa applicazione è l'esistenza di un limite di tempo per la visualizzazione dei media inviati ai suoi destinatari.
+
+[12 - Confirmé]
+Question: Quanti scatti vengono scambiati ogni giorno nel mondo ?
+A > 350 milioni *
+B > 250 milioni
+C > 150 milioni
+D > 450 milioni
+Anecdote: Dal 2014 è stata inserita una chat nell'applicazione e un rilevatore di presenza per chattare in diretta tramite videocamera.
+
+[13 - Confirmé]
+Question: Quanto tempo gli utenti trascorrono ogni giorno su Snapchat ?
+A > 30 minuti *
+B > 1 ora
+C > 2 ore
+D > 3 ore
+Anecdote: Snapchat ha funzionalità divertenti e interattive che rendono facile per i social booker utilizzare il social network ogni giorno.
+
+[14 - Confirmé]
+Question: Chi è diventato miliardario all'età di 24 anni grazie a Snapchat ?
+A > Evan Spiegel *
+B > Jeff Bezos
+C > Paul Allen
+D > Tom Golisano
+Anecdote: Evan Thomas Spiegel ha una relazione con la modella Miranda Kerr dal 2015, con la quale diventerà presto papà.
+
+[15 - Confirmé]
+Question: Quanto ha proposto Facebook per l'acquisizione di Snapchat ?
+A > 3 miliardi *
+B > 5 miliardi
+C > 1 miliardo
+D > 7 miliardi
+Anecdote: Si dice anche che Snapchat abbia rifiutato due offerte da $ 4 miliardi, una da Tencent, l'altra da Google.
+
+[16 - Confirmé]
+Question: Quanti milioni di abbonati attivi sono stati conteggiati da Snapchat nel 2015 ?
+A > 200 *
+B > 150
+C > 100
+D > 50
+Anecdote: Nel 2015, Snapchat ha registrato la sua crescita più forte, registrando una crescita del 55 %, soprattutto favorita dalla pubblicità degli inserzionisti.
+
+[17 - Confirmé]
+Question: Quali funzionalità possono archiviare gli snap in uno spazio privato ?
+A > Ricordi *
+B > iCloud
+C > Snapme
+D > Mysnap
+Anecdote: Il contenuto così salvato può essere cercato per data o utilizzando un sistema di riconoscimento di oggetti locali.
+
+[18 - Confirmé]
+Question: Da quando Snap Map è stato in grado di localizzare gli amici ?
+A > 2017 *
+B > 2016
+C > 2015
+D > 2018
+Anecdote: Gli amici sono simbolizzati dalla loro rappresentazione in Actionmoji (o un personaggio standard se non hanno creato Bitmoji).
+
+[19 - Confirmé]
+Question: Qual è stato il numero medio di utenti al giorno di Snapchat nel 2017 ?
+A > 166 milioni *
+B > 146 milioni
+C > 126 milioni
+D > 106 milioni
+Anecdote: Le applicazioni di social network sono spesso selezionate per lo sfruttamento commerciale dei dati personali.
+
+[20 - Confirmé]
+Question: A che ora del giorno si genera un aumento nell'uso di Snapchat ?
+A > Fine giornata *
+B > Mattina
+C > Midi
+D > Notte
+Anecdote: Il 35 % degli utenti di Snapchat non finisce lo stesso giorno in una chat istantanea da un'altra rete.
+
+[21 - Expert]
+Question: A quale percentuale delle entrate di Snapchat contribuiscono gli Stati Uniti ?
+A > 95 % *
+B > 85 %
+C > 75 %
+D > 65 %
+Anecdote: Le entrate pubblicitarie di Snapchat hanno raggiunto $ 366 milioni nel 2016 e dovrebbero aumentare ulteriormente.
+
+[22 - Expert]
+Question: Con quale servizio di pagamento è associato Snapchat dal 2014 ?
+A > Square *
+B > PayPal
+C > O-Secure
+D > Bitcoin
+Anecdote: Offre agli utenti del servizio di posta elettronica uno strumento per scambiarsi denaro : Snapcash.
+
+[23 - Expert]
+Question: Quale paio di occhiali da sole collegati è stato lanciato da Snap Inc. ?
+A > Spettacoli *
+B > Odissea
+C > Connect Eyes
+D > Mobisun
+Anecdote: Collegati in bluetooth con videocamera integrata, questi occhiali possono girare video con un angolo di 115 gradi.
+
+[24 - Expert]
+Question: In quale linguaggio di programmazione è principalmente scritto Snapchat ?
+A > Java *
+B > HTML
+C > Delfi
+D > Cobol
+Anecdote: Java è un linguaggio di programmazione orientato agli oggetti creato da due dipendenti di Sun Microsystems, James Gosling e Patrick Naughton.
+
+[25 - Expert]
+Question: Quale piattaforma Snapchat ospita canali specifici dell'applicazione ?
+A > Scopri *
+B > Ricordi
+C > Spettacoli
+D > Picaboo
+Anecdote: Undici migliori partner come MTV, CNN o canali di feed National Geographic con contenuti esclusivi.
+
+[26 - Expert]
+Question: In quale anno Snapchat è diventato vittima di un significativo hacking il 31 dicembre ?
+A > 2013 *
+B > 2014
+C > 2015
+D > 2016
+Anecdote: Come risultato di questi attacchi, Snapchat ha deciso di rimuovere tutte le applicazioni di terze parti dai negozi (6snap, SaveMySnap, ...).
+
+[27 - Expert]
+Question: Come è stata originariamente chiamata l'app Snapchat ?
+A > Picaboo *
+B > Ester
+C > Sigrid
+D > Paola
+Anecdote: Mentre studente di design a Stanford, Evan Thomas offre Snapchat, originariamente un progetto di classe di cui diventerà CEO.
+
+[28 - Expert]
+Question: Chi completa il trio Snapchat al fianco di Evan Spiegel e Bobby Murphy ?
+A > Reggie Brown *
+B > Jim Walton
+C > Mark Cuban
+D > Gabe Newell
+Anecdote: Franck Reginald Brown è il primo che inizialmente ha pensato di creare un'applicazione che ti consentisse di inviare foto effimere.
+
+[29 - Expert]
+Question: Quale applicazione per prenotare gite è stata acquistata da Snapchat ?
+A > Vurb *
+B > Successivo
+C > Parco
+D > Iscriviti
+Anecdote: Nell'agosto 2016, Snapchat ha acquistato l'app Vurb per $ 110 milioni, il che consente di prenotare servizi locali.
+
+[30 - Expert]
+Question: Quanto è stato valutato il business di Snapchat nel 2017 ?
+A > 24 miliardi *
+B > 14 miliardi
+C > 4 miliardi
+D > 34 miliardi
+Anecdote: Uno dei primi driver prestazionali di Snapchat è il suo elevato fatturato, calcolato in milioni di dollari.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wat is het logo van de Snapchat mobiele app ?
+A > Fantême *
+B > Beer
+C > Camera
+D > Aap
+Anecdote: Snapchat kan door iedereen worden gezien, alleen voor vrienden of voor iedereen (de zogenaamde ghost-modus).
+
+[2 - Débutant]
+Question: Welke Snapchat-tool wordt sinds 2014 gebruikt om geld te verzenden ?
+A > Snapcash *
+B > Snapcoin
+C > Snapmoney
+D > Snapsend
+Anecdote: De wil van Snapchat om zijn gebruikers te behouden, zijn onlangs vele bijbehorende diensten voorgesteld.
+
+[3 - Débutant]
+Question: Wat is de leeftijdscategorie van 85 % van Snapchat-gebruikers ?
+A > 13 tot 34 jaar *
+B > 35 tot 46 jaar
+C > 47 tot 59 jaar
+D > 60 tot 78 jaar
+Anecdote: Het snelle en snelle gebruik van de opties van Snapchat trekt meer jonge mensen aan dan oudere gebruikers.
+
+[4 - Débutant]
+Question: Wat is de nieuwe naam van het bedrijf dat verantwoordelijk is voor het beheer van Snapchat ?
+A > Snap Inc. *
+B > Celestia
+C > Brady
+D > Enbridge
+Anecdote: Snapchat Inc. werd opgericht in september 2011, de maand waarin Snapchat in de App Store werd gelanceerd.
+
+[5 - Débutant]
+Question: Welk element van Snapchat werd begin februari 2018 gewijzigd ?
+A > Interface *
+B > Prijs
+C > Reclame
+D > CEO
+Anecdote: Een petitie met meer dan een miljoen handtekeningen werd gelanceerd om de terugkeer naar de oude versie te claimen.
+
+[6 - Débutant]
+Question: In welke omgevingen is de Snapchat-applicatie beschikbaar ?
+A > IOS en Android *
+B > Windows en IOS
+C > Android en Windows
+D > IOS en Palm
+Anecdote: Na het hacken dat Snapchat leed op 31 december 2013, is de applicatie niet langer beschikbaar onder Windows Phone.
+
+[7 - Débutant]
+Question: Welke kleur wordt meestal geassocieerd met Snapchat ?
+A > Geel *
+B > Groen
+C > Rood
+D > Blauw
+Anecdote: De geest op een gele achtergrond maakt het mogelijk om onmiddellijk een gebruiker te identificeren die verbinding maakt met het Snapchat sociale netwerk.
+
+[8 - Débutant]
+Question: In welke staat van de Verenigde Staten is de Snapchat-app ontwikkeld ?
+A > Californië *
+B > Montana
+C > Texas
+D > Ohio
+Anecdote: De economie van Californië is goed voor 13 procent van het Amerikaanse bbp en wordt beschouwd als de zesde grootste economie ter wereld.
+
+[9 - Débutant]
+Question: Wat is de minimale duur van een Snapchat-bericht ?
+A > 1 seconde *
+B > 6 seconden
+C > 10 seconden
+D > 10 seconden
+Anecdote: Deze periode is eigenlijk één tot tien seconden, maar sinds kort ook geen tijdslimiet.
+
+[10 - Débutant]
+Question: Welk Snapchat-platform werd als eerste gelanceerd ?
+A > Apple Store *
+B > Google Play
+C > F-Droid
+D > Ovi Winkel
+Anecdote: De Snapchat-app werd gelanceerd in september 2011 in de Apple App Store en in november 2012 op Android.
+
+[11 - Confirmé]
+Question: Wat is de vereiste leeftijd om de Snapchat-app te downloaden en te gebruiken ?
+A > 13 jaar oud *
+B > 15 jaar oud
+C > 17 jaar oud
+D > 21 jaar oud
+Anecdote: Het bijzondere van deze applicatie is het bestaan van een tijdslimiet voor het bekijken van de media die naar de ontvangers zijn verzonden.
+
+[12 - Confirmé]
+Question: Hoeveel snaps worden er elke dag op de wereld uitgewisseld ?
+A > 350 miljoen *
+B > 250 miljoen
+C > 150 miljoen
+D > 450 miljoen
+Anecdote: Sinds 2014 is een chat in de applicatie geplaatst en een aanwezigheidsmelder om live via de camera te chatten.
+
+[13 - Confirmé]
+Question: Hoeveel tijd besteden gebruikers elke dag aan Snapchat ?
+A > 30 minuten *
+B > 1 uur
+C > 2 uur
+D > 3 uur
+Anecdote: Snapchat heeft leuke en interactieve functies die het voor sociale boekers gemakkelijk maken om het sociale netwerk elke dag te gebruiken.
+
+[14 - Confirmé]
+Question: Wie werd er op 24-jarige leeftijd miljardair dankzij Snapchat ?
+A > Evan Spiegel *
+B > Jeff Bezos
+C > Paul Allen
+D > Tom Golisano
+Anecdote: Evan Thomas Spiegel heeft sinds 2015 een relatie met model Miranda Kerr, met wie hij binnenkort vader wordt.
+
+[15 - Confirmé]
+Question: Hoeveel Facebook heeft hij voorgesteld voor de overname van Snapchat ?
+A > 3 miljard *
+B > 5 miljard
+C > 1 miljard
+D > 7 miljard
+Anecdote: Snapchat zou ook twee aanbiedingen van $ 4 miljard hebben afgewezen, één van Tencent, de andere van Google.
+
+[16 - Confirmé]
+Question: Hoeveel miljoenen actieve abonnees werd Snapchat in 2015 geteld ?
+A > 200 *
+B > 150
+C > 100
+D > 50
+Anecdote: In 2015 kende Snapchat de sterkste groei, met 55 % groei, vooral gestimuleerd door advertenties van adverteerders.
+
+[17 - Confirmé]
+Question: Welke functionaliteit kan snaps in een privéruimte opslaan ?
+A > Herinneringen *
+B > iCloud
+C > Snapme
+D > Mysnap
+Anecdote: De aldus opgeslagen inhoud kan worden doorzocht op datum of met behulp van een lokaal objectherkenningssysteem.
+
+[18 - Confirmé]
+Question: Sinds wanneer kan Snap Map vrienden vinden ?
+A > 2017 *
+B > 2016
+C > 2015
+D > 2018
+Anecdote: Vrienden worden gesymboliseerd door hun weergave in Actionmoji (of een standaardpersonage als ze geen Bitmoji hebben gemaakt).
+
+[19 - Confirmé]
+Question: Wat was het gemiddelde aantal gebruikers per dag van Snapchat in 2017 ?
+A > 166 miljoen *
+B > 146 miljoen
+C > 126 miljoen
+D > 106 miljoen
+Anecdote: Toepassingen voor sociale netwerken worden vaak onderscheiden voor commerciële exploitatie van persoonlijke gegevens.
+
+[20 - Confirmé]
+Question: Op welk tijdstip van de dag stijgt het gebruik van Snapchat ?
+A > Einde van de dag *
+B > Ochtend
+C > Midi
+D > Nacht
+Anecdote: 35 % van de Snapchat-gebruikers belandt niet op dezelfde dag in een instant chat van een ander netwerk.
+
+[21 - Expert]
+Question: Aan welk percentage van de inkomsten van Snapchat dragen de VS bij ?
+A > 95 % *
+B > 85 %
+C > 75 %
+D > 65 %
+Anecdote: De advertentie-inkomsten van Snapchat bereikten in 2016 $ 366 miljoen en zullen naar verwachting verder toenemen.
+
+[22 - Expert]
+Question: Aan welke betalingsservice is Snapchat sinds 2014 verbonden ?
+A > Vierkant *
+B > PayPal
+C > O-Secure
+D > Bitcoin
+Anecdote: Het biedt gebruikers van de e-mailservice een tool om geld naar elkaar te verzenden : Snapcash.
+
+[23 - Expert]
+Question: Welk aangesloten zonnebril werd door Snap Inc. gelanceerd ?
+A > Toont *
+B > Odyssey
+C > Verbind Eyes
+D > Mobisun
+Anecdote: Verbonden in bluetooth met ingebouwde camcorder, kan deze bril video's maken met een hoek van 115 graden.
+
+[24 - Expert]
+Question: In welke programmeertaal wordt voornamelijk Snapchat geschreven ?
+A > Java *
+B > HTML
+C > Delphi
+D > Cobol
+Anecdote: Java is een objectgeoriënteerde programmeertaal gemaakt door twee medewerkers van Sun Microsystems, James Gosling en Patrick Naughton.
+
+[25 - Expert]
+Question: Welk Snapchat-platform host applicatiespecifieke kanalen ?
+A > Ontdek *
+B > Herinneringen
+C > Toont
+D > Picaboo
+Anecdote: Elf toppartners zoals MTV, CNN of National Geographic-feedkanalen met exclusieve inhoud.
+
+[26 - Expert]
+Question: In welk jaar werd Snapchat op 31 december het slachtoffer van aanzienlijke hacking ?
+A > 2013 *
+B > 2014
+C > 2015
+D > 2016
+Anecdote: Als gevolg van deze aanvallen heeft Snapchat besloten alle applicaties van derden uit de winkels te laten verwijderen (6snap, SaveMySnap, ...).
+
+[27 - Expert]
+Question: Hoe heette de Snapchat-app oorspronkelijk ?
+A > Picaboo *
+B > Ester
+C > Sigrid
+D > Paola
+Anecdote: Terwijl hij student design is aan Stanford, biedt Evan Thomas Snapchat aan, oorspronkelijk een klassenproject waarvan hij CEO wordt.
+
+[28 - Expert]
+Question: Wie voltooit het Snapchat-trio naast Evan Spiegel en Bobby Murphy ?
+A > Reggie Brown *
+B > Jim Walton
+C > Mark Cuban
+D > Gabe Newell
+Anecdote: Franck Reginald Brown is de eerste die oorspronkelijk dacht aan het maken van een applicatie waarmee u kortstondige foto's kunt verzenden.
+
+[29 - Expert]
+Question: Welke applicatie om uitjes te boeken is gekocht door Snapchat ?
+A > Vurb *
+B > Volgende
+C > Park
+D > Teken
+Anecdote: In augustus 2016 kocht Snapchat de Vurb-app voor $ 110 miljoen, waardoor het mogelijk is om lokale services te reserveren.
+
+[30 - Expert]
+Question: Hoeveel werd het Snapchat-bedrijf gewaardeerd in 2017 ?
+A > 24 miljard *
+B > 14 miljard
+C > 4 miljard
+D > 34 miljard
+Anecdote: Een van Snapchat's eerste prestatiedrivers is de hoge omzet, berekend in miljoenen dollars.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Téléphonie mobile
+** [ En dehors des zones blanches ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Jaubert
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel type de code permet de déverrouiller la carte SIM de votre smartphone ?
+A > PIN *
+B > PUK
+C > IMEI
+D > IBAN
+Anecdote: Ce code, souvent à quatre chiffres, est destiné à authentifier le titulaire d'une carte bancaire, d'une carte SIM ou d'une carte à puce.
+
+[2 - Débutant]
+Question: Quel est le premier smartphone et téléphone mobile à écran tactile de l'histoire ?
+A > IBM Simon *
+B > iPhone EDGE
+C > Nokia 3310
+D > SH-100
+Anecdote: Le premier smartphone de l'histoire a été présenté le 16 novembre 1992 au au COMDEX de Las Vegas (Nevada), ancêtre du CES.
+
+[3 - Débutant]
+Question: En quelle année a été commercialisé le tout premier smartphone ?
+A > 1994 *
+B > 1989
+C > 1999
+D > 2004
+Anecdote: En plus des fonctions de téléphonie cellulaire, l'IBM Simon était capable d'envoyer et recevoir des fax et faisait office de pager.
+
+[4 - Débutant]
+Question: Quelle entreprise, faisant partie des GAFAM, a racheté Android en 2005 ?
+A > Google *
+B > Microsoft
+C > Amazon
+D > Facebook
+Anecdote: Android est le système d'exploitation mobile le plus utilisé dans le monde, devant iOS d'Apple, avec plus de 80 % de parts de marché.
+
+[5 - Débutant]
+Question: Quel est le premier smartphone de la gamme iPhone d'Apple ?
+A > EDGE *
+B > Max
+C > Storm
+D > G1
+Anecdote: Le développement du produit a commencé en 2005 et s'est poursuivi dans le plus grand secret jusqu'à son dévoilement public.
+
+[6 - Débutant]
+Question: En France, depuis quand les smartphones sont-ils interdits dans les écoles ?
+A > 2018 *
+B > 2010
+C > 2013
+D > 2023
+Anecdote: Les adolescents ayant grandi durant les deux premières décennies du XXIe siècle ont bénéficié de l'influence des NTIC.
+
+[7 - Débutant]
+Question: Quel terme désigne un piéton ayant les yeux rivés à son téléphone mobile ?
+A > Smombie *
+B > Cracmol
+C > Muggon
+D > Chtonien
+Anecdote: Selon une étude menée en 2014, 17 % des piétons de grandes villes auraient un comportement à risque avec leur smartphone.
+
+[8 - Débutant]
+Question: Quel fut le premier opérateur téléphonique français à lancer son réseau mobile ?
+A > France Telecom *
+B > SFR
+C > Itineris
+D > Bouygues Telecom
+Anecdote: Le 1er octobre 1991, France Telecom a débuté à Strasbourg une expérience-pilote de téléphonie sans-fil grand-public, en ville.
+
+[9 - Débutant]
+Question: Quel sigle est associé à la messagerie multimédia pour téléphone mobile ?
+A > MMS *
+B > TDM
+C > MDR
+D > GSM
+Anecdote: Il étend les capacités des SMS, permettant de transmettre des photos, des enregistrements audio ainsi que de la vidéo.
+
+[10 - Débutant]
+Question: Quelle zone géographique est parfois non desservie par un réseau cellulaire ?
+A > Zone blanche *
+B > Zone vide
+C > Zone creuse
+D > Zone rouge
+Anecdote: Il s'agit souvent des zones les moins densément peuplées (typiquement les zones rurales), sans réel intérêt d'investissement.
+
+[11 - Confirmé]
+Question: Quel terme français est synonyme de roaming en téléphonie mobile ?
+A > Itinérance *
+B > Nomadisme
+C > Migration
+D > Transhumance
+Anecdote: Le roaming et le handover sont deux caractéristiques fondamentales des réseaux mobile de types GSM, UMTS, LTE ou 5G.
+
+[12 - Confirmé]
+Question: Quel est le nom du premier protocole de communication de l'internet mobile ?
+A > WAP *
+B > WiMAX
+C > POW
+D > MobiNet
+Anecdote: Il redéfinit le protocole HTTP, l'HTML et le JavaScript pour les adapter au monde des périphériques ayant un écran de taille réduite.
+
+[13 - Confirmé]
+Question: Quel sigle désigne les opérateurs de téléphonie mobile sans réseau propre ?
+A > MVNO *
+B > GLOCOM
+C > OMNI
+D > ACVN
+Anecdote: En général, un MVNO représente une société indépendante de l'opérateur, ce qui lui permet de fixer ses tarifs propres.
+
+[14 - Confirmé]
+Question: Quel opérateur français privé fut le premier à lancer son réseau mobile ?
+A > SFR *
+B > France Telecom
+C > Itineris
+D > Bouygues Telecom
+Anecdote: La Société Française du Radiotéléphone est une branche regroupant les activités télécoms du groupe luxembourgeois Altice France.
+
+[15 - Confirmé]
+Question: Quel est le composant le plus énergivore d'un smartphone ?
+A > Écran *
+B > Antenne
+C > Processeur
+D > Mémoire vive
+Anecdote: Les smartphones modernes ont des écrans assez impressionnants : plus ils emballent de pixels, plus ils consomment de puissance.
+
+[16 - Confirmé]
+Question: En quelle année le port USB-C fut-il imposé sur les smartphones ?
+A > 2024 *
+B > 2020
+C > 2022
+D > 2026
+Anecdote: La directive sur le chargeur unique, qui a largement fait parler d'elle, a en effet été publiée au Journal officiel européen en 2023.
+
+[17 - Confirmé]
+Question: Quel pays a construit le plus grand nombre de smartphones en 2021 ?
+A > Chine *
+B > Japon
+C > Corée du sud
+D > Taiwan
+Anecdote: La Chine a contribué à 67 % de la production mondiale en 2021, les autres pays n'ayant pas compensé le déclin d'Huawei.
+
+[18 - Confirmé]
+Question: Quelle est la signification du premier S du sigle SMS ?
+A > Short *
+B > Speedy
+C > Swift
+D > Secure
+Anecdote: Dans certaines régions du monde comme l'Amérique du Nord, le Royaume-Uni ou les Philippines, on parle de messagerie texte.
+
+[19 - Confirmé]
+Question: Quelle est la signification du S présent dans le sigle MMS ?
+A > Service *
+B > System
+C > Secure
+D > Short
+Anecdote: Il étend les capacités des SMS, permettant de transmettre des photos, des enregistrements audio ainsi que de la vidéo.
+
+[20 - Confirmé]
+Question: Quel seuil de recharge maximal est optimal pour la batterie de votre smartphone ?
+A > 85 % *
+B > 65 %
+C > 75 %
+D > 95 %
+Anecdote: Une batterie d'accumulateurs permet de stocker l'énergie électrique sous forme chimique et de la restituer en courant continu.
+
+[21 - Expert]
+Question: Lequel de ces acronymes ne désigne aucune des versions de la norme 2G ?
+A > AMPS *
+B > GSM
+C > GPRS
+D > EDGE
+Anecdote: AMPS est un sigle informatique, néologisme basé sur LAMP, reprenant les premières lettres de Apache, MySQL, PHP et Solaris.
+
+[22 - Expert]
+Question: Lequel de ces acronymes ne désigne aucune des versions de la norme 3G ?
+A > LTE *
+B > UMTS
+C > HSPA
+D > HSPA+
+Anecdote: La norme LTE, définie par le consortium 3GPP, a d'abord été considérée comme une norme de troisième génération 3.9G.
+
+[23 - Expert]
+Question: Quel terme désigne le fait de remplacer le système d'exploitation de son mobile ?
+A > Flash *
+B > Defrag
+C > Format
+D > Override
+Anecdote: La téléphonie cellulaire est un moyen de télécommunication, plus précisément de radiocommunication, par téléphone mobile.
+
+[24 - Expert]
+Question: Comment est appelé le fichier d'image d'un système d'exploitation mobile ?
+A > ROM *
+B > iOS
+C > RAR
+D > RAM
+Anecdote: Originellement, l'expression mémoire morte (en anglais, Read-Only Memory : ROM) désignait une mémoire informatique non volatile.
+
+[25 - Expert]
+Question: Quel est le nom du premier smartphone pliable proposé au grand public ?
+A > FlexPai *
+B > Galaxy X
+C > Mate X3
+D > Find N2
+Anecdote: On attendait Samsung, et c'est finalement Royole qui a grillé la politesse à tout le monde, fabricant chinois de dalles flexibles.
+
+[26 - Expert]
+Question: En quelle année est sortie la première version de « PUBG » sur mobile ?
+A > 2018 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Le jeu est en effet disponible sur iOS et Android gratuitement depuis mars 2018 sous le titre « PlayerUnknown's Battlegrounds Mobile ».
+
+[27 - Expert]
+Question: En quelle année est sortie la première version de « Clash of Clans » sur iOS ?
+A > 2012 *
+B > 2008
+C > 2010
+D > 2014
+Anecdote: Ce jeu vidéo mobile de stratégie en temps réel massivement multijoueur est développé et édité par le studio finlandais Supercell.
+
+[28 - Expert]
+Question: En quelle année est sortie la première version de « Candy Crush Saga » sur mobile ?
+A > 2012 *
+B > 2006
+C > 2008
+D > 2010
+Anecdote: « Candy Crush Saga » est préinstallé sur les appareils dotés de base de Windows 10, au même titre que « Solitaire » et « Démineur ».
+
+[29 - Expert]
+Question: En quelle année est sortie la première version de « Fruit Ninja » sur mobile ?
+A > 2010 *
+B > 2006
+C > 2008
+D > 2012
+Anecdote: Développé par Halfbrick Studios, « Fruit Ninja » fait partie du kit de démarrage iOS et Xbox 360 (également adapté pour Kinect).
+
+[30 - Expert]
+Question: En quelle année est sortie la première version de « 8 Ball Pool » sur mobile ?
+A > 2010 *
+B > 2008
+C > 2012
+D > 2014
+Anecdote: La version mobile de « 8 Ball Pool » est gérée par Miniclip, une société de jeux basée en Suisse, au Portugal, en Italie et en Angleterre.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What code unlocks the SIM card of your smartphone ?
+A > PIN *
+B > PUK
+C > IMEI
+D > IBAN
+Anecdote: This code, often four digits, is intended to authenticate the holder of a bank card, a SIM card or a smart card.
+
+[2 - Débutant]
+Question: What is the first touchscreen smartphone and mobile phone in history ?
+A > IBM Simon *
+B > iPhone EDGE
+C > Nokia 3310
+D > SH-100
+Anecdote: The first smartphone in history was presented on November 16, 1992 at COMDEX in Las Vegas (Nevada), ancestor of CES.
+
+[3 - Débutant]
+Question: In what year was the very first smartphone released ?
+A > 1994 *
+B > 1989
+C > 1999
+D > 2004
+Anecdote: In addition to cell phone functions, the IBM Simon was capable of sending and receiving faxes and acted as a pager.
+
+[4 - Débutant]
+Question: Which company, part of GAFAM, bought Android in 2005 ?
+A > Google *
+B > Microsoft
+C > Amazon
+D > Facebook
+Anecdote: Android is the most widely used mobile operating system in the world, ahead of Apple's iOS, with over 80 % market share.
+
+[5 - Débutant]
+Question: What is the first smartphone in Apple's iPhone line ?
+A > EDGE *
+B > Max
+C > Storm
+D > G1
+Anecdote: Development of the product began in 2005 and continued under strict secrecy until its public unveiling.
+
+[6 - Débutant]
+Question: In France, since when are smartphones banned in schools ?
+A > 2018 *
+B > 2010
+C > 2013
+D > 2023
+Anecdote: Teenagers growing up in the first two decades of the 21st century have benefited from the influence of ICTs.
+
+[7 - Débutant]
+Question: What term refers to a pedestrian staring at their mobile phone ?
+A > Smombie *
+B > Cracmol
+C > Muggon
+D > Chtonien
+Anecdote: According to a study conducted in 2014, 17% of pedestrians in large cities behave at risk with their smartphone.
+
+[8 - Débutant]
+Question: Which was the first French telephone operator to launch its mobile network ?
+A > France Telecom *
+B > SFR
+C > Itineris
+D > Bouygues Telecom
+Anecdote: On October 1, 1991, France Telecom began a pilot experiment in wireless telephony for the general public in town in Strasbourg.
+
+[9 - Débutant]
+Question: What acronym is associated with multimedia messaging for mobile phones ?
+A > MMS *
+B > TDM
+C > MDR
+D > GSM
+Anecdote: It extends the capabilities of SMS, allowing the transmission of photos, audio recordings as well as video.
+
+[10 - Débutant]
+Question: What geographic area is sometimes not served by a cellular network ?
+A > White area *
+B > Empty area
+C > Hollow area
+D > Red zone
+Anecdote: These are often the least densely populated areas (typically rural areas), with no real investment interest.
+
+[11 - Confirmé]
+Question: Which French term is synonymous with roaming in mobile telephony ?
+A > Roaming *
+B > Nomadism
+C > Migration
+D > Transhumance
+Anecdote: Roaming and handover are two fundamental characteristics of mobile networks such as GSM, UMTS, LTE or 5G.
+
+[12 - Confirmé]
+Question: What is the name of the first mobile internet communication protocol ?
+A > WAP *
+B > WiFiMAX
+C > POW
+D > MobiNet
+Anecdote: It redefines the HTTP protocol, HTML and JavaScript to adapt them to the world of devices with a small screen size.
+
+[13 - Confirmé]
+Question: What is the acronym for mobile phone operators without their own network ?
+A > MVNO *
+B > GLOCOM
+C > OMNI
+D > ACVN
+Anecdote: In general, an MVNO represents a company independent of the operator, which allows it to set its own prices.
+
+[14 - Confirmé]
+Question: Which French private operator was the first to launch its mobile network ?
+A > SFR *
+B > France Telecom
+C > Itineris
+D > Bouygues Telecom
+Anecdote: The Société Française du Radiotéléphone is a branch bringing together the telecom activities of the Luxembourg group Altice France.
+
+[15 - Confirmé]
+Question: What is the most energy-consuming component of a smartphone ?
+A > Screen *
+B > Antenna
+C > Processor
+D > RAM
+Anecdote: Modern smartphones have quite impressive screens : the more pixels they pack, the more power they consume.
+
+[16 - Confirmé]
+Question: In what year was the USB-C port imposed on smartphones ?
+A > 2024 *
+B > 2020
+C > 2022
+D > 2026
+Anecdote: The much talked about Single Charger Directive was indeed published in the European Official Journal in 2023.
+
+[17 - Confirmé]
+Question: Which country built the most smartphones in 2021 ?
+A > China *
+B > Japan
+C > South Korea
+D > Taiwan
+Anecdote: China contributed 67% of global production in 2021, with other countries failing to compensate for Huawei's decline.
+
+[18 - Confirmé]
+Question: What is the meaning of the first S of the acronym SMS ?
+A > Shorts *
+B > Speedy
+C > Swift
+D > Secure
+Anecdote: In some parts of the world such as North America, the United Kingdom or the Philippines, it is called text messaging.
+
+[19 - Confirmé]
+Question: What is the meaning of the S present in the acronym MMS ?
+A > Service *
+B > System
+C > Secure
+D > Short
+Anecdote: It extends the capabilities of SMS, allowing the transmission of photos, audio recordings as well as video.
+
+[20 - Confirmé]
+Question: What maximum recharge threshold is optimal for your smartphone battery ?
+A > 85% *
+B > 65%
+C > 75%
+D > 95%
+Anecdote: An accumulator battery makes it possible to store electrical energy in chemical form and to restore it in direct current.
+
+[21 - Expert]
+Question: Which of these acronyms does not refer to any version of the 2G standard ?
+A > AMPS *
+B > GSM
+C > GPRS
+D > EDGE
+Anecdote: AMPS is a computer acronym, neologism based on LAMP, taking up the first letters of Apache, MySQL, PHP and Solaris.
+
+[22 - Expert]
+Question: Which of these acronyms does not refer to any version of the 3G standard ?
+A > LTE *
+B > UMTS
+C > HSPA
+D > HSPA+
+Anecdote: The LTE standard, defined by the 3GPP consortium, was first considered a third-generation 3.9G.
+
+[23 - Expert]
+Question: What term refers to the fact of replacing the operating system of his mobile ?
+A > Flash *
+B > Defrag
+C > Size
+D > Overriding
+Anecdote: Cellular telephony is a means of telecommunication, more precisely of radiocommunication, by mobile telephone.
+
+[24 - Expert]
+Question: What is the image file of a mobile operating system called ?
+A > ROM *
+B > iOS
+C > RAR
+D > RAM
+Anecdote: Originally, the term Read-Only Memory (ROM) referred to non-volatile computer memory.
+
+[25 - Expert]
+Question: What is the name of the first foldable smartphone offered to the general public ?
+A > FlexPai *
+B > Galaxy X
+C > Mate X3
+D > Find N2
+Anecdote: We were waiting for Samsung, and it was finally Royole who toasted everyone's politeness, a Chinese manufacturer of flexible panels.
+
+[26 - Expert]
+Question: What year was the first version of « PUBG » released on mobile ?
+A > 2018 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: The game is indeed available on iOS and Android for free since March 2018 under the title « PlayerUnknown's Battlegrounds Mobile ».
+
+[27 - Expert]
+Question: What year was the first version of « Clash of Clans » released on iOS ?
+A > 2012 *
+B > 2008
+C > 2010
+D > 2014
+Anecdote: This massively multiplayer real-time strategy mobile video game is developed and published by Finnish studio Supercell.
+
+[28 - Expert]
+Question: What year was the first version of « Candy Crush Saga » released on mobile ?
+A > 2012 *
+B > 2006
+C > 2008
+D > 2010
+Anecdote: « Candy Crush Saga » comes pre-installed on devices with base Windows 10, along with « Solitaire » and « Minesweeper ».
+
+[29 - Expert]
+Question: What year was the first version of « Fruit Ninja » released on mobile ?
+A > 2010 *
+B > 2006
+C > 2008
+D > 2012
+Anecdote: Developed by Halfbrick Studios, « Fruit Ninja » is part of the iOS and Xbox 360 starter kit (also suitable for Kinect).
+
+[30 - Expert]
+Question: What year was the first version of « 8 Ball Pool » released on mobile ?
+A > 2010 *
+B > 2008
+C > 2012
+D > 2014
+Anecdote: The mobile version of « 8 Ball Pool » is operated by Miniclip, a game company based in Switzerland, Portugal, Italy and England.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher Code entsperrt die SIM-Karte Ihres Smartphones ?
+A > PIN *
+B > PUK
+C > IMEI
+D > IBAN
+Anecdote: Dieser oft vierstellige Code dient der Authentifizierung des Inhabers einer Bankkarte, einer SIM-Karte oder einer Smartcard.
+
+[2 - Débutant]
+Question: Was ist das erste Touchscreen-Smartphone und -Mobiltelefon der Geschichte ?
+A > IBM Simon *
+B > iPhone EDGE
+C > Nokia 3310
+D > SH-100
+Anecdote: Das erste Smartphone der Geschichte wurde am 16. November 1992 auf der COMDEX in Las Vegas (Nevada), dem Vorläufer der CES, vorgestellt.
+
+[3 - Débutant]
+Question: In welchem Jahr wurde das allererste Smartphone veröffentlicht ?
+A > 1994 *
+B > 1989
+C > 1999
+D > 2004
+Anecdote: Zusätzlich zu den Mobiltelefonfunktionen war der IBM Simon in der Lage, Faxe zu senden und zu empfangen und fungierte als Pager.
+
+[4 - Débutant]
+Question: Welches Unternehmen, das zu GAFAM gehört, hat Android im Jahr 2005 gekauft ?
+A > Google *
+B > Microsoft
+C > Amazon
+D > Facebook
+Anecdote: Android ist mit einem Marktanteil von über 80 % das am weitesten verbreitete mobile Betriebssystem der Welt, vor Apples iOS.
+
+[5 - Débutant]
+Question: Was ist das erste Smartphone in Apples iPhone-Reihe ?
+A > EDGE *
+B > Max
+C > Storm
+D > G1
+Anecdote: Die Entwicklung des Produkts begann im Jahr 2005 und wurde bis zu seiner öffentlichen Vorstellung unter strenger Geheimhaltung fortgesetzt.
+
+[6 - Débutant]
+Question: Seit wann sind in Frankreich Smartphones in Schulen verboten ?
+A > 2018 *
+B > 2010
+C > 2013
+D > 2023
+Anecdote: Jugendliche, die in den ersten beiden Jahrzehnten des 21. Jahrhunderts aufwuchsen, profitierten vom Einfluss der NIKT.
+
+[7 - Débutant]
+Question: Welcher Begriff bezieht sich auf einen Fußgänger, der auf sein Mobiltelefon starrt ?
+A > Smombie *
+B > Cracmol
+C > Muggon
+D > Chthonisch
+Anecdote: Laut einer Studie aus dem Jahr 2014 verhalten sich 17 % der Fußgänger in Großstädten mit ihrem Smartphone gefährdet.
+
+[8 - Débutant]
+Question: Welcher war der erste französische Telefonanbieter, der sein Mobilfunknetz eingeführt hat ?
+A > France Telecom *
+B > SFR
+C > itineris
+D > Bouygues Telecom
+Anecdote: Am 1. Oktober 1991 startete France Telecom einen Pilotversuch zur drahtlosen Telefonie für die breite Öffentlichkeit in der Stadt Straßburg.
+
+[9 - Débutant]
+Question: Welches Akronym steht für Multimedia-Messaging für Mobiltelefone ?
+A > MMS *
+B > TDM
+C > MDR
+D > GSM
+Anecdote: Es erweitert die Möglichkeiten von SMS und ermöglicht die Übertragung von Fotos, Audioaufnahmen sowie Videos.
+
+[10 - Débutant]
+Question: Welches geografische Gebiet wird manchmal nicht von einem Mobilfunknetz bedient ?
+A > Weißer Bereich *
+B > Leerer Bereich
+C > Hohlraum
+D > Rote Zone
+Anecdote: Dabei handelt es sich oft um die am dünnsten besiedelten Gebiete (typischerweise ländliche Gebiete), in denen es kein wirkliches Investitionsinteresse gibt.
+
+[11 - Confirmé]
+Question: Welcher französische Begriff steht für Roaming im Mobilfunk ?
+A > Roaming *
+B > Nomadismus
+C > Migration
+D > Transhumanz
+Anecdote: Roaming und Handover sind zwei grundlegende Merkmale von Mobilfunknetzen wie GSM, UMTS, LTE oder 5G.
+
+[12 - Confirmé]
+Question: Wie heißt das erste mobile Internet-Kommunikationsprotokoll ?
+A > WAP *
+B > WiFiMAX
+C > POW
+D > MobiNet
+Anecdote: Es definiert das HTTP-Protokoll, HTML und JavaScript neu, um sie an die Welt der Geräte mit kleiner Bildschirmgröße anzupassen.
+
+[13 - Confirmé]
+Question: Was ist die Abkürzung für Mobilfunkbetreiber ohne eigenes Netz ?
+A > MVNO *
+B > GLOCOM
+C > OMNI
+D > ACVN
+Anecdote: Im Allgemeinen stellt ein MVNO ein vom Betreiber unabhängiges Unternehmen dar, das ihm die Möglichkeit gibt, seine Preise selbst festzulegen.
+
+[14 - Confirmé]
+Question: Welcher französische Privatbetreiber hat als erster sein Mobilfunknetz eingeführt ?
+A > SFR *
+B > France Telecom
+C > itineris
+D > Bouygues Telecom
+Anecdote: Die Société Française du Radiotéléphone ist eine Niederlassung, die die Telekommunikationsaktivitäten der luxemburgischen Gruppe Altice France bündelt.
+
+[15 - Confirmé]
+Question: Welche Komponente eines Smartphones verbraucht am meisten Energie ?
+A > Bildschirm *
+B > Antenne
+C > Prozessor
+D > RAM
+Anecdote: Moderne Smartphones verfügen über ziemlich beeindruckende Bildschirme : Je mehr Pixel sie packen, desto mehr Strom verbrauchen sie.
+
+[16 - Confirmé]
+Question: In welchem Jahr wurde der USB-C-Anschluss für Smartphones eingeführt ?
+A > 2024 *
+B > 2020
+C > 2022
+D > 2026
+Anecdote: Die viel diskutierte Single-Charger-Richtlinie wurde tatsächlich im Jahr 2023 im Europäischen Amtsblatt veröffentlicht.
+
+[17 - Confirmé]
+Question: Welches Land hat 2021 die meisten Smartphones gebaut ?
+A > China *
+B > Japan
+C > Südkorea
+D > Taiwan
+Anecdote: China trug im Jahr 2021 67 % zur Weltproduktion bei, während andere Länder den Rückgang von Huawei nicht ausgleichen konnten.
+
+[18 - Confirmé]
+Question: Was bedeutet das erste S des Akronyms SMS ?
+A > Shorts *
+B > Schnell
+C > Schnell
+D > Sicher
+Anecdote: In einigen Teilen der Welt, beispielsweise in Nordamerika, im Vereinigten Königreich oder auf den Philippinen, spricht man von Textnachrichten.
+
+[19 - Confirmé]
+Question: Was bedeutet das S im Akronym MMS ?
+A > Service *
+B > System
+C > Secure
+D > Short
+Anecdote: Es erweitert die Möglichkeiten von SMS und ermöglicht die Übertragung von Fotos, Audioaufnahmen sowie Videos.
+
+[20 - Confirmé]
+Question: Welche maximale Ladeschwelle ist für den Akku Ihres Smartphones optimal ?
+A > 85 % *
+B > 65 %
+C > 75 %
+D > 95 %
+Anecdote: Ein Akkumulator ermöglicht es, elektrische Energie in chemischer Form zu speichern und in Gleichstrom umzuwandeln.
+
+[21 - Expert]
+Question: Welches dieser Akronyme bezieht sich auf keine Version des 2G-Standards ?
+A > AMPS *
+B > GSM
+C > GPRS
+D > EDGE
+Anecdote: AMPS ist ein Computer-Akronym, eine Neuschöpfung, die auf LAMP basiert und die Anfangsbuchstaben von Apache, MySQL, PHP und Solaris aufgreift.
+
+[22 - Expert]
+Question: Welches dieser Akronyme bezieht sich auf keine Version des 3G-Standards ?
+A > LTE *
+B > UMTS
+C > HSPA
+D > HSPA+
+Anecdote: Der vom 3GPP-Konsortium definierte LTE-Standard galt zunächst als 3,9G-Standard der dritten Generation.
+
+[23 - Expert]
+Question: Welcher Begriff bezieht sich auf die Tatsache, das Betriebssystem seines Mobiltelefons zu ersetzen ?
+A > Blitz *
+B > Defragmentieren
+C > Größe
+D > Überschreiben
+Anecdote: Mobilfunk ist ein Mittel der Telekommunikation, genauer gesagt der Funkkommunikation, per Mobiltelefon.
+
+[24 - Expert]
+Question: Wie heißt die Image-Datei eines mobilen Betriebssystems ?
+A > ROM *
+B > iOS
+C > RAR
+D > RAM
+Anecdote: Ursprünglich bezog sich der Begriff Read-Only Memory (ROM) auf den nichtflüchtigen Computerspeicher.
+
+[25 - Expert]
+Question: Wie heißt das erste faltbare Smartphone, das der breiten Öffentlichkeit angeboten wird ?
+A > FlexPai *
+B > Galaxy X
+C > Mate X3
+D > Find N2
+Anecdote: Wir warteten auf Samsung, und schließlich war es Royole, ein chinesischer Hersteller flexibler Panels, der auf die Höflichkeit aller anstieß.
+
+[26 - Expert]
+Question: In welchem Jahr wurde die erste Version von « PUBG » auf Mobilgeräten veröffentlicht ?
+A > 2018 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Tatsächlich ist das Spiel seit März 2018 unter dem Titel « PlayerUnknown's Battlegrounds Mobile » kostenlos für iOS und Android erhältlich.
+
+[27 - Expert]
+Question: In welchem Jahr wurde die erste Version von « Clash of Clans » auf iOS veröffentlicht ?
+A > 2012 *
+B > 2008
+C > 2010
+D > 2014
+Anecdote: Dieses Massively-Multiplayer-Echtzeitstrategie-Mobilvideospiel wurde vom finnischen Studio Supercell entwickelt und veröffentlicht.
+
+[28 - Expert]
+Question: In welchem Jahr wurde die erste Version von « Candy Crush Saga » auf Mobilgeräten veröffentlicht ?
+A > 2012 *
+B > 2006
+C > 2008
+D > 2010
+Anecdote: « Candy Crush Saga » ist auf Geräten mit Basis-Windows 10 vorinstalliert, zusammen mit « Solitaire » und « Minesweeper ».
+
+[29 - Expert]
+Question: In welchem Jahr wurde die erste Version von « Fruit Ninja » auf Mobilgeräten veröffentlicht ?
+A > 2010 *
+B > 2006
+C > 2008
+D > 2012
+Anecdote: « Fruit Ninja » wurde von Halfbrick Studios entwickelt und ist Teil des iOS- und Xbox 360-Starterkits (auch für Kinect geeignet).
+
+[30 - Expert]
+Question: In welchem Jahr wurde die erste Version von « 8 Ball Pool » auf Mobilgeräten veröffentlicht ?
+A > 2010 *
+B > 2008
+C > 2012
+D > 2014
+Anecdote: Die mobile Version von « 8 Ball Pool » wird von Miniclip betrieben, einem Spieleunternehmen mit Sitz in der Schweiz, Portugal, Italien und England.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué código desbloquea la tarjeta SIM de tu smartphone ?
+A > PIN *
+B > PUK
+C > IMEI
+D > IBAN
+Anecdote: Este código, a menudo de cuatro dígitos, está destinado a autenticar al titular de una tarjeta bancaria, una tarjeta SIM o una tarjeta inteligente.
+
+[2 - Débutant]
+Question: ¿Cuál es el primer teléfono inteligente y teléfono móvil con pantalla táctil de la historia ?
+A > IBM Simón *
+B > iPhone EDGE
+C > Nokia 3310
+D > SH-100
+Anecdote: El primer smartphone de la historia se presentó el 16 de noviembre de 1992 en el COMDEX de Las Vegas (Nevada), antecesor del CES.
+
+[3 - Débutant]
+Question: ¿En qué año se lanzó el primer teléfono inteligente ?
+A > 1994 *
+B > 1989
+C > 1999
+D > 2004
+Anecdote: Además de las funciones del teléfono celular, IBM Simon era capaz de enviar y recibir faxes y actuaba como un buscapersonas.
+
+[4 - Débutant]
+Question: ¿Qué empresa, parte de GAFAM, compró Android en 2005 ?
+A > Google *
+B > microsoft
+C > Amazon
+D > Facebook
+Anecdote: Android es el sistema operativo móvil más utilizado en el mundo, por delante de iOS de Apple, con más del 80 % de cuota de mercado.
+
+[5 - Débutant]
+Question: ¿Cuál es el primer teléfono inteligente en la línea de iPhone de Apple ?
+A > EDGE *
+B > Max
+C > Storm
+D > G1
+Anecdote: El desarrollo del producto comenzó en 2005 y continuó bajo estricto secreto hasta su presentación pública.
+
+[6 - Débutant]
+Question: En Francia, ¿desde cuándo están prohibidos los teléfonos inteligentes en las escuelas ?
+A > 2018 *
+B > 2010
+C > 2013
+D > 2023
+Anecdote: Los adolescentes que crecieron en las dos primeras décadas del siglo XXI se han beneficiado de la influencia de las TIC.
+
+[7 - Débutant]
+Question: ¿Qué término se refiere a un peatón mirando su teléfono móvil ?
+A > Smombie *
+B > Cracmol
+C > Muggon
+D > Chtonien
+Anecdote: Según un estudio realizado en 2014, el 17% de los peatones de las grandes ciudades se comportan de forma arriesgada con su smartphone.
+
+[8 - Débutant]
+Question: ¿Cuál fue el primer operador de telefonía francés en lanzar su red móvil ?
+A > Francia Telecom *
+B > SFR
+C > itineris
+D > Bouygues Telecom
+Anecdote: El 1 de octubre de 1991, France Telecom inició una experiencia piloto de telefonía inalámbrica para el público en general en la ciudad de Estrasburgo.
+
+[9 - Débutant]
+Question: ¿Qué acrónimo está asociado a la mensajería multimedia para teléfonos móviles ?
+A > MMS *
+B > TDM
+C > MDR
+D > GSM
+Anecdote: Amplía las capacidades de SMS, permitiendo la transmisión de fotos, grabaciones de audio y video.
+
+[10 - Débutant]
+Question: ¿Qué área geográfica a veces no está atendida por una red celular ?
+A > Área blanca *
+B > Área vacía
+C > Área hueca
+D > Zona roja
+Anecdote: Estas son a menudo las áreas menos densamente pobladas (típicamente áreas rurales), sin ningún interés de inversión real.
+
+[11 - Confirmé]
+Question: ¿Qué término francés es sinónimo de roaming en telefonía móvil ?
+A > Itinerancia *
+B > Nomadismo
+C > Migración
+D > Trashumancia
+Anecdote: Roaming y handover son dos características fundamentales de las redes móviles como GSM, UMTS, LTE o 5G.
+
+[12 - Confirmé]
+Question: ¿Cuál es el nombre del primer protocolo de comunicación de Internet móvil ?
+A > WAP *
+B > WiFiMAX
+C > POW
+D > MobiNet
+Anecdote: Redefine el protocolo HTTP, HTML y JavaScript para adaptarlos al mundo de los dispositivos con un tamaño de pantalla pequeño.
+
+[13 - Confirmé]
+Question: ¿Cuál es el acrónimo de operadores de telefonía móvil sin red propia ?
+A > MVNO *
+B > GLOCOM
+C > OMNI
+D > ACVN
+Anecdote: En general, un MVNO representa a una empresa independiente del operador, lo que le permite fijar sus propios precios.
+
+[14 - Confirmé]
+Question: ¿Qué operador privado francés fue el primero en lanzar su red móvil ?
+A > SFR *
+B > Francia Telecom
+C > itineris
+D > Bouygues Telecom
+Anecdote: La Société Française du Radiotéléphone es una rama que agrupa las actividades de telecomunicaciones del grupo luxemburgués Altice France.
+
+[15 - Confirmé]
+Question: ¿Cuál es el componente que más energía consume de un teléfono inteligente ?
+A > Pantalla *
+B > Antena
+C > Procesador
+D > RAM
+Anecdote: Los teléfonos inteligentes modernos tienen pantallas bastante impresionantes : cuantos más píxeles contienen, más energía consumen.
+
+[16 - Confirmé]
+Question: ¿En qué año se impuso el puerto USB-C en los smartphones ?
+A > 2024 *
+B > 2020
+C > 2022
+D > 2026
+Anecdote: De hecho, la tan comentada Directiva de cargador único se publicó en el Diario Oficial Europeo en 2023.
+
+[17 - Confirmé]
+Question: ¿Qué país construyó la mayor cantidad de teléfonos inteligentes en 2021 ?
+A > chino *
+B > Japón
+C > Corea del Sur
+D > Taiwán
+Anecdote: China contribuyó con el 67% de la producción mundial en 2021, y otros países no lograron compensar el declive de Huawei.
+
+[18 - Confirmé]
+Question: ¿Cuál es el significado de la primera S de las siglas SMS ?
+A > Pantalones cortos *
+B > veloz
+C > rápido
+D > Seguro
+Anecdote: En algunas partes del mundo, como América del Norte, el Reino Unido o Filipinas, se llama mensajería de texto.
+
+[19 - Confirmé]
+Question: ¿Cuál es el significado de la S presente en las siglas MMS ?
+A > Service *
+B > System
+C > Secure
+D > Short
+Anecdote: Amplía las capacidades de SMS, permitiendo la transmisión de fotos, grabaciones de audio y video.
+
+[20 - Confirmé]
+Question: ¿Qué umbral máximo de recarga es óptimo para la batería de tu smartphone ?
+A > 85% *
+B > 65%
+C > 75%
+D > 95%
+Anecdote: Una batería de acumuladores permite almacenar energía eléctrica en forma química y restituirla en corriente continua.
+
+[21 - Expert]
+Question: ¿Cuál de estas siglas no se refiere a ninguna versión del estándar 2G ?
+A > AMPS *
+B > GSM
+C > GPRS
+D > EDGE
+Anecdote: AMPS es un acrónimo informático, neologismo basado en LAMP, que retoma las primeras letras de Apache, MySQL, PHP y Solaris.
+
+[22 - Expert]
+Question: ¿Cuál de estas siglas no se refiere a ninguna versión del estándar 3G ?
+A > LTE *
+B > UMTS
+C > HSPA
+D > HSPA+
+Anecdote: El estándar LTE, definido por el consorcio 3GPP, se consideró por primera vez como un estándar 3.9G.
+
+[23 - Expert]
+Question: ¿Qué término se refiere al hecho de reemplazar el sistema operativo de su móvil ?
+A > Destello *
+B > Desfragmentación
+C > Tamaño
+D > Anulando
+Anecdote: La telefonía celular es un medio de telecomunicación, más precisamente de radiocomunicación, por teléfono móvil.
+
+[24 - Expert]
+Question: ¿Cómo se llama el archivo de imagen de un sistema operativo móvil ?
+A > ROM *
+B > iOS
+C > RAR
+D > RAM
+Anecdote: Originalmente, el término memoria de solo lectura (ROM) se refería a la memoria de computadora no volátil.
+
+[25 - Expert]
+Question: ¿Cuál es el nombre del primer teléfono inteligente plegable ofrecido al público en general ?
+A > FlexPai *
+B > Galaxy X
+C > Mate X3
+D > Find N2
+Anecdote: Estábamos esperando a Samsung, y finalmente fue Royole quien brindó por la cortesía de todos, un fabricante chino de paneles flexibles.
+
+[26 - Expert]
+Question: ¿En qué año se lanzó la primera versión de « PUBG » para dispositivos móviles ?
+A > 2018 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: De hecho, el juego está disponible en iOS y Android de forma gratuita desde marzo de 2018 bajo el título « PlayerUnknown's Battlegrounds Mobile ».
+
+[27 - Expert]
+Question: ¿En qué año se lanzó la primera versión de « Clash of Clans » en iOS ?
+A > 2012 *
+B > 2008
+C > 2010
+D > 2014
+Anecdote: Este videojuego móvil de estrategia en tiempo real multijugador masivo es desarrollado y publicado por el estudio finlandés Supercell.
+
+[28 - Expert]
+Question: ¿En qué año se lanzó la primera versión de « Candy Crush Saga » para dispositivos móviles ?
+A > 2012 *
+B > 2006
+C > 2008
+D > 2010
+Anecdote: « Candy Crush Saga » viene preinstalado en dispositivos con Windows 10 base, junto con « Solitario » y « Buscaminas ».
+
+[29 - Expert]
+Question: ¿En qué año se lanzó la primera versión de « Fruit Ninja » para dispositivos móviles ?
+A > 2010 *
+B > 2006
+C > 2008
+D > 2012
+Anecdote: Desarrollado por Halfbrick Studios, « Fruit Ninja » forma parte del kit de inicio de iOS y Xbox 360 (también apto para Kinect).
+
+[30 - Expert]
+Question: ¿En qué año se lanzó la primera versión de « 8 Ball Pool » para dispositivos móviles ?
+A > 2010 *
+B > 2008
+C > 2012
+D > 2014
+Anecdote: La versión móvil de « 8 Ball Pool » está a cargo de Miniclip, una empresa de juegos con sede en Suiza, Portugal, Italia e Inglaterra.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale codice sblocca la scheda SIM del tuo smartphone ?
+A > PIN *
+B > PUK
+C > IMEI
+D > IBAN
+Anecdote: Questo codice, spesso di quattro cifre, ha lo scopo di autenticare il titolare di una carta bancaria, una carta SIM o una smart card.
+
+[2 - Débutant]
+Question: Qual è il primo smartphone e cellulare touchscreen della storia ?
+A > IBM Simone *
+B > iPhone EDGE
+C > Nokia 3310
+D > SH-100
+Anecdote: Il primo smartphone della storia è stato presentato il 16 novembre 1992 al COMDEX di Las Vegas (Nevada), antenato del CES.
+
+[3 - Débutant]
+Question: In che anno è stato rilasciato il primo smartphone ?
+A > 1994 *
+B > 1989
+C > 1999
+D > 2004
+Anecdote: Oltre alle funzioni del telefono cellulare, l'IBM Simon era in grado di inviare e ricevere fax e fungeva da cercapersone.
+
+[4 - Débutant]
+Question: Quale azienda, parte di GAFAM, ha acquistato Android nel 2005 ?
+A > Google *
+B > Microsoft
+C > Amazon
+D > Facebook
+Anecdote: Android è il sistema operativo mobile più utilizzato al mondo, davanti a iOS di Apple, con una quota di mercato superiore all'80 %.
+
+[5 - Débutant]
+Question: Qual è il primo smartphone della linea iPhone di Apple ?
+A > EDGE *
+B > Max
+C > Storm
+D > G1
+Anecdote: Lo sviluppo del prodotto è iniziato nel 2005 ed è proseguito sotto stretto segreto fino alla sua presentazione al pubblico.
+
+[6 - Débutant]
+Question: In Francia, da quando gli smartphone sono vietati nelle scuole ?
+A > 2018 *
+B > 2010
+C > 2013
+D > 2023
+Anecdote: Gli adolescenti cresciuti nei primi due decenni del 21° secolo hanno beneficiato dell'influenza delle TIC.
+
+[7 - Débutant]
+Question: Quale termine si riferisce a un pedone che fissa il cellulare ?
+A > Smombie *
+B > Cracmol
+C > Muggon
+D > Chtonien
+Anecdote: Secondo uno studio condotto nel 2014, il 17% dei pedoni nelle grandi città si comporta a rischio con il proprio smartphone.
+
+[8 - Débutant]
+Question: Qual è stato il primo operatore telefonico francese a lanciare la sua rete mobile ?
+A > Francia Telecom *
+B > SFR
+C > itineris
+D > Bouygues Telecom
+Anecdote: Il 1 ottobre 1991, France Telecom ha avviato un esperimento pilota di telefonia senza fili per il grande pubblico nella città di Strasburgo.
+
+[9 - Débutant]
+Question: Quale acronimo è associato alla messaggistica multimediale per telefoni cellulari ?
+A > MMS *
+B > TDM
+C > MDR
+D > GSM
+Anecdote: Estende le capacità degli SMS, consentendo la trasmissione di foto, registrazioni audio e video.
+
+[10 - Débutant]
+Question: Quale area geografica a volte non è servita da una rete cellulare ?
+A > Zona bianca *
+B > Zona vuota
+C > Zona cava
+D > Zona rossa
+Anecdote: Queste sono spesso le zone meno densamente popolate (tipicamente zone rurali), prive di reale interesse per gli investimenti.
+
+[11 - Confirmé]
+Question: Quale termine francese è sinonimo di roaming nella telefonia mobile ?
+A > Roaming *
+B > Nomadismo
+C > Migrazione
+D > Transumanza
+Anecdote: Roaming e handover sono due caratteristiche fondamentali delle reti mobili come GSM, UMTS, LTE o 5G.
+
+[12 - Confirmé]
+Question: Qual è il nome del primo protocollo di comunicazione Internet mobile ?
+A > WAP *
+B > WiFiMAX
+C > POW
+D > MobiNet
+Anecdote: Ridefinisce il protocollo HTTP, HTML e JavaScript per adattarli al mondo dei dispositivi con uno schermo di piccole dimensioni.
+
+[13 - Confirmé]
+Question: Qual è l'acronimo di operatori di telefonia mobile senza rete propria ?
+A > MVNO *
+B > GLOCOM
+C > OMNI
+D > ACVN
+Anecdote: In generale, un MVNO rappresenta una società indipendente dall'operatore, che gli consente di fissare i propri prezzi.
+
+[14 - Confirmé]
+Question: Quale operatore privato francese è stato il primo a lanciare la sua rete mobile ?
+A > SFR *
+B > Francia Telecom
+C > itineris
+D > Bouygues Telecom
+Anecdote: La Société Française du Radiotéléphone è una filiale che riunisce le attività di telecomunicazioni del gruppo lussemburghese Altice France.
+
+[15 - Confirmé]
+Question: Qual è il componente più energivoro di uno smartphone ?
+A > Schermo *
+B > Antenna
+C > Processore
+D > RAM
+Anecdote: Gli smartphone moderni hanno schermi piuttosto impressionanti : più pixel racchiudono, più energia consumano.
+
+[16 - Confirmé]
+Question: In che anno è stata imposta la porta USB-C agli smartphone ?
+A > 2024 *
+B > 2020
+C > 2022
+D > 2026
+Anecdote: La tanto discussa direttiva Single Charger è stata infatti pubblicata sulla Gazzetta Ufficiale Europea nel 2023.
+
+[17 - Confirmé]
+Question: Quale paese ha costruito più smartphone nel 2021 ?
+A > Cina *
+B > Giappone
+C > Corea del Sud
+D > Taiwan
+Anecdote: La Cina ha contribuito per il 67% alla produzione globale nel 2021, mentre altri paesi non sono riusciti a compensare il declino di Huawei.
+
+[18 - Confirmé]
+Question: Qual è il significato della prima S dell'acronimo SMS ?
+A > Pantaloncini *
+B > Veloce
+C > Rapido
+D > Sicuro
+Anecdote: In alcune parti del mondo come il Nord America, il Regno Unito o le Filippine, si chiama SMS.
+
+[19 - Confirmé]
+Question: Qual è il significato della S presente nell'acronimo MMS ?
+A > Service *
+B > System
+C > Secure
+D > Short
+Anecdote: Estende le capacità degli SMS, consentendo la trasmissione di foto, registrazioni audio e video.
+
+[20 - Confirmé]
+Question: Quale soglia massima di ricarica è ottimale per la batteria del tuo smartphone ?
+A > 85% *
+B > 65%
+C > 75%
+D > 95%
+Anecdote: Una batteria di accumulatori permette di immagazzinare energia elettrica in forma chimica e di restituirla in corrente continua.
+
+[21 - Expert]
+Question: Quale di questi acronimi non si riferisce a nessuna versione dello standard 2G ?
+A > AMPS *
+B > GSM
+C > GPRS
+D > EDGE
+Anecdote: AMPS è un acronimo informatico, neologismo basato su LAMP, che riprende le prime lettere di Apache, MySQL, PHP e Solaris.
+
+[22 - Expert]
+Question: Quale di questi acronimi non si riferisce ad alcuna versione dello standard 3G ?
+A > LTE *
+B > UMTS
+C > HSPA
+D > HSPA+
+Anecdote: Lo standard LTE, definito dal consorzio 3GPP, è stato inizialmente considerato uno standard 3.9G.
+
+[23 - Expert]
+Question: Quale termine si riferisce al fatto di sostituire il sistema operativo del suo cellulare ?
+A > Flash *
+B > Deframmentare
+C > Dimensione
+D > Override
+Anecdote: La telefonia cellulare è un mezzo di telecomunicazione, più precisamente di radiocomunicazione, tramite telefono cellulare.
+
+[24 - Expert]
+Question: Come si chiama il file immagine di un sistema operativo mobile ?
+A > ROM *
+B > iOS
+C > RAR
+D > RAM
+Anecdote: Originariamente, il termine Read-Only Memory (ROM) si riferiva alla memoria non volatile del computer.
+
+[25 - Expert]
+Question: Come si chiama il primo smartphone pieghevole offerto al grande pubblico ?
+A > FlexPai *
+B > Galaxy X
+C > Mate X3
+D > Find N2
+Anecdote: Aspettavamo Samsung, e finalmente è stato Royole a brindare alla cortesia di tutti, produttore cinese di pannelli flessibili.
+
+[26 - Expert]
+Question: In che anno è stata rilasciata la prima versione di « PUBG » su dispositivo mobile ?
+A > 2018 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: Il gioco è infatti disponibile gratuitamente su iOS e Android da marzo 2018 con il titolo « PlayerUnknown's Battlegrounds Mobile ».
+
+[27 - Expert]
+Question: In che anno è stata rilasciata la prima versione di « Clash of Clans » su iOS ?
+A > 2012 *
+B > 2008
+C > 2010
+D > 2014
+Anecdote: Questo videogioco mobile di strategia in tempo reale multigiocatore di massa è sviluppato e pubblicato dallo studio finlandese Supercell.
+
+[28 - Expert]
+Question: In che anno è stata rilasciata la prima versione di « Candy Crush Saga » su dispositivo mobile ?
+A > 2012 *
+B > 2006
+C > 2008
+D > 2010
+Anecdote: « Candy Crush Saga » è preinstallato sui dispositivi con Windows 10 di base, insieme a « Solitaire » e « Minesweeper ».
+
+[29 - Expert]
+Question: In che anno è stata rilasciata la prima versione di « Fruit Ninja » su dispositivo mobile ?
+A > 2010 *
+B > 2006
+C > 2008
+D > 2012
+Anecdote: Sviluppato da Halfbrick Studios, « Fruit Ninja » fa parte dello starter kit iOS e Xbox 360 (adatto anche per Kinect).
+
+[30 - Expert]
+Question: In che anno è stata rilasciata la prima versione di « 8 Ball Pool » su dispositivi mobili ?
+A > 2010 *
+B > 2008
+C > 2012
+D > 2014
+Anecdote: La versione mobile di « 8 Ball Pool » è gestita da Miniclip, una società di giochi con sede in Svizzera, Portogallo, Italia e Inghilterra.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke code ontgrendelt de simkaart van uw smartphone ?
+A > PIN *
+B > PUK
+C > IMEI
+D > AN
+Anecdote: Deze code, vaak vier cijfers, is bedoeld om de houder van een bankpas, simkaart of smartcard te authenticeren.
+
+[2 - Débutant]
+Question: Wat is de eerste touchscreen-smartphone en mobiele telefoon in de geschiedenis ?
+A > IBMSimon *
+B > iPhone EDGE
+C > Nokia 3310
+D > SH-100
+Anecdote: De eerste smartphone in de geschiedenis werd op 16 november 1992 gepresenteerd op COMDEX in Las Vegas (Nevada), voorloper van CES.
+
+[3 - Débutant]
+Question: In welk jaar werd de allereerste smartphone uitgebracht ?
+A > 1994 *
+B > 1989
+C > 1999
+D > 2004
+Anecdote: Naast mobiele telefoonfuncties was de IBM Simon in staat faxen te verzenden en te ontvangen en fungeerde hij als semafoon.
+
+[4 - Débutant]
+Question: Welk bedrijf, onderdeel van GAFAM, kocht Android in 2005 ?
+A > Google *
+B > Microsoft
+C > Amazon
+D > Facebook
+Anecdote: Android is het meest gebruikte mobiele besturingssysteem ter wereld, vóór Apple's iOS, met een marktaandeel van meer dan 80 %.
+
+[5 - Débutant]
+Question: Wat is de eerste smartphone in de iPhone-lijn van Apple ?
+A > EDGE *
+B > Max
+C > Storm
+D > G1
+Anecdote: De ontwikkeling van het product begon in 2005 en ging door onder strikte geheimhouding tot de publieke onthulling.
+
+[6 - Débutant]
+Question: Sinds wanneer zijn smartphones in Frankrijk verboden op scholen ?
+A > 2018 *
+B > 2010
+C > 2013
+D > 2023
+Anecdote: Tieners die opgroeiden in de eerste twee decennia van de 21e eeuw hebben geprofiteerd van de invloed van ICT.
+
+[7 - Débutant]
+Question: Welke term verwijst naar een voetganger die naar zijn mobiele telefoon staart ?
+A > Smombie *
+B > Cracmol
+C > Muggon
+D > Chtonische
+Anecdote: Volgens een onderzoek uit 2014 gedraagt 17 % van de voetgangers in grote steden zich risicovol met hun smartphone.
+
+[8 - Débutant]
+Question: Wat was de eerste Franse telefoonoperator die zijn mobiele netwerk lanceerde ?
+A > France Telecom *
+B > SFR
+C > Itineris
+D > Bouygues Telecom
+Anecdote: Op 1 oktober 1991 startte France Telecom een proefexperiment in draadloze telefonie voor het grote publiek in de stad in Straatsburg.
+
+[9 - Débutant]
+Question: Welk acroniem wordt geassocieerd met multimediaberichten voor mobiele telefoons ?
+A > MMS *
+B > TDM
+C > MDR
+D > GSM
+Anecdote: Het breidt de mogelijkheden van SMS uit, waardoor zowel foto's, audio-opnamen als video kunnen worden verzonden.
+
+[10 - Débutant]
+Question: Welk geografisch gebied wordt soms niet bediend door een mobiel netwerk ?
+A > Wit gebied *
+B > Leeg gebied
+C > Hol gebied
+D > Rode zone
+Anecdote: Dit zijn vaak de minst dichtbevolkte gebieden (meestal plattelandsgebieden), zonder echte investeringsbelangen.
+
+[11 - Confirmé]
+Question: Welke Franse term is synoniem voor roaming in mobiele telefonie ?
+A > Roamen *
+B > Nomadisme
+C > Migratie
+D > Transhumance
+Anecdote: Roaming en handover zijn twee fundamentele kenmerken van mobiele netwerken zoals GSM, UMTS, LTE of 5G.
+
+[12 - Confirmé]
+Question: Wat is de naam van het eerste communicatieprotocol voor mobiel internet ?
+A > WAP *
+B > WiFiMAX
+C > POW
+D > MobiNet
+Anecdote: Het herdefinieert het HTTP-protocol, HTML en JavaScript om ze aan te passen aan de wereld van apparaten met een klein schermformaat.
+
+[13 - Confirmé]
+Question: Wat is de afkorting voor gsm-operators zonder eigen netwerk ?
+A > MVNO *
+B > GLOCOM
+C > OMNI
+D > ACVN
+Anecdote: Over het algemeen vertegenwoordigt een MVNO een bedrijf dat onafhankelijk is van de operator, waardoor het zijn eigen prijzen kan bepalen.
+
+[14 - Confirmé]
+Question: Welke Franse privé-operator lanceerde als eerste zijn mobiele netwerk ?
+A > SFR *
+B > France Telecom
+C > Itineris
+D > Bouygues Telecom
+Anecdote: De Société Française du Radiotéléphone is een tak die de telecomactiviteiten van de Luxemburgse groep Altice France bundelt.
+
+[15 - Confirmé]
+Question: Wat is het meest energieverbruikende onderdeel van een smartphone ?
+A > Scherm *
+B > Antenne
+C > Verwerker
+D > RAM-geheugen
+Anecdote: Moderne smartphones hebben behoorlijk indrukwekkende schermen : hoe meer pixels ze bevatten, hoe meer stroom ze verbruiken.
+
+[16 - Confirmé]
+Question: In welk jaar werd de USB-C-poort opgelegd aan smartphones ?
+A > 2024 *
+B > 2020
+C > 2022
+D > 2026
+Anecdote: De veelbesproken Single Charger Directive werd inderdaad in 2023 gepubliceerd in het Europees Publicatieblad.
+
+[17 - Confirmé]
+Question: Welk land heeft in 2021 de meeste smartphones gebouwd ?
+A > China *
+B > Japan
+C > Zuid-Korea
+D > Taiwan
+Anecdote: China droeg in 2021 67% bij aan de wereldwijde productie, terwijl andere landen de achteruitgang van Huawei niet konden compenseren.
+
+[18 - Confirmé]
+Question: Wat is de betekenis van de eerste S van het acroniem SMS ?
+A > korte broek *
+B > Snel
+C > Snel
+D > Veilig
+Anecdote: In sommige delen van de wereld, zoals Noord-Amerika, het Verenigd Koninkrijk of de Filippijnen, wordt dit sms-berichten genoemd.
+
+[19 - Confirmé]
+Question: Wat is de betekenis van de S in het acroniem MMS ?
+A > Service *
+B > System
+C > Secure
+D > Short
+Anecdote: Het breidt de mogelijkheden van SMS uit, waardoor zowel foto's, audio-opnamen als video kunnen worden verzonden.
+
+[20 - Confirmé]
+Question: Welke maximale oplaaddrempel is optimaal voor de batterij van uw smartphone ?
+A > 85% *
+B > 65%
+C > 75%
+D > 95%
+Anecdote: Een accu maakt het mogelijk om elektrische energie in chemische vorm op te slaan en in gelijkstroom terug te winnen.
+
+[21 - Expert]
+Question: Welke van deze afkortingen verwijst naar geen enkele versie van de 2G-standaard ?
+A > AMPS *
+B > GSM
+C > GPRS
+D > EDGE
+Anecdote: AMPS is een computeracroniem, neologisme gebaseerd op LAMP, met de eerste letters van Apache, MySQL, PHP en Solaris.
+
+[22 - Expert]
+Question: Welke van deze afkortingen verwijst niet naar een versie van de 3G-standaard ?
+A > LTE *
+B > UMTS
+C > HSPA
+D > HSPA+
+Anecdote: De LTE-standaard, gedefinieerd door het 3GPP-consortium, werd eerst beschouwd als een derde generatie 3.9G.
+
+[23 - Expert]
+Question: Welke term verwijst naar het vervangen van het besturingssysteem van zijn mobiel ?
+A > Flits *
+B > Defragmenteren
+C > Maat
+D > Overschrijven
+Anecdote: Mobiele telefonie is een telecommunicatiemiddel, meer bepaald radiocommunicatie, via de mobiele telefoon.
+
+[24 - Expert]
+Question: Hoe heet het afbeeldingsbestand van een mobiel besturingssysteem ?
+A > ROM *
+B > iOS
+C > RAR
+D > RAM
+Anecdote: Oorspronkelijk verwees de term Read-Only Memory (ROM) naar niet-vluchtig computergeheugen.
+
+[25 - Expert]
+Question: Hoe heet de eerste opvouwbare smartphone die aan het grote publiek wordt aangeboden ?
+A > FlexPai *
+B > Galaxy X
+C > Mate X3
+D > Find N2
+Anecdote: We zaten te wachten op Samsung, en uiteindelijk was het Royole die proostte op ieders beleefdheid, een Chinese fabrikant van flexibele panelen.
+
+[26 - Expert]
+Question: In welk jaar werd de eerste versie van « PUBG » uitgebracht voor mobiel ?
+A > 2018 *
+B > 2012
+C > 2014
+D > 2016
+Anecdote: De game is inderdaad sinds maart 2018 gratis beschikbaar op iOS en Android onder de titel « PlayerUnknown's Battlegrounds Mobile ».
+
+[27 - Expert]
+Question: In welk jaar werd de eerste versie van « Clash of Clans » uitgebracht op iOS ?
+A > 2012 *
+B > 2008
+C > 2010
+D > 2014
+Anecdote: Deze mobiele videogame met massale multiplayer real-time strategie is ontwikkeld en uitgegeven door de Finse studio Supercell.
+
+[28 - Expert]
+Question: In welk jaar werd de eerste versie van « Candy Crush Saga » uitgebracht voor mobiel ?
+A > 2012 *
+B > 2006
+C > 2008
+D > 2010
+Anecdote: « Candy Crush Saga » is vooraf geïnstalleerd op apparaten met Windows 10 als basis, samen met « Solitaire » en « Minesweeper ».
+
+[29 - Expert]
+Question: In welk jaar werd de eerste versie van « Fruit Ninja » uitgebracht voor mobiel ?
+A > 2010 *
+B > 2006
+C > 2008
+D > 2012
+Anecdote: Ontwikkeld door Halfbrick Studios, « Fruit Ninja » maakt deel uit van de iOS en Xbox 360 starter kit (ook geschikt voor Kinect).
+
+[30 - Expert]
+Question: In welk jaar werd de eerste versie van « 8 Ball Pool » uitgebracht voor mobiel ?
+A > 2010 *
+B > 2008
+C > 2012
+D > 2014
+Anecdote: De mobiele versie van « 8 Ball Pool » wordt beheerd door Miniclip, een gamebedrijf gevestigd in Zwitserland, Portugal, Italië en Engeland.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Pierre Richard
+** [ Le grand blond avec une chaussure noire ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Dans quel film Pierre Richard tourne-t-il en dérision le milieu de la publicité ?
+A > « Le Distrait » *
+B > « Le Jouet »
+C > « Le Cactus »
+D > « Les Fugitifs »
+Anecdote: L'immeuble de l'agence de publicité, démoli en 2015, se trouvait au 14 Boulevard de Richelieu à Rueil-Malmaison.
+
+[2 - Débutant]
+Question: Avec qui écrira-t-il des sketches qu'ils interpréteront dans les cabarets rive gauche ?
+A > Victor Lanoux *
+B > Jean Rochefort
+C > Jean Carmet
+D > Bernard Blier
+Anecdote: Acteur de théâtre et de cinéma renommé, il est aussi connu pour avoir été le célèbre « brocanteur » de « Louis la Brocante ».
+
+[3 - Débutant]
+Question: Quel est le titre du premier film réalisé par Pierre Richard, sorti en 1970 ?
+A > « Le Distrait » *
+B > « Le Jumeau »
+C > « Le Jouet »
+D > « Le Cactus »
+Anecdote: Produit par La Guéville, maison de production d'Yves Robert et de Danièle Delorme, il sera suivi par « Les Malheurs d'Alfred » en 1972.
+
+[4 - Débutant]
+Question: Qui a scénarisé « Le Grand Blond avec une chaussure noire » d'Yves Robert ?
+A > Francis Veber *
+B > Marco Pico
+C > Bernard Guillou
+D > Gérard Oury
+Anecdote: En 1985, un remake a été tourné avec Tom Hanks intitulé « L'Homme à la chaussure rouge », réalisé par Stan Dragoti.
+
+[5 - Débutant]
+Question: Avec qui partage-t-il l'affiche de « La Chèvre », « Les Compères » et « Les Fugitifs » ?
+A > Gérard Depardieu *
+B > Bernard Blier
+C > Jean Rochefort
+D > Lino Ventura
+Anecdote: Ces trois films furent réalisés par Francis Veber qui a pourtant du mal encore aujourd'hui à parler de trilogie.
+
+[6 - Débutant]
+Question: Qui joue le rôle de l'agent matrimonial dans « Je suis timide mais je me soigne » ?
+A > Aldo Maccione *
+B > Jacques François
+C > Robert Castel
+D > Francis Lax
+Anecdote: Suite au succès commercial, Pierre Richard reformera son duo avec Aldo Maccione l'année suivante dans « C'est pas moi, c'est lui ».
+
+[7 - Débutant]
+Question: Quel est le nom de l'instituteur dépressif au chômage du film « Les Compères » ?
+A > François Pignon *
+B > Pierre Renaud
+C > François Perrin
+D > Pierre Martin
+Anecdote: Ce personnages, qui fait désormais partie du folklore du film français, se trouve face à une situation qui le dépasse.
+
+[8 - Débutant]
+Question: Dans quel film interprète-t-il un comptable très malchanceux envoyé au Mexique ?
+A > « La Chèvre » *
+B > « Le Distrait »
+C > « Le Jumeau »
+D > « Le Jouet »
+Anecdote: Les rôles de Campana et de François Perrin devaient à l'origine être tenus par Lino Ventura et Jacques Villeret.
+
+[9 - Débutant]
+Question: Quel métier exerce Pierre Richard dans le film « La moutarde me monte au nez » ?
+A > Prof de math *
+B > Commercial
+C > Assureur
+D > Joueur de violon
+Anecdote: Pierre Durois est professeur de mathématiques dans un lycée de jeunes filles à Aix-en-Provence et fils du maire de la ville.
+
+[10 - Débutant]
+Question: Quel spot publicitaire du film « Le Coup du parapluie » est désormais devenu célèbre ?
+A > Ragoutoutou *
+B > Lavax
+C > Bégon vert
+D > Ovomaltine
+Anecdote: Dans le film « La Boum » de Claude Pinoteau, co-écrit par Danièle Thompson, on peut apercevoir sur un bus l'affiche du film.
+
+[11 - Confirmé]
+Question: Dans quel film Pierre Richard interprète-t-il un avocat gauchiste en plein Mai 68 ?
+A > « La Carapate » *
+B > « Le Distrait »
+C > « Le Jouet »
+D > « Le Cactus »
+Anecdote: C'est un des rares films de l'époque avec Pierre Richard dont la musique n'est pas composée par Vladimir Cosma.
+
+[12 - Confirmé]
+Question: Dans quelle ville du Nord de la France Pierre Richard a-t-il vu le jour ?
+A > Valenciennes *
+B > Rouen
+C > Arras
+D > Amiens
+Anecdote: Pierre Richard est le fils de Maurice Defays, industriel qui a dilapidé la fortune familiale, et de Madeleine Paolassini.
+
+[13 - Confirmé]
+Question: En première partie de quel chanteur français a-t-il interprété de nombreux sketches ?
+A > Georges Brassens *
+B > Daniel Balavoine
+C > Didier Barbelivien
+D > Gilbert Bécaud
+Anecdote: Outre ses propres textes, Brassens a mis en musique des poèmes de François Villon, Victor Hugo, Paul Verlaine et Louis Aragon.
+
+[14 - Confirmé]
+Question: Qui a réalisé « Alexandre le bienheureux » dans lequel Pierre Richard a débuté en 1968 ?
+A > Yves Robert *
+B > Francis Veber
+C > Claude Zidi
+D > Georges Lautner
+Anecdote: En 2013, la ville de Paris a rendu hommage à Yves Robert en donnant son nom à une nouvelle auberge de jeunesse.
+
+[15 - Confirmé]
+Question: Qui a confié le premier rôle à Pierre Richard dans son premier film « Le Jouet » ?
+A > Francis Veber *
+B > Yves Robert
+C > Georges Lautner
+D > Claude Zidi
+Anecdote: Une reprise américaine est réalisée par Richard Donner en 1982, « The Toy », avec Richard Pryor dans le rôle tenu par Pierre Richard.
+
+[16 - Confirmé]
+Question: En quelle année le comédien Clovis Cornillac lui a-t-il remis un César d'honneur ?
+A > 2006 *
+B > 2008
+C > 2010
+D > 2012
+Anecdote: Le César d'honneur est une récompense cinématographique décernée par l'Académie des arts et techniques du cinéma.
+
+[17 - Confirmé]
+Question: Pour quel artiste apparaît-il en 1990 dans le clip de la chanson « Marie-Jeanne » ?
+A > Michel Sardou *
+B > Michel Fugain
+C > Michel Delpech
+D > Michel Berger
+Anecdote: « Marie-Jeanne » est le premier single de Michel Sardou, extrait de l'album « Le Privilège » et sorti le 18 septembre 1990.
+
+[18 - Confirmé]
+Question: Qui a écrit le récit autobiographique « Le petit blond dans un grand parc » ?
+A > Pierre Richard *
+B > Olivier Orban
+C > Gwendal Le Bec
+D > Jérémie Imbert
+Anecdote: Pierre Richard souffrira toute sa vie du mal de père, comme il le confiera dans son récit autobiographique écrit en 1989.
+
+[19 - Confirmé]
+Question: Quelle reprise du film « Les Compères » a réuni Robin Williams et Billy Crystal ?
+A > « Drôles de pères » *
+B > « Junior »
+C > « Le Pari »
+D > « Les Bleus »
+Anecdote: Devant la fugue de son fils, Collette prend contact avec deux vieux copains qui pourraient bien chacun être le père du jeune fugueur.
+
+[20 - Confirmé]
+Question: Quelle actrice Pierre Richard épie-t-il avec ses jumelles dans « La Course à l'échalote » ?
+A > Jane Birkin *
+B > Valérie Mairesse
+C > Isabelle Mergault
+D > Danièle Evenou
+Anecdote: Le trio Zidi-Richard-Birkin a déjà tourné ensemble dans « La moutarde me monte au nez », sorti un an auparavant.
+
+[21 - Expert]
+Question: Dans le film « La Ch'tite Famille », quel est le prénom du père de Valentin Duquesne ?
+A > Joseph *
+B > André
+C > Bernard
+D > Sylvain
+Anecdote: Dans ce sixième long-métrage de Dany Boon, ce dernier est accompagné par les deux actrices Line Renaud et Valérie Bonneton.
+
+[22 - Expert]
+Question: Qui manipule les cartes du générique du « Grand Blond avec une chaussure noire » ?
+A > Gérard Majax *
+B > Garcimore
+C > Louis Comte
+D > Harry Houdini
+Anecdote: Pierre Richard, Jean Carmet, Paul Le Person et Jean Saudray s'étaient déjà rencontrés dans « Alexandre le bienheureux ».
+
+[23 - Expert]
+Question: Quel acteur a révélé sa vocation à Pierre Richard dans « Un fou s'en va-t-en guerre » ?
+A > Danny Kaye *
+B > Ron Moody
+C > Glenn Ford
+D > Alan Arkin
+Anecdote: L'humour et la gestuelle de celui-ci correspondent exactement au type de burlesque que Pierre Richard souhaitait interpréter.
+
+[24 - Expert]
+Question: Pour quel métier Pierre Richard étudiera-t-il après avoir rejoint sa mère à Paris ?
+A > Kinésithérapeute *
+B > Avocat
+C > Traducteur
+D > Dentiste
+Anecdote: En 1961, parallèlement à ses études de kinésithérapie, Pierre Richard a débuté au théâtre avec Antoine Bourseiller.
+
+[25 - Expert]
+Question: Avec quelle danseuse rencontrée au cours Dullin Pierre Richard aura-t-il deux enfants ?
+A > Danielle Minazzoli *
+B > Sophie Michaud
+C > Annabelle Milot
+D > Blanche Miroir
+Anecdote: On la retrouve entre autre dans « Le Distrait », « Les Malheurs d'Alfred » et « Je sais rien, mais je dirai tout ».
+
+[26 - Expert]
+Question: Quelle société de production fondée en 1974 revendra-t-il à Gaumont en 2013 ?
+A > Fideline Films *
+B > Cerito Films
+C > Palace Films
+D > Parisio Films
+Anecdote: Son unique co-production est « Les Compères », où le financement est notamment partagé avec Gérard Depardieu.
+
+[27 - Expert]
+Question: De quel personnage, qu'il dit avoir admiré, a-t-il réalisé un documentaire en 1987 ?
+A > Che Guevara *
+B > Fidel Castro
+C > Léonid Brejnev
+D > Mikhaïl Gorbatchev
+Anecdote: Ernesto Rafael Guevara est un révolutionnaire marxiste-léniniste argentin ainsi qu'un homme politique d'Amérique latine.
+
+[28 - Expert]
+Question: Pour quel film télévisé a-t-il tourné en majeure partie sur les plages de Baracoa ?
+A > « Robinson Crusoé » *
+B > « Sans famille »
+C > « Agence Intérim »
+D > « Platane »
+Anecdote: En 2002, Pierre Richard sera de retour à Cuba où il incarnera, pour la télévision, Robinson Crusoé d'après le roman de Daniel Defoe.
+
+[29 - Expert]
+Question: Combien de bouteilles de vin sort-il chaque année sous l'étiquette Château Bel Évêque ?
+A > 80 000 *
+B > 60 000
+C > 40 000
+D > 20 000
+Anecdote: Depuis 1986, Pierre Richard est en effet également devenu exploitant agricole et possède aujourd'hui 50 hectares de vigne.
+
+[30 - Expert]
+Question: Dans quel pays le film « Les Fugitifs » a-t-il dépassé les 22 millions d'entrées ?
+A > Union soviétique *
+B > France
+C > Allemagne
+D > Espagne
+Anecdote: Il s'agit du quatrième long-métrage de Francis Veber. C'est aussi le quatrième et dernier avec Pierre Richard.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In which film does Pierre Richard make fun of the advertising world ?
+A > « The Distracted » *
+B > « The Toy »
+C > « The Cactus »
+D > « The Fugitives »
+Anecdote: The building of the advertising agency, demolished in 2015, was located at 14 Boulevard de Richelieu in Rueil-Malmaison.
+
+[2 - Débutant]
+Question: With whom will he write sketches that they will perform in cabarets on the left bank ?
+A > Victor Lanoux *
+B > Jean Rochefort
+C > Jean Carmet
+D > Bernard Blier
+Anecdote: A renowned theater and cinema actor, he is also known for having been the famous second-hand dealer of « Louis la Brocante ».
+
+[3 - Débutant]
+Question: What is the title of the first film directed by Pierre Richard, released in 1970 ?
+A > « The Distracted » *
+B > « The Twin »
+C > « The Toy »
+D > « The Cactus »
+Anecdote: Produced by La Guéville, production house of Yves Robert and Danièle Delorme, it will be followed by « Les Malheurs d'Alfred » in 1972.
+
+[4 - Débutant]
+Question: Who scripted Yves Robert's « Le Grand Blond with a black shoe » ?
+A > Francis Veber *
+B > Marco Pico
+C > Bernard Guillou
+D > Gérard Oury
+Anecdote: In 1985, a remake was filmed with Tom Hanks titled « The Man in the Red Shoe », directed by Stan Dragoti.
+
+[5 - Débutant]
+Question: With whom does he share the poster of « La Chèvre », « Les Compères » and « Les Fugitifs » ?
+A > Gérard Depardieu *
+B > Bernard Blier
+C > Jean Rochefort
+D > Lino Ventura
+Anecdote: These three films were directed by Francis Veber who nevertheless still finds it difficult to speak of a trilogy today.
+
+[6 - Débutant]
+Question: Who plays the role of the marriage agent in « I am shy but I am taking care of myself » ?
+A > Aldo Maccione *
+B > Jacques Francois
+C > Robert Castel
+D > Francis Lax
+Anecdote: Following the commercial success, Pierre Richard will reform his duet with Aldo Maccione the following year in « C'est pas moi, c'est lui ».
+
+[7 - Débutant]
+Question: What is the name of the depressed unemployed teacher in the film « Les Compères » ?
+A > François Pignon *
+B > Pierre Renaud
+C > François Perrin
+D > Pierre Martin
+Anecdote: This character, who is now part of French film folklore, is faced with a situation that is beyond him.
+
+[8 - Débutant]
+Question: What movie does he play an incredibly unlucky accountant sent to Mexico ?
+A > « The Goat » *
+B > « The Distracted »
+C > « The Twin »
+D > « The Toy »
+Anecdote: The roles of Campana and François Perrin were originally to be played by Lino Ventura and Jacques Villeret.
+
+[9 - Débutant]
+Question: What profession does Pierre Richard do in Claude Zidi's film « Mustard Rises to Me » ?
+A > Math teacher *
+B > Commercial
+C > Insurer
+D > Violin player
+Anecdote: Pierre Durois is a mathematics teacher in a high school for young girls in Aix-en-Provence and son of the mayor of the city.
+
+[10 - Débutant]
+Question: Which commercial for the film « Le Coup du parapluie » has become famous ?
+A > Ragoutoutou *
+B > Lavax
+C > Begon green
+D > Ovomaltine
+Anecdote: In the film « La Boum » by Claude Pinoteau, co-written by Danièle Thompson, we can see the film poster on a bus.
+
+[11 - Confirmé]
+Question: In which film does Pierre Richard play a leftist lawyer in the middle of May 68 ?
+A > « La Carapate » *
+B > « The Distracted »
+C > « The Toy »
+D > « The Cactus »
+Anecdote: It is one of the rare films of the time with Pierre Richard whose music is not composed by Vladimir Cosma.
+
+[12 - Confirmé]
+Question: In which city in northern France was Pierre Richard born ?
+A > Valenciennes *
+B > Rouen
+C > Arras
+D > Amiens
+Anecdote: Pierre Richard is the son of Maurice Defays, an industrialist who squandered the family fortune, and Madeleine Paolassini.
+
+[13 - Confirmé]
+Question: In the first part of which French singer has he performed many sketches ?
+A > Georges Brassens *
+B > Daniel Balavoine
+C > Didier Barbelivien
+D > Gilbert Bécaud
+Anecdote: Besides his own texts, Brassens set to music poems by François Villon, Victor Hugo, Paul Verlaine and Louis Aragon.
+
+[14 - Confirmé]
+Question: Who directed the film « Alexander the Blessed » in which Pierre Richard made his debut in 1968 ?
+A > Yves Robert *
+B > Francis Veber
+C > Claude Zidi
+D > Georges Lautner
+Anecdote: In 2013, the city of Paris paid tribute to Yves Robert by giving his name to a new youth hostel.
+
+[15 - Confirmé]
+Question: Who gave the lead role to Pierre Richard in his first film « Le Jouet » ?
+A > Francis Veber *
+B > Yves Robert
+C > Georges Lautner
+D > Claude Zidi
+Anecdote: An American revival was produced by Richard Donner in 1982, « The Toy », with Richard Pryor in the role played by Pierre Richard.
+
+[16 - Confirmé]
+Question: In what year did the actor Clovis Cornillac give him an honorary Cesar ?
+A > 2006 *
+B > 2008
+C > 2010
+D > 2012
+Anecdote: The César d'honneur is a cinematographic award awarded by the Academy of Cinema Arts and Techniques.
+
+[17 - Confirmé]
+Question: For which artist does he appear in 1990 in the clip of the song « Marie-Jeanne » ?
+A > Michel Sardou *
+B > Michel Fugain
+C > Michel Delpech
+D > Michel Berger
+Anecdote: « Marie-Jeanne » is the first single from Michel Sardou, taken from the album « Le Privilège » and released on September 18, 1990.
+
+[18 - Confirmé]
+Question: Who wrote the autobiographical story « The little blond in a large park » ?
+A > Pierre Richard *
+B > Olivier Orban
+C > Gwendal Le Bec
+D > Jérémie Imbert
+Anecdote: Pierre Richard will suffer all his life from father's evil, as he will entrust himself in his written autobiographical narrative in 1989.
+
+[19 - Confirmé]
+Question: What is the title of the American cover of the film « Les Compères », with Robin Williams and Billy Crystal ?
+A > « Funny fathers » *
+B > « Junior »
+C > « The Bet »
+D > « Les Bleus »
+Anecdote: Faced with her son's runaway, Collette makes contact with two old friends who could each be the father of the young runaway.
+
+[20 - Confirmé]
+Question: Who does Pierre Richard regularly spy with his binoculars in « La Course à l'echalote » ?
+A > Jane Birkin *
+B > Valérie Mairesse
+C > Isabelle Mergault
+D > Danièle Evenou
+Anecdote: The Zidi-Richard-Birkin trio has already toured together in « The Mustard Rises to Me », released a year earlier.
+
+[21 - Expert]
+Question: In the film « La Ch'tite Famille », what is the first name of Valentin Duquesne's father ?
+A > Joseph *
+B > André
+C > Bernard
+D > Sylvain
+Anecdote: In this sixth feature film by Dany Boon, the latter is accompanied by the two actresses Line Renaud and Valérie Bonneton.
+
+[22 - Expert]
+Question: Who did the card tricks for the credits of the film « Le Grand Blond avec un noir shoe » ?
+A > Gérard Majax *
+B > Garcimore
+C > Louis Comte
+D > Harry Houdini
+Anecdote: Pierre Richard, Jean Carmet, Paul Le Person and Jean Saudray had already met in « Alexander the blessed ».
+
+[23 - Expert]
+Question: Which actor revealed his vocation to Pierre Richard in « A madman goes to war » ?
+A > Danny Kaye *
+B > Ron Moody
+C > Glenn Ford
+D > Alan Arkin
+Anecdote: The humor and the gestures of this one correspond exactly to the type of burlesque that Pierre Richard wanted to interpret.
+
+[24 - Expert]
+Question: What profession will Pierre Richard study for after joining his mother in Paris ?
+A > Physiotherapist *
+B > Lawyer
+C > Translator
+D > Dentist
+Anecdote: In 1961, at the same time as his studies in physiotherapy, Pierre Richard started in the theater with Antoine Bourseiller.
+
+[25 - Expert]
+Question: With which dancer met during the course Dullin Pierre Richard will have two children ?
+A > Danielle Minazzoli *
+B > Sophie Michaud
+C > Annabelle Milot
+D > Blanche Mirror
+Anecdote: It can be found among others in « Le Distracted », « Les Malheurs d'Alfred » and « I know nothing, but I will say everything ».
+
+[26 - Expert]
+Question: Which production company founded in 1974 will he sell to Gaumont in 2013 ?
+A > Fideline Films *
+B > Cerito Films
+C > Palace Films
+D > Parisio Films
+Anecdote: His only co-production is « Les Compères », where the funding is notably shared with Gérard Depardieu.
+
+[27 - Expert]
+Question: Which character he says he admired did he make a documentary about in 1987 ?
+A > Che Guevara *
+B > Fidel Castro
+C > Leonid Brezhnev
+D > Mikhail Gorbachev
+Anecdote: Ernesto Rafael Guevara is an Argentinian Marxist-Leninist revolutionary as well as a Latin American politician.
+
+[28 - Expert]
+Question: For which television film did he shoot mostly on the beaches of Baracoa ?
+A > « Robinson Crusoe » *
+B > « Without family »
+C > « Interim Agency »
+D > « Platane »
+Anecdote: In 2002, Pierre Richard will return to Cuba where he will play, for television, Robinson Crusoe based on the novel by Daniel Defoe.
+
+[29 - Expert]
+Question: How many bottles of wine is released each year under the Château Bel Évêque label ?
+A > 80,000 *
+B > 60,000
+C > 40,000
+D > 20,000
+Anecdote: Since 1986, Pierre Richard has also become a farmer and now owns 50 hectares of vines.
+
+[30 - Expert]
+Question: In which country did the film « The Fugitives » exceed 22 million admissions ?
+A > Soviet Union *
+B > France
+C > Germany
+D > Spain
+Anecdote: This is Francis Veber's fourth feature film. It is also the fourth and last with Pierre Richard.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: In welchem Film macht sich Pierre Richard über die Werbewelt lustig ?
+A > « Die Abgelenkten » *
+B > « Das Spielzeug »
+C > « Der Kaktus »
+D > « Die Flüchtlinge »
+Anecdote: Das 2015 abgerissene Gebäude der Werbeagentur befand sich am Boulevard de Richelieu 14 in Rueil-Malmaison.
+
+[2 - Débutant]
+Question: Mit wem wird er Sketche schreiben, die sie in Kabaretts am linken Ufer aufführen werden ?
+A > Victor Lanoux *
+B > Jean Rochefort
+C > Jean Carmet
+D > Bernard Blier
+Anecdote: Als renommierter Theater- und Kinoschauspieler ist er auch als berühmter Second-Hand-Händler von « Louis la Brocante » bekannt.
+
+[3 - Débutant]
+Question: Wie heißt der erste Film von Pierre Richard, der 1970 veröffentlicht wurde ?
+A > « Die Abgelenkten » *
+B > « Der Zwilling »
+C > « Das Spielzeug »
+D > « Der Kaktus »
+Anecdote: Produziert von La Guéville, dem Produktionshaus von Yves Robert und Danièle Delorme, folgt 1972 « Les Malheurs d'Alfred ».
+
+[4 - Débutant]
+Question: Wer hat Yves Roberts « Le Grand Blond mit schwarzem Schuh » geschrieben ?
+A > Francis Veber *
+B > Marco Pico
+C > Bernard Guillou
+D > Gérard Oury
+Anecdote: 1985 wurde ein Remake mit Tom Hanks mit dem Titel « Der Mann im roten Schuh » unter der Regie von Stan Dragoti gedreht.
+
+[5 - Débutant]
+Question: Mit wem teilt er das Plakat von « La Chèvre », « Les Compères » und « Les Fugitifs » ?
+A > Gérard Depardieu *
+B > Bernard Blier
+C > Jean Rochefort
+D > Lino Ventura
+Anecdote: Regie bei diesen drei Filmen führte Francis Veber, dem es dennoch schwerfällt, heute noch von einer Trilogie zu sprechen.
+
+[6 - Débutant]
+Question: Wer spielt die Rolle des Heiratsvermittlers in « Ich bin schüchtern, aber ich passe auf mich auf » ?
+A > Aldo Maccione *
+B > Jacques Francois
+C > Robert Castel
+D > Francis Lax
+Anecdote: Nach dem kommerziellen Erfolg wird Pierre Richard sein Duett mit Aldo Maccione im folgenden Jahr in « C'est pas moi, c'est lui » reformieren.
+
+[7 - Débutant]
+Question: Wie heißt der depressive arbeitslose Lehrer im Film « Les Compères » ?
+A > François Pignon *
+B > Pierre Renaud
+C > François Perrin
+D > Pierre Martin
+Anecdote: Dieser Charakter, der heute Teil der französischen Filmfolklore ist, sieht sich mit einer Situation konfrontiert, die ihn überfordert.
+
+[8 - Débutant]
+Question: In welchem Film spielt er einen unglaublich unglücklichen Buchhalter, der nach Mexiko geschickt wurde ?
+A > « Die Ziege » *
+B > « Die Abgelenkten »
+C > « Der Zwilling »
+D > « Das Spielzeug »
+Anecdote: Die Rollen von Campana und François Perrin sollten ursprünglich von Lino Ventura und Jacques Villeret gespielt werden.
+
+[9 - Débutant]
+Question: Welchen Beruf macht Pierre Richard in Claude Zidis Film « Senf steigt zu mir » ?
+A > Mathelehrer *
+B > Kommerziell
+C > Versicherer
+D > Geigenspieler
+Anecdote: Pierre Durois ist Mathematiklehrer an einem Gymnasium für junge Mädchen in Aix-en-Provence und Sohn des Bürgermeisters der Stadt.
+
+[10 - Débutant]
+Question: Welcher Werbespot für den Film « Le Coup du parapluie » ist berühmt geworden ?
+A > Ragoutoutou *
+B > Lavax
+C > Begon grün
+D > Ovomaltin
+Anecdote: In dem Film « La Boum » von Claude Pinoteau, der von Danièle Thompson mitgeschrieben wurde, können wir das Filmplakat in einem Bus sehen.
+
+[11 - Confirmé]
+Question: In welchem Film spielt Pierre Richard Mitte Mai 68 einen linken Anwalt ?
+A > « La Carapate » *
+B > « Die Abgelenkten »
+C > « Das Spielzeug »
+D > « Der Kaktus »
+Anecdote: Es ist einer der seltenen Filme der Zeit mit Pierre Richard, dessen Musik nicht von Vladimir Cosma komponiert wurde.
+
+[12 - Confirmé]
+Question: In welcher Stadt in Nordfrankreich wurde Pierre Richard geboren ?
+A > Valencia *
+B > Rouen
+C > Arras
+D > Amiens
+Anecdote: Pierre Richard ist der Sohn von Maurice Defays, einem Industriellen, der das Familienvermögen verschwendet, und Madeleine Paolassini.
+
+[13 - Confirmé]
+Question: Von welchem französischen Sänger hat er im ersten Teil viele Sketche aufgeführt ?
+A > Georges Brassens *
+B > Daniel Balavoine
+C > Didier Barbelivien
+D > Gilbert Bécaud
+Anecdote: Neben eigenen Texten vertonte Brassens Gedichte von François Villon, Victor Hugo, Paul Verlaine und Louis Aragon.
+
+[14 - Confirmé]
+Question: Wer führte bei dem Film « Alexander der Selige » Regie, in dem Pierre Richard 1968 sein Debüt gab ?
+A > Yves Robert *
+B > Francis Veber
+C > Claude Zidi
+D > Georges Lautner
+Anecdote: 2013 würdigte die Stadt Paris Yves Robert mit der Namensgebung für eine neue Jugendherberge.
+
+[15 - Confirmé]
+Question: Wer gab Pierre Richard in seinem ersten Film « Le Jouet » die Hauptrolle ?
+A > Francis Veber *
+B > Yves Robert
+C > Georges Lautner
+D > Claude Zidi
+Anecdote: Ein amerikanisches Revival wurde 1982 von Richard Donner produziert, « The Toy », mit Richard Pryor in der Rolle von Pierre Richard.
+
+[16 - Confirmé]
+Question: In welchem Jahr verlieh ihm der Schauspieler Clovis Cornillac einen Ehren-Cesar ?
+A > 2006 *
+B > 2008
+C > 2010
+D > 2012
+Anecdote: Der César d'honneur ist ein Filmpreis, der von der Academy of Cinema Arts and Techniques verliehen wird.
+
+[17 - Confirmé]
+Question: Für welchen Künstler tritt er 1990 im Clip zum Lied « Marie-Jeanne » auf ?
+A > Michel Sardou *
+B > Michel Fugain
+C > Michel Delpech
+D > Michel Berger
+Anecdote: « Marie-Jeanne » ist Michel Sardous erste Single, vom Album « Des Privilegs » und veröffentlicht am 18. September 1990.
+
+[18 - Confirmé]
+Question: Wer hat die autobiografische Geschichte « Der kleine Blonde in einem großen Park » geschrieben ?
+A > Pierre Richard *
+B > Olivier Orban
+C > Gwendal Le Bec
+D > Jérémie Imbert
+Anecdote: Pierre Richard wird sein ganzes Leben aus dem Bösen des Vaters leiden, da er sich 1989 in seiner schriftlichen autobiographischen Erzählung anvertrauen wird.
+
+[19 - Confirmé]
+Question: Wie heißt das amerikanische Cover des Films « Les Compères » mit Robin Williams und Billy Crystal ?
+A > « Lustige Väter » *
+B > « Junior »
+C > « Die Wette »
+D > « Les Bleus »
+Anecdote: Angesichts des Ausreißers ihres Sohnes nimmt Collette Kontakt zu zwei alten Freunden auf, die jeweils der Vater des jungen Ausreißers sein könnten.
+
+[20 - Confirmé]
+Question: Wen spioniert Pierre Richard regelmäßig mit seinem Fernglas in « La Course à l'echalote » aus ?
+A > Jane Birkin *
+B > Valérie Mairesse
+C > Isabelle Mergault
+D > Danièle Evenou
+Anecdote: Das Trio Zidi-Richard-Birkin tourte bereits zusammen in « The Mustard Rises to Me », das ein Jahr zuvor veröffentlicht wurde.
+
+[21 - Expert]
+Question: Wie lautet der Vorname von Valentin Duquesnes Vater im Film « La Ch'tite Famille » ?
+A > Josef *
+B > André
+C > Bernhard
+D > Sylvain
+Anecdote: In diesem sechsten Spielfilm von Dany Boon wird letzterer von den beiden Schauspielerinnen Line Renaud und Valérie Bonneton begleitet.
+
+[22 - Expert]
+Question: Wer hat die Kartentricks für den Abspann des Films « Le Grand Blond avec une chaussure noire » gemacht ?
+A > Gérard Majax *
+B > Garcimore
+C > Louis Comte
+D > Harry Houdini
+Anecdote: Pierre Richard, Jean Carmet, Paul Le Person und Jean Saudray hatten sich bereits in « Alexander dem Seligen » kennengelernt.
+
+[23 - Expert]
+Question: Welcher Schauspieler hat Pierre Richard seine Berufung in « Ein Verrückter zieht in den Krieg » offenbart ?
+A > Danny Kaye *
+B > Ron Moody
+C > Glenn Ford
+D > Alan Arkin
+Anecdote: Der Humor und die Gestik dieses hier entsprechen genau der Burleske, die Pierre Richard interpretieren wollte.
+
+[24 - Expert]
+Question: Welchen Beruf wird Pierre Richard erlernen, nachdem er zu seiner Mutter nach Paris gekommen ist ?
+A > Physiotherapeut *
+B > Rechtsanwalt
+C > Übersetzer
+D > Zahnarzt
+Anecdote: 1961, zeitgleich mit seinem Studium der Physiotherapie, begann Pierre Richard bei Antoine Bourseiller am Theater zu spielen.
+
+[25 - Expert]
+Question: Mit welcher Tänzerin, die Dullin im Kurs kennengelernt hat, wird Pierre Richard zwei Kinder bekommen ?
+A > Danielle Minazzoli *
+B > Sophie Michaud
+C > Annabelle Milot
+D > Blanche Spiegel
+Anecdote: Es findet sich unter anderem in « Le Distracted », « Les Malheurs d'Alfred » und « Ich weiß nichts, aber ich werde alles sagen ».
+
+[26 - Expert]
+Question: Welche 1974 gegründete Produktionsfirma wird er 2013 an Gaumont verkaufen ?
+A > Fideline-Filme *
+B > Cerito-Filme
+C > Palastfilme
+D > Parisio-Filme
+Anecdote: Seine einzige Koproduktion ist « Les Compères », wobei die Finanzierung insbesondere mit Gérard Depardieu geteilt wird.
+
+[27 - Expert]
+Question: Über welche Figur, von der er sagt, dass er sie bewundert, hat er 1987 eine Dokumentation gemacht ?
+A > Che Guevara *
+B > Fidel Castro
+C > Leonid Breschnew
+D > Michail Gorbatschow
+Anecdote: Ernesto Rafael Guevara ist ein argentinischer marxistisch-leninistischer Revolutionär sowie ein lateinamerikanischer Politiker.
+
+[28 - Expert]
+Question: Für welchen Fernsehfilm hat er hauptsächlich an den Stränden von Baracoa gedreht ?
+A > « Robinson Crusoe » *
+B > « Ohne Familie »
+C > « Interimsagentur »
+D > « Platane »
+Anecdote: 2002 kehrt Pierre Richard nach Kuba zurück, wo er für das Fernsehen Robinson Crusoe nach dem Roman von Daniel Defoe spielt.
+
+[29 - Expert]
+Question: Wie viele Flaschen Wein werden jedes Jahr unter dem Label Château Bel Évêque veröffentlicht ?
+A > 80.000 *
+B > 60.000
+C > 40.000
+D > 20.000
+Anecdote: Seit 1986 ist Pierre Richard auch Landwirt geworden und besitzt heute 50 Hektar Reben.
+
+[30 - Expert]
+Question: In welchem Land hat der Film « The Fugitives » mehr als 22 Millionen Besucher ?
+A > Sowjetunion *
+B > Frankreich
+C > Deutschland
+D > Spanien
+Anecdote: Dies ist Francis Vebers vierter Spielfilm. Es ist auch der vierte und letzte mit Pierre Richard.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿En qué película se burla Pierre Richard del mundo de la publicidad ?
+A > « Los Distraídos » *
+B > « El juguete »
+C > « El cactus »
+D > « Los fugitivos »
+Anecdote: El edificio de la agencia de publicidad, demolido en 2015, estaba ubicado en el 14 Boulevard de Richelieu en Rueil-Malmaison.
+
+[2 - Débutant]
+Question: ¿Con quién escribirá los bocetos que interpretarán en los cabarets de la margen izquierda ?
+A > Victor Lanoux *
+B > Jean Rochefort
+C > Jean Carmet
+D > Bernard Blier
+Anecdote: Reconocido actor de teatro y cine, también es conocido por haber sido el famoso comerciante de segunda mano de « Louis la Brocante ».
+
+[3 - Débutant]
+Question: ¿Cuál es el título de la primera película dirigida por Pierre Richard, estrenada en 1970 ?
+A > « Los Distraídos » *
+B > « El gemelo »
+C > « El juguete »
+D > « El cactus »
+Anecdote: Producida por La Guéville, casa de producción de Yves Robert y Danièle Delorme, le seguirá « Les Malheurs d'Alfred » en 1972.
+
+[4 - Débutant]
+Question: ¿Quién escribió el guión de « Le Grand Blond con un zapato negro » de Yves Robert ?
+A > Francis Veber *
+B > Marco Pico
+C > Bernard Guillou
+D > Gérard Oury
+Anecdote: En 1985, se filmó una nueva versión con Tom Hanks titulada « El hombre del zapato rojo », dirigida por Stan Dragoti.
+
+[5 - Débutant]
+Question: ¿Con quién comparte el cartel de « La Chèvre », « Les Compères » y « Les Fugitifs » ?
+A > Gérard Depardieu *
+B > Bernard Blier
+C > Jean Rochefort
+D > Lino Ventura
+Anecdote: Estas tres películas fueron dirigidas por Francis Veber a quien, sin embargo, todavía le resulta difícil hablar de una trilogía en la actualidad.
+
+[6 - Débutant]
+Question: ¿Quién desempeña el papel de agente matrimonial en « Soy tímido pero me cuido » ?
+A > Aldo Maccione *
+B > Jacques Francois
+C > Robert Castel
+D > Francis Lax
+Anecdote: Tras el éxito comercial, Pierre Richard reformará su dúo con Aldo Maccione el año siguiente en « C'est pas moi, c'est lui ».
+
+[7 - Débutant]
+Question: ¿Cómo se llama el profesor deprimido y desempleado de la película « Les Compères » ?
+A > François Pignon *
+B > Pierre Renaud
+C > François Perrin
+D > Pierre Martin
+Anecdote: Este personaje, que ahora forma parte del folclore del cine francés, se enfrenta a una situación que se le escapa.
+
+[8 - Débutant]
+Question: ¿En qué película interpreta a un contable increíblemente desafortunado enviado a México ?
+A > « La Cabra » *
+B > « Los Distraídos »
+C > « El gemelo »
+D > « El juguete »
+Anecdote: Los papeles de Campana y François Perrin iban a ser interpretados originalmente por Lino Ventura y Jacques Villeret.
+
+[9 - Débutant]
+Question: ¿Qué profesión hace Pierre Richard en la película de Claude Zidi « Mustard Rises to Me » ?
+A > Profesor de matemáticas *
+B > Comercial
+C > Aseguradora
+D > Jugador de violín
+Anecdote: Pierre Durois es profesor de matemáticas en una escuela secundaria para niñas en Aix-en-Provence e hijo del alcalde de la ciudad.
+
+[10 - Débutant]
+Question: ¿Qué anuncio de la película « Le Coup du parapluie » se ha hecho famoso ?
+A > Ragoutoutou *
+B > Lavax
+C > Begon green
+D > Ovomaltine
+Anecdote: En la película « La Boum » de Claude Pinoteau, coescrita por Danièle Thompson, podemos ver el cartel de la película en un autobús.
+
+[11 - Confirmé]
+Question: ¿En qué película Pierre Richard interpreta a un abogado de izquierda a mediados de mayo del 68 ?
+A > « La Carapate » *
+B > « Los Distraídos »
+C > « El juguete »
+D > « El cactus »
+Anecdote: Es una de las raras películas de la época con Pierre Richard cuya música no está compuesta por Vladimir Cosma.
+
+[12 - Confirmé]
+Question: ¿En qué ciudad del norte de Francia nació Pierre Richard ?
+A > Valenciennes *
+B > Rouen
+C > Arras
+D > Amiens
+Anecdote: Pierre Richard es hijo de Maurice Defays, un industrial que despilfarró la fortuna familiar, y Madeleine Paolassini.
+
+[13 - Confirmé]
+Question: ¿En la primera parte de qué cantante francés ha realizado muchos bocetos ?
+A > Georges Brassens *
+B > Daniel Balavoine
+C > Didier Barbelivien
+D > Gilbert Bécaud
+Anecdote: Además de sus propios textos, Brassens puso música a poemas de François Villon, Victor Hugo, Paul Verlaine y Louis Aragon.
+
+[14 - Confirmé]
+Question: ¿Quién dirigió la película « Alejandro el Bendito » en la que Pierre Richard debutó en 1968 ?
+A > Yves Robert *
+B > Francis Veber
+C > Claude Zidi
+D > Georges Lautner
+Anecdote: En 2013, la ciudad de París rindió homenaje a Yves Robert dando su nombre a un nuevo albergue juvenil.
+
+[15 - Confirmé]
+Question: ¿Quién le dio el papel principal a Pierre Richard en su primera película « Le Jouet » ?
+A > Francis Veber *
+B > Yves Robert
+C > Georges Lautner
+D > Claude Zidi
+Anecdote: Richard Donner produjo un renacimiento estadounidense en 1982, « The Toy », con Richard Pryor en el papel de Pierre Richard.
+
+[16 - Confirmé]
+Question: ¿En qué año el actor Clovis Cornillac le otorgó un César honorífico ?
+A > 2006 *
+B > 2008
+C > 2010
+D > 2012
+Anecdote: El César d'honneur es un premio cinematográfico otorgado por la Academia de Artes y Técnicas Cinematográficas.
+
+[17 - Confirmé]
+Question: ¿Para qué artista aparece en 1990 en el clip de la canción « Marie-Jeanne » ?
+A > Michel Sardou *
+B > Michel Fugain
+C > Michel Delpech
+D > Michel Berger
+Anecdote: « Marie-Jeanne » es el primer single de Michel Sardou, extraído del álbum « Le Privilège » y lanzado el 18 de septiembre de 1990.
+
+[18 - Confirmé]
+Question: ¿Quién escribió la historia autobiográfica « El rubio en un gran parque » ?
+A > Pierre Richard *
+B > Olivier Orban
+C > Gwendal Le Bec
+D > Jérémie Imbert
+Anecdote: Pierre Richard sufrirá toda su vida del mal del padre, ya que se confiará en su narrativa autobiográfica escrita en 1989.
+
+[19 - Confirmé]
+Question: ¿Cuál es el título de la portada estadounidense de la película « Les Compères », con Robin Williams y Billy Crystal ?
+A > « Padres divertidos » *
+B > « Junior »
+C > « La apuesta »
+D > « Les Bleus »
+Anecdote: Ante la fuga de su hijo, Collette se pone en contacto con dos viejos amigos que podrían ser el padre del joven fugitivo.
+
+[20 - Confirmé]
+Question: ¿A quién espía regularmente Pierre Richard con sus binoculares en « La Course à l'echalote » ?
+A > Jane Birkin *
+B > Valérie Mairesse
+C > Isabelle Mergault
+D > Danièle Evenou
+Anecdote: El trío Zidi-Richard-Birkin ya ha estado de gira juntos en « The Mustard Rises to Me », lanzado un año antes.
+
+[21 - Expert]
+Question: En la película « La Ch'tite Famille », ¿cuál es el nombre de pila del padre de Valentin Duquesne ?
+A > Joseph *
+B > André
+C > Bernard
+D > Sylvain
+Anecdote: En este sexto largometraje de Dany Boon, este último está acompañado por las dos actrices Line Renaud y Valérie Bonneton.
+
+[22 - Expert]
+Question: ¿Quién hizo los trucos de cartas para los créditos de la película « Le Grand Blond avec un noir shoe » ?
+A > Gérard Majax *
+B > Garcimore
+C > Louis Comte
+D > Harry Houdini
+Anecdote: Pierre Richard, Jean Carmet, Paul Le Person y Jean Saudray ya se habían conocido en « Alejandro el Bendito ».
+
+[23 - Expert]
+Question: ¿Qué actor reveló su vocación a Pierre Richard en « Un loco va a la guerra » ?
+A > Danny Kaye *
+B > Ron Moody
+C > Glenn Ford
+D > Alan Arkin
+Anecdote: El humor y los gestos de éste corresponden exactamente al tipo de burlesque que Pierre Richard quiso interpretar.
+
+[24 - Expert]
+Question: ¿Para qué profesión estudiará Pierre Richard después de unirse a su madre en París ?
+A > Fisioterapeuta *
+B > Abogado ","Avocat
+C > Traductor
+D > Dentista
+Anecdote: En 1961, coincidiendo con sus estudios de fisioterapia, Pierre Richard se inicia en el teatro con Antoine Bourseiller.
+
+[25 - Expert]
+Question: ¿Con qué bailarina se conoció durante el curso Dullin Pierre Richard tendrá dos hijos ?
+A > Danielle Minazzoli *
+B > Sophie Michaud
+C > Annabelle Milot
+D > Espejo Blanche
+Anecdote: Se puede encontrar entre otros en « Le Distracted », « Les Malheurs d'Alfred » y « No sé nada, pero lo diré todo ».
+
+[26 - Expert]
+Question: ¿Qué productora fundada en 1974 venderá a Gaumont en 2013 ?
+A > Películas Fideline *
+B > Cerito Films
+C > Palace Films
+D > Parisio Films
+Anecdote: Su única coproducción es « Les Compères », donde la financiación se comparte notablemente con Gérard Depardieu.
+
+[27 - Expert]
+Question: ¿Sobre qué personaje dice que admira hizo un documental en 1987 ?
+A > Che Guevara *
+B > Fidel Castro
+C > Leonid Brezhnev
+D > Mikhail Gorbachev
+Anecdote: Ernesto Rafael Guevara es un revolucionario marxista-leninista argentino y un político latinoamericano.
+
+[28 - Expert]
+Question: ¿Para qué película para televisión rodó mayoritariamente en las playas de Baracoa ?
+A > « Robinson Crusoe » *
+B > « Sin familia »
+C > « Agencia provisional »
+D > « Platane »
+Anecdote: En 2002, Pierre Richard regresará a Cuba donde interpretará, para televisión, Robinson Crusoe basada en la novela de Daniel Defoe.
+
+[29 - Expert]
+Question: ¿Cuántas botellas de vino se comercializan cada año con la etiqueta Château Bel Évêque ?
+A > 80,000 *
+B > 60,000
+C > 40,000
+D > 20,000
+Anecdote: Desde 1986, Pierre Richard también se ha convertido en agricultor y ahora posee 50 hectáreas de viñedo.
+
+[30 - Expert]
+Question: ¿En qué país la película « Los fugitivos » superó los 22 millones de espectadores ?
+A > Unión Soviética *
+B > Francia
+C > Alemania
+D > España
+Anecdote: Este es el cuarto largometraje de Francis Veber. También es el cuarto y último con Pierre Richard.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: In quale film Pierre Richard prende in giro il mondo della pubblicità ?
+A > « Il Distratto » *
+B > « Il giocattolo »
+C > « Il Cactus »
+D > « I fuggitivi »
+Anecdote: L'edificio dell'agenzia pubblicitaria, demolito nel 2015, si trovava al 14 Boulevard de Richelieu a Rueil-Malmaison.
+
+[2 - Débutant]
+Question: Con chi scriverà sketch che si esibiranno nei cabaret della riva sinistra ?
+A > Victor Lanoux *
+B > Jean Rochefort
+C > Jean Carmel
+D > Bernard Blier
+Anecdote: Rinomato attore di teatro e cinema, è anche noto per essere stato il famoso rigattiere di « Louis la Brocante ».
+
+[3 - Débutant]
+Question: Qual è il titolo del primo film diretto da Pierre Richard, uscito nel 1970 ?
+A > « Il Distratto » *
+B > « Il gemello »
+C > « Il giocattolo »
+D > « Il Cactus »
+Anecdote: Prodotto da La Guéville, casa di produzione di Yves Robert e Danièle Delorme, sarà seguito da « Les Malheurs d'Alfred » nel 1972.
+
+[4 - Débutant]
+Question: Chi ha scritto « Le Grand Blond con una scarpa nera » di Yves Robert ?
+A > Francesco Veber *
+B > Marco Pico
+C > Bernard Guillou
+D > Gérard Oury
+Anecdote: Nel 1985 è stato girato un remake con Tom Hanks intitolato « The Man in the Red Shoe », diretto da Stan Dragoti.
+
+[5 - Débutant]
+Question: Con chi condivide la locandina di « La Chèvre », « Les Compères » e « Les Fugitifs » ?
+A > Gérard Depardieu *
+B > Bernard Blier
+C > Jean Rochefort
+D > Lino Ventura
+Anecdote: Questi tre film sono stati diretti da Francis Veber, che tuttavia trova ancora oggi difficile parlare di una trilogia.
+
+[6 - Débutant]
+Question: Chi interpreta il ruolo dell'agente matrimoniale in « Sono timido ma mi prendo cura di me stesso » ?
+A > Aldo Maccione *
+B > Jacques Francois
+C > Robert Castel
+D > Francis Lax
+Anecdote: Dopo il successo commerciale, Pierre Richard riformarà il suo duetto con Aldo Maccione l'anno successivo in « C'est pas moi, c'est lui ».
+
+[7 - Débutant]
+Question: Come si chiama l'insegnante depressa e disoccupata del film « Les Compères » ?
+A > François Pignon *
+B > Pierre Renaud
+C > François Perrin
+D > Pierre Martin
+Anecdote: Questo personaggio, che ora fa parte del folklore cinematografico francese, si trova ad affrontare una situazione che è al di là di lui.
+
+[8 - Débutant]
+Question: In quale film interpreta un ragioniere incredibilmente sfortunato inviato in Messico ?
+A > « La Capra » *
+B > « Il Distratto »
+C > « Il gemello »
+D > « Il giocattolo »
+Anecdote: I ruoli di Campana e François Perrin dovevano originariamente essere interpretati da Lino Ventura e Jacques Villeret.
+
+[9 - Débutant]
+Question: Che professione fa Pierre Richard nel film di Claude Zidi « Mustard Rises to Me » ?
+A > Insegnante di matematica *
+B > Commerciale
+C > Assicuratore
+D > Suonatore di violino
+Anecdote: Pierre Durois è un insegnante di matematica in un liceo femminile di Aix-en-Provence e figlio del sindaco della città.
+
+[10 - Débutant]
+Question: Quale pubblicità è diventata famosa per il film « Le Coup du parapluie » ?
+A > Ragoutoutou *
+B > Lavax
+C > Inizia verde
+D > Ovomaltina
+Anecdote: Nel film « La Boum » di Claude Pinoteau, co-scritto da Danièle Thompson, possiamo vedere la locandina del film su un autobus.
+
+[11 - Confirmé]
+Question: In quale film Pierre Richard interpreta un avvocato di sinistra a metà maggio 68 ?
+A > « La Carapate » *
+B > « Il Distratto »
+C > « Il giocattolo »
+D > « Il Cactus »
+Anecdote: È uno dei rari film dell'epoca con Pierre Richard la cui musica non è composta da Vladimir Cosma.
+
+[12 - Confirmé]
+Question: In quale città del nord della Francia è nato Pierre Richard ?
+A > Valenciennes *
+B > Rouen
+C > Arras
+D > Amiens
+Anecdote: Pierre Richard è il figlio di Maurice Defays, un industriale che ha sperperato il patrimonio di famiglia, e Madeleine Paolassini.
+
+[13 - Confirmé]
+Question: Nella prima parte di quale cantante francese ha eseguito molti sketch ?
+A > Georges Brassens *
+B > Daniel Balavoine
+C > Didier Barbelivien
+D > Gilbert Bécaud
+Anecdote: Oltre ai suoi testi, Brassens ha musicato poesie di François Villon, Victor Hugo, Paul Verlaine e Louis Aragon.
+
+[14 - Confirmé]
+Question: Chi ha diretto il film « Alessandro il Beato » in cui Pierre Richard ha debuttato nel 1968 ?
+A > Yves Robert *
+B > Francesco Veber
+C > Claude Zidi
+D > Georges Lautner
+Anecdote: Nel 2013, la città di Parigi ha reso omaggio a Yves Robert dando il suo nome a un nuovo ostello della gioventù.
+
+[15 - Confirmé]
+Question: Chi ha dato il ruolo principale a Pierre Richard nel suo primo film « Le Jouet » ?
+A > Francesco Veber *
+B > Yves Robert
+C > Georges Lautner
+D > Claude Zidi
+Anecdote: Un revival americano è stato prodotto da Richard Donner nel 1982, « The Toy », con Richard Pryor nel ruolo interpretato da Pierre Richard.
+
+[16 - Confirmé]
+Question: In quale anno l'attore Clovis Cornillac gli ha conferito un Cesar onorario ?
+A > 2006 *
+B > 2008
+C > 2010
+D > 2012
+Anecdote: Il César d'honneur è un premio cinematografico assegnato dall'Accademia delle Arti e delle Tecniche del Cinema.
+
+[17 - Confirmé]
+Question: Per quale artista appare nel 1990 nella clip della canzone « Marie-Jeanne » ?
+A > Michel Sardou *
+B > Michel Fugain
+C > Michel Delpech
+D > Michel Berger
+Anecdote: « Marie-Jeanne » è il primo singolo di Michel Sardou, tratto dall'album « Le Privilège » e pubblicato il 18 settembre 1990.
+
+[18 - Confirmé]
+Question: Chi ha scritto il racconto autobiografico « La biondina in un grande parco » ?
+A > Pierre Richard *
+B > Olivier Orban
+C > Gwendal Le Bec
+D > Jérémie Imbert
+Anecdote: Pierre Richard soffrirà per tutta la sua vita dal male del padre, mentre si affiderà nella sua narrativa autobiografica scritta nel 1989.
+
+[19 - Confirmé]
+Question: Qual è il titolo della copertina americana del film « Les Compères », con Robin Williams e Billy Crystal ?
+A > « Padri divertenti » *
+B > « Junior »
+C > « La scommessa »
+D > « Les Bleus »
+Anecdote: Di fronte alla fuga di suo figlio, Collette entra in contatto con due vecchi amici che potrebbero essere entrambi il padre del giovane fuggiasco.
+
+[20 - Confirmé]
+Question: Chi spia regolarmente Pierre Richard con il suo binocolo in « La Course à l'echalote » ?
+A > Jane Birkin *
+B > Valerie Mairesse
+C > Isabelle Mergault
+D > Danielle Evenou
+Anecdote: Il trio Zidi-Richard-Birkin ha già suonato insieme in « The Mustard Rises to Me », uscito un anno prima.
+
+[21 - Expert]
+Question: Nel film « La Ch'tite Famille », qual è il nome del padre di Valentin Duquesne ?
+A > Giuseppe *
+B > André
+C > Bernard
+D > Silvano
+Anecdote: In questo sesto lungometraggio di Dany Boon, quest'ultimo è accompagnato dalle due attrici Line Renaud e Valérie Bonneton.
+
+[22 - Expert]
+Question: Chi ha fatto i trucchi con le carte per i titoli di coda del film « Le Grand Blond avec un noir shoe » ?
+A > Gérard Majax *
+B > Garcimore
+C > Louis Comte
+D > Harry Houdini
+Anecdote: Pierre Richard, Jean Carmet, Paul Le Person e Jean Saudray si erano già incontrati in « Alessandro il beato ».
+
+[23 - Expert]
+Question: Quale attore ha rivelato la sua vocazione a Pierre Richard in « Un pazzo va in guerra » ?
+A > Danny Kaye *
+B > Ron Moody
+C > Glenn Ford
+D > Alan Arkin
+Anecdote: L'umorismo ei gesti di questo corrispondono esattamente al tipo di burlesque che Pierre Richard ha voluto interpretare.
+
+[24 - Expert]
+Question: Per quale professione studierà Pierre Richard dopo essersi unito a sua madre a Parigi ?
+A > Fisioterapista *
+B > Avvocato
+C > Traduttore
+D > Dentista
+Anecdote: Nel 1961, parallelamente ai suoi studi in fisioterapia, Pierre Richard inizia a teatro con Antoine Bourseiller.
+
+[25 - Expert]
+Question: Con quale ballerino incontrato durante il corso Dullin Pierre Richard avrà due figli ?
+A > Danielle Minazzoli *
+B > Sophie Michaud
+C > Annabelle Milot
+D > Specchio Blanche
+Anecdote: Si trova tra gli altri in « Le Distracted », « Les Malheurs d'Alfred » e « Non so niente, ma dirò tutto ».
+
+[26 - Expert]
+Question: Quale casa di produzione fondata nel 1974 venderà alla Gaumont nel 2013 ?
+A > Fideline Film *
+B > Cerito Film
+C > Film del palazzo
+D > Parisio Film
+Anecdote: La sua unica coproduzione è « Les Compères », il cui finanziamento è ripartito in particolare con Gérard Depardieu.
+
+[27 - Expert]
+Question: Quale personaggio dice di aver ammirato ha fatto un documentario nel 1987 ?
+A > Che Guevara *
+B > Fidel Castro
+C > Leonid Breznev
+D > Mikhail Gorbaciov
+Anecdote: Ernesto Rafael Guevara è un rivoluzionario marxista-leninista argentino nonché un politico latinoamericano.
+
+[28 - Expert]
+Question: Per quale film per la televisione ha girato maggiormente sulle spiagge di Baracoa ?
+A > « Robinson Crusoe » *
+B > « Senza famiglia »
+C > « Agenzia ad interim »
+D > « Platano »
+Anecdote: Nel 2002, Pierre Richard tornerà a Cuba dove interpreterà, per la televisione, Robinson Crusoe tratto dal romanzo di Daniel Defoe.
+
+[29 - Expert]
+Question: Quante bottiglie di vino escono ogni anno con l'etichetta Château Bel Évêque ?
+A > 80.000 *
+B > 60.000
+C > 40.000
+D > 20.000
+Anecdote: Dal 1986, Pierre Richard è diventato anche agricoltore e ora possiede 50 ettari di vigneto.
+
+[30 - Expert]
+Question: In quale paese il film « The Fugitives » ha superato i 22 milioni di spettatori ?
+A > Unione Sovietica *
+B > Francia
+C > Germania
+D > Spagna
+Anecdote: Questo è il quarto lungometraggio di Francis Veber. È anche il quarto e ultimo con Pierre Richard.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: In welke film drijft Pierre Richard de spot met de reclamewereld ?
+A > « De Afgeleiden » *
+B > « Het speelgoed »
+C > « De Cactus »
+D > « De voortvluchtigen »
+Anecdote: Het gebouw van het reclamebureau, gesloopt in 2015, bevond zich op de Richelieu-laan 14 in Rueil-Malmaison.
+
+[2 - Débutant]
+Question: Met wie gaat hij sketches schrijven die ze gaan opvoeren in cabarets op Linkeroever ?
+A > Victor Lanoux *
+B > Jean Rochefort
+C > Jean Carmet
+D > Bernard Blier
+Anecdote: Als gerenommeerd theater- en filmacteur staat hij ook bekend als de beroemde tweedehandshandelaar van « Louis la Brocante ».
+
+[3 - Débutant]
+Question: Wat is de titel van de eerste film geregisseerd door Pierre Richard, uitgebracht in 1970 ?
+A > « De Afgeleiden » *
+B > « De tweeling »
+C > « Het speelgoed »
+D > « De Cactus »
+Anecdote: Geproduceerd door La Guéville, productiehuis van Yves Robert en Danièle Delorme, zal het in 1972 gevolgd worden door « Les Malheurs d'Alfred ».
+
+[4 - Débutant]
+Question: Wie heeft Yves Robert's « Le Grand Blond met een zwarte schoen » geschreven ?
+A > Francis Veber *
+B > Marco Pico
+C > Bernard Guillou
+D > Gérard Oury
+Anecdote: In 1985 werd een remake gefilmd met Tom Hanks getiteld « The Man in the Red Shoe », geregisseerd door Stan Dragoti.
+
+[5 - Débutant]
+Question: Met wie deelt hij de poster van « La Chèvre », « Les Compères » en « Les Fugitifs » ?
+A > Gérard Depardieu *
+B > Bernard Blier
+C > Jean Rochefort
+D > Lino Ventura
+Anecdote: Deze drie films werden geregisseerd door Francis Veber die het desondanks nog steeds moeilijk vindt om van een trilogie te spreken.
+
+[6 - Débutant]
+Question: Wie speelt de rol van de huwelijksagent in « Ik ben verlegen, maar ik zorg voor mezelf » ?
+A > Aldo Maccione *
+B > Jacques François
+C > Robert Castel
+D > Francis Lax
+Anecdote: Na het commerciële succes zal Pierre Richard het jaar daarop zijn duet met Aldo Maccione hervormen in « C'est pas moi, c'est lui ».
+
+[7 - Débutant]
+Question: Hoe heet de depressieve werkloze leraar in de film « Les Compères » ?
+A > François Pignon *
+B > Pierre Renaud
+C > François Perrin
+D > Pierre Martin
+Anecdote: Dit personage, dat nu deel uitmaakt van de Franse filmfolklore, wordt geconfronteerd met een situatie die hem te boven gaat.
+
+[8 - Débutant]
+Question: Welke film speelt hij een ongelooflijk ongelukkige accountant die naar Mexico is gestuurd ?
+A > « De Geit » *
+B > « De Afgeleiden »
+C > « De tweeling »
+D > « Het speelgoed »
+Anecdote: De rollen van Campana en François Perrin zouden oorspronkelijk worden gespeeld door Lino Ventura en Jacques Villeret.
+
+[9 - Débutant]
+Question: Welk beroep doet Pierre Richard in Claude Zidi's film « Mustard Rises to Me » ?
+A > Wiskundeleraar *
+B > Commercieel
+C > Verzekeraar
+D > Vioolspeler
+Anecdote: Pierre Durois is wiskundeleraar op een middelbare school voor jonge meisjes in Aix-en-Provence en zoon van de burgemeester van de stad.
+
+[10 - Débutant]
+Question: Welke commercial voor de film « Le Coup du parapluie » is beroemd geworden ?
+A > Ragoutoutou *
+B > Lavax
+C > Begon groen
+D > Ovomaltine
+Anecdote: In de film « La Boum » van Claude Pinoteau, mede geschreven door Danièle Thompson, zien we de filmposter op een bus.
+
+[11 - Confirmé]
+Question: In welke film speelt Pierre Richard medio mei 68 een linkse advocaat ?
+A > « La Carapate » *
+B > « De Afgeleiden »
+C > « Het speelgoed »
+D > « De Cactus »
+Anecdote: Het is een van de zeldzame films uit die tijd met Pierre Richard wiens muziek niet is gecomponeerd door Vladimir Cosma.
+
+[12 - Confirmé]
+Question: In welke stad in Noord-Frankrijk werd Pierre Richard geboren ?
+A > Valencia *
+B > Rouaan
+C > Arras
+D > Amiens
+Anecdote: Pierre Richard is de zoon van Maurice Defays, een industrieel die het familiefortuin verkwist, en Madeleine Paolassini.
+
+[13 - Confirmé]
+Question: Van welke Franse zanger heeft hij in het eerste deel veel sketches uitgevoerd ?
+A > Georges Brassens *
+B > Daniel Balavoine
+C > Didier Barbelivien
+D > Gilbert Becaud
+Anecdote: Naast zijn eigen teksten zette Brassens gedichten op muziek van François Villon, Victor Hugo, Paul Verlaine en Louis Aragon.
+
+[14 - Confirmé]
+Question: Wie regisseerde de film « Alexander the Blessed » waarin Pierre Richard in 1968 debuteerde ?
+A > Yves Robert *
+B > Francis Veber
+C > Claude Zidi
+D > Georges Lautner
+Anecdote: In 2013 bracht de stad Parijs hulde aan Yves Robert door zijn naam te geven aan een nieuwe jeugdherberg.
+
+[15 - Confirmé]
+Question: Wie gaf de hoofdrol aan Pierre Richard in zijn eerste film « Le Jouet » ?
+A > Francis Veber *
+B > Yves Robert
+C > Georges Lautner
+D > Claude Zidi
+Anecdote: Een Amerikaanse revival werd geproduceerd door Richard Donner in 1982, « The Toy », met Richard Pryor in de rol van Pierre Richard.
+
+[16 - Confirmé]
+Question: In welk jaar schonk acteur Clovis Cornillac hem een ere-César ?
+A > 2006 *
+B > 2008
+C > 2010
+D > 2012
+Anecdote: De César d'honneur is een cinematografische prijs die wordt uitgereikt door de Academy of Cinema Arts and Techniques.
+
+[17 - Confirmé]
+Question: Voor welke artiest verschijnt hij in 1990 in de clip van het nummer « Marie-Jeanne » ?
+A > Michel Sardou *
+B > Michel Fugain
+C > Michel Delpech
+D > Michel Berger
+Anecdote: « Marie-Jeanne » is de eerste single van Michel Sardou, afkomstig van het album « Le Privilège » en uitgebracht op 18 september 1990.
+
+[18 - Confirmé]
+Question: Wie schreef het autobiografische verhaal « De kleine blondine in een groot park » ?
+A > Pierre Richard *
+B > Olivier Orban
+C > Gwendal Le Bec
+D > Jérémie Imbert
+Anecdote: Pierre Richard zal al zijn leven aan het kwaad van de vaders lijden, omdat hij zich in 1989 in zijn schriftelijke autobiografisch verhaal zal toevertrouwen.
+
+[19 - Confirmé]
+Question: Wat is de titel van de Amerikaanse cover van de film « Les Compères », met Robin Williams en Billy Crystal ?
+A > « Grappige vaders » *
+B > « Junior »
+C > « De weddenschap »
+D > « Les Bleus »
+Anecdote: Geconfronteerd met de wegloper van haar zoon, komt Collette in contact met twee oude vrienden die elk de vader van de jonge weggelopen zouden kunnen zijn.
+
+[20 - Confirmé]
+Question: Wie bespioneert Pierre Richard regelmatig met zijn verrekijker in « La Course à l'echalote » ?
+A > Jane Birkin *
+B > Valérie Mairesse
+C > Isabelle Mergault
+D > Daniële Evenou
+Anecdote: Het trio Zidi-Richard-Birkin toerde al samen in « The Mustard Rises to Me », een jaar eerder uitgebracht.
+
+[21 - Expert]
+Question: Wat is de voornaam van Valentin Duquesne's vader in de film « La Ch'tite Famille » ?
+A > Jozef *
+B > André
+C > Bernard
+D > Sylvain
+Anecdote: In deze zesde speelfilm van Dany Boon wordt deze laatste vergezeld door de twee actrices Line Renaud en Valérie Bonneton.
+
+[22 - Expert]
+Question: Wie deed de kaarttrucs voor de aftiteling van de film « Le Grand Blond avec un noir shoe » ?
+A > Gerard Majax *
+B > Garcimore
+C > Louis Comté
+D > Harry Houdini
+Anecdote: Pierre Richard, Jean Carmet, Paul Le Person en Jean Saudray hadden elkaar al ontmoet in « Alexander de gezegende ».
+
+[23 - Expert]
+Question: Welke acteur onthulde zijn roeping aan Pierre Richard in « A madman goes to war » ?
+A > Danny Kaye *
+B > Ron Moody
+C > Glenn Ford
+D > Alan Arkin
+Anecdote: De humor en de gebaren van deze komen precies overeen met het soort burlesque dat Pierre Richard wilde interpreteren.
+
+[24 - Expert]
+Question: Voor welk beroep zal Pierre Richard studeren nadat hij bij zijn moeder in Parijs is gekomen ?
+A > Fysiotherapeut *
+B > Advocaat
+C > Vertaler
+D > Tandarts
+Anecdote: In 1961, tegelijk met zijn studies fysiotherapie, begon Pierre Richard in het theater bij Antoine Bourseiller.
+
+[25 - Expert]
+Question: Met welke danseres die ik tijdens de cursus heb ontmoet, krijgt Dullin Pierre Richard twee kinderen ?
+A > Danielle Minazzoli *
+B > Sophie Michaud
+C > Annabelle Milot
+D > Blanche Spiegel
+Anecdote: Het is onder meer te vinden in « Le Distracted », « Les Malheurs d'Alfred » en « Ik weet niets, maar ik zal alles zeggen ».
+
+[26 - Expert]
+Question: Welk productiebedrijf, opgericht in 1974, gaat hij in 2013 verkopen aan Gaumont ?
+A > Fideline-films *
+B > Cerito Films
+C > Paleisfilms
+D > Parisio-films
+Anecdote: Zijn enige coproductie is « Les Compères », waarvan de financiering met name wordt gedeeld met Gérard Depardieu.
+
+[27 - Expert]
+Question: Over welk personage dat hij naar eigen zeggen bewonderde, maakte hij in 1987 een documentaire ?
+A > Che Guevara *
+B > Fidel Castro
+C > Leonid Brezjnev
+D > Michail Gorbatsjov
+Anecdote: Ernesto Rafael Guevara is zowel een Argentijnse marxistisch-leninistische revolutionair als een Latijns-Amerikaanse politicus.
+
+[28 - Expert]
+Question: Voor welke televisiefilm schoot hij vooral op de stranden van Baracoa ?
+A > « Robinson Crusoë » *
+B > « Zonder familie »
+C > « Interimbureau »
+D > « Plataan »
+Anecdote: In 2002 keert Pierre Richard terug naar Cuba waar hij voor televisie Robinson Crusoe zal spelen, gebaseerd op de roman van Daniel Defoe.
+
+[29 - Expert]
+Question: Hoeveel flessen wijn worden er jaarlijks uitgebracht onder het label Château Bel Évêque ?
+A > 80.000 *
+B > 60.000
+C > 40.000
+D > 20.000
+Anecdote: Sinds 1986 is Pierre Richard ook boer geworden en bezit nu 50 hectare wijnstokken.
+
+[30 - Expert]
+Question: In welk land overschreed de film « The Fugitives » meer dan 22 miljoen opnames ?
+A > Sovjet-Unie *
+B > Frankrijk
+C > Duitsland
+D > Spanje
+Anecdote: Dit is de vierde speelfilm van Francis Veber. Het is ook de vierde en laatste met Pierre Richard.
+
+* = Bonne réponse

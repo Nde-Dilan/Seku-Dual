@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Joueuses de tennis
+** [ Féminité et performance ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Qui a réalisé l'unique Grand Chelem doré de l'histoire du tennis féminin ?
+A > Steffi Graf *
+B > Martina Hingis
+C > Mary Pierce
+D > Monica Seles
+Anecdote: Le Grand Chelem doré consiste à remporter à la fois Grand Chelem calendaire ainsi que la médaille d'or olympique la même année.
+
+[2 - Débutant]
+Question: Quelle joueuse américaine a été numéro un à la fois en simple et en double ?
+A > Lindsay Davenport *
+B > Jennifer Capriati
+C > Monica Seles
+D > Barbara Potter
+Anecdote: Particulièrement disponible envers les médias et les fans, Lindsay Davenport s'est vu octroyer le Prix Orange en 2000.
+
+[3 - Débutant]
+Question: Qui est la plus jeune numéro un mondiale de l'histoire du tennis ?
+A > Martina Hingis *
+B > Monica Seles
+C > Marion Bartoli
+D > Tracy Austin
+Anecdote: Martina Hingis a été désignée championne du monde de tennis à six reprises par la Fédération internationale de tennis.
+
+[4 - Débutant]
+Question: Quelle joueuse française née à Montréal comptabilise plus de 500 victoires ?
+A > Mary Pierce *
+B > Nathalie Tauziat
+C > Camille Pin
+D > Amélie Mauresmo
+Anecdote: Elle détient les records de six finales et trente huitièmes de finale disputés en Grand Chelem parmi les joueurs français de l'ère Open.
+
+[5 - Débutant]
+Question: Quelle joueuse de tennis fut un temps surnommée le bourdon de Barcelone ?
+A > Arantxa Sanchez *
+B > Marta Marrero
+C > Silvia Espinosa
+D > Cristina Valero
+Anecdote: En 1991, Arantxa Sanchez a aidé son pays à gagner la première Fed Cup de son histoire, battant les États-Unis en finale.
+
+[6 - Débutant]
+Question: Qui s'est fait poignardé dans le dos en 1993 en plein match de tennis ?
+A > Monica Seles *
+B > Mary Pierce
+C > Martina Hingis
+D > Venus Williams
+Anecdote: De retour à la compétition, Monica Seles triompha à l'Open d'Australie en 1996, se maintenant sans peine parmi l'élite.
+
+[7 - Débutant]
+Question: Qui est restée célèbre auprès du public pour ses cris sur les courts ?
+A > Monica Seles *
+B > Justine Henin
+C > Dinara Safina
+D > Zina Garrison
+Anecdote: Monica Seles possède grâce à ses contrats publicitaires un patrimoine évalué à plusieurs dizaines de millions de dollars.
+
+[8 - Débutant]
+Question: Quelle joueuse est recordwoman en nombre de titres à Roland-Garros ?
+A > Chris Evert *
+B > Maria Sharapova
+C > Marion Bartoli
+D > Monica Seles
+Anecdote: Son pourcentage de victoires de 90% (1 309-145) est le plus élevé de l'histoire du tennis, hommes et femmes confondus.
+
+[9 - Débutant]
+Question: Quelle joueuse professionnelle de tennis est appelée la perle de Sibérie ?
+A > Maria Sharapova *
+B > Elena Dementieva
+C > Maria Kirilenko
+D > Valeria Solovieva
+Anecdote: Maria Sharapova est la première Russe à remporter les quatre tournois du Grand Chelem en simple durant sa carrière.
+
+[10 - Débutant]
+Question: Quelle suissesse est la plus jeune gagnante d'un titre du Grand Chelem en simple ?
+A > Martina Hingis *
+B > Romina Oprandi
+C > Lolette Payot
+D > Emanuela Zardo
+Anecdote: Elle a atteint deux fois la finale de Roland-Garros en simple, mais c'est le seul titre du Grand Chelem qui manque à son palmarès.
+
+[11 - Confirmé]
+Question: Qui a formé avec Martina Navratilova le meilleur double de tous les temps ?
+A > Pam Shriver *
+B > Steffi Graf
+C > Venus Williams
+D > Ana Ivanovic
+Anecdote: Pam Shriver s'est retiré du tennis en 1997 et travaille comme commentatrice sportive pour la BBC, ABC, CBS, ESPN et TSN.
+
+[12 - Confirmé]
+Question: À quel âge Gabriela Sabatini a-t-elle pris sa retraite professionnelle en 1996 ?
+A > 26 ans *
+B > 28 ans
+C > 30 ans
+D > 32 ans
+Anecdote: Gabriela Sabatini est l'une des plus jeunes joueuses, avec Jennifer Capriati, à avoir atteint une demi-finale de Roland Garros.
+
+[13 - Confirmé]
+Question: Qui a écrasé en 2000 Serena Williams en finale de l'Open Gaz de France de Paris ?
+A > Nathalie Tauziat *
+B > Justine Henin
+C > Sandrine Testud
+D > Anna Kournikova
+Anecdote: De l'âge de treize ans et jusqu'à sa retraite sportive en 2003, elle est restée fidèle au même entraîneur, Régis de Camaret.
+
+[14 - Confirmé]
+Question: Quelle joueuse belge a atteint la première place mondiale en double en 2003 ?
+A > Kim Clijsters *
+B > Sandrine Testud
+C > Lolette Payot
+D > Alizé Cornet
+Anecdote: Kim Clijsters a réussi la performance d'être à la fois numéro un mondiale en simple et en double le 18 août 2003.
+
+[15 - Confirmé]
+Question: Quelle russe a occupé la place de numéro un mondiale d'avril à octobre 2009 ?
+A > Dinara Safina *
+B > Vera Zvonareva
+C > Alina Jidkova
+D > Nadia Petrova
+Anecdote: Dinara Safina accède ainsi au sommet de la hiérarchie sans s'être préalablement imposée dans aucun des quatre Majeurs.
+
+[16 - Confirmé]
+Question: Quelle joueuse russe est en couple avec Enrique Iglesias depuis 2001 ?
+A > Anna Kournikova *
+B > Elena Vesnina
+C > Olga Puchkova
+D > Nadia Petrova
+Anecdote: Anna Kournikova a donné son nom (involontairement) à une main de poker constituée de l'as de coeur et du roi de carreau.
+
+[17 - Confirmé]
+Question: Quelle joueuse serbe a signé un contrat à vie avec Adidas en 2010 ?
+A > Ana Ivanovic *
+B > Jelena Jankovic
+C > Sandra Nacuk
+D > Dragana Zaric
+Anecdote: De nombreuses autres marques utilisent son image, faisant d'Ana Ivanovic l'une des sportives les mieux rémunérées.
+
+[18 - Confirmé]
+Question: Qui a remporté la coupe Hopman associée à Jo-Wilfried Tsonga en 2014 ?
+A > Alizé Cornet *
+B > Pauline Parmentier
+C > Virginie Razzano
+D > Aravane Rezaï
+Anecdote: Elle a remporté neuf titres sur le circuit WTA et obtenu comme meilleur classement une onzième place mondiale en 2009.
+
+[19 - Confirmé]
+Question: Quelle joueuse tchèque possédait une pratique spectaculaire du service-volée ?
+A > Jana Novotna *
+B > Vera Sukova
+C > Helena Vildova
+D > Regina Kordova
+Anecdote: Jana Novotna a enregistré 571 victoires contre 225 défaites en simple et 697 victoires contre 153 défaites en double.
+
+[20 - Confirmé]
+Question: Qui s'est vu infliger un retentissant double 6-0 contre Steffi Graff en 1988 ?
+A > Natasha Zvereva *
+B > Arantxa Sanchez
+C > Pam Shriver
+D > Mary Pierce
+Anecdote: C'est en double dames que Natasha Zvereva a fait montre de tous ses talents, décrochant 80 titres dans cette discipline.
+
+[21 - Expert]
+Question: Quelle joueuse française a eu deux filles avec son entraîneur Vittorio Magnelli ?
+A > Sandrine Testud *
+B > Marion Bartoli
+C > Mary Pierce
+D > Amélie Mauresmo
+Anecdote: Au cours de sa carrière, joueuse opiniâtre, Sandrine Testud sera rarement battue par des adversaires moins bien classées.
+
+[22 - Expert]
+Question: De quelle joueuse John McEnroe a-t-il dit avoir le meilleur revers du monde ?
+A > Justine Henin *
+B > Ana Ivanovic
+C > Monica Seles
+D > Pam Shriver
+Anecdote: À l'occasion des Jeux olympiques d'été de 2012, la ville de Londres a rebaptisé une de ses stations de métro à son nom.
+
+[23 - Expert]
+Question: Quelle joueuse a appris en 2011 être atteinte du Syndrome de Gougerot-Sjögren ?
+A > Venus Williams *
+B > Monica Seles
+C > Marion Bartoli
+D > Jana Novotna
+Anecdote: Elle a toutefois décidé de poursuivre sa carrière en adaptant son régime alimentaire et en allégeant son calendrier.
+
+[24 - Expert]
+Question: Quelle joueuse bulgare a été élue sportive suisse de l'année en 1993 ?
+A > Manuela Maleeva *
+B > Lolette Payot
+C > Romina Oprandi
+D > Claudia Pasquale
+Anecdote: Mariée en 1987 au joueur de tennis suisse François Fragnière, Manuela Maleeva jouera sous les couleurs suisses à partir de 1990.
+
+[25 - Expert]
+Question: Quelle française a annoncé sa retraite après sa défaite face à Simona Halep ?
+A > Marion Bartoli *
+B > Amélie Mauresmo
+C > Mary Pierce
+D > Nathalie Tauziat
+Anecdote: Marion Bartoli a remporté 8 titres en simple sur un total de 19 finales jouées sur le circuit WTA, dont deux tournois Premier.
+
+[26 - Expert]
+Question: Quelle joueuse reste à ce jour la plus jeune gagnante de l'US Open ?
+A > Tracy Austin *
+B > Zina Garrison
+C > Lisa Raymond
+D > Pam Shriver
+Anecdote: Durant sa carrière, Tracy Austin a également décroché le double mixte à Wimbledon en 1980 avec son frère John.
+
+[27 - Expert]
+Question: Quelle joueuse américaine est devenue religieuse anglicane en 2006 ?
+A > Andrea Jaeger *
+B > Tracy Austin
+C > Monica Seles
+D > Pam Shriver
+Anecdote: Associée à Jimmy Arias, elle remportera Roland-Garros en double mixte en 1981, son unique succès en Grand Chelem.
+
+[28 - Expert]
+Question: Quelle joueuse née à Brême a remporté douze titres en simple dans sa carrière ?
+A > Angelique Kerber *
+B > Anke Huber
+C > Hilde Sperling
+D > Christina Singer
+Anecdote: Parmi ses titres, elle compte trois victoires en Grand Chelem à l'Open d'Australie, à l'US Open et à Wimbledon.
+
+[29 - Expert]
+Question: Quelle joueuse a décroché deux médailles aux Jeux olympiques de Séoul ?
+A > Zina Garrison *
+B > Dinara Safina
+C > Arantxa Sanchez
+D > Lindsay Davenport
+Anecdote: Un mois plus tôt, elle avait battu Navratilova en quart de finale de l'US Open avant d'échouer au tour suivant face à Sabatini.
+
+[30 - Expert]
+Question: Qui est devenue à 38 ans la numéro 1 mondiale la plus âgée du WTA ?
+A > Lisa Raymond *
+B > Martina Hingis
+C > Jana Novotna
+D > Natasha Zvereva
+Anecdote: C'est en double que Lisa Raymond a obtenu des résultats d'exception, devenant numéro un mondiale le 12 juin 2000.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Who achieved the only golden Grand Slam in the history of women's tennis ?
+A > Steffi Graf *
+B > Martina Hingis
+C > Mary Pierce
+D > Monica Seles
+Anecdote: The Golden Grand Slam consists of winning both the calendar Grand Slam as well as the Olympic gold medal in the same year.
+
+[2 - Débutant]
+Question: Which American player was number one in both singles and doubles ?
+A > Lindsay Davenport *
+B > Jennifer Capriati
+C > Monica Seles
+D > Barbara Potter
+Anecdote: Particularly available to the media and fans, Lindsay Davenport was awarded the Prix Orange in 2000.
+
+[3 - Débutant]
+Question: Who is the youngest world number one in tennis history ?
+A > Martina Hingis *
+B > Monica Seles
+C > Marion Bartoli
+D > Tracy Austin
+Anecdote: Martina Hingis has been named six-time world tennis champion by the International Tennis Federation.
+
+[4 - Débutant]
+Question: Which French player born in Montreal has more than 500 victories ?
+A > Mary Pierce *
+B > Nathalie Tauziat
+C > Camille Pin
+D > Amelie Mauresmo
+Anecdote: She holds the records of six finals and thirty round of 16 played in Grand Slam among French players of the Open era.
+
+[5 - Débutant]
+Question: Which tennis player was once nicknamed the bumblebee of Barcelona ?
+A > Arantxa Sanchez *
+B > Marta Marrero
+C > Silvia Espinosa
+D > Cristina Valero
+Anecdote: In 1991, Arantxa Sanchez helped her country win the first Fed Cup in its history, beating the United States in the final.
+
+[6 - Débutant]
+Question: Who was stabbed in the back in 1993 in the middle of a tennis match ?
+A > Monica Seles *
+B > Mary Pierce
+C > Martina Hingis
+D > Venus Williams
+Anecdote: Returning to competition, Monica Seles triumphed at the Australian Open in 1996, maintaining herself among the elite with ease.
+
+[7 - Débutant]
+Question: Who remained famous with the public for their screams on the courts ?
+A > Monica Seles *
+B > Justine Henin
+C > Dinara Safina
+D > Zina Garrison
+Anecdote: Monica Seles has, thanks to her advertising contracts, a heritage valued at several tens of millions of dollars.
+
+[8 - Débutant]
+Question: Which player is the record holder in number of titles at Roland-Garros ?
+A > Chris Evert *
+B > Maria Sharapova
+C > Marion Bartoli
+D > Monica Seles
+Anecdote: Her winning percentage of 90% (1,309-145) is the highest in tennis history for both men and women.
+
+[9 - Débutant]
+Question: Which professional tennis player is called the pearl of Siberia ?
+A > Maria Sharapova *
+B > Elena Dementieva
+C > Maria Kirilenko
+D > Valeria Solovieva
+Anecdote: Maria Sharapova is the first Russian to win all four Grand Slam singles tournaments in her career.
+
+[10 - Débutant]
+Question: Which Swiss is the youngest winner of a Grand Slam singles title ?
+A > Martina Hingis *
+B > Romina Oprandi
+C > Lolette Payot
+D > Emanuela Zardo
+Anecdote: She reached the Roland-Garros final twice in singles, but it is the only Grand Slam title missing from her list.
+
+[11 - Confirmé]
+Question: Who formed with Martina Navratilova the best double of all time ?
+A > Pam Shriver *
+B > Steffi Graf
+C > Venus Williams
+D > Ana Ivanovic
+Anecdote: Pam Shriver retired from tennis in 1997 and works as a sports commentator for the BBC, ABC, CBS, ESPN and TSN.
+
+[12 - Confirmé]
+Question: At what age did Gabriela Sabatini retire from work in 1996 ?
+A > 26 years old *
+B > 28 years old
+C > 30 years
+D > 32 years old
+Anecdote: Gabriela Sabatini is one of the youngest players, along with Jennifer Capriati, to have reached a Roland Garros semi-final.
+
+[13 - Confirmé]
+Question: Who crushed Serena Williams in the final of the Open Gaz de France in Paris in 2000 ?
+A > Nathalie Tauziat *
+B > Justine Henin
+C > Sandrine Testud
+D > Anna Kournikova
+Anecdote: From the age of thirteen until her retirement from sport in 2003, she remained faithful to the same coach, Régis de Camaret.
+
+[14 - Confirmé]
+Question: Which Belgian player reached world number one in doubles in 2003 ?
+A > Kim Clijsters *
+B > Sandrine Testud
+C > Lolette Payot
+D > Alizé Cornet
+Anecdote: Kim Clijsters achieved the performance of being both world number one in singles and doubles on August 18, 2003.
+
+[15 - Confirmé]
+Question: Which Russian took the place of world number one from April to October 2009 ?
+A > Dinara Safina *
+B > Vera Zvonareva
+C > Alina Jidkova
+D > Nadia Petrova
+Anecdote: Dinara Safina thus reaches the top of the hierarchy without having previously imposed herself in any of the four Majors.
+
+[16 - Confirmé]
+Question: Which Russian player has been in a relationship with Enrique Iglesias since 2001 ?
+A > Anna Kournikova *
+B > Elena Vesnina
+C > Olga Puchkova
+D > Nadia Petrova
+Anecdote: Anna Kournikova gave her name (involuntarily) to a poker hand consisting of the ace of hearts and the king of diamonds.
+
+[17 - Confirmé]
+Question: Which Serbian player signed a lifetime contract with Adidas in 2010 ?
+A > Ana Ivanovic *
+B > Jelena Jankovic
+C > Sandra Nacuk
+D > Dragana Zaric
+Anecdote: Many other brands use her image, making Ana Ivanovic one of the highest paid sportswomen.
+
+[18 - Confirmé]
+Question: Who won the Hopman Cup associated with Jo-Wilfried Tsonga in 2014 ?
+A > Alizé Cornet *
+B > Pauline Parmentier
+C > Virginia Razzano
+D > Aravane Rezai
+Anecdote: She has won nine titles on the WTA circuit and obtained as a best ranking an eleventh place in the world in 2009.
+
+[19 - Confirmé]
+Question: Which Czech player had a spectacular practice of serve and volley ?
+A > Jana Novotna *
+B > Vera Sukova
+C > Helena Vildova
+D > Regina Kordova
+Anecdote: Jana Novotna recorded 571 wins against 225 losses in singles and 697 wins against 153 losses in doubles.
+
+[20 - Confirmé]
+Question: Who was handed a resounding 6-0 double against Steffi Graff in 1988 ?
+A > Natasha Zvereva *
+B > Arantxa Sanchez
+C > Pam Shriver
+D > Mary Pierce
+Anecdote: It was in women's doubles that Natasha Zvereva showed all her talents, winning 80 titles in this discipline.
+
+[21 - Expert]
+Question: Which French player had two daughters with her coach Vittorio Magnelli ?
+A > Sandrine Testud *
+B > Marion Bartoli
+C > Mary Pierce
+D > Amelie Mauresmo
+Anecdote: During her career, a stubborn player, Sandrine Testud will rarely be beaten by lower ranked opponents.
+
+[22 - Expert]
+Question: Which player did John McEnroe say he had the best backhand in the world ?
+A > Justine Henin *
+B > Ana Ivanovic
+C > Monica Seles
+D > Pam Shriver
+Anecdote: On the occasion of the 2012 Summer Olympics, the City of London renamed one of its underground stations in its name.
+
+[23 - Expert]
+Question: Which player learned in 2011 that she had Gougerot-Sjögren Syndrome ?
+A > Venus Williams *
+B > Monica Seles
+C > Marion Bartoli
+D > Jana Novotna
+Anecdote: However, she decided to continue her career by adapting her diet and lightening her schedule.
+
+[24 - Expert]
+Question: Which Bulgarian player was voted Swiss sportswoman of the year in 1993 ?
+A > Manuela Maleeva *
+B > Lolette Payot
+C > Romina Oprandi
+D > Claudia Pasquale
+Anecdote: Married in 1987 to the Swiss tennis player François Fragnière, Manuela Maleeva will play under the Swiss colors from 1990.
+
+[25 - Expert]
+Question: Which Frenchwoman announced her retirement after her defeat against Simona Halep ?
+A > Marion Bartoli *
+B > Amelie Mauresmo
+C > Mary Pierce
+D > Nathalie Tauziat
+Anecdote: Marion Bartoli has won 8 singles titles in a total of 19 finals played on the WTA Tour, including two Premier tournaments.
+
+[26 - Expert]
+Question: Which player remains the youngest US Open winner to date ?
+A > Tracy Austin *
+B > Zina Garrison
+C > Lisa Raymond
+D > Pam Shriver
+Anecdote: During her career, Tracy Austin also won mixed doubles at Wimbledon in 1980 with her brother John.
+
+[27 - Expert]
+Question: Which American player became an Anglican nun in 2006 ?
+A > Andrea Jaeger *
+B > Tracy Austin
+C > Monica Seles
+D > Pam Shriver
+Anecdote: Associated with Jimmy Arias, she won Roland-Garros in mixed doubles in 1981, her only Grand Slam success.
+
+[28 - Expert]
+Question: Which Bremen-born player has won twelve singles titles in her career ?
+A > Angelique Kerber *
+B > Anke Huber
+C > Hilde Sperling
+D > Christina Singer
+Anecdote: Among her titles, she has three Grand Slam victories at the Australian Open, US Open and Wimbledon.
+
+[29 - Expert]
+Question: Which player won two medals at the Seoul Olympics ?
+A > Zina Garrison *
+B > Dinara Safina
+C > Arantxa Sanchez
+D > Lindsay Davenport
+Anecdote: A month earlier, she beat Navratilova in the US Open quarter-finals before losing in the next round to Sabatini.
+
+[30 - Expert]
+Question: Who became the WTA's oldest world number 1 at 38 ?
+A > Lisa Raymond *
+B > Martina Hingis
+C > Jana Novotna
+D > Natasha Zvereva
+Anecdote: It was in doubles that Lisa Raymond obtained exceptional results, becoming world number one on June 12, 2000.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wer hat den einzigen goldenen Grand Slam in der Geschichte des Damentennis erreicht ?
+A > Steffi Graf *
+B > Martina Hingis
+C > Maria Pierce
+D > Monika Seles
+Anecdote: Der Goldene Grand Slam besteht aus dem Gewinn sowohl des Kalender-Grand-Slam als auch der olympischen Goldmedaille im selben Jahr.
+
+[2 - Débutant]
+Question: Welcher amerikanische Spieler war sowohl im Einzel als auch im Doppel die Nummer eins ?
+A > Lindsay Davenport *
+B > Jennifer Capriati
+C > Monika Seles
+D > Barbara Töpfer
+Anecdote: Besonders zugänglich für Medien und Fans wurde Lindsay Davenport im Jahr 2000 mit dem Prix Orange ausgezeichnet.
+
+[3 - Débutant]
+Question: Wer ist der jüngste Weltranglistenerste der Tennisgeschichte ?
+A > Martina Hingis *
+B > Monika Seles
+C > Marion Bartoli
+D > Tracy Austin
+Anecdote: Martina Hingis wurde von der International Tennis Federation zur sechsfachen Tennis-Weltmeisterin ernannt.
+
+[4 - Débutant]
+Question: Welcher in Montreal geborene französische Spieler hat mehr als 500 Siege ?
+A > Maria Pierce *
+B > Nathalie Tauziat
+C > Camille-Pin
+D > Amelie Mauresmo
+Anecdote: Sie hält die Rekorde von sechs Endspielen und dreißig Achtelfinals, die im Grand Slam unter den französischen Spielern der Open-Ära gespielt wurden.
+
+[5 - Débutant]
+Question: Welcher Tennisspieler wurde einst die Hummel von Barcelona genannt ?
+A > Arantxa Sanchez *
+B > Marta Marrero
+C > Silvia Espinosa
+D > Christina Valero
+Anecdote: 1991 half Arantxa Sanchez ihrem Land, den ersten Fed Cup in seiner Geschichte zu gewinnen, indem sie die Vereinigten Staaten im Finale besiegte.
+
+[6 - Débutant]
+Question: Wem wurde 1993 mitten in einem Tennismatch in den Rücken gestochen ?
+A > Monika Seles *
+B > Maria Pierce
+C > Martina Hingis
+D > Venus-Williams
+Anecdote: Monica Seles kehrte zum Wettbewerb zurück und triumphierte 1996 bei den Australian Open und behauptete sich mit Leichtigkeit in der Elite.
+
+[7 - Débutant]
+Question: Wer blieb in der Öffentlichkeit für seine Schreie auf den Plätzen berühmt ?
+A > Monika Seles *
+B > Justin Henin
+C > Dinara Safina
+D > Zina-Garnison
+Anecdote: Monica Seles hat dank ihrer Werbeverträge ein Erbe im Wert von mehreren zehn Millionen Dollar.
+
+[8 - Débutant]
+Question: Welcher Spieler ist Rekordhalter bei der Anzahl der Titel bei Roland-Garros ?
+A > Chris Evert *
+B > Maria Scharapowa
+C > Marion Bartoli
+D > Monika Seles
+Anecdote: Ihre Gewinnquote von 90 % (1.309-145) ist die höchste in der Tennisgeschichte, sowohl für Männer als auch für Frauen.
+
+[9 - Débutant]
+Question: Welcher Tennisprofi wird als Perle Sibiriens bezeichnet ?
+A > Maria Scharapowa *
+B > Elena Dementjewa
+C > Maria Kirilenko
+D > Valeria Solovieva
+Anecdote: Maria Sharapova ist die erste Russin, die in ihrer Karriere alle vier Grand-Slam-Einzelturniere gewonnen hat.
+
+[10 - Débutant]
+Question: Welcher Schweizer ist der jüngste Gewinner eines Grand-Slam-Einzeltitels ?
+A > Martina Hingis *
+B > Romina Oprandi
+C > Lolette Payot
+D > Emanuela Zardo
+Anecdote: Sie erreichte im Einzel zweimal das Roland-Garros-Finale, aber es ist der einzige Grand-Slam-Titel, der auf ihrer Liste fehlt.
+
+[11 - Confirmé]
+Question: Wer bildete mit Martina Navratilova das beste Double aller Zeiten ?
+A > Pam Shriver *
+B > Steffi Graf
+C > Venus-Williams
+D > Ana Ivanovi ?
+Anecdote: Pam Shriver zog sich 1997 vom Tennis zurück und arbeitet als Sportkommentatorin für BBC, ABC, CBS, ESPN und TSN.
+
+[12 - Confirmé]
+Question: In welchem Alter zog sich Gabriela Sabatini 1996 aus dem Arbeitsleben zurück ?
+A > 26 Jahre alt *
+B > 28 Jahre
+C > 30 Jahre
+D > 32 Jahre alt
+Anecdote: Gabriela Sabatini ist neben Jennifer Capriati eine der jüngsten Spielerinnen, die ein Halbfinale von Roland Garros erreicht hat.
+
+[13 - Confirmé]
+Question: Wer besiegte Serena Williams im Jahr 2000 im Finale des Open Gaz de France in Paris ?
+A > Nathalie Tauziat *
+B > Justin Henin
+C > Sandrine Testud
+D > Anna Kournikova
+Anecdote: Von ihrem dreizehnten Lebensjahr bis zu ihrem Rücktritt vom Sport im Jahr 2003 blieb sie demselben Trainer, Régis de Camaret, treu.
+
+[14 - Confirmé]
+Question: Welcher belgische Spieler wurde 2003 Weltranglistenerster im Doppel ?
+A > Kim Clijsters *
+B > Sandrine Testud
+C > Lolette Payot
+D > Alizé Cornet
+Anecdote: Kim Clijsters erreichte am 18. August 2003 die Leistung, sowohl im Einzel als auch im Doppel die Nummer eins der Welt zu sein.
+
+[15 - Confirmé]
+Question: Welcher Russe hat von April bis Oktober 2009 den Platz des Weltranglistenersten eingenommen ?
+A > Dinara Safina *
+B > Vera Zvonareva
+C > Alina Jidkowa
+D > Nadia Petrowa
+Anecdote: Damit erreicht Dinara Safina die Spitze der Hierarchie, ohne sich zuvor in einem der vier Majors durchgesetzt zu haben.
+
+[16 - Confirmé]
+Question: Welcher russische Spieler war seit 2001 in einer Beziehung mit Enrique Iglesias ?
+A > Anna Kournikova *
+B > Elena Wesnina
+C > Olga Puschkowa
+D > Nadia Petrowa
+Anecdote: Anna Kournikova gab (unfreiwillig) einer Pokerhand ihren Namen, die aus dem Herz-Ass und dem Karo-König bestand.
+
+[17 - Confirmé]
+Question: Welcher serbische Spieler hat 2010 einen lebenslangen Vertrag bei Adidas unterschrieben ?
+A > Ana Ivanovi ? *
+B > Jelena Jankovic
+C > Sandra Nacuk
+D > Dragana Zaric
+Anecdote: Viele andere Marken nutzen ihr Image und machen Ana Ivanovic zu einer der bestbezahlten Sportlerinnen.
+
+[18 - Confirmé]
+Question: Wer gewann 2014 den mit Jo-Wilfried Tsonga verbundenen Hopman Cup ?
+A > Alizé Cornet *
+B > Pauline Parmentier
+C > Virginia Razzano
+D > Aravane Rezai
+Anecdote: Sie hat neun Titel auf der WTA-Rennstrecke gewonnen und erreichte 2009 als beste Platzierung einen elften Platz der Welt.
+
+[19 - Confirmé]
+Question: Welcher tschechische Spieler hatte eine spektakuläre Serve-and-Volley-Übung ?
+A > Jana Novotna *
+B > Vera Sukova
+C > Helena Vildova
+D > Regina Kordowa
+Anecdote: Jana Novotna verzeichnete im Einzel 571 Siege gegen 225 Niederlagen und im Doppel 697 Siege gegen 153 Niederlagen.
+
+[20 - Confirmé]
+Question: Wem gelang 1988 ein 6:0-Doppelpack gegen Steffi Graff ?
+A > Natascha Swereva *
+B > Arantxa Sanchez
+C > Pam Shriver
+D > Maria Pierce
+Anecdote: Im Damendoppel zeigte Natasha Zvereva ihr ganzes Talent und gewann 80 Titel in dieser Disziplin.
+
+[21 - Expert]
+Question: Welche französische Spielerin hatte zwei Töchter mit ihrem Trainer Vittorio Magnelli ?
+A > Sandrine Testud *
+B > Marion Bartoli
+C > Maria Pierce
+D > Amelie Mauresmo
+Anecdote: Während ihrer Karriere, einer hartnäckigen Spielerin, wird Sandrine Testud selten von Gegnern niedrigerer Ränge geschlagen.
+
+[22 - Expert]
+Question: Von welchem Spieler sagte John McEnroe, er habe die beste Rückhand der Welt ?
+A > Justin Henin *
+B > Ana Ivanovi ?
+C > Monika Seles
+D > Pam Shriver
+Anecdote: Anlässlich der Olympischen Sommerspiele 2012 benannte die City of London eine ihrer U-Bahn-Stationen in ihren Namen um.
+
+[23 - Expert]
+Question: Welche Spielerin erfuhr 2011, dass sie das Gougerot-Sjögren-Syndrom hat ?
+A > Venus-Williams *
+B > Monika Seles
+C > Marion Bartoli
+D > Jana Novotna
+Anecdote: Sie beschloss jedoch, ihre Karriere fortzusetzen, indem sie ihre Ernährung anpasste und ihren Zeitplan erleichterte.
+
+[24 - Expert]
+Question: Welche bulgarische Spielerin wurde 1993 zur Schweizer Sportlerin des Jahres gewählt ?
+A > Manuela Maleeva *
+B > Lolette Payot
+C > Romina Oprandi
+D > Claudia Pasquale
+Anecdote: 1987 mit dem Schweizer Tennisspieler François Fragnière verheiratet, wird Manuela Maleeva ab 1990 unter den Schweizer Farben spielen.
+
+[25 - Expert]
+Question: Welche Französin gab nach ihrer Niederlage gegen Simona Halep ihren Rücktritt bekannt ?
+A > Marion Bartoli *
+B > Amelie Mauresmo
+C > Maria Pierce
+D > Nathalie Tauziat
+Anecdote: Marion Bartoli hat 8 Einzeltitel in insgesamt 19 Endspielen auf der WTA Tour gewonnen, darunter zwei Premier-Turniere.
+
+[26 - Expert]
+Question: Welcher Spieler bleibt der bisher jüngste US Open-Sieger ?
+A > Tracy Austin *
+B > Zina-Garnison
+C > Lisa Raymond
+D > Pam Shriver
+Anecdote: Während ihrer Karriere gewann Tracy Austin 1980 mit ihrem Bruder John auch das gemischte Doppel in Wimbledon.
+
+[27 - Expert]
+Question: Welche amerikanische Spielerin wurde 2006 anglikanische Nonne ?
+A > Andrea Jäger *
+B > Tracy Austin
+C > Monika Seles
+D > Pam Shriver
+Anecdote: Zusammen mit Jimmy Arias gewann sie 1981 Roland-Garros im gemischten Doppel, ihren einzigen Grand-Slam-Erfolg.
+
+[28 - Expert]
+Question: Welche Bremerin hat in ihrer Karriere zwölf Einzeltitel gewonnen ?
+A > Angélique Kerber *
+B > Anke Huber
+C > Hilde Sperling
+D > Christina Sänger
+Anecdote: Unter ihren Titeln hat sie drei Grand-Slam-Siege bei den Australian Open, US Open und Wimbledon.
+
+[29 - Expert]
+Question: Welcher Spieler hat bei den Olympischen Spielen in Seoul zwei Medaillen gewonnen ?
+A > Zina-Garnison *
+B > Dinara Safina
+C > Arantxa Sanchez
+D > Lindsay Davenport
+Anecdote: Einen Monat zuvor schlug sie Navratilova im Viertelfinale der US Open, bevor sie in der nächsten Runde gegen Sabatini verlor.
+
+[30 - Expert]
+Question: Wer wurde mit 38 Jahren die älteste Nummer 1 der WTA-Welt ?
+A > Lisa Raymond *
+B > Martina Hingis
+C > Jana Novotna
+D > Natascha Swereva
+Anecdote: Im Doppel erzielte Lisa Raymond außergewöhnliche Ergebnisse und wurde am 12. Juni 2000 die Nummer eins der Welt.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Quién logró el único Grand Slam de oro en la historia del tenis femenino ?
+A > Steffi Graf *
+B > martina hingis
+C > María Pierce
+D > Mónica Seles
+Anecdote: El Grand Slam de Oro consiste en ganar tanto el Grand Slam del calendario como la medalla de oro olímpica en el mismo año.
+
+[2 - Débutant]
+Question: ¿Qué jugador estadounidense fue el número uno tanto en individuales como en dobles ?
+A > Lindsay Davenport *
+B > Jennifer Capriati
+C > Mónica Seles
+D > Bárbara Potter
+Anecdote: Particularmente disponible para los medios y los fanáticos, Lindsay Davenport recibió el Prix Orange en 2000.
+
+[3 - Débutant]
+Question: ¿Quién es el número uno del mundo más joven en la historia del tenis ?
+A > martina hingis *
+B > Mónica Seles
+C > marion bartoli
+D > Tracy Austin
+Anecdote: Martina Hingis ha sido nombrada seis veces campeona mundial de tenis por la Federación Internacional de Tenis.
+
+[4 - Débutant]
+Question: ¿Qué jugador francés nacido en Montreal tiene más de 500 victorias ?
+A > María Pierce *
+B > Nathalie Tauziat
+C > Camilo Pin
+D > Amélie Mauresmo
+Anecdote: Tiene los récords de seis finales y treinta octavos de final disputados en Grand Slam entre las jugadoras francesas de la era Open.
+
+[5 - Débutant]
+Question: ¿Qué tenista alguna vez fue apodado el abejorro de Barcelona ?
+A > Arantxa Sánchez *
+B > marta marrero
+C > Silvia Espinosa
+D > Cristina Valero
+Anecdote: En 1991, Arantxa Sánchez ayudó a su país a ganar la primera Fed Cup de su historia, derrotando a Estados Unidos en la final.
+
+[6 - Débutant]
+Question: ¿Quién fue apuñalado por la espalda en 1993 en medio de un partido de tenis ?
+A > Mónica Seles *
+B > María Pierce
+C > martina hingis
+D > Venus Williams
+Anecdote: Volviendo a la competición, Monica Seles triunfó en el Abierto de Australia en 1996, manteniéndose entre la élite con facilidad.
+
+[7 - Débutant]
+Question: ¿Quiénes quedaron famosos entre el público por sus gritos en las canchas ?
+A > Mónica Seles *
+B > Justine Henin
+C > Dinara Safina
+D > Guarnición de Zina
+Anecdote: Mónica Seles tiene, gracias a sus contratos publicitarios, un patrimonio valorado en varias decenas de millones de dólares.
+
+[8 - Débutant]
+Question: ¿Qué jugador es el poseedor del récord en número de títulos en Roland-Garros ?
+A > Chris Evert *
+B > María Sharápova
+C > marion bartoli
+D > Mónica Seles
+Anecdote: Su porcentaje de victorias del 90% (1309-145) es el más alto en la historia del tenis tanto para hombres como para mujeres.
+
+[9 - Débutant]
+Question: ¿Qué tenista profesional se llama la perla de Siberia ?
+A > María Sharápova *
+B > Elena Dementieva
+C > María Kirilenko
+D > Valeria Solovieva
+Anecdote: Maria Sharapova es la primera rusa en ganar los cuatro torneos individuales de Grand Slam en su carrera.
+
+[10 - Débutant]
+Question: ¿Qué suizo es el ganador más joven de un título individual de Grand Slam ?
+A > martina hingis *
+B > Romina Oprandi
+C > Payot de Lolette
+D > Emanuela Zardo
+Anecdote: Llegó a la final de Roland-Garros dos veces en individuales, pero es el único título de Grand Slam que falta en su lista.
+
+[11 - Confirmé]
+Question: ¿Quién formó con Martina Navratilova la mejor dupla de todos los tiempos ?
+A > Pam Shriver *
+B > Steffi Graf
+C > Venus Williams
+D > Ana Ivanovic
+Anecdote: Pam Shriver se retiró del tenis en 1997 y trabaja como comentarista deportiva para la BBC, ABC, CBS, ESPN y TSN.
+
+[12 - Confirmé]
+Question: ¿A qué edad se retiró del trabajo Gabriela Sabatini en 1996 ?
+A > 26 años *
+B > 28 años
+C > 30 años
+D > 32 años
+Anecdote: Gabriela Sabatini es una de las jugadoras más jóvenes, junto con Jennifer Capriati, en haber llegado a una semifinal de Roland Garros.
+
+[13 - Confirmé]
+Question: ¿Quién aplastó a Serena Williams en la final del Open Gaz de France en París en 2000 ?
+A > Nathalie Tauziat *
+B > Justine Henin
+C > Sandrine Testud
+D > Anna Kournikova
+Anecdote: Desde los trece años hasta su retirada del deporte en 2003, se mantuvo fiel al mismo entrenador, Régis de Camaret.
+
+[14 - Confirmé]
+Question: ¿Qué jugador belga alcanzó el número uno del mundo en dobles en 2003 ?
+A > Kim Clijsters *
+B > Sandrine Testud
+C > Payot de Lolette
+D > Corneta Alizé
+Anecdote: Kim Clijsters logró la actuación de ser la número uno del mundo tanto en individuales como en dobles el 18 de agosto de 2003.
+
+[15 - Confirmé]
+Question: ¿Qué ruso ocupó el lugar del número uno del mundo de abril a octubre de 2009 ?
+A > Dinara Safina *
+B > Vera Zvonareva
+C > Alina Jidkova
+D > Nadia Petrova
+Anecdote: Dinara Safina llega así a lo más alto de la jerarquía sin haberse impuesto previamente en ninguno de los cuatro Majors.
+
+[16 - Confirmé]
+Question: ¿Qué jugador ruso mantiene una relación con Enrique Iglesias desde 2001 ?
+A > Anna Kournikova *
+B > Elena Vesnina
+C > Olga Puchkova
+D > Nadia Petrova
+Anecdote: Anna Kournikova dio su nombre (involuntariamente) a una mano de póquer que constaba del as de corazones y el rey de diamantes.
+
+[17 - Confirmé]
+Question: ¿Qué jugador serbio firmó un contrato de por vida con Adidas en 2010 ?
+A > Ana Ivanovic *
+B > Jelena Jankovic
+C > Sandra Nacuk
+D > Dragana Zaric
+Anecdote: Muchas otras marcas utilizan su imagen, convirtiendo a Ana Ivanovic en una de las deportistas mejor pagadas.
+
+[18 - Confirmé]
+Question: ¿Quién ganó la Copa Hopman asociada con Jo-Wilfried Tsonga en 2014 ?
+A > Corneta Alizé *
+B > Paulina Parmentier
+C > Virginia Razzano
+D > Aravane Rezai
+Anecdote: Ha ganado nueve títulos en el circuito WTA y obtuvo como mejor ranking un undécimo puesto del mundo en 2009.
+
+[19 - Confirmé]
+Question: ¿Qué jugador checo tuvo una espectacular práctica de saque y volea ?
+A > Jana Novotna *
+B > Vera Sukova
+C > Helena Vildova
+D > Regina Kordova
+Anecdote: Jana Novotna registró 571 victorias contra 225 derrotas en individuales y 697 victorias contra 153 derrotas en dobles.
+
+[20 - Confirmé]
+Question: ¿Quién consiguió un contundente doblete por 6-0 ante Steffi Graff en 1988 ?
+A > Natasha Zvereva *
+B > Arantxa Sánchez
+C > Pam Shriver
+D > María Pierce
+Anecdote: Fue en dobles femeninos donde Natasha Zvereva mostró todo su talento, ganando 80 títulos en esta disciplina.
+
+[21 - Expert]
+Question: ¿Qué jugadora francesa tuvo dos hijas con su entrenador Vittorio Magnelli ?
+A > Sandrine Testud *
+B > marion bartoli
+C > María Pierce
+D > Amélie Mauresmo
+Anecdote: Durante su carrera, una jugadora obstinada, Sandrine Testud rara vez será derrotada por oponentes de menor rango.
+
+[22 - Expert]
+Question: ¿Qué jugador dijo John McEnroe que tenía el mejor revés del mundo ?
+A > Justine Henin *
+B > Ana Ivanovic
+C > Mónica Seles
+D > Pam Shriver
+Anecdote: Con motivo de los Juegos Olímpicos de Verano de 2012, la ciudad de Londres cambió el nombre de una de sus estaciones de metro.
+
+[23 - Expert]
+Question: ¿Qué jugadora supo en 2011 que tenía el síndrome de Gougerot-Sjögren ?
+A > Venus Williams *
+B > Mónica Seles
+C > marion bartoli
+D > Jana Novotna
+Anecdote: Sin embargo, decidió continuar su carrera adaptando su dieta y aligerando su horario.
+
+[24 - Expert]
+Question: ¿Qué jugadora búlgara fue elegida deportista suiza del año en 1993 ?
+A > Manuela Maleeva *
+B > Payot de Lolette
+C > Romina Oprandi
+D > Claudia Pascual
+Anecdote: Casada en 1987 con el tenista suizo François Fragnière, Manuela Maleeva jugará con los colores suizos a partir de 1990.
+
+[25 - Expert]
+Question: ¿Qué francesa anunció su retiro tras su derrota ante Simona Halep ?
+A > marion bartoli *
+B > Amélie Mauresmo
+C > María Pierce
+D > Nathalie Tauziat
+Anecdote: Marion Bartoli ha ganado 8 títulos individuales en un total de 19 finales disputadas en el WTA Tour, incluidos dos torneos Premier.
+
+[26 - Expert]
+Question: ¿Qué jugador sigue siendo el ganador más joven del US Open hasta la fecha ?
+A > Tracy Austin *
+B > Guarnición de Zina
+C > Lisa Raymond
+D > Pam Shriver
+Anecdote: Durante su carrera, Tracy Austin también ganó dobles mixtos en Wimbledon en 1980 con su hermano John.
+
+[27 - Expert]
+Question: ¿Qué jugadora estadounidense se convirtió en monja anglicana en 2006 ?
+A > Andrea Jaeger *
+B > Tracy Austin
+C > Mónica Seles
+D > Pam Shriver
+Anecdote: Asociada con Jimmy Arias, ganó Roland-Garros en dobles mixtos en 1981, su único éxito de Grand Slam.
+
+[28 - Expert]
+Question: ¿Qué jugadora nacida en Bremen ha ganado doce títulos individuales en su carrera ?
+A > Angélica Kerber *
+B > Anke Huber
+C > Hilda Sperling
+D > Cristina Cantante
+Anecdote: Entre sus títulos, tiene tres victorias de Grand Slam en el Abierto de Australia, el Abierto de Estados Unidos y Wimbledon.
+
+[29 - Expert]
+Question: ¿Qué jugador ganó dos medallas en los Juegos Olímpicos de Seúl ?
+A > Guarnición de Zina *
+B > Dinara Safina
+C > Arantxa Sánchez
+D > Lindsay Davenport
+Anecdote: Un mes antes, venció a Navratilova en los cuartos de final del US Open antes de perder en la siguiente ronda ante Sabatini.
+
+[30 - Expert]
+Question: ¿Quién se convirtió en la número 1 mundial de mayor edad de la WTA a los 38 años ?
+A > Lisa Raymond *
+B > martina hingis
+C > Jana Novotna
+D > Natasha Zvereva
+Anecdote: Fue en dobles donde Lisa Raymond obtuvo resultados excepcionales, convirtiéndose en número uno del mundo el 12 de junio de 2000.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Chi ha ottenuto l'unico Grande Slam d'oro nella storia del tennis femminile ?
+A > Steffi Graf *
+B > Martina Hingis
+C > Maria Pierce
+D > Monica Seles
+Anecdote: Il Golden Grand Slam consiste nel vincere sia il Grande Slam del calendario che la medaglia d'oro olimpica nello stesso anno.
+
+[2 - Débutant]
+Question: Quale giocatore americano è stato il numero uno sia nel singolo che nel doppio ?
+A > Lindsay Davenport *
+B > Jennifer Capriati
+C > Monica Seles
+D > Barbara Potter
+Anecdote: Particolarmente disponibile per i media e i fan, Lindsay Davenport ha ricevuto il Prix Orange nel 2000.
+
+[3 - Débutant]
+Question: Chi è il più giovane numero uno al mondo nella storia del tennis ?
+A > Martina Hingis *
+B > Monica Seles
+C > Marion Bartoli
+D > Tracy Austin
+Anecdote: Martina Hingis è stata nominata sei volte campionessa mondiale di tennis dalla International Tennis Federation.
+
+[4 - Débutant]
+Question: Quale giocatore francese nato a Montreal ha più di 500 vittorie ?
+A > Maria Pierce *
+B > Nathalie Tauziat
+C > Camille Pin
+D > Amelie Mauresmo
+Anecdote: Detiene il record di sei finali e trenta ottavi di finale giocati nel Grande Slam tra i giocatori francesi dell'era Open.
+
+[5 - Débutant]
+Question: Quale tennista una volta era soprannominato il calabrone di Barcellona ?
+A > Arantxa Sanchez *
+B > Marta Marrero
+C > Silvia Espinosa
+D > Cristina Valero
+Anecdote: Nel 1991, Arantxa Sanchez ha aiutato il suo paese a vincere la prima Fed Cup della sua storia, battendo in finale gli Stati Uniti.
+
+[6 - Débutant]
+Question: Chi è stato accoltellato alla schiena nel 1993 durante una partita di tennis ?
+A > Monica Seles *
+B > Maria Pierce
+C > Martina Hingis
+D > Venere Williams
+Anecdote: Tornata alle competizioni, Monica Seles ha trionfato agli Australian Open nel 1996, mantenendosi facilmente tra le élite.
+
+[7 - Débutant]
+Question: Chi è rimasto famoso presso il pubblico per le sue urla sui campi ?
+A > Monica Seles *
+B > Justine Henin
+C > Dinara Safina
+D > Guarnigione di Zina
+Anecdote: Monica Seles ha, grazie ai suoi contratti pubblicitari, un patrimonio valutato in diverse decine di milioni di dollari.
+
+[8 - Débutant]
+Question: Quale giocatore è il detentore del record per numero di titoli al Roland-Garros ?
+A > Chris Ever *
+B > Maria Sharapova
+C > Marion Bartoli
+D > Monica Seles
+Anecdote: La sua percentuale di vincita del 90% (1.309-145) è la più alta nella storia del tennis sia per gli uomini che per le donne.
+
+[9 - Débutant]
+Question: Quale tennista professionista è chiamata la perla della Siberia ?
+A > Maria Sharapova *
+B > Elena Dementieva
+C > Maria Kirilenko
+D > Valeria Solovieva
+Anecdote: Maria Sharapova è la prima russa a vincere tutti e quattro i tornei del Grande Slam in singolo nella sua carriera.
+
+[10 - Débutant]
+Question: Quale svizzero è il più giovane vincitore di un titolo del Grande Slam in singolo ?
+A > Martina Hingis *
+B > Romina Oprandi
+C > Lolette Payot
+D > Emanuela Zardo
+Anecdote: Ha raggiunto la finale del Roland-Garros due volte in singolare, ma è l'unico titolo del Grande Slam mancante dalla sua lista.
+
+[11 - Confirmé]
+Question: Chi ha formato con Martina Navratilova il miglior doppio di tutti i tempi ?
+A > Pam Shriver *
+B > Steffi Graf
+C > Venere Williams
+D > Ana Ivanovic
+Anecdote: Pam Shriver si è ritirata dal tennis nel 1997 e lavora come commentatore sportivo per BBC, ABC, CBS, ESPN e TSN.
+
+[12 - Confirmé]
+Question: A che età Gabriela Sabatini si è ritirata dal lavoro nel 1996 ?
+A > 26 anni *
+B > 28 anni
+C > 30 anni
+D > 32 anni
+Anecdote: Gabriela Sabatini è una delle giocatrici più giovani, insieme a Jennifer Capriati, ad aver raggiunto una semifinale del Roland Garros.
+
+[13 - Confirmé]
+Question: Chi ha schiacciato Serena Williams nella finale dell'Open Gaz de France a Parigi nel 2000 ?
+A > Nathalie Tauziat *
+B > Justine Henin
+C > Sandrine Testud
+D > Anna Kornikova
+Anecdote: Dall'età di tredici anni fino al suo ritiro dallo sport nel 2003, è rimasta fedele allo stesso allenatore, Régis de Camaret.
+
+[14 - Confirmé]
+Question: Quale giocatore belga ha raggiunto il numero uno al mondo nel doppio nel 2003 ?
+A > Kim Clijsters *
+B > Sandrine Testud
+C > Lolette Payot
+D > Cornetto Alizé
+Anecdote: Kim Clijsters ha ottenuto la performance di essere il numero uno al mondo sia in singolo che in doppio il 18 agosto 2003.
+
+[15 - Confirmé]
+Question: Quale russo ha preso il posto del numero uno del mondo da aprile a ottobre 2009 ?
+A > Dinara Safina *
+B > Vera Zvonareva
+C > Alina Jidkova
+D > Nadia Petrova
+Anecdote: Dinara Safina raggiunge così il vertice della gerarchia senza essersi precedentemente imposta in nessuna delle quattro Major.
+
+[16 - Confirmé]
+Question: Quale giocatore russo ha una relazione con Enrique Iglesias dal 2001 ?
+A > Anna Kornikova *
+B > Elena Vesnina
+C > Olga Puchkova
+D > Nadia Petrova
+Anecdote: Anna Kournikova ha dato il suo nome (involontariamente) a una mano di poker composta dall'asso di cuori e dal re di quadri.
+
+[17 - Confirmé]
+Question: Quale giocatore serbo ha firmato un contratto a vita con l'Adidas nel 2010 ?
+A > Ana Ivanovic *
+B > Jelena Jankovic
+C > Sandra Nacuk
+D > Dragana Zaric
+Anecdote: Molti altri marchi usano la sua immagine, rendendo Ana Ivanovic una delle sportive più pagate.
+
+[18 - Confirmé]
+Question: Chi ha vinto la Hopman Cup associata a Jo-Wilfried Tsonga nel 2014 ?
+A > Cornetto Alizé *
+B > Paolina Parmentier
+C > Virginia Razzano
+D > Aravane Rezai
+Anecdote: Ha vinto nove titoli nel circuito WTA e ha ottenuto come miglior classifica un undicesimo posto mondiale nel 2009.
+
+[19 - Confirmé]
+Question: Quale giocatore ceco ha avuto una pratica spettacolare di servizio e volley ?
+A > Jana Novotna *
+B > Vera Sukova
+C > Elena Vildova
+D > Regina Cordova
+Anecdote: Jana Novotna ha registrato 571 vittorie contro 225 sconfitte in singolare e 697 vittorie contro 153 sconfitte in doppio.
+
+[20 - Confirmé]
+Question: A chi è stata assegnata una clamorosa doppietta per 6-0 contro Steffi Graff nel 1988 ?
+A > Natascia Zvereva *
+B > Arantxa Sanchez
+C > Pam Shriver
+D > Maria Pierce
+Anecdote: È stato nel doppio femminile che Natasha Zvereva ha mostrato tutto il suo talento, vincendo 80 titoli in questa disciplina.
+
+[21 - Expert]
+Question: Quale giocatore francese ha avuto due figlie dal suo allenatore Vittorio Magnelli ?
+A > Sandrine Testud *
+B > Marion Bartoli
+C > Maria Pierce
+D > Amelie Mauresmo
+Anecdote: Durante la sua carriera, una giocatrice testarda, Sandrine Testud sarà raramente battuta da avversari di livello inferiore.
+
+[22 - Expert]
+Question: Quale giocatore John McEnroe ha detto di avere il miglior rovescio del mondo ?
+A > Justine Henin *
+B > Ana Ivanovic
+C > Monica Seles
+D > Pam Shriver
+Anecdote: In occasione delle Olimpiadi estive del 2012, la City di Londra ha ribattezzato con il suo nome una delle sue stazioni della metropolitana.
+
+[23 - Expert]
+Question: Quale giocatore ha appreso nel 2011 di avere la sindrome di Gougerot-Sjögren ?
+A > Venere Williams *
+B > Monica Seles
+C > Marion Bartoli
+D > Jana Novotna
+Anecdote: Tuttavia, ha deciso di continuare la sua carriera adattando la sua dieta e alleggerendo il suo programma.
+
+[24 - Expert]
+Question: Quale giocatore bulgaro è stato votato come sportiva svizzera dell'anno nel 1993 ?
+A > Manuela Maleeva *
+B > Lolette Payot
+C > Romina Oprandi
+D > Claudia Pasquale
+Anecdote: Sposata nel 1987 con il tennista svizzero François Fragnière, Manuela Maleeva giocherà con i colori svizzeri dal 1990.
+
+[25 - Expert]
+Question: Quale francese ha annunciato il suo ritiro dopo la sconfitta contro Simona Halep ?
+A > Marion Bartoli *
+B > Amelie Mauresmo
+C > Maria Pierce
+D > Nathalie Tauziat
+Anecdote: Marion Bartoli ha vinto 8 titoli in singolare su un totale di 19 finali giocate nel WTA Tour, inclusi due tornei Premier.
+
+[26 - Expert]
+Question: Quale giocatore rimane il più giovane vincitore degli US Open fino ad oggi ?
+A > Tracy Austin *
+B > Guarnigione di Zina
+C > Lisa Raymond
+D > Pam Shriver
+Anecdote: Durante la sua carriera, Tracy Austin ha anche vinto il doppio misto a Wimbledon nel 1980 con suo fratello John.
+
+[27 - Expert]
+Question: Quale giocatore americano è diventato una suora anglicana nel 2006 ?
+A > Andrea Jaeger *
+B > Tracy Austin
+C > Monica Seles
+D > Pam Shriver
+Anecdote: Associata a Jimmy Arias, ha vinto il Roland-Garros nel doppio misto nel 1981, il suo unico successo nel Grande Slam.
+
+[28 - Expert]
+Question: Quale giocatore di Brema ha vinto dodici titoli in singolare nella sua carriera ?
+A > Angelique Kerber *
+B > Anke Huber
+C > Hilde Spelling
+D > Cristina Cantante
+Anecdote: Tra i suoi titoli, ha tre vittorie del Grande Slam agli Australian Open, US Open e Wimbledon.
+
+[29 - Expert]
+Question: Quale giocatore ha vinto due medaglie alle Olimpiadi di Seoul ?
+A > Guarnigione di Zina *
+B > Dinara Safina
+C > Arantxa Sanchez
+D > Lindsay Davenport
+Anecdote: Un mese prima, ha battuto la Navratilova nei quarti di finale degli US Open prima di perdere nel turno successivo contro Sabatini.
+
+[30 - Expert]
+Question: Chi è diventato il numero 1 più antico del mondo della WTA a 38 anni ?
+A > Lisa Raymond *
+B > Martina Hingis
+C > Jana Novotna
+D > Natascia Zvereva
+Anecdote: Fu nel doppio che Lisa Raymond ottenne risultati eccezionali, diventando la numero uno del mondo il 12 giugno 2000.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wie behaalde de enige gouden Grand Slam in de geschiedenis van het vrouwentennis ?
+A > Steffi Graf *
+B > Martina Hingis
+C > Mary Pierce
+D > Monica Seles
+Anecdote: De Golden Grand Slam bestaat uit het winnen van zowel de Grand Slam op de kalender als de Olympische gouden medaille in hetzelfde jaar.
+
+[2 - Débutant]
+Question: Welke Amerikaanse speler was nummer één in zowel enkel- als dubbelspel ?
+A > Lindsay Davenport *
+B > Jennifer Capriati
+C > Monica Seles
+D > Barbara Potter
+Anecdote: Vooral beschikbaar voor de media en fans, ontving Lindsay Davenport in 2000 de Prix Orange.
+
+[3 - Débutant]
+Question: Wie is de jongste nummer één ter wereld in de tennisgeschiedenis ?
+A > Martina Hingis *
+B > Monica Seles
+C > Marion Bartoli
+D > Tracy Austin
+Anecdote: Martina Hingis is door de International Tennis Federation uitgeroepen tot zesvoudig wereldkampioen tennis.
+
+[4 - Débutant]
+Question: Welke Franse speler geboren in Montreal heeft meer dan 500 overwinningen ?
+A > Mary Pierce *
+B > Nathalie Tauziat
+C > Camille Pin
+D > Amelie Mauresmo
+Anecdote: Ze heeft de records van zes finales en dertig rondes van 16 gespeeld in Grand Slam onder Franse spelers van het Open-tijdperk.
+
+[5 - Débutant]
+Question: Welke tennisser werd ooit de hommel van Barcelona genoemd ?
+A > Arantxa Sánchez *
+B > Marta Marrero
+C > Silvia Espinosa
+D > Cristina Valero
+Anecdote: In 1991 hielp Arantxa Sanchez haar land de eerste Fed Cup in zijn geschiedenis te winnen door de Verenigde Staten in de finale te verslaan.
+
+[6 - Débutant]
+Question: Wie werd er in 1993 midden in een tenniswedstrijd in de rug gestoken ?
+A > Monica Seles *
+B > Mary Pierce
+C > Martina Hingis
+D > Venus Williams
+Anecdote: Monica Seles keerde terug naar de competitie en zegevierde op de Australian Open in 1996, waarmee ze zich met gemak bij de elite wist te handhaven.
+
+[7 - Débutant]
+Question: Wie bleef beroemd bij het publiek vanwege hun geschreeuw op de rechtbanken ?
+A > Monica Seles *
+B > Justine Henin
+C > Dinara Safina
+D > Zina Garrison
+Anecdote: Monica Seles heeft dankzij haar advertentiecontracten een erfenis van enkele tientallen miljoenen dollars.
+
+[8 - Débutant]
+Question: Welke speler is recordhouder in aantal titels op Roland-Garros ?
+A > Chris Evert *
+B > Maria Sjarapova
+C > Marion Bartoli
+D > Monica Seles
+Anecdote: Haar winstpercentage van 90% (1.309-145) is het hoogste in de tennisgeschiedenis voor zowel mannen als vrouwen.
+
+[9 - Débutant]
+Question: Welke professionele tennisser wordt de parel van Siberië genoemd ?
+A > Maria Sjarapova *
+B > Elena Dementieva
+C > Maria Kirilenko
+D > Valeria Solovieva
+Anecdote: Maria Sharapova is de eerste Russische die alle vier de Grand Slam-toernooien in haar carrière heeft gewonnen.
+
+[10 - Débutant]
+Question: Welke Zwitser is de jongste winnaar van een Grand Slam-titel in het enkelspel ?
+A > Martina Hingis *
+B > Romina Oprandi
+C > Lolette Payot
+D > Emanuela Zardo
+Anecdote: Ze bereikte tweemaal de finale van Roland-Garros in het enkelspel, maar het is de enige Grand Slam-titel die op haar lijst ontbreekt.
+
+[11 - Confirmé]
+Question: Wie vormde met Martina Navratilova de beste dubbel aller tijden ?
+A > Pam Shriver *
+B > Steffi Graf
+C > Venus Williams
+D > Ana Ivanovic
+Anecdote: Pam Shriver stopte in 1997 met tennis en werkt als sportcommentator voor de BBC, ABC, CBS, ESPN en TSN.
+
+[12 - Confirmé]
+Question: Op welke leeftijd stopte Gabriela Sabatini in 1996 met werken ?
+A > 26 jaar *
+B > 28 jaar
+C > 30 jaar
+D > 32 jaar oud
+Anecdote: Gabriela Sabatini is een van de jongste spelers, samen met Jennifer Capriati, die een halve finale van Roland Garros heeft bereikt.
+
+[13 - Confirmé]
+Question: Wie verpletterde Serena Williams in de finale van de Open Gaz de France in Parijs in 2000 ?
+A > Nathalie Tauziat *
+B > Justine Henin
+C > Sandrine Testud
+D > Anna Kournikova
+Anecdote: Vanaf haar dertiende tot haar pensionering in 2003 bleef ze trouw aan dezelfde coach, Régis de Camaret.
+
+[14 - Confirmé]
+Question: Welke Belgische speler bereikte in 2003 de nummer één van de wereld in het dubbelspel ?
+A > Kim Clijsters *
+B > Sandrine Testud
+C > Lolette Payot
+D > Alizé Cornet
+Anecdote: Kim Clijsters behaalde de prestatie van zowel de nummer één van de wereld in het enkel- en dubbelspel op 18 augustus 2003.
+
+[15 - Confirmé]
+Question: Welke Rus nam van april tot oktober 2009 de plaats in van de nummer één van de wereld ?
+A > Dinara Safina *
+B > Vera Zvonareva
+C > Alina Jidkova
+D > Nadia Petrova
+Anecdote: Dinara Safina bereikt dus de top van de hiërarchie zonder zich eerder in een van de vier Majors te hebben opgedrongen.
+
+[16 - Confirmé]
+Question: Welke Russische speler heeft sinds 2001 een relatie met Enrique Iglesias ?
+A > Anna Kournikova *
+B > Elena Vesnina
+C > Olga Puchkova
+D > Nadia Petrova
+Anecdote: Anna Kournikova gaf haar naam (onvrijwillig) aan een pokerhand bestaande uit de harten aas en de ruiten koning.
+
+[17 - Confirmé]
+Question: Welke Servische speler tekende in 2010 een contract voor het leven bij Adidas ?
+A > Ana Ivanovic *
+B > Jelena Jankovic
+C > Sandra Nacuk
+D > Dragana Zaric
+Anecdote: Veel andere merken gebruiken haar imago, waardoor Ana Ivanovic een van de best betaalde sportvrouwen is.
+
+[18 - Confirmé]
+Question: Wie won in 2014 de Hopman Cup geassocieerd met Jo-Wilfried Tsonga ?
+A > Alizé Cornet *
+B > Pauline Parmentier
+C > Virginia Razzano
+D > Aravane Rezai
+Anecdote: Ze won negen titels op het WTA-circuit en behaalde in 2009 als beste ranking een elfde plaats ter wereld.
+
+[19 - Confirmé]
+Question: Welke Tsjechische speler had een spectaculaire training van serveren en volley ?
+A > Jana Novotna *
+B > Vera Sukova
+C > Helena Vildova
+D > Regina Kordova
+Anecdote: Jana Novotna boekte 571 overwinningen tegen 225 verliezen in het enkelspel en 697 overwinningen tegen 153 verliezen in het dubbelspel.
+
+[20 - Confirmé]
+Question: Wie kreeg in 1988 een klinkende 6-0 double tegen Steffi Graff ?
+A > Natasha Zvereva *
+B > Arantxa Sánchez
+C > Pam Shriver
+D > Mary Pierce
+Anecdote: Het was in het damesdubbel dat Natasha Zvereva al haar talenten liet zien en 80 titels in deze discipline won.
+
+[21 - Expert]
+Question: Welke Franse speelster had twee dochters met haar coach Vittorio Magnelli ?
+A > Sandrine Testud *
+B > Marion Bartoli
+C > Mary Pierce
+D > Amelie Mauresmo
+Anecdote: Tijdens haar carrière, een koppige speler, zal Sandrine Testud zelden worden verslagen door lager gerangschikte tegenstanders.
+
+[22 - Expert]
+Question: Welke speler zei John McEnroe dat hij de beste backhand ter wereld had ?
+A > Justine Henin *
+B > Ana Ivanovic
+C > Monica Seles
+D > Pam Shriver
+Anecdote: Ter gelegenheid van de Olympische Zomerspelen 2012 hernoemde de City of London een van haar metrostations in haar naam.
+
+[23 - Expert]
+Question: Welke speler hoorde in 2011 dat ze het Gougerot-Sjögren-syndroom had ?
+A > Venus Williams *
+B > Monica Seles
+C > Marion Bartoli
+D > Jana Novotna
+Anecdote: Ze besloot echter haar carrière voort te zetten door haar dieet aan te passen en haar schema te verlichten.
+
+[24 - Expert]
+Question: Welke Bulgaarse speelster werd in 1993 uitgeroepen tot Zwitserse sportvrouw van het jaar ?
+A > Manuela Maleeva *
+B > Lolette Payot
+C > Romina Oprandi
+D > Claudia Pasquale
+Anecdote: In 1987 getrouwd met de Zwitserse tennisser François Fragnière, speelt Manuela Maleeva vanaf 1990 onder de Zwitserse kleuren.
+
+[25 - Expert]
+Question: Welke Française kondigde haar afscheid aan na haar nederlaag tegen Simona Halep ?
+A > Marion Bartoli *
+B > Amelie Mauresmo
+C > Mary Pierce
+D > Nathalie Tauziat
+Anecdote: Marion Bartoli heeft 8 titels in het enkelspel gewonnen in in totaal 19 finales gespeeld op de WTA Tour, waaronder twee Premier-toernooien.
+
+[26 - Expert]
+Question: Welke speler blijft de jongste US Open-winnaar tot nu toe ?
+A > Tracy Austin *
+B > Zina Garrison
+C > Lisa Raymond
+D > Pam Shriver
+Anecdote: Tijdens haar carrière won Tracy Austin ook het gemengd dubbel op Wimbledon in 1980 met haar broer John.
+
+[27 - Expert]
+Question: Welke Amerikaanse speler werd in 2006 een anglicaanse non ?
+A > Andrea Jaeger *
+B > Tracy Austin
+C > Monica Seles
+D > Pam Shriver
+Anecdote: Geassocieerd met Jimmy Arias, won ze Roland-Garros in het gemengd dubbel in 1981, haar enige Grand Slam-succes.
+
+[28 - Expert]
+Question: Welke in Bremen geboren speelster heeft in haar carrière twaalf titels in het enkelspel gewonnen ?
+A > Angelique Kerber *
+B > Anke Huber
+C > Hilde Sperling
+D > Christina Singer
+Anecdote: Onder haar titels heeft ze drie Grand Slam-overwinningen op de Australian Open, US Open en Wimbledon.
+
+[29 - Expert]
+Question: Welke speler won twee medailles op de Olympische Spelen van Seoul ?
+A > Zina Garrison *
+B > Dinara Safina
+C > Arantxa Sánchez
+D > Lindsay Davenport
+Anecdote: Een maand eerder versloeg ze Navratilova in de kwartfinales van de US Open voordat ze in de volgende ronde verloor van Sabatini.
+
+[30 - Expert]
+Question: Wie werd op 38-jarige leeftijd de oudste nummer 1 ter wereld van de WTA ?
+A > Lisa Raymond *
+B > Martina Hingis
+C > Jana Novotna
+D > Natasha Zvereva
+Anecdote: Het was in het dubbelspel dat Lisa Raymond uitzonderlijke resultaten behaalde en op 12 juni 2000 de nummer één van de wereld werd.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Gastronomie belge
+** [ Moules-frites et chicon-gratin ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle carbonade est composée de morceaux de viande mijotés dans une sauce à la bière ?
+A > Flamande *
+B > Wallone
+C > Germanique
+D > Bruxelloise
+Anecdote: Le mot carbonnade est issu du mot charbon car ce plat était mijoté longuement sur les braises de charbon de bois.
+
+[2 - Débutant]
+Question: Quel pain brioché constellé de pépites de sucre est vendu dans tout le pays ?
+A > Craquelin *
+B > Croustillon
+C > Gosette
+D > Merveilleux
+Anecdote: À Grammont, les craquelins sont en forme d'anneaux et sont distribués lors de la fête du feu et du pain de la fin de l'hiver.
+
+[3 - Débutant]
+Question: Quelle pâtisserie chaude est un classique des kermesses et des foires belges ?
+A > Croustillon *
+B > Caricole
+C > Stoemp
+D > Nid d'oiseau
+Anecdote: Les croustillons sont constitués de petites bouchées de pâte à beignets cuites dans une friture saupoudrées de sucre glace.
+
+[4 - Débutant]
+Question: En Belgique, quelle saucisse panée et épicée est souvent servie dans les friteries ?
+A > Fricadelle *
+B > Gandeuillot
+C > Rosette
+D > Longeole
+Anecdote: Cuites à l'huile dans une friteuse ou à la poêle, les fricadelles constituent un des ingrédients de base de la mitraillette.
+
+[5 - Débutant]
+Question: Quelle gaufre à base de pâte fermentée à la levure avec cannelle présente du sucre perlé ?
+A > Gaufre de Liège *
+B > Gaufre d'Anvers
+C > Gaufre de Mons
+D > Gaufre de Tournai
+Anecdote: Son origine est concomitante de la mise sur le marché du sucre perlé généré au départ du sucre de betterave de Hesbaye.
+
+[6 - Débutant]
+Question: Quelle demi-baguette contient une viande chaude, des frites et de la sauce ?
+A > Mitraillette *
+B > Rosti
+C > Truffade
+D > Frico
+Anecdote: En France, un sandwich similaire est vendu sous le nom d'américain, dans le nord de la France et à la Réunion.
+
+[7 - Débutant]
+Question: Quel mets très populaire en Belgique peut être mariné, nature, à la crème ou à l'ail ?
+A > Moules-frites *
+B > Koulibiak
+C > Oursinade
+D > Tielle
+Anecdote: La portion de moules de un kilogramme par personne est souvent servie à chaque convive dans son récipient de cuisson.
+
+[8 - Débutant]
+Question: Quel plat belge sucré-salé, souvent servi en entrée, est composé de thon ?
+A > Pêche au thon *
+B > Waterzooï
+C > Bouquette
+D > Escavèche
+Anecdote: Il se compose d'une pêche, farcie avec un mélange de thon et de mayonnaise, parfois agrémenté d'oignon et d'épices.
+
+[9 - Débutant]
+Question: Dans quel gratin les endives sont-elles enroulées dans des tranches de jambon ?
+A > Chicon-gratin *
+B > Sarcive
+C > Croque-monsieur
+D > Bouchon
+Anecdote: La dénomination chicon vient du terme utilisé dans le nord de la France et en Belgique pour désigner l'endive.
+
+[10 - Débutant]
+Question: Quelle abaisse en pâte levée est garnie de riz au lait mélangé avec de l'oeuf ?
+A > Tarte au riz *
+B > Bouquette
+C > Carmique
+D > Cougnou
+Anecdote: Dans certaines régions, des boulangers ajoutent du macaron écrasé au riz au lait qui est alors recouvert d'un autre macaron écrasé.
+
+[11 - Confirmé]
+Question: Quels boulets baignent dans une sauce aigre-douce à base d'oignons et de cassonade ?
+A > À la liégeoise *
+B > À la montoise
+C > À la athoise
+D > À la namuroise
+Anecdote: Cette sauce porte le nom de sauce lapin, qui ne contient pas de lapin, mais tiendrait son nom de madame Géraldine Lapin.
+
+[12 - Confirmé]
+Question: Quel biscuit extrêmement dur est fait de miel caramélisé et de farine ?
+A > Couque de Dinant *
+B > Nic-nac
+C > Zézette
+D > Craquelin
+Anecdote: Difficile à manger, la couque de Dinant est probablement un avatar des préparations faites pour les bateliers de la Meuse.
+
+[13 - Confirmé]
+Question: Quelle recette de condiment à base de vinaigre appartient à la famille des pickles ?
+A > Piccalilli *
+B > Melfor
+C > Vincotto
+D > Myrtus
+Anecdote: Le piccalilli belge, appelé aussi pickles, est une sauce à base de légumes, de vinaigre, de sucre et de moutarde.
+
+[14 - Confirmé]
+Question: Quel biscuit à la texture granuleuse est traditionnellement parfumé à la cannelle ?
+A > Spéculoos *
+B > Torta
+C > Kourabie
+D > Acibadem
+Anecdote: Le spéculoos est le plus souvent consommé lors de l'avent et plus particulièrement lors de la fête de saint Nicolas, le 6 décembre.
+
+[15 - Confirmé]
+Question: Quelle spécialité est faite à base de chou vert, d'épices et de viande blanche de porc ?
+A > Boudin vert *
+B > Pastrami
+C > Enchaud
+D > Trulle
+Anecdote: Sa fabrication est jugée chaque année par les mangeurs de boudin vert qui accordent aux meilleurs des labels fort recherchés.
+
+[16 - Confirmé]
+Question: En Belgique, quelle autre nom est donné au chausson aux pommes ?
+A > Gosette *
+B > Pomette
+C > Josette
+D > Cosette
+Anecdote: En Belgique, le chausson aux pommes est fait non pas avec de la pâte feuilletée mais avec de la pâte à tarte.
+
+[17 - Confirmé]
+Question: Quelle variété de chou peu digeste provoque des ballonnements et des flatulences ?
+A > Chou de Bruxelles *
+B > Chou cavalier
+C > Chou pommé
+D > Chou frisé
+Anecdote: Le goût amer de ce légume devrait nous alerter sur sa toxicité, mais certaines personnes ne possèdent pas le gène de détection.
+
+[18 - Confirmé]
+Question: Quelle viennoiserie est consommée durant les périodes de la Saint-Nicolas et de Noël ?
+A > Cougnou *
+B > Faluche
+C > Spéculoos
+D > Africain
+Anecdote: Consommé avec un bol de chocolat chaud, ce pain brioché a souvent une forme qui rappelle celle de l'enfant Jésus emmailloté.
+
+[19 - Confirmé]
+Question: Quelle roulade de viande farcie est souvent dégustée en Belgique francophone ?
+A > Oiseau sans tête *
+B > Bounarine
+C > Hoosh
+D > Vol-au-vent
+Anecdote: Sa cuisson aisée, sa saveur et son prix de revient raisonnable en font un mets courant, toutes régions confondues.
+
+[20 - Confirmé]
+Question: Quelle sorte de mélasse est issue de la cuisson de jus de pommes et de poires ?
+A > Sirop de Liège *
+B > Sirop d'érable
+C > Sirop de batterie
+D > Diabolo
+Anecdote: Ces siroperies sont principalement centralisées dans le pays de Herve, dans le nord-est de la province de Liège.
+
+[21 - Expert]
+Question: Quel plat unique de poulet ou de poisson se mange dans un bouillon lié à la crème ?
+A > Waterzooï *
+B > Potjevleesch
+C > Hochepot
+D > Carbonade
+Anecdote: Dans une version plus évoluée, on ajoute, en fin de cuisson, un demi-verre de bière ou de vin blanc demi-sec et fruité.
+
+[22 - Expert]
+Question: Quelle confiserie de Malmedy comprend deux meringues soudées par une crème chantilly ?
+A > Baiser *
+B > Bêtise
+C > Bonnet
+D > Bigorneau
+Anecdote: Le baiser de Malmedy aurait été inventé au milieu du XIXe siècle par le pâtissier Rodolphe Wiertz, originaire de Hellenthal.
+
+[23 - Expert]
+Question: Quelle spécialité belge est composée d'un toast nappé de filet américain ?
+A > Cannibale *
+B > Chivito
+C > Reuben
+D > Wrap
+Anecdote: Le cannibale est souvent servi sur une assiette garnie de crudités ou de salade, accompagné de sauce Worcestershire.
+
+[24 - Expert]
+Question: Quelle purée de pommes de terre est mélangée avec un ou plusieurs légumes ?
+A > Stoemp *
+B > Ocopa
+C > Bombine
+D > Chupe
+Anecdote: Il accompagne traditionnellement des boudins poêlés, du lard rôti, des saucisses de campagne ou des oeufs sur le plat.
+
+[25 - Expert]
+Question: Quelle anguille conservée dans du vinaigre est typique du Namurois ?
+A > Escavèche *
+B > Pacade
+C > Frifri
+D > Bouillie
+Anecdote: La recette d'origine est à base d'anguille mais peut aussi se concevoir avec d'autres poissons tels que la truite ou le brochet.
+
+[26 - Expert]
+Question: Quel pot-au-feu flamand est cuisiné à base de queue de boeuf, de lard salé et de légumes ?
+A > Hochepot *
+B > Stoemp
+C > Tielle
+D > Frifri
+Anecdote: Le hochepot était anciennement un mets où entraient de la viande, des châtaignes et des navets cuits avec du bouillon.
+
+[27 - Expert]
+Question: Quel filet de hareng mariné est enroulé autour d'un oignon ou d'un cornichon vinaigré ?
+A > Rollmops *
+B > Hochepot
+C > Stoemp
+D > Potjevleesch
+Anecdote: Après ouverture de la boîte, les rollmops peuvent être consommés froids, sans les dérouler, ou chauds sur du pain.
+
+[28 - Expert]
+Question: Quelle spécialité est faite de blettes, de fromage blanc de ferme maigre et de beurre ?
+A > Tarte al d'jote *
+B > Touffaye
+C > Rombosse
+D > Chassart
+Anecdote: Au début du mois de février de chaque année a lieu dans la ville de Nivelles la remise des labels de qualité (étoiles).
+
+[29 - Expert]
+Question: Dans quel plat des morceaux de viande sont pris dans de la gelée légèrement vinaigrée ?
+A > Potjevleesch *
+B > Vergeoise
+C > Oiseau sans tête
+D > Cannibale
+Anecdote: Le potjevleesch est servi avec des frites qui font fondre la gelée, ou de manière traditionnelle avec des pommes dunkerquoises.
+
+[30 - Expert]
+Question: Quelle tarte n'est consommée qu'au moment de la célèbre ducasse d'Ath ?
+A > Tarte à masteilles *
+B > Tarte au riz
+C > Tarte al d'jote
+D > Tarte à la gomme
+Anecdote: Les ingrédients principaux sont des pains secs, du sucre, du lait, des oeufs, des macarons et des amandes douces et amères.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which carbonade is made from pieces of meat simmered in a beer sauce ?
+A > Flemish *
+B > Walloon
+C > Germanic
+D > From Brussels
+Anecdote: The word carbonnade comes from the word charcoal because this dish was simmered for a long time on the charcoal embers.
+
+[2 - Débutant]
+Question: What brioche bread studded with sugar chips is sold across the country ?
+A > Cracker *
+B > Croustillon
+C > Gosette
+D > Wonderful
+Anecdote: In Grammont, the crackers are in the shape of rings and are distributed during the fire and bread festival at the end of winter.
+
+[3 - Débutant]
+Question: Which hot pastry is a classic at Belgian fairs and fairs ?
+A > Croustillon *
+B > Caricole
+C > Stoemp
+D > Bird's nest
+Anecdote: The croustillons are made up of small bites of donut dough cooked in a frying powder sprinkled with icing sugar.
+
+[4 - Débutant]
+Question: In Belgium, which breaded and spicy sausage is often served in chip shops ?
+A > Fricadelle *
+B > Gandeuillot
+C > Rosette
+D > Longeole
+Anecdote: Cooked in oil in a deep fryer or in a pan, the fricadelles are one of the basic ingredients of the machine gun.
+
+[5 - Débutant]
+Question: Which waffle made from fermented yeast dough with cinnamon has pearl sugar ?
+A > Liège waffle *
+B > Antwerp waffle
+C > Waffle from Mons
+D > Waffle from Tournai
+Anecdote: Its origin is concomitant with the marketing of pearl sugar generated from beet sugar from Hesbaye.
+
+[6 - Débutant]
+Question: Which half baguette contains hot meat, fries and sauce ?
+A > Submachine gun *
+B > Rosti
+C > Truffade
+D > Frico
+Anecdote: In France, a similar sandwich is sold under the American name, in the north of France and in Reunion.
+
+[7 - Débutant]
+Question: Which dish that is very popular in Belgium can be marinated, plain, in cream or garlic ?
+A > Mussels and fries *
+B > Koulibiak
+C > Sea urchin
+D > Tielle
+Anecdote: The portion of mussels of one kilogram per person is often served to each guest in their cooking vessel.
+
+[8 - Débutant]
+Question: What sweet and salty Belgian dish, often served as a starter, consists of tuna ?
+A > Tuna fishing *
+B > Waterzooï
+C > Bouquette
+D > Escavèche
+Anecdote: It consists of a peach, stuffed with a mixture of tuna and mayonnaise, sometimes garnished with onion and spices.
+
+[9 - Débutant]
+Question: In which gratin are the endives wrapped in slices of ham ?
+A > Chicon-gratin *
+B > Sarcive
+C > Croque-monsieur
+D > Stopper
+Anecdote: The name chicory comes from the term used in the north of France and Belgium to designate endive.
+
+[10 - Débutant]
+Question: Which yeast dough is topped with rice pudding mixed with egg ?
+A > Rice pie *
+B > Bouquette
+C > Carmique
+D > Cougnou
+Anecdote: In some areas, bakers add crushed macaroon to rice pudding which is then covered with another crushed macaroon.
+
+[11 - Confirmé]
+Question: Which balls are bathed in a sweet and sour sauce made from onions and brown sugar ?
+A > Liège style *
+B > At the Mons
+C > At the athoise
+D > Namur style
+Anecdote: This sauce is called rabbit sauce, which does not contain rabbit, but takes its name from Madame Géraldine Lapin.
+
+[12 - Confirmé]
+Question: Which extremely hard cookie is made with caramelized honey and flour ?
+A > Couque de Dinant *
+B > Nic-nac
+C > Zézette
+D > Cracker
+Anecdote: Difficult to eat, the couque de Dinant is probably an avatar of the preparations made for the boatmen of the Meuse.
+
+[13 - Confirmé]
+Question: Which vinegar-based condiment recipe belongs to the pickle family ?
+A > Piccalilli *
+B > Melfor
+C > Vincotto
+D > Myrtus
+Anecdote: Belgian piccalilli, also called pickles, is a sauce made from vegetables, vinegar, sugar and mustard.
+
+[14 - Confirmé]
+Question: Which cookie with a grainy texture is traditionally flavored with cinnamon ?
+A > Speculoos *
+B > Torta
+C > Kourabie
+D > Acibadem
+Anecdote: Speculoos are most often eaten during Advent and more particularly during the feast of Saint Nicolas, December 6.
+
+[15 - Confirmé]
+Question: What specialty is made from collard greens, spices and white pork meat ?
+A > Green sausage *
+B > Pastrami
+C > Hot
+D > Trulle
+Anecdote: Its production is judged each year by the green pudding eaters who grant the best highly sought-after labels.
+
+[16 - Confirmé]
+Question: In Belgium, what other name is given to apple turnover ?
+A > Gosette *
+B > Pomette
+C > Josette
+D > Cosette
+Anecdote: In Belgium, the apple turnover is not made with puff pastry but with pie dough.
+
+[17 - Confirmé]
+Question: Which hard-digestible variety of cabbage causes bloating and gas ?
+A > Brussels sprouts *
+B > Cavalier cabbage
+C > Head cabbage
+D > Kale
+Anecdote: The bitter taste of this vegetable should alert us to its toxicity, but some people do not have the detection gene.
+
+[18 - Confirmé]
+Question: Which pastry is eaten during the Saint-Nicolas and Christmas periods ?
+A > Cougnou *
+B > Faluche
+C > Speculoos
+D > African
+Anecdote: Consumed with a bowl of hot chocolate, this brioche bread often has a shape reminiscent of the swaddled baby Jesus.
+
+[19 - Confirmé]
+Question: What stuffed meat roulade is often eaten in French-speaking Belgium ?
+A > Headless bird *
+B > Bounarine
+C > Hoosh
+D > Vol-au-vent
+Anecdote: Its easy cooking, its flavor and its reasonable cost price make it a common dish, all regions combined.
+
+[20 - Confirmé]
+Question: What kind of molasses comes from cooking apple and pear juice ?
+A > Cork syrup *
+B > Maple syrup
+C > Battery syrup
+D > Diabolo
+Anecdote: These syrups are mainly centralized in the country of Herve, in the northeast of the province of Liège.
+
+[21 - Expert]
+Question: What unique chicken or fish dish is eaten in a broth bound in cream ?
+A > Waterzooï *
+B > Potjevleesch
+C > Hochepot
+D > Carbonade
+Anecdote: In a more advanced version, add half a glass of beer or semi-dry, fruity white wine at the end of the cooking time.
+
+[22 - Expert]
+Question: Which Malmedy confectionery includes two meringues sealed with whipped cream ?
+A > Kiss *
+B > Stupidity
+C > Beanie
+D > Periwinkle
+Anecdote: Malmedy's kiss was invented in the middle of the 19th century by pastry chef Rodolphe Wiertz, originally from Hellenthal.
+
+[23 - Expert]
+Question: What Belgian specialty consists of a toast topped with American fillet ?
+A > Cannibal *
+B > Chivito
+C > Reuben
+D > Wrap
+Anecdote: The cannibal is often served on a plate garnished with vegetables or salad, accompanied by Worcestershire sauce.
+
+[24 - Expert]
+Question: Which mashed potatoes are mixed with one or more vegetables ?
+A > Stoemp *
+B > Ocopa
+C > Bombine
+D > Chupe
+Anecdote: It traditionally accompanies pan-fried blood sausages, roast bacon, country sausages or fried eggs.
+
+[25 - Expert]
+Question: Which eel preserved in vinegar is typical of the Namur region ?
+A > Escavèche *
+B > Pacade
+C > Frifri
+D > Porridge
+Anecdote: The original recipe is based on eel but can also be used with other fish such as trout or pike.
+
+[26 - Expert]
+Question: What Flemish stew is cooked with oxtail, salted bacon and vegetables ?
+A > Hochepot *
+B > Stoemp
+C > Tielle
+D > Frifri
+Anecdote: The hochepot was formerly a dish which included meat, chestnuts and turnips cooked in broth.
+
+[27 - Expert]
+Question: What marinated herring fillet is wrapped around an onion or pickled pickle ?
+A > Rollmops *
+B > Hochepot
+C > Stoemp
+D > Potjevleesch
+Anecdote: After opening the box, the rollmops can be eaten cold, without unrolling them, or hot on bread.
+
+[28 - Expert]
+Question: Which specialty is made from Swiss chard, lean farm cottage cheese and butter ?
+A > Al d'jote tart *
+B > Touffaye
+C > Rombosse
+D > Chassart
+Anecdote: At the beginning of February of each year, the awarding of quality labels (stars) takes place in the town of Nivelles.
+
+[29 - Expert]
+Question: In which dish are pieces of meat stuck in slightly vinegared jelly ?
+A > Potjevleesch *
+B > Vergeoise
+C > Headless bird
+D > Cannibal
+Anecdote: Potjevleesch is served with fries that melt the jelly, or in the traditional way with Dunkirk apples.
+
+[30 - Expert]
+Question: Which pie is not eaten until the famous Ducasse d'Ath ?
+A > Masteilles tart *
+B > Rice pie
+C > Al d'jote tart
+D > Gum pie
+Anecdote: The main ingredients are dry breads, sugar, milk, eggs, macaroons, and sweet and bitter almonds.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Kohlensäure wird aus in Biersauce geschmorten Fleischstücken hergestellt ?
+A > Flämisch *
+B > Wallonisch
+C > Germanisch
+D > Aus Brüssel
+Anecdote: Das Wort Carbonnade kommt vom Wort Holzkohle, weil dieses Gericht lange Zeit auf der Holzkohleglut gegart wurde.
+
+[2 - Débutant]
+Question: Welches Brioche-Brot mit Zuckerstückchen wird im ganzen Land verkauft ?
+A > Cracker *
+B > Croustillon
+C > Gosette
+D > Wunderbar
+Anecdote: In Grammont haben die Cracker die Form von Ringen und werden während des Feuer- und Brotfestes am Ende des Winters verteilt.
+
+[3 - Débutant]
+Question: Welches heiße Gebäck ist ein Klassiker auf belgischen Messen und Jahrmärkten ?
+A > Croustillon *
+B > Karicole
+C > Stoemp
+D > Vogelnest
+Anecdote: Die Croustillons bestehen aus kleinen Stücken Donutteig, die in einem mit Puderzucker bestreuten Bratpulver gekocht werden.
+
+[4 - Débutant]
+Question: Welche panierte und würzige Wurst wird in Belgien oft in Pommesbuden serviert ?
+A > Frikadelle *
+B > Gandeuillot
+C > Rosette
+D > Longeole
+Anecdote: In einer Fritteuse oder in einer Pfanne in Öl gegart, sind die Frikadellen eine der Grundzutaten des Maschinengewehrs.
+
+[5 - Débutant]
+Question: Welche Waffel aus fermentiertem Hefeteig mit Zimt hat Perlzucker ?
+A > Lütticher Waffel *
+B > Antwerpener Waffel
+C > Waffel von Mons
+D > Waffel aus Tournai
+Anecdote: Sein Ursprung geht einher mit der Vermarktung von Perlzucker, der aus Rübenzucker aus Hesbaye gewonnen wird.
+
+[6 - Débutant]
+Question: Welches halbe Baguette enthält heißes Fleisch, Pommes und Sauce ?
+A > Maschinenpistole *
+B > Rosti
+C > Trüffel
+D > Frico
+Anecdote: In Frankreich wird ein ähnliches Sandwich unter dem amerikanischen Namen verkauft, in Nordfrankreich und auf Réunion.
+
+[7 - Débutant]
+Question: Welches Gericht, das in Belgien sehr beliebt ist, kann mariniert werden, pur, in Sahne oder Knoblauch ?
+A > Miesmuscheln und Pommes *
+B > Koulibiak
+C > Seeigel
+D > Tielle
+Anecdote: Die Portion Muscheln von einem Kilogramm pro Person wird oft jedem Gast in seinem Kochgefäß serviert.
+
+[8 - Débutant]
+Question: Welches süße und salzige belgische Gericht, das oft als Vorspeise serviert wird, besteht aus Thunfisch ?
+A > Thunfischfang *
+B > Wasserzooï
+C > Blumenstrauß
+D > Escavèche
+Anecdote: Es besteht aus einem Pfirsich, gefüllt mit einer Mischung aus Thunfisch und Mayonnaise, manchmal garniert mit Zwiebeln und Gewürzen.
+
+[9 - Débutant]
+Question: In welchem Gratin sind die Endivien in Schinkenscheiben gewickelt ?
+A > Chicon-Gratin *
+B > Sarziv
+C > Croque-monsieur
+D > Stopper
+Anecdote: Der Name Chicorée leitet sich von dem in Nordfrankreich und Belgien verwendeten Begriff für Endivie ab.
+
+[10 - Débutant]
+Question: Welcher Hefeteig wird mit Milchreis belegt, der mit Ei vermischt ist ?
+A > Reiskuchen *
+B > Blumenstrauß
+C > Carmique
+D > Cougnou
+Anecdote: In einigen Gegenden fügen Bäcker zerkleinerte Makronen zu Milchreis hinzu, der dann mit einer anderen zerkleinerten Makrone bedeckt wird.
+
+[11 - Confirmé]
+Question: Welche Kugeln werden in einer süß-sauren Soße aus Zwiebeln und braunem Zucker gebadet ?
+A > Lütticher Stil *
+B > Am Mons
+C > Bei der athoise
+D > Namur-Stil
+Anecdote: Diese Sauce heißt Kaninchensauce, die kein Kaninchen enthält, aber ihren Namen von Madame Géraldine Lapin hat.
+
+[12 - Confirmé]
+Question: Welcher extrem harte Keks wird aus karamellisiertem Honig und Mehl hergestellt ?
+A > Couque de Dinant *
+B > Nic-nac
+C > Zézette
+D > Cracker
+Anecdote: Die Couque de Dinant ist schwer zu essen und wahrscheinlich ein Avatar der Vorbereitungen für die Schiffer der Maas.
+
+[13 - Confirmé]
+Question: Welches Gewürzrezept auf Essigbasis gehört zur Familie der Gurken ?
+A > Piccalillien *
+B > Melfor
+C > Vincotto
+D > Myrtus
+Anecdote: Belgische Piccalilli, auch Pickles genannt, ist eine Sauce aus Gemüse, Essig, Zucker und Senf.
+
+[14 - Confirmé]
+Question: Welcher Keks mit körniger Textur wird traditionell mit Zimt gewürzt ?
+A > Spekulatius *
+B > Torta
+C > Kourabie
+D > Acibadem
+Anecdote: Spekulatius werden am häufigsten in der Adventszeit und insbesondere während des Nikolausfestes am 6. Dezember gegessen.
+
+[15 - Confirmé]
+Question: Welche Spezialität wird aus Grünkohl, Gewürzen und weißem Schweinefleisch hergestellt ?
+A > Grüne Wurst *
+B > Pastrami
+C > Heiß
+D > Trulle
+Anecdote: Seine Produktion wird jedes Jahr von den Pudding-Essern bewertet, die die besten und begehrtesten Labels vergeben.
+
+[16 - Confirmé]
+Question: Wie wird in Belgien der Apfelumsatz anders bezeichnet ?
+A > Gosette *
+B > Pomette
+C > Josette
+D > Cosette
+Anecdote: In Belgien wird der Apfelumsatz nicht mit Blätterteig, sondern mit Tortenteig gemacht.
+
+[17 - Confirmé]
+Question: Welche schwer verdauliche Kohlsorte verursacht Blähungen und Blähungen ?
+A > Rosenkohl *
+B > Kavalierkraut
+C > Kopfkohl
+D > Grünkohl
+Anecdote: Der bittere Geschmack dieses Gemüses sollte uns auf seine Toxizität aufmerksam machen, aber manche Menschen haben nicht das Erkennungsgen.
+
+[18 - Confirmé]
+Question: Welches Gebäck wird während der Saint-Nicolas- und Weihnachtszeit gegessen ?
+A > Cougnou *
+B > Faluche
+C > Spekulatius
+D > Afrikaner
+Anecdote: Mit einer Schüssel heißer Schokolade verzehrt, hat dieses Brioche-Brot oft eine Form, die an das gewickelte Jesuskind erinnert.
+
+[19 - Confirmé]
+Question: Welche gefüllte Fleischroulade wird im französischsprachigen Belgien oft gegessen ?
+A > Kopfloser Vogel *
+B > Bounarine
+C > Husch
+D > Vol-au-vent
+Anecdote: Seine einfache Zubereitung, sein Geschmack und sein angemessener Selbstkostenpreis machen es zu einem gemeinsamen Gericht, das alle Regionen vereint.
+
+[20 - Confirmé]
+Question: Welche Melasse entsteht beim Kochen von Apfel- und Birnensaft ?
+A > Korksirup *
+B > Ahornsirup
+C > Batteriesirup
+D > Diabolo
+Anecdote: Diese Sirupe werden hauptsächlich im Land Herve, im Nordosten der Provinz Lüttich, zentralisiert.
+
+[21 - Expert]
+Question: Welches einzigartige Hühnchen- oder Fischgericht wird in einer in Sahne gebundenen Brühe gegessen ?
+A > Wasserzooï *
+B > Potjevleesch
+C > Hochepot
+D > Kohlensäure
+Anecdote: In einer fortgeschritteneren Variante am Ende der Garzeit ein halbes Glas Bier oder halbtrockenen, fruchtigen Weißwein dazugeben.
+
+[22 - Expert]
+Question: Welche Malmedy-Süßwaren enthalten zwei mit Schlagsahne versiegelte Baisers ?
+A > Kuss *
+B > Dummheit
+C > Mütze
+D > Immergrün
+Anecdote: Der Malmedy-Kuss wurde Mitte des 19. Jahrhunderts von dem aus Hellenthal stammenden Konditor Rodolphe Wiertz erfunden.
+
+[23 - Expert]
+Question: Welche belgische Spezialität besteht aus einem Toast mit amerikanischem Filet ?
+A > Kannibale *
+B > Chivito
+C > Ruben
+D > Wickeln
+Anecdote: Der Kannibale wird oft auf einem mit Gemüse oder Salat garnierten Teller serviert, begleitet von Worcestershire-Sauce.
+
+[24 - Expert]
+Question: Welche Kartoffelpüree werden mit einem oder mehreren Gemüsesorten vermischt ?
+A > Stoemp *
+B > Ocopa
+C > Bombe
+D > Chupe
+Anecdote: Er passt traditionell zu Bratwürsten, gebratenem Speck, Landwürsten oder Spiegeleiern.
+
+[25 - Expert]
+Question: Welcher in Essig eingelegte Aal ist typisch für die Region Namur ?
+A > Escavèche *
+B > Pakade
+C > Frifri
+D > Haferbrei
+Anecdote: Das Originalrezept basiert auf Aal, kann aber auch mit anderen Fischen wie Forelle oder Hecht verwendet werden.
+
+[26 - Expert]
+Question: Welcher flämische Eintopf wird mit Ochsenschwanz, gesalzenem Speck und Gemüse gekocht ?
+A > Hochepot *
+B > Stoemp
+C > Tielle
+D > Frifri
+Anecdote: Der Hochepot war früher ein Gericht, das Fleisch, Kastanien und Rüben in Brühe zubereitete.
+
+[27 - Expert]
+Question: Welches marinierte Heringsfilet wird um eine Zwiebel oder eingelegte Gurke gewickelt ?
+A > Rollmops *
+B > Hochepot
+C > Stoemp
+D > Potjevleesch
+Anecdote: Nach dem Öffnen der Box können die Rollmops kalt, ohne sie aufzurollen, oder heiß auf Brot gegessen werden.
+
+[28 - Expert]
+Question: Welche Spezialität wird aus Mangold, magerem Bauernkäse und Butter hergestellt ?
+A > Al-d'jote-Torte *
+B > Touffaye
+C > Rombosse
+D > Chassart
+Anecdote: Anfang Februar jeden Jahres findet in der Stadt Nivelles die Verleihung der Gütesiegel (Sterne) statt.
+
+[29 - Expert]
+Question: In welchem Gericht stecken Fleischstücke in leicht angesäuertem Gelee ?
+A > Potjevleesch *
+B > Vergeoise
+C > Kopfloser Vogel
+D > Kannibale
+Anecdote: Potjevleesch wird mit Pommes Frites serviert, die das Gelee schmelzen, oder auf traditionelle Weise mit Dünkirchen-Äpfeln.
+
+[30 - Expert]
+Question: Welche Torte wird erst bei der berühmten Ducasse d'Ath gegessen ?
+A > Masteilles-Torte *
+B > Reiskuchen
+C > Al-d'jote-Torte
+D > Gummikuchen
+Anecdote: Die Hauptzutaten sind trockenes Brot, Zucker, Milch, Eier, Makronen sowie süße und bittere Mandeln.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué carbonade se hace con trozos de carne hervidos a fuego lento en una salsa de cerveza ?
+A > Flamenco *
+B > Valonia
+C > Germánico
+D > Desde Bruselas
+Anecdote: La palabra carbonnade proviene de la palabra carbón porque este plato se cocinó a fuego lento durante mucho tiempo sobre las brasas del carbón.
+
+[2 - Débutant]
+Question: ¿Qué pan brioche salpicado de chips de azúcar se vende en todo el país ?
+A > Cracker *
+B > Croustillon
+C > Gosette
+D > Maravilloso
+Anecdote: En Grammont, las galletas tienen forma de anillos y se distribuyen durante el festival del fuego y el pan al final del invierno.
+
+[3 - Débutant]
+Question: ¿Qué pastelería caliente es un clásico en las ferias y ferias belgas ?
+A > Croustillon *
+B > Caricole
+C > Stoemp
+D > Nido de pájaro
+Anecdote: Los croustillons se componen de pequeños bocados de masa de rosquilla cocida en un polvo para freír espolvoreado con azúcar glas.
+
+[4 - Débutant]
+Question: En Bélgica, ¿qué salchicha empanizada y picante se sirve a menudo en las tiendas de patatas fritas ?
+A > Fricadelle *
+B > Gandeuillot
+C > Rosette
+D > Longeole
+Anecdote: Cocidas en aceite en una freidora o en una sartén, las fricadelles son uno de los ingredientes básicos de la ametralladora.
+
+[5 - Débutant]
+Question: ¿Qué gofre elaborado con masa de levadura fermentada con canela tiene azúcar perlado ?
+A > Gofre de Lieja *
+B > Gofre de Amberes
+C > Gofre de Mons
+D > Gofre de Tournai
+Anecdote: Su origen es concomitante con la comercialización del azúcar perlado generado a partir del azúcar de remolacha de Hesbaye.
+
+[6 - Débutant]
+Question: ¿Qué media baguette contiene carne picante, patatas fritas y salsa ?
+A > Metralleta *
+B > Rosti
+C > Truffade
+D > Frico
+Anecdote: En Francia, un sándwich similar se vende bajo el nombre americano, en el norte de Francia y en Reunión.
+
+[7 - Débutant]
+Question: ¿Qué plato que es muy popular en Bélgica puede ser adobado, simple, en crema o con ajo ?
+A > Mejillones y patatas fritas *
+B > Koulibiak
+C > Erizo de mar
+D > Tielle
+Anecdote: La porción de mejillones de un kilogramo por persona a menudo se sirve a cada invitado en su recipiente de cocción.
+
+[8 - Débutant]
+Question: ¿Qué plato belga dulce y salado, que a menudo se sirve como entrante, consiste en atún ?
+A > Pesca de atún *
+B > Waterzooï
+C > Bouquette
+D > Escavèche
+Anecdote: Consiste en un melocotón, relleno con una mezcla de atún y mayonesa, a veces aderezado con cebolla y especias.
+
+[9 - Débutant]
+Question: ¿En qué gratinados se envuelven las endivias en lonchas de jamón ?
+A > Chicon gratinado *
+B > Sarcive
+C > Croque-monsieur
+D > Tapón
+Anecdote: El nombre achicoria proviene del término utilizado en el norte de Francia y Bélgica para designar la endibia.
+
+[10 - Débutant]
+Question: ¿Qué masa de levadura se cubre con arroz con leche mezclado con huevo ?
+A > Pastel de arroz *
+B > Bouquette
+C > Carmique
+D > Cougnou
+Anecdote: En algunas áreas, los panaderos agregan macarrones triturados al arroz con leche, que luego se cubre con otro macarrón triturado.
+
+[11 - Confirmé]
+Question: ¿Qué bolas se bañan en una salsa agridulce a base de cebolla y azúcar morena ?
+A > Estilo de Lieja *
+B > En el Mons
+C > En el athoise
+D > Estilo Namur
+Anecdote: Esta salsa se llama salsa de conejo, que no contiene conejo, pero toma su nombre de Madame Géraldine Lapin.
+
+[12 - Confirmé]
+Question: ¿Qué galleta extremadamente dura está hecha con miel y harina caramelizadas ?
+A > Couque de Dinant *
+B > Nic-nac
+C > Zézette
+D > Cracker
+Anecdote: Difícil de comer, el couque de Dinant es probablemente un avatar de los preparativos hechos para los barqueros del Mosa.
+
+[13 - Confirmé]
+Question: ¿Qué receta de condimentos a base de vinagre pertenece a la familia de los pepinillos ?
+A > Piccalilli *
+B > Melfor
+C > Vincotto
+D > Myrtus
+Anecdote: El piccalilli belga, también llamado encurtido, es una salsa hecha a base de verduras, vinagre, azúcar y mostaza.
+
+[14 - Confirmé]
+Question: ¿Qué galleta de textura granulada se aromatiza tradicionalmente con canela ?
+A > Speculoos *
+B > Torta
+C > Kourabie
+D > Acibadem
+Anecdote: Los speculoos se comen con mayor frecuencia durante el Adviento y más particularmente durante la fiesta de San Nicolás, el 6 de diciembre.
+
+[15 - Confirmé]
+Question: ¿Qué especialidad se elabora con berza, especias y carne de cerdo blanca ?
+A > Salchicha verde *
+B > Pastrami
+C > Caliente
+D > Trulle
+Anecdote: Su producción es juzgada cada año por los comedores de morcilla que otorgan las mejores etiquetas muy solicitadas.
+
+[16 - Confirmé]
+Question: En Bélgica, ¿qué otro nombre se le da al volumen de negocios de la manzana ?
+A > Gosette *
+B > Pomette
+C > Josette
+D > Cosette
+Anecdote: En Bélgica, la masa de manzana no se elabora con hojaldre sino con masa para tartas.
+
+[17 - Confirmé]
+Question: ¿Qué variedad de repollo de difícil digestión causa hinchazón y gases ?
+A > Coles de Bruselas *
+B > Repollo cavalier
+C > Repollo de cabeza
+D > Kale
+Anecdote: El sabor amargo de esta verdura debería alertarnos sobre su toxicidad, pero algunas personas no tienen el gen de detección.
+
+[18 - Confirmé]
+Question: ¿Qué pastelería se come durante los períodos de San Nicolás y Navidad ?
+A > Cougnou *
+B > Faluche
+C > Speculoos
+D > Africano
+Anecdote: Consumido con un cuenco de chocolate caliente, este pan brioche a menudo tiene una forma que recuerda al niño Jesús envuelto en pañales.
+
+[19 - Confirmé]
+Question: ¿Qué rollo de carne relleno se come a menudo en la Bélgica francófona ?
+A > Pájaro sin cabeza *
+B > Bounarine
+C > Hoosh
+D > Vol-au-vent
+Anecdote: Su fácil cocción, su sabor y su precio razonable lo convierten en un plato común, todas las regiones juntas.
+
+[20 - Confirmé]
+Question: ¿Qué tipo de melaza se obtiene al cocinar jugo de manzana y pera ?
+A > Sirope de corcho *
+B > Sirope de arce
+C > Jarabe de batería
+D > Diabolo
+Anecdote: Estos jarabes se centralizan principalmente en el país de Herve, en el noreste de la provincia de Lieja.
+
+[21 - Expert]
+Question: ¿Qué plato único de pollo o pescado se come en un caldo encuadernado en crema ?
+A > Waterzooï *
+B > Potjevleesch
+C > Hochepot
+D > Carbonade
+Anecdote: En una versión más avanzada, agregue medio vaso de cerveza o vino blanco afrutado semiseco al final del tiempo de cocción.
+
+[22 - Expert]
+Question: ¿Qué confitería Malmedy incluye dos merengues sellados con nata montada ?
+A > Beso *
+B > Estupidez
+C > Beanie
+D > Bígaro
+Anecdote: Se dice que el beso de Malmedy fue inventado a mediados del siglo XIX por el pastelero Rodolphe Wiertz, originario de Hellenthal.
+
+[23 - Expert]
+Question: ¿Qué especialidad belga consiste en una tostada cubierta con filete americano ?
+A > Caníbal *
+B > Chivito
+C > Reuben
+D > Envolver
+Anecdote: El caníbal se sirve a menudo en un plato adornado con verduras o ensalada, acompañado de salsa Worcestershire.
+
+[24 - Expert]
+Question: ¿Qué puré de papas se mezclan con una o más verduras ?
+A > Stoemp *
+B > Ocopa
+C > Bombine
+D > Chupe
+Anecdote: Acompaña tradicionalmente salchichas fritas, tocino asado, salchichas campestres o huevos fritos.
+
+[25 - Expert]
+Question: ¿Qué anguila conservada en vinagre es típica de la región de Namur ?
+A > Escavèche *
+B > Pacade
+C > Frifri
+D > Gachas de avena
+Anecdote: La receta original está basada en la anguila pero también se puede utilizar con otros pescados como la trucha o el lucio.
+
+[26 - Expert]
+Question: ¿Qué cocido flamenco se cocina con rabo de toro, tocino salado y verduras ?
+A > Hochepot *
+B > Stoemp
+C > Tielle
+D > Frifri
+Anecdote: El hochepot era antiguamente un plato que incluía carne, castañas y nabos cocidos en caldo.
+
+[27 - Expert]
+Question: ¿Qué filete de arenque marinado se envuelve alrededor de una cebolla o pepinillo en escabeche ?
+A > Rollmops *
+B > Hochepot
+C > Stoemp
+D > Potjevleesch
+Anecdote: Después de abrir la caja, los mopas enrollados se pueden comer fríos, sin desenrollarlos, o calientes sobre pan.
+
+[28 - Expert]
+Question: ¿Qué especialidad se elabora con acelgas, requesón magro de granja y mantequilla ?
+A > Tarta Al d'jote *
+B > Touffaye
+C > Rombosse
+D > Chassart
+Anecdote: A principios de febrero de cada año, se realiza la entrega de etiquetas de calidad (estrellas) en la localidad de Nivelles.
+
+[29 - Expert]
+Question: ¿En qué plato están los trozos de carne metidos en gelatina ligeramente vinagreada ?
+A > Potjevleesch *
+B > Vergeoise
+C > Pájaro sin cabeza
+D > Caníbal
+Anecdote: El potjevleesch se sirve con patatas fritas que derriten la gelatina, o de forma tradicional con manzanas de Dunkerque.
+
+[30 - Expert]
+Question: ¿Qué pastel no se come hasta el famoso Ducasse d'Ath ?
+A > Tarta Masteilles *
+B > Pastel de arroz
+C > Tarta Al d'jote
+D > Pastel de chicle
+Anecdote: Los ingredientes principales son panes secos, azúcar, leche, huevos, macarrones y almendras dulces y amargas.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale carbonade si ottiene dai pezzi di carne cotti a fuoco lento in una salsa alla birra ?
+A > fiammingo *
+B > Vallone
+C > germanico
+D > Da Bruxelles
+Anecdote: La parola carbonnade deriva dalla parola carbone perché questo piatto è stato fatto bollire a lungo sulla brace.
+
+[2 - Débutant]
+Question: Quale pan brioche tempestato di gocce di zucchero viene venduto in tutto il paese ?
+A > Cracker *
+B > Crostino
+C > Gosette
+D > Meraviglioso
+Anecdote: A Grammont, i cracker hanno la forma di anelli e vengono distribuiti durante la festa del fuoco e del pane di fine inverno.
+
+[3 - Débutant]
+Question: Quale pasticceria calda è un classico nelle fiere e nelle fiere belghe ?
+A > Crostino *
+B > Caricole
+C > Stoemp
+D > Nido d'uccello
+Anecdote: I crostini sono costituiti da piccoli bocconcini di pasta per ciambelle cotti in una polvere per friggere cosparsa di zucchero a velo.
+
+[4 - Débutant]
+Question: In Belgio, quale salsiccia impanata e piccante viene servita spesso nei negozi di patatine ?
+A > Fricadelle *
+B > Gandeuillot
+C > Rosetta
+D > Longeole
+Anecdote: Cotte nell'olio in una friggitrice o in padella, le fricadelle sono uno degli ingredienti base della mitragliatrice.
+
+[5 - Débutant]
+Question: Quale waffle a base di pasta lievitata fermentata con cannella ha zucchero perlato ?
+A > Waffle di Liegi *
+B > Waffle di Anversa
+C > Waffle di Mons
+D > Waffle di Tournai
+Anecdote: La sua origine è concomitante con la commercializzazione dello zucchero perlato generato dallo zucchero di barbabietola di Hesbaye.
+
+[6 - Débutant]
+Question: Quale mezza baguette contiene carne calda, patatine fritte e salsa ?
+A > Mitragliatrice *
+B > Rosti
+C > Truffade
+D > Frico
+Anecdote: In Francia un panino simile viene venduto con il nome americano, nel nord della Francia e a Reunion.
+
+[7 - Débutant]
+Question: Quale piatto molto popolare in Belgio può essere marinato, semplice, in crema o all'aglio ?
+A > Cozze e patatine fritte *
+B > Koulibiak
+C > Riccio di mare
+D > Tielle
+Anecdote: La porzione di cozze di un chilogrammo a persona viene spesso servita a ciascun ospite nel proprio recipiente di cottura.
+
+[8 - Débutant]
+Question: In quale piatto belga dolce e salato, spesso servito come antipasto, è composto il tonno ?
+A > Pesca del tonno *
+B > Waterzooi
+C > Bouquette
+D > Escavèche
+Anecdote: Consiste in una pesca, farcita con un misto di tonno e maionese, a volte guarnita con cipolla e spezie.
+
+[9 - Débutant]
+Question: In quale gratin sono le indivie avvolte in fette di prosciutto ?
+A > Chicon-gratin *
+B > Sarcivo
+C > Croque-monsieur
+D > Tappo
+Anecdote: Il nome cicoria deriva dal termine usato nel nord della Francia e in Belgio per designare l'indivia.
+
+[10 - Débutant]
+Question: Quale pasta lievitata è condita con budino di riso mescolato con uova ?
+A > Torta di riso *
+B > Bouquette
+C > Carmique
+D > Cougnou
+Anecdote: In alcune zone, i fornai aggiungono l'amaretto schiacciato al budino di riso che viene poi ricoperto con un altro amaretto schiacciato.
+
+[11 - Confirmé]
+Question: Quali palline sono immerse in una salsa agrodolce a base di cipolle e zucchero di canna ?
+A > Stile di Liegi *
+B > Al Mons
+C > Al athoise
+D > Stile Namur
+Anecdote: Questa salsa si chiama salsa di coniglio, che non contiene coniglio, ma prende il nome da Madame Géraldine Lapin.
+
+[12 - Confirmé]
+Question: Quale biscotto estremamente duro è fatto con miele caramellato e farina ?
+A > Couque de Dinant *
+B > Nic-nac
+C > Zézette
+D > Cracker
+Anecdote: Difficile da mangiare, la couque de Dinant è probabilmente un avatar dei preparativi fatti per i barcaioli della Mosa.
+
+[13 - Confirmé]
+Question: Quale ricetta di condimento a base di aceto appartiene alla famiglia dei sottaceti ?
+A > Piccalilli *
+B > Melfor
+C > Vincotto
+D > Mirto
+Anecdote: I piccalilli belgi, detti anche sottaceti, sono una salsa a base di verdure, aceto, zucchero e senape.
+
+[14 - Confirmé]
+Question: Quale biscotto dalla consistenza granulosa è tradizionalmente aromatizzato alla cannella ?
+A > Speculoos *
+B > Torta
+C > Kourabie
+D > Acibadem
+Anecdote: Gli speculoos vengono consumati più spesso durante l'Avvento e più in particolare durante la festa di San Nicola, il 6 dicembre.
+
+[15 - Confirmé]
+Question: Quale specialità si ottiene con il cavolo cappuccio, le spezie e la carne di maiale bianca ?
+A > Salsiccia verde *
+B > Pastrami
+C > Caldo
+D > Trulle
+Anecdote: La sua produzione viene giudicata ogni anno dai mangiatori di budini verdi che ne garantiscono le etichette più ricercate.
+
+[16 - Confirmé]
+Question: In Belgio, quale altro nome viene dato al fatturato delle mele ?
+A > Gosette *
+B > Pomette
+C > Josette
+D > Cosette
+Anecdote: In Belgio, il fatturato di mele non è fatto con pasta sfoglia ma con pasta frolla.
+
+[17 - Confirmé]
+Question: Quale varietà di cavolo difficilmente digeribile provoca gonfiore e gas ?
+A > Cavoletti di Bruxelles *
+B > Cavolo Cavalier
+C > Cavolo cappuccio
+D > Cavolo
+Anecdote: Il sapore amaro di questo ortaggio dovrebbe avvisarci della sua tossicità, ma alcune persone non hanno il gene di rilevamento.
+
+[18 - Confirmé]
+Question: Quale pasticceria si mangia nei periodi di Saint-Nicolas e di Natale ?
+A > Cougnou *
+B > Falche
+C > Speculoos
+D > africano
+Anecdote: Consumato con una ciotola di cioccolata calda, questo pan brioche ha spesso una forma che ricorda il Gesù bambino in fasce.
+
+[19 - Confirmé]
+Question: Quale involtino di carne ripieno si mangia spesso nel Belgio francofono ?
+A > Uccello senza testa *
+B > Bounarine
+C > Hoosh
+D > Vol-au-vent
+Anecdote: La sua facilità di cottura, il suo sapore e il suo costo contenuto ne fanno un piatto comune, a tutte le regioni messe insieme.
+
+[20 - Confirmé]
+Question: Che tipo di melassa si ottiene dalla cottura del succo di mela e pera ?
+A > Sciroppo di sughero *
+B > Sciroppo d'acero
+C > Sciroppo di batteria
+D > Diabolo
+Anecdote: Questi sciroppi sono principalmente centralizzati nel paese di Herve, nel nord-est della provincia di Liegi.
+
+[21 - Expert]
+Question: Quale piatto unico di pollo o pesce si mangia in un brodo avvolto nella panna ?
+A > Waterzooi *
+B > Potjevleesch
+C > Hochepot
+D > Carbonata
+Anecdote: In una versione più avanzata aggiungere a fine cottura mezzo bicchiere di birra o vino bianco fruttato semisecco.
+
+[22 - Expert]
+Question: Quale pasticceria Malmedy include due meringhe sigillate con panna montata ?
+A > Bacio *
+B > Stupidità
+C > Berretto
+D > Pervinca
+Anecdote: Si dice che il bacio di Malmedy sia stato inventato a metà del XIX secolo dal pasticcere Rodolphe Wiertz, originario di Hellenthal.
+
+[23 - Expert]
+Question: Quale specialità belga consiste in un toast ricoperto di filetto americano ?
+A > Cannibale *
+B > Chivito
+C > Ruben
+D > Avvolgere
+Anecdote: Il cannibale viene spesso servito su un piatto guarnito con verdure o insalata, accompagnato da salsa Worcestershire.
+
+[24 - Expert]
+Question: Quali purè di patate si mescolano con una o più verdure ?
+A > Stoemp *
+B > Ocopa
+C > Bombina
+D > Chupe
+Anecdote: Accompagna tradizionalmente salsicce saltate in padella, pancetta arrosto, salsicce di campagna o uova al tegamino.
+
+[25 - Expert]
+Question: Quale anguilla sott'aceto è tipica della regione di Namur ?
+A > Escavèche *
+B > Pacade
+C > Frifri
+D > Porridge
+Anecdote: La ricetta originale è a base di anguilla ma può essere utilizzata anche con altri pesci come la trota o il luccio.
+
+[26 - Expert]
+Question: Quale stufato fiammingo si cucina con coda di bue, pancetta salata e verdure ?
+A > Hochepot *
+B > Stoemp
+C > Tielle
+D > Frifri
+Anecdote: L'hochepot era anticamente un piatto che comprendeva carne, castagne e rape cotte nel brodo.
+
+[27 - Expert]
+Question: Quale filetto di aringa marinata è avvolto attorno a una cipolla o a un sottaceto ?
+A > Rollmops *
+B > Hochepot
+C > Stoemp
+D > Potjevleesch
+Anecdote: Dopo aver aperto la scatola, i rollmops possono essere consumati freddi, senza srotolarli, oppure caldi sul pane.
+
+[28 - Expert]
+Question: Quale specialità è composta da bietole, ricotta magra di fattoria e burro ?
+A > Crostata Al d'jote *
+B > Touffaye
+C > Rombosse
+D > Chassart
+Anecdote: All'inizio di febbraio di ogni anno, nel comune di Nivelles, ha luogo l'assegnazione dei marchi di qualità (stelle).
+
+[29 - Expert]
+Question: In quale piatto sono i pezzi di carne infilati nella gelatina leggermente acetata ?
+A > Potjevleesch *
+B > Vergeoise
+C > Uccello senza testa
+D > Cannibale
+Anecdote: Il potjevleesch viene servito con patatine fritte che sciolgono la gelatina, o in modo tradizionale con le mele Dunkerque.
+
+[30 - Expert]
+Question: Quale torta non si mangia fino alla famosa Ducasse d'Ath ?
+A > Torta Masteilles *
+B > Torta di riso
+C > Crostata Al d'jote
+D > Torta di gomma
+Anecdote: Gli ingredienti principali sono pane secco, zucchero, latte, uova, amaretti e mandorle dolci e amare.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke carbonade wordt gemaakt van stukjes vlees gestoofd in een biersaus ?
+A > Vlaams *
+B > Waals
+C > Germaans
+D > Vanuit Brussel
+Anecdote: Het woord carbonnade komt van het woord houtskool omdat dit gerecht lange tijd op de houtskoolsintels heeft gestoofd.
+
+[2 - Débutant]
+Question: Welk briochebrood bezaaid met suikersnippers wordt in het hele land verkocht ?
+A > Kraker *
+B > Croustillon
+C > Gosette
+D > Prachtig
+Anecdote: In Grammont hebben de crackers de vorm van ringen en worden ze uitgedeeld tijdens het vuur- en broodfestival aan het einde van de winter.
+
+[3 - Débutant]
+Question: Welk warm gebak is een klassieker op Belgische kermissen ?
+A > Croustillon *
+B > Caricole
+C > Stoemp
+D > Vogelnest
+Anecdote: De croustillons zijn gemaakt van kleine hapjes donutdeeg gekookt in een frituurpoeder bestrooid met poedersuiker.
+
+[4 - Débutant]
+Question: Welke gepaneerde en pikante worst wordt er in België vaak geserveerd in de frietkraam ?
+A > Fricadelle *
+B > Gandeuillot
+C > rozet
+D > Longeool
+Anecdote: Gekookt in olie in een frituurpan of in een pan, zijn de fricadellen een van de basisingrediënten van het machinegeweer.
+
+[5 - Débutant]
+Question: Welke wafel gemaakt van gefermenteerd gistdeeg met kaneel heeft parelsuiker ?
+A > Luikse wafel *
+B > Antwerpse wafel
+C > Wafel uit Bergen
+D > Wafel uit Doornik
+Anecdote: De oorsprong ervan gaat samen met het op de markt brengen van parelsuiker geproduceerd uit bietsuiker uit Haspengouw.
+
+[6 - Débutant]
+Question: Welk half stokbrood bevat warm vlees, friet en saus ?
+A > Machinepistool *
+B > Rosti
+C > Truffel
+D > Frico
+Anecdote: In Frankrijk wordt een gelijkaardig broodje verkocht onder de Amerikaanse naam, in het noorden van Frankrijk en in Reunion.
+
+[7 - Débutant]
+Question: Welk gerecht dat erg populair is in België kan gemarineerd zijn, naturel, in room of knoflook ?
+A > Mosselen en friet *
+B > Koulibiak
+C > Zee-egel
+D > Tielle
+Anecdote: De portie mosselen van één kilogram per persoon wordt vaak aan elke gast geserveerd in hun kookpot.
+
+[8 - Débutant]
+Question: Welk zoet en hartig Belgisch gerecht, vaak als voorgerecht geserveerd, bestaat uit tonijn ?
+A > Tonijn vissen *
+B > Waterzooï
+C > Boeket
+D > Escavèche
+Anecdote: Het bestaat uit een perzik, gevuld met een mengsel van tonijn en mayonaise, soms gegarneerd met ui en kruiden.
+
+[9 - Débutant]
+Question: In welke gratin zit de andijvie verpakt in plakjes ham ?
+A > Chicon-gratin *
+B > Sarcive
+C > Croque-monsieur
+D > Stop
+Anecdote: De naam witlof komt van de term die in het noorden van Frankrijk en België wordt gebruikt om andijvie aan te duiden.
+
+[10 - Débutant]
+Question: Welk gistdeeg wordt overgoten met rijstpudding gemengd met ei ?
+A > Rijsttaart *
+B > Boeket
+C > Carmique
+D > Cougnou
+Anecdote: In sommige gebieden voegen bakkers gemalen macaron toe aan rijstpudding, die vervolgens wordt bedekt met een andere gemalen macaron.
+
+[11 - Confirmé]
+Question: Welke balletjes baden in een zoetzure saus van uien en bruine suiker ?
+A > Luikse stijl *
+B > Aan de Bergen
+C > Bij de athoise
+D > Namen stijl
+Anecdote: Deze saus heet konijnensaus, die geen konijn bevat, maar zijn naam ontleent aan Madame Géraldine Lapin.
+
+[12 - Confirmé]
+Question: Welk extreem hard koekje is gemaakt met gekarameliseerde honing en bloem ?
+A > Couque de Dinant *
+B > Nic-nac
+C > Zézette
+D > Kraker
+Anecdote: Moeilijk te eten, de couque de Dinant is waarschijnlijk een avatar van de voorbereidingen die zijn getroffen voor de schippers van de Maas.
+
+[13 - Confirmé]
+Question: Welk kruiderijrecept op basis van azijn behoort tot de augurkfamilie ?
+A > Piccalilly *
+B > Melfor
+C > Vincotto
+D > Myrtus
+Anecdote: Belgische piccalilly, ook wel augurk genoemd, is een saus gemaakt van groenten, azijn, suiker en mosterd.
+
+[14 - Confirmé]
+Question: Welk koekje met een korrelige textuur wordt traditioneel op smaak gebracht met kaneel ?
+A > Speculoos *
+B > Torta
+C > Kourabie
+D > Acibadem
+Anecdote: Speculoos wordt het vaakst gegeten tijdens de advent en meer in het bijzonder tijdens het feest van Sinterklaas, 6 december.
+
+[15 - Confirmé]
+Question: Welke specialiteit wordt er gemaakt van boerenkool, kruiden en wit varkensvlees ?
+A > Groene worst *
+B > Pastrami
+C > Heet
+D > Trulle
+Anecdote: De productie wordt elk jaar beoordeeld door de groene pudding-eters die de meest gewilde labels toekennen.
+
+[16 - Confirmé]
+Question: Welke andere naam wordt in België aan appelflap gegeven ?
+A > Gosette *
+B > Pomette
+C > Josette
+D > Cosette
+Anecdote: In België wordt de appelflap niet gemaakt met bladerdeeg maar met taartdeeg.
+
+[17 - Confirmé]
+Question: Welke moeilijk verteerbare koolsoort veroorzaakt een opgeblazen gevoel en gasvorming ?
+A > Spruitjes *
+B > Cavalier kool
+C > Sluitkool
+D > Boerenkool
+Anecdote: De bittere smaak van deze groente zou ons moeten wijzen op de toxiciteit, maar sommige mensen hebben het detectiegen niet.
+
+[18 - Confirmé]
+Question: Welk gebak wordt er gegeten tijdens de Sint-Niklaas- en Kerstperiode ?
+A > Cougnou *
+B > Faluche
+C > Speculoos
+D > Afrikaans
+Anecdote: Geconsumeerd met een kom warme chocolademelk, heeft dit briochebrood vaak een vorm die doet denken aan het ingebakerde kindje Jezus.
+
+[19 - Confirmé]
+Question: Welke rollade met gevuld vlees wordt vaak gegeten in Franstalig België ?
+A > Vogel zonder kop *
+B > Bounarine
+C > Hoosh
+D > Vol-au-vent
+Anecdote: De gemakkelijke bereiding, de smaak en de redelijke kostprijs maken het een alledaags gerecht, alle regio's samen.
+
+[20 - Confirmé]
+Question: Wat voor soort melasse komt van het koken van appel- en perensap ?
+A > Kurksiroop *
+B > Ahornsiroop
+C > Batterij siroop
+D > Diabolo
+Anecdote: Deze siropen zijn voornamelijk gecentraliseerd in het land van Herve, in het noordoosten van de provincie Luik.
+
+[21 - Expert]
+Question: Welk uniek kip- of visgerecht wordt gegeten in een in room gebonden bouillon ?
+A > Waterzooï *
+B > Potjevleesch
+C > Hochepot
+D > Carbonade
+Anecdote: In een meer geavanceerde versie voegt u aan het einde van de kooktijd een half glas bier of halfdroge, fruitige witte wijn toe.
+
+[22 - Expert]
+Question: Welk Malmedy-suikergoed bevat twee schuimgebakjes die zijn afgesloten met slagroom ?
+A > kus *
+B > Domheid
+C > Muts
+D > maagdenpalm
+Anecdote: De Malmedy-kus zou in het midden van de 19e eeuw zijn uitgevonden door banketbakker Rodolphe Wiertz, oorspronkelijk uit Hellenthal.
+
+[23 - Expert]
+Question: Welke Belgische specialiteit bestaat uit een toast met Amerikaanse filet ?
+A > Kannibaal *
+B > Chivito
+C > Ruben
+D > Wikkel
+Anecdote: De kannibaal wordt vaak geserveerd op een bord gegarneerd met groenten of salade, vergezeld van Worcestershire-saus.
+
+[24 - Expert]
+Question: Welke aardappelpuree wordt gemengd met een of meerdere groenten ?
+A > Stoemp *
+B > Ocopa
+C > Bombine
+D > Chupe
+Anecdote: Het gaat traditioneel samen met gebakken worstjes, geroosterd spek, boerenworst of gebakken eieren.
+
+[25 - Expert]
+Question: Welke in azijn geconserveerde paling is typisch voor de regio Namen ?
+A > Escavèche *
+B > gangpad
+C > Frifri
+D > Pap
+Anecdote: Het originele recept is gebaseerd op paling maar kan ook gebruikt worden bij andere vissen zoals forel of snoek.
+
+[26 - Expert]
+Question: Welke Vlaamse stoofpot wordt gekookt met ossenstaart, gezouten spek en groenten ?
+A > Hochepot *
+B > Stoemp
+C > Tielle
+D > Frifri
+Anecdote: De hochepot was vroeger een gerecht met vlees, kastanjes en rapen gekookt in bouillon.
+
+[27 - Expert]
+Question: Welke gemarineerde haringfilet wordt om een ui of augurk gewikkeld ?
+A > Rolmoppen *
+B > Hochepot
+C > Stoemp
+D > Potjevleesch
+Anecdote: Na het openen van de doos kunnen de rollmops koud gegeten worden, zonder ze uit te rollen, of warm op brood.
+
+[28 - Expert]
+Question: Welke specialiteit wordt gemaakt van snijbiet, magere boerenkwark en boter ?
+A > Al d'jote taart *
+B > Touffaye
+C > Rombosse
+D > Chassart
+Anecdote: Begin februari van elk jaar vindt de uitreiking van kwaliteitslabels (sterren) plaats in de stad Nijvel.
+
+[29 - Expert]
+Question: In welk gerecht zitten stukjes vlees in licht geazijngelei ?
+A > Potjevleesch *
+B > Vergeoise
+C > Vogel zonder kop
+D > Kannibaal
+Anecdote: Potjevleesch wordt geserveerd met frietjes die de gelei laten smelten, of op traditionele wijze met Duinkerke appels.
+
+[30 - Expert]
+Question: Welke taart wordt pas gegeten bij de beroemde Ducasse d'Ath ?
+A > Masteilletaart *
+B > Rijsttaart
+C > Al d'jote taart
+D > Kauwgomtaart
+Anecdote: De belangrijkste ingrediënten zijn droog brood, suiker, melk, eieren, bitterkoekjes en zoete en bittere amandelen.
+
+* = Bonne réponse

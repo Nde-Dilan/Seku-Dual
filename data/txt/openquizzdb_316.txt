@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Nord-Pas-de-Calais
+** [ La parole est aux ch'timis ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: La chicorée s'est répandue dans le Nord suite à l'absence de quelle matière première ?
+A > Café *
+B > Cacao
+C > Thé
+D > Orge
+Anecdote: C'est la racine de la chicorée industrielle, tronçonnée en cossettes ou râpée, puis séchée, torréfiée et moulue, qui est utilisée.
+
+[2 - Débutant]
+Question: Quel fleuve passant à Tournai traverse également la ville de Valenciennes ?
+A > Escaut *
+B > Scarpe
+C > Yser
+D > Deûle
+Anecdote: L'Escaut est un fleuve de 355 km de long qui traverse trois pays (France, Belgique et Pays-Bas) avant de se jeter en mer du Nord.
+
+[3 - Débutant]
+Question: Quelle boisson est aux gens du Nord ce que le cidre est aux Bretons ?
+A > Bière *
+B > Armagnac
+C > Kirsch
+D > Triple sec
+Anecdote: L'essentiel de la production est assurée en Alsace, en Lorraine, dans le Nord-Pas-de-Calais, en Bretagne et en Bourgogne.
+
+[4 - Débutant]
+Question: Durant quel mois des cyclistes quittent-ils Paris pour rejoindre Roubaix ?
+A > Juin *
+B > Juillet
+C > Août
+D > Septembre
+Anecdote: Paris-Roubaix est une course cycliste créée en 1896 par Théodore Vienne après l'ouverture du nouveau vélodrome de Roubaix.
+
+[5 - Débutant]
+Question: Que savourez-vous si vous demandez une blonde dans le Nord ?
+A > Une bière *
+B > Un dessert
+C > Un digestif
+D > Un cocktail
+Anecdote: Il est souvent fait confusion entre le terme bière blonde qui désigne la couleur de la bière et les types de bières à proprement parler.
+
+[6 - Débutant]
+Question: Dans quelle ville du Nord peut-on admirer le clair de lune en passant ?
+A > Maubeuge *
+B > Cambrai
+C > Douai
+D > Béthune
+Anecdote: Taxi de métier, Pierre Perrin est connu pour « Un clair de lune à Maubeuge » (1962), chanson qui resta neuf semaines au hit-parade.
+
+[7 - Débutant]
+Question: De combien de mètres le cap Gris-Nez surplombe-t-il l'océan ?
+A > 45 mètres *
+B > 35 mètres
+C > 25 mètres
+D > 55 mètres
+Anecdote: Situé à environ 15 km au nord de Boulogne-sur-Mer, il s'agit du point du littoral français le plus proche de l'Angleterre (30,3 km).
+
+[8 - Débutant]
+Question: Quel architecte fit bâtir la citadelle de Lille et les fortifications de Dunkerque ?
+A > Vauban *
+B > Ducret
+C > Beausire
+D > Groignard
+Anecdote: Baptisée par Vauban lui-même la reine des citadelles, la citadelle de Lille est un ouvrage militaire remarquable par ses dimensions.
+
+[9 - Débutant]
+Question: Dans quelle ville du Nord l'industrie du cristal a-t-elle connu un remarquable essor ?
+A > Arques *
+B > Saint-Omer
+C > Houlle
+D > Cléty
+Anecdote: La commune d'Arques est également célèbre pour son ancien ascenseur à bateaux des Fontinettes, aujourd'hui unique en France.
+
+[10 - Débutant]
+Question: Quel sucre roux non raffiné est une spécialité belge et nordiste ?
+A > Cassonade *
+B > Wasanbon
+C > Cosumar
+D > Panela
+Anecdote: On l'utilise principalement sur des crêpes, dans du fromage blanc, du riz au lait, des pommes au four ou simplement sur du pain.
+
+[11 - Confirmé]
+Question: À Tourcoing, quel édifice de 1905 est classé à l'inventaire des monuments historiques ?
+A > Gare *
+B > Hôtel de Ville
+C > Casino
+D > Beffroi
+Anecdote: La gare de Tourcoing servit de décor pour la scène d'ouverture du film « Le Corps de mon ennemi » (1976), réalisé par Henri Verneuil.
+
+[12 - Confirmé]
+Question: En quelle année l'Eurotunnel a-t-il été ouvert à Coquelles au grand public ?
+A > 1994 *
+B > 1996
+C > 1998
+D > 2000
+Anecdote: Getlink transporte chaque année 20 millions de passagers, 1,6 million de camions et 2 milliards de tonnes de marchandises.
+
+[13 - Confirmé]
+Question: Quel parc d'attractions est installé dans la forêt de Merlimont ?
+A > Bagatelle *
+B > Aquanor
+C > Zygofolis
+D > Scénoparc
+Anecdote: Comprenant une quarantaine d'attractions, des jeux payants et des spectacles, c'est le plus ancien parc d'attractions français en activité.
+
+[14 - Confirmé]
+Question: Quel motif floral retrouve-t-on sur le blason de la ville de Lille ?
+A > Fleur de Lys *
+B > Croix
+C > Aigle
+D > Lion
+Anecdote: Présente dans le monde romain byzantin, la fleur de lys est l'une des quatre figures les plus populaires avec les croix, l'aigle et le lion.
+
+[15 - Confirmé]
+Question: Comment appelle-t-on la terrine de lapin, veau, porc et poulet de la région ?
+A > Potjevlesch *
+B > Touffaye
+C > Pudding au pain
+D > Pintxos
+Anecdote: Ce plat est né dans le Westhoek au Moyen Âge, mais certains situent plus précisément son origine à la région dunkerquoise.
+
+[16 - Confirmé]
+Question: Quelle plante vivace et semi-aquatique est abondamment cultivée dans la région ?
+A > Cresson *
+B > Roquette
+C > Cerfeuil
+D > Épinard
+Anecdote: Le cresson présente un taux record de fer et de calcium ainsi que beaucoup de vitamine C, ce qui en fait un aliment de choix.
+
+[17 - Confirmé]
+Question: Quelle fut la dernière grande ville de France à être libérée le 9 mai 1945 ?
+A > Dunkerque *
+B > Roubaix
+C > Tourcoing
+D > Calais
+Anecdote: La ville de Dunkerque a donné son nom à une des chansons du groupe Indochine, figurant dans l'album « Paradize » sorti en 2002.
+
+[18 - Confirmé]
+Question: La décoction de quelle racine a des effets bénéfiques sur les reins et l'estomac ?
+A > Chicorée *
+B > Artichaut
+C > Bardane
+D > Chardon
+Anecdote: La chicorée, sous forme de boisson combinée ou non au café, est très populaire en Belgique, ainsi que dans le Nord-Pas-de-Calais.
+
+[19 - Confirmé]
+Question: Quelle variété de poisson peut-on venir caresser dans le bassin tactile de Nausicaa ?
+A > Raies *
+B > Requins
+C > Tortues
+D > Saumons
+Anecdote: Avec plus de 600 000 visiteurs par an, il s'agit du deuxième site touristique le plus fréquenté au nord de Paris après le Parc Astérix.
+
+[20 - Confirmé]
+Question: Dans quelle ville de France se trouve l'un des deux terminaux de l'Eurotunnel ?
+A > Coquelles *
+B > Coulogne
+C > Boursin
+D > Marck
+Anecdote: Coquelles est située à proximité du port de Calais, premier port français pour le trafic de voyageurs entre la France et l'Angleterre.
+
+[21 - Expert]
+Question: Pour quel géant de 6,25 mètres la ville de Cassel est-elle désormais célèbre ?
+A > Reuze Papa *
+B > Belle Hélène
+C > Binbin
+D > T'chio Blaise
+Anecdote: Le carnaval du lundi de Pâques est l'occasion d'une grande fête où Reuze Papa et Reuze Maman rentrent au bercail.
+
+[22 - Expert]
+Question: Quel animal est représenté sur la girouette du beffroi de Bergues ?
+A > Lion *
+B > Hirondelle
+C > Coq
+D > Ours
+Anecdote: Le beffroi de Bergues a été endommagé par un incendie en 1940 et détruit par dynamitage par les troupes allemandes en 1944.
+
+[23 - Expert]
+Question: Quel biscuit proche du Spéculoos est fabriqué à Aire-sur-la-Lys ?
+A > Mastelle *
+B > Snickerdoodles
+C > Gimblette
+D > Kouign amann
+Anecdote: Ce petit gâteau sec à base d'amande en poudre, de cassonade et de fleurs d'oranger a été créé à la fin du XVIIIe siècle par Cyrille Faes.
+
+[24 - Expert]
+Question: Quel fut le premier nom de scène de Line Renaud, née à Armentières ?
+A > Jacqueline Ray *
+B > Josette Daydé
+C > Jane Chacun
+D > Jeanne Aubert
+Anecdote: La Line Renaud Road de Las vegas se trouve non loin des rues portant les noms de ses amis Frank Sinatra et Dean Martin.
+
+[25 - Expert]
+Question: Capitale mondiale de la chicorée, quelle ville propose un musée qui y est dédié ?
+A > Orchies *
+B > Douai
+C > Lécluse
+D > Bouvignies
+Anecdote: Orchies est le siège de la Société Leroux. Cette entreprise est Leader mondial pour la production et la transformation de la chicorée.
+
+[26 - Expert]
+Question: De quel genre musical Didier Lockwood, natif de Calais, est-il un spécialiste ?
+A > Jazz *
+B > Country
+C > Reggae
+D > Electro
+Anecdote: Il est le co-fondateur du Festival des Puces, un festival de jazz manouche qui se tient chaque année aux Puces de Saint-Ouen.
+
+[27 - Expert]
+Question: Quel célèbre boxeur, natif de Hénin-Beaumont, a été surnommé le « démolisseur » ?
+A > Charles Humez *
+B > Maurice Holtzer
+C > Alphonse Halimi
+D > Steve Hérélius
+Anecdote: Il a dû arrêter sa carrière après une blessure lors d'une défense de son titre de champion d'Europe à Berlin le 4 octobre 1958.
+
+[28 - Expert]
+Question: Quel ancien port du Pas-de-Calais Dante évoque-t-il dans « Divine Comédie » ?
+A > Wissant *
+B > Calais
+C > Boulogne
+D > Brest
+Anecdote: La « Commedia » est l'oeuvre de Dante la plus célèbre et l'un des plus importants témoignages de la civilisation médiévale.
+
+[29 - Expert]
+Question: Quel Roubaisien fut vainqueur du Paris-Roubaix en 1912 et 1914 ?
+A > Charles Crupelandt *
+B > Henri Pélissier
+C > Jean Alavoine
+D > Achille Souchard
+Anecdote: Mort en 1955, Charles Crupelandt était surnommé le Taureau du Nord pour son gabarit hors norme et surtout ses sprints.
+
+[30 - Expert]
+Question: Quelle est la case la plus chère dans le « Monopoly » du Nord-Pas-de-Calais ?
+A > Lille *
+B > Dunkerque
+C > Roubaix
+D > Tourcoing
+Anecdote: Le Monopoly est un jeu de société sur parcours dont le but est, à travers l'achat et la vente de propriétés, de ruiner ses adversaires.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Chicory spread in the North due to the lack of what raw material ?
+A > Coffee *
+B > Cocoa
+C > Tea
+D > Barley
+Anecdote: It is the root of industrial chicory, cut into cossettes or grated, then dried, roasted and ground, which is used.
+
+[2 - Débutant]
+Question: Which river passing through Tournai also crosses the city of Valenciennes ?
+A > Scheldt *
+B > scarf
+C > yzer
+D > Deule
+Anecdote: The Scheldt is a 355 km long river that crosses three countries (France, Belgium and the Netherlands) before flowing into the North Sea.
+
+[3 - Débutant]
+Question: What drink is to the people of the North what cider is to the Bretons ?
+A > Beer *
+B > Armagnac
+C > kirsch
+D > Triple sec
+Anecdote: Most of the production is carried out in Alsace, Lorraine, Nord-Pas-de-Calais, Brittany and Burgundy.
+
+[4 - Débutant]
+Question: During which month do cyclists leave Paris to reach Roubaix ?
+A > June *
+B > July
+C > August
+D > September
+Anecdote: Paris-Roubaix is a cycling race created in 1896 by Théodore Vienne after the opening of the new Roubaix velodrome.
+
+[5 - Débutant]
+Question: What do you savor if you ask for a blonde in the North ?
+A > A beer *
+B > A dessert
+C > A digestive
+D > A cocktail
+Anecdote: It is often confused between the term blond beer which designates the color of the beer and the types of beer strictly speaking.
+
+[6 - Débutant]
+Question: In which city in the North can you admire the moonlight while passing ?
+A > Maubeuge *
+B > Cambria
+C > duai
+D > Bethune
+Anecdote: A taxi driver, Pierre Perrin is known for « Un clair de lune à Maubeuge » (1962), a song which remained on the charts for nine weeks.
+
+[7 - Débutant]
+Question: How many meters does Cap Gris-Nez rise above the ocean ?
+A > 45 meters *
+B > 35 meters
+C > 25 meters
+D > 55 meters
+Anecdote: Located about 15 km north of Boulogne-sur-Mer, it is the closest point on the French coast to England (30.3 km).
+
+[8 - Débutant]
+Question: Which architect built the citadel of Lille and the fortifications of Dunkirk ?
+A > Vauban *
+B > ducret
+C > Beausire
+D > growler
+Anecdote: Baptized by Vauban himself the queen of citadels, the citadel of Lille is a military structure remarkable for its dimensions.
+
+[9 - Débutant]
+Question: In which city in the North has the crystal industry experienced a remarkable boom ?
+A > arches *
+B > Saint Omer
+C > houle
+D > Clety
+Anecdote: The town of Arques is also famous for its old Fontinettes boat lift, now unique in France.
+
+[10 - Débutant]
+Question: Which unrefined brown sugar is a Belgian and northern specialty ?
+A > brown sugar *
+B > wasabon
+C > cosumar
+D > panela
+Anecdote: It is mainly used on pancakes, in cottage cheese, rice pudding, baked apples or simply on bread.
+
+[11 - Confirmé]
+Question: In Tourcoing, which 1905 building is listed in the inventory of historical monuments ?
+A > Station *
+B > City Hall
+C > Casinos
+D > Belfry
+Anecdote: Tourcoing station served as the setting for the opening scene of the film « Le Corps de mon ennemi » (1976), directed by Henri Verneuil.
+
+[12 - Confirmé]
+Question: In which year was the Eurotunnel opened in Coquelles to the general public ?
+A > 1994 *
+B > 1996
+C > 1998
+D > 2000
+Anecdote: Getlink transports 20 million passengers, 1.6 million trucks and 2 billion tons of goods every year.
+
+[13 - Confirmé]
+Question: Which amusement park is located in the forest of Merlimont ?
+A > Trifle *
+B > Aquanor
+C > Zygofolis
+D > Scenoparc
+Anecdote: Comprising around forty attractions, paying games and shows, it is the oldest active amusement park in France.
+
+[14 - Confirmé]
+Question: What floral motif is found on the coat of arms of the city of Lille ?
+A > Lily flower *
+B > Cross
+C > Eagle
+D > Leo
+Anecdote: Present in the Byzantine Roman world, the fleur-de-lis is one of the four most popular figures along with the crosses, the eagle and the lion.
+
+[15 - Confirmé]
+Question: What is the local rabbit, veal, pork and chicken terrine called ?
+A > Potjevlesch *
+B > Touffaye
+C > bread pudding
+D > Pintxos
+Anecdote: This dish was born in the Westhoek in the Middle Ages, but some place its origin more precisely in the Dunkirk region.
+
+[16 - Confirmé]
+Question: What perennial, semi-aquatic plant is widely grown in the region ?
+A > Watercress *
+B > arugula
+C > Chervil
+D > Spinach
+Anecdote: Watercress has a record level of iron and calcium as well as a lot of vitamin C, which makes it a food of choice.
+
+[17 - Confirmé]
+Question: What was the last major city in France to be liberated on May 9, 1945 ?
+A > Dunkirk *
+B > Roubaix
+C > Tourcoing
+D > Calais
+Anecdote: The city of Dunkirk gave its name to one of the songs of the group Indochine, appearing in the album « Paradize » released in 2002.
+
+[18 - Confirmé]
+Question: The decoction of which root has beneficial effects on the kidneys and stomach ?
+A > Chicory *
+B > Artichoke
+C > Burdock
+D > Thistle
+Anecdote: Chicory, in the form of a drink combined or not with coffee, is very popular in Belgium, as well as in Nord-Pas-de-Calais.
+
+[19 - Confirmé]
+Question: What variety of fish can you pet in the Nausicaa touch pool ?
+A > Rays *
+B > Sharks
+C > Turtles
+D > Salmon
+Anecdote: With more than 600,000 visitors per year, it is the second busiest tourist site north of Paris after Parc Astérix.
+
+[20 - Confirmé]
+Question: In which city in France is one of the two Eurotunnel terminals located ?
+A > Cockroaches *
+B > Coulogne
+C > Boursine
+D > Mark
+Anecdote: Coquelles is located near the port of Calais, the leading French port for passenger traffic between France and England.
+
+[21 - Expert]
+Question: For which 6.25 meter giant is the city of Kassel now famous ?
+A > Reuze Papa *
+B > Beautiful Helen
+C > binbin
+D > T'chio Blaise
+Anecdote: The Easter Monday carnival is the occasion of a big party when Reuze Papa and Reuze Maman return to the fold.
+
+[22 - Expert]
+Question: What animal is represented on the weather vane of the belfry of Bergues ?
+A > Leo *
+B > Swallow
+C > Rooster
+D > Bear
+Anecdote: The Belfry of Bergues was damaged by fire in 1940 and destroyed by blasting by German troops in 1944.
+
+[23 - Expert]
+Question: Which biscuit similar to Speculoos is made in Aire-sur-la-Lys ?
+A > mastel *
+B > Snickerdoodles
+C > Gimblette
+D > Kouign amann
+Anecdote: This little dry cake made from powdered almonds, brown sugar and orange blossoms was created at the end of the 18th century by Cyrille Faes.
+
+[24 - Expert]
+Question: What was the first stage name of Line Renaud, born in Armentières ?
+A > Jacqueline Ray *
+B > Josette Dayde
+C > Jane Everyone
+D > Jean Aubert
+Anecdote: The Line Renaud Road in Las Vegas is near the streets named after his friends Frank Sinatra and Dean Martin.
+
+[25 - Expert]
+Question: World capital of chicory, which city offers a museum dedicated to it ?
+A > orchids *
+B > duai
+C > Lecluse
+D > Bouvignies
+Anecdote: Orchies is the headquarters of the Leroux Company. This company is the world leader in the production and processing of chicory.
+
+[26 - Expert]
+Question: What musical genre is Didier Lockwood, a native of Calais, a specialist in ?
+A > Jazz *
+B > Country
+C > Reggae
+D > Electro
+Anecdote: He is the co-founder of the Festival des Puces, a gypsy jazz festival held every year at the Puces de Saint-Ouen.
+
+[27 - Expert]
+Question: Which famous boxer, native of Hénin-Beaumont, was nicknamed the 
+A > Charles Humez *
+B > Maurice Holtzer
+C > Alphonse Halimi
+D > Steve Herelius
+Anecdote: He had to stop his career after an injury during a defense of his European championship title in Berlin on October 4, 1958.
+
+[28 - Expert]
+Question: Which ancient port of Pas-de-Calais does Dante evoke in « Divine Comédie » ?
+A > wissant *
+B > Calais
+C > Boulogne
+D > Brest
+Anecdote: The « Commedia » is Dante's most famous work and one of the most important testimonies of medieval civilisation.
+
+[29 - Expert]
+Question: Which Roubaisien won the Paris-Roubaix in 1912 and 1914 ?
+A > Charles Crupelandt *
+B > Henri Pelissier
+C > John Alavoine
+D > Achille Souchard
+Anecdote: Died in 1955, Charles Crupelandt was nicknamed the Bull of the North for his exceptional size and especially his sprints.
+
+[30 - Expert]
+Question: What is the most expensive space in the « Monopoly » of Nord-Pas-de-Calais ?
+A > Lille *
+B > Dunkirk
+C > Roubaix
+D > Tourcoing
+Anecdote: Monopoly is an on-course board game whose goal is, through the buying and selling of properties, to ruin opponents.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Chicorée breitete sich im Norden aus Mangel an welchem Rohstoff aus ?
+A > Kaffee *
+B > Kakao
+C > Tee
+D > Gerste
+Anecdote: Es ist die Wurzel des industriellen Chicorées, der in Schnitzel geschnitten oder gerieben, dann getrocknet, geröstet und gemahlen verwendet wird.
+
+[2 - Débutant]
+Question: Welcher Fluss, der durch Tournai fließt, durchquert auch die Stadt Valenciennes ?
+A > Schelde *
+B > Schal
+C > Yer
+D > Deule
+Anecdote: Die Schelde ist ein 355 km langer Fluss, der drei Länder (Frankreich, Belgien und die Niederlande) durchquert, bevor er in die Nordsee mündet.
+
+[3 - Débutant]
+Question: Welches Getränk ist für die Menschen im Norden, was Apfelwein für die Bretonen ?
+A > Bier *
+B > Armagnac
+C > Kirsch
+D > Dreifache Sekunde
+Anecdote: Der Großteil der Produktion findet im Elsass, in Lothringen, Nord-Pas-de-Calais, in der Bretagne und in Burgund statt.
+
+[4 - Débutant]
+Question: In welchem Monat verlassen Radfahrer Paris, um Roubaix zu erreichen ?
+A > Juni *
+B > Juli
+C > August
+D > September
+Anecdote: Paris-Roubaix ist ein Radrennen, das 1896 von Théodore Vienne nach der Eröffnung des neuen Velodroms von Roubaix ins Leben gerufen wurde.
+
+[5 - Débutant]
+Question: Was schmeckt dir, wenn du im Norden nach einer Blondine fragst ?
+A > Ein Bier *
+B > Ein Nachtisch
+C > Ein Digestif
+D > Ein Cocktail
+Anecdote: Häufig wird der Begriff Lager, der die Farbe des Bieres bezeichnet, mit den Biersorten im engeren Sinne verwechselt.
+
+[6 - Débutant]
+Question: In welcher Stadt im Norden kann man im Vorbeigehen das Mondlicht bewundern ?
+A > Maubeuge *
+B > Kambria
+C > Duai
+D > Bethune
+Anecdote: Der Taxifahrer Pierre Perrin ist bekannt für « Un clair de lune à Maubeuge » (1962), ein Lied, das neun Wochen in den Charts blieb.
+
+[7 - Débutant]
+Question: Wie viele Meter erhebt sich Cap Gris-Nez aus dem Ozean ?
+A > 45 Meter *
+B > 35 Meter
+C > 25 Meter
+D > 55 Meter
+Anecdote: Etwa 15 km nördlich von Boulogne-sur-Mer gelegen, ist es der nächstgelegene Punkt an der französischen Küste zu England (30,3 km).
+
+[8 - Débutant]
+Question: Welcher Architekt baute die Zitadelle von Lille und die Befestigungsanlagen von Dünkirchen ?
+A > Vauban *
+B > ducret
+C > Beausire
+D > Knurrer
+Anecdote: Die Zitadelle von Lille, die von Vauban selbst zur Königin der Zitadellen getauft wurde, ist eine militärische Struktur, die sich durch ihre Dimensionen auszeichnet.
+
+[9 - Débutant]
+Question: In welcher Stadt im Norden hat die Kristallindustrie einen bemerkenswerten Aufschwung erlebt ?
+A > Bögen *
+B > Heiliges Omer
+C > Loch
+D > Clety
+Anecdote: Die Stadt Arques ist auch berühmt für ihr altes Schiffshebewerk Fontinettes, das heute einzigartig in Frankreich ist.
+
+[10 - Débutant]
+Question: Welcher unraffinierte braune Zucker ist eine belgische und nordische Spezialität ?
+A > brauner Zucker *
+B > Wasabon
+C > cosumar
+D > Panela
+Anecdote: Es wird hauptsächlich auf Pfannkuchen, in Hüttenkäse, Milchreis, Bratäpfeln oder einfach auf Brot verwendet.
+
+[11 - Confirmé]
+Question: Welches Gebäude von 1905 in Tourcoing ist im Inventar der historischen Denkmäler aufgeführt ?
+A > Bahnhof *
+B > Rathaus
+C > Kasinos
+D > Glockenturm
+Anecdote: Der Bahnhof Tourcoing diente als Kulisse für die Eröffnungsszene des Films « Le Corps de mon ennemi » (1976) unter der Regie von Henri Verneuil.
+
+[12 - Confirmé]
+Question: In welchem Jahr wurde der Eurotunnel in Coquelles der Öffentlichkeit zugänglich gemacht ?
+A > 1994 *
+B > 1996
+C > 1998
+D > 2000
+Anecdote: Getlink transportiert jedes Jahr 20 Millionen Passagiere, 1,6 Millionen Lkw und 2 Milliarden Tonnen Güter.
+
+[13 - Confirmé]
+Question: Welcher Vergnügungspark befindet sich im Wald von Merlimont ?
+A > Kleinigkeit *
+B > Aquanor
+C > Zygofolis
+D > Szeneparc
+Anecdote: Mit rund vierzig Attraktionen, kostenpflichtigen Spielen und Shows ist er der älteste aktive Vergnügungspark Frankreichs.
+
+[14 - Confirmé]
+Question: Welches Blumenmotiv findet sich auf dem Wappen der Stadt Lille ?
+A > Lilienblume *
+B > Kreuz
+C > Adler
+D > Löwe
+Anecdote: In der byzantinischen römischen Welt ist die Lilie neben den Kreuzen, dem Adler und dem Löwen eine der vier beliebtesten Figuren.
+
+[15 - Confirmé]
+Question: Wie heißt die heimische Kaninchen-, Kalbs-, Schweine- und Hühnerterrine ?
+A > Potjevlesch *
+B > Touffaye
+C > Brotpudding
+D > Pintxos
+Anecdote: Dieses Gericht wurde im Mittelalter in Westhoek geboren, aber manche sehen seinen Ursprung genauer in der Region Dünkirchen.
+
+[16 - Confirmé]
+Question: Welche mehrjährige, semi-aquatische Pflanze wird in der Region weit verbreitet angebaut ?
+A > Brunnenkresse *
+B > Rucola
+C > Kerbel
+D > Spinat
+Anecdote: Brunnenkresse hat einen Rekordgehalt an Eisen und Kalzium sowie viel Vitamin C, was sie zu einem Lebensmittel der Wahl macht.
+
+[17 - Confirmé]
+Question: Was war die letzte größere Stadt in Frankreich, die am 9. Mai 1945 befreit wurde ?
+A > Dünkirchen *
+B > Roubaix
+C > Tourcoing
+D > Calais
+Anecdote: Die Stadt Dünkirchen gab einem der Lieder der Gruppe Indochine ihren Namen, der auf dem 2002 erschienenen Album « Paradize » erschien.
+
+[18 - Confirmé]
+Question: Die Abkochung welcher Wurzel hat wohltuende Wirkungen auf Nieren und Magen ?
+A > Chicorée *
+B > Artischocke
+C > Klette
+D > Distel
+Anecdote: Chicorée, als Getränk mit oder ohne Kaffee, ist in Belgien, aber auch in Nord-Pas-de-Calais sehr beliebt.
+
+[19 - Confirmé]
+Question: Welche Fischarten können Sie im Nausikaa-Streichbecken streicheln ?
+A > Strahlen *
+B > Haie
+C > Schildkröten
+D > Lachs
+Anecdote: Mit mehr als 600.000 Besuchern pro Jahr ist es nach dem Parc Astérix die zweitgrößte Touristenattraktion nördlich von Paris.
+
+[20 - Confirmé]
+Question: In welcher Stadt in Frankreich befindet sich einer der beiden Eurotunnel-Terminals ?
+A > Kakerlaken *
+B > Köln
+C > Boursine
+D > Markieren
+Anecdote: Coquelles liegt in der Nähe des Hafens von Calais, dem führenden französischen Hafen für den Passagierverkehr zwischen Frankreich und England.
+
+[21 - Expert]
+Question: Für welchen 6,25-Meter-Giganten ist die Stadt Kassel heute berühmt ?
+A > Reuze Papa *
+B > Schöne Helena
+C > Mülleimer
+D > T'chio Blaise
+Anecdote: Der Karneval am Ostermontag ist der Anlass für eine große Party, wenn Reuze Papa und Reuze Maman in die Herde zurückkehren.
+
+[22 - Expert]
+Question: Welches Tier ist auf der Wetterfahne des Glockenturms von Bergues dargestellt ?
+A > Löwe *
+B > Schlucken
+C > Hahn
+D > Bär
+Anecdote: Der Belfried von Bergues wurde 1940 durch einen Brand beschädigt und 1944 durch Sprengungen deutscher Truppen zerstört.
+
+[23 - Expert]
+Question: Welcher Spekulatius-ähnliche Keks wird in Aire-sur-la-Lys hergestellt ?
+A > Meister *
+B > Snickerdoodles
+C > Gimbel
+D > Kouign amann
+Anecdote: Dieser kleine trockene Kuchen aus gemahlenen Mandeln, braunem Zucker und Orangenblüten wurde Ende des 18. Jahrhunderts von Cyrille Faes kreiert.
+
+[24 - Expert]
+Question: Was war der erste Künstlername von Line Renaud, geboren in Armentières ?
+A > Jacqueline Strahl *
+B > Josette Dayde
+C > Jane Alle
+D > Jean Aubert
+Anecdote: Die Line Renaud Road in Las Vegas liegt in der Nähe der Straßen, die nach seinen Freunden Frank Sinatra und Dean Martin benannt sind.
+
+[25 - Expert]
+Question: Welthauptstadt der Zichorie, welche Stadt hat ihr ein Museum gewidmet ?
+A > Orchideen *
+B > Duai
+C > Lecluse
+D > Bouvignies
+Anecdote: Orchies ist der Hauptsitz der Leroux Company. Dieses Unternehmen ist weltweit führend in der Produktion und Verarbeitung von Chicorée.
+
+[26 - Expert]
+Question: Auf welches Musikgenre ist der aus Calais stammende Didier Lockwood ein Spezialist ?
+A > Jazz *
+B > Land
+C > Reggae
+D > Elektro
+Anecdote: Er ist Mitbegründer des Festival des Puces, eines Gypsy-Jazz-Festivals, das jedes Jahr im Puces de Saint-Ouen stattfindet.
+
+[27 - Expert]
+Question: Welcher berühmte Boxer, gebürtig aus Hénin-Beaumont, erhielt den Spitznamen „Zerstörer“ ?
+A > Charles Humez *
+B > Maurice Holtzer
+C > Alfons Halimi
+D > Steve Herelius
+Anecdote: Seine Karriere musste er nach einer Verletzung bei der Verteidigung seines Europameistertitels am 4.
+
+[28 - Expert]
+Question: Welchen alten Hafen von Pas-de-Calais beschwört Dante in « Divine Comédie » herauf ?
+A > Wisser *
+B > Calais
+C > Boulogne
+D > Brest
+Anecdote: Die « Commedia » ist Dantes berühmtestes Werk und eines der wichtigsten Zeugnisse mittelalterlicher Zivilisation.
+
+[29 - Expert]
+Question: Welcher Roubaisien gewann 1912 und 1914 das Paris-Roubaix ?
+A > Charles Crupelandt *
+B > Henri Pelissier
+C > John Alavone
+D > Achille Souchard
+Anecdote: Der 1955 verstorbene Charles Crupelandt wurde wegen seiner außergewöhnlichen Größe und insbesondere seiner Sprints als Stier des Nordens bezeichnet.
+
+[30 - Expert]
+Question: Was ist die teuerste Fläche im « Monopoly » von Nord-Pas-de-Calais ?
+A > Lille *
+B > Dünkirchen
+C > Roubaix
+D > Tourcoing
+Anecdote: Monopoly ist ein On-Course-Brettspiel, dessen Ziel es ist, Gegner durch den Kauf und Verkauf von Grundstücken zu ruinieren.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: La achicoria se propagó en el Norte por falta de qué materia prima ?
+A > Café *
+B > Cacao
+C > Té
+D > cebada
+Anecdote: Es la raíz de achicoria industrial, cortada en cosetas o rallada, luego secada, tostada y molida, la que se utiliza.
+
+[2 - Débutant]
+Question: ¿Qué río que pasa por Tournai también cruza la ciudad de Valenciennes ?
+A > Escalda *
+B > bufanda
+C > yzer
+D > Deule
+Anecdote: El Escalda es un río de 355 km de largo que atraviesa tres países (Francia, Bélgica y los Países Bajos) antes de desembocar en el Mar del Norte.
+
+[3 - Débutant]
+Question: ¿Qué bebida es para la gente del norte lo que es la sidra para los bretones ?
+A > Cerveza *
+B > Armañac
+C > Kirsch
+D > Triple segundo
+Anecdote: La mayor parte de la producción se lleva a cabo en Alsacia, Lorena, Nord-Pas-de-Calais, Bretaña y Borgoña.
+
+[4 - Débutant]
+Question: ¿En qué mes salen los ciclistas de París para llegar a Roubaix ?
+A > junio *
+B > julio
+C > agosto
+D > septiembre
+Anecdote: Paris-Roubaix es una carrera ciclista creada en 1896 por Théodore Vienne tras la inauguración del nuevo velódromo de Roubaix.
+
+[5 - Débutant]
+Question: ¿Qué saboreas si pides una rubia en el Norte ?
+A > Una cerveza *
+B > Un postre
+C > Un digestivo
+D > Un coctel
+Anecdote: A menudo se confunde entre el término lager, que designa el color de la cerveza, y los tipos de cerveza en sentido estricto.
+
+[6 - Débutant]
+Question: ¿En qué ciudad del norte puedes admirar la luz de la luna al pasar ?
+A > Maubeuge *
+B > Cambria
+C > duai
+D > Bethune
+Anecdote: Pierre Perrin, taxista, es conocido por « Un clair de lune à Maubeuge » (1962), una canción que permaneció en las listas durante nueve semanas.
+
+[7 - Débutant]
+Question: ¿Cuántos metros se eleva Cap Gris-Nez sobre el océano ?
+A > 45 metros *
+B > 35 metros
+C > 25 metros
+D > 55 metros
+Anecdote: Situado a unos 15 km al norte de Boulogne-sur-Mer, es el punto de la costa francesa más cercano a Inglaterra (30,3 km).
+
+[8 - Débutant]
+Question: ¿Qué arquitecto construyó la ciudadela de Lille y las fortificaciones de Dunkerque ?
+A > Vauban *
+B > duceto
+C > Beausire
+D > gruñidor
+Anecdote: Bautizada por el mismo Vauban como la reina de las ciudadelas, la ciudadela de Lille es una estructura militar notable por sus dimensiones.
+
+[9 - Débutant]
+Question: ¿En qué ciudad del Norte ha experimentado un auge notable la industria del cristal ?
+A > arcos *
+B > San Omer
+C > hora
+D > Clety
+Anecdote: La ciudad de Arques también es famosa por su antiguo ascensor de barcos Fontinettes, ahora único en Francia.
+
+[10 - Débutant]
+Question: ¿Qué azúcar moreno sin refinar es una especialidad belga y del norte ?
+A > azúcar moreno *
+B > Wasabón
+C > cosumar
+D > panela
+Anecdote: Se utiliza principalmente en tortitas, requesón, arroz con leche, manzanas al horno o simplemente en pan.
+
+[11 - Confirmé]
+Question: En Tourcoing, ¿qué edificio de 1905 figura en el inventario de monumentos históricos ?
+A > Estación *
+B > Ayuntamiento
+C > Casinos
+D > Campanario
+Anecdote: La estación de Tourcoing sirvió de escenario para la escena inicial de la película « Le Corps de mon ennemi » (1976), dirigida por Henri Verneuil.
+
+[12 - Confirmé]
+Question: ¿En qué año se abrió al público el Eurotúnel de Coquelles ?
+A > 1994 *
+B > 1996
+C > 1998
+D > 2000
+Anecdote: Getlink transporta 20 millones de pasajeros, 1,6 millones de camiones y 2 mil millones de toneladas de mercancías cada año.
+
+[13 - Confirmé]
+Question: ¿Qué parque de atracciones se encuentra en el bosque de Merlimont ?
+A > Bagatela *
+B > Aquanor
+C > Zygofolis
+D > Scenoparc
+Anecdote: Con una cuarentena de atracciones, juegos y espectáculos de pago, es el parque de atracciones activo más antiguo de Francia.
+
+[14 - Confirmé]
+Question: ¿Qué motivo floral se encuentra en el escudo de armas de la ciudad de Lille ?
+A > flor de lirio *
+B > Cruz
+C > Águila
+D > León
+Anecdote: Presente en el mundo romano bizantino, la flor de lis es una de las cuatro figuras más populares junto con las cruces, el águila y el león.
+
+[15 - Confirmé]
+Question: ¿Cómo se llama la terrina local de conejo, ternera, cerdo y pollo ?
+A > Potjevlesch *
+B > Touffaye
+C > budín de pan
+D > pintxos
+Anecdote: Este plato nació en Westhoek en la Edad Media, pero algunos sitúan su origen más precisamente en la región de Dunkerque.
+
+[16 - Confirmé]
+Question: ¿Qué planta semiacuática perenne se cultiva ampliamente en la región ?
+A > berro *
+B > rúcula
+C > perifollo
+D > Espinacas
+Anecdote: El berro tiene un nivel récord de hierro y calcio, así como mucha vitamina C, lo que lo convierte en un alimento de elección.
+
+[17 - Confirmé]
+Question: ¿Cuál fue la última gran ciudad de Francia en ser liberada el 9 de mayo de 1945 ?
+A > Dunkerque *
+B > Roubaix
+C > Turismo
+D > Calais
+Anecdote: La ciudad de Dunkerque dio nombre a una de las canciones del grupo Indochine, apareciendo en el álbum « Paradize » lanzado en 2002.
+
+[18 - Confirmé]
+Question: ¿La decocción de qué raíz tiene efectos beneficiosos sobre los riñones y el estómago ?
+A > Achicoria *
+B > Alcachofa
+C > Bardana
+D > Cardo
+Anecdote: La achicoria, en forma de bebida combinada o no con café, es muy popular en Bélgica, así como en Nord-Pas-de-Calais.
+
+[19 - Confirmé]
+Question: ¿Qué variedad de peces puedes acariciar en la piscina Nausicaa touch ?
+A > Rayos *
+B > Tiburones
+C > Tortugas
+D > salmón
+Anecdote: Con más de 600.000 visitantes al año, es el segundo sitio turístico más concurrido al norte de París después de Parc Astérix.
+
+[20 - Confirmé]
+Question: ¿En qué ciudad de Francia se encuentra una de las dos terminales de Eurotunnel ?
+A > cucarachas *
+B > colonia
+C > Boursine
+D > marca
+Anecdote: Coquelles se encuentra cerca del puerto de Calais, el puerto francés líder en tráfico de pasajeros entre Francia e Inglaterra.
+
+[21 - Expert]
+Question: ¿Por qué gigante de 6,25 metros es ahora famosa la ciudad de Kassel ?
+A > Papá Reuze *
+B > Hermosa Helena
+C > papelera
+D > T'chio Blaise
+Anecdote: El carnaval del Lunes de Pascua es la ocasión de una gran fiesta cuando Reuze Papa y Reuze Maman regresan al redil.
+
+[22 - Expert]
+Question: ¿Qué animal está representado en la veleta del campanario de Bergues ?
+A > León *
+B > Golondrina
+C > gallo
+D > Oso
+Anecdote: El campanario de Bergues fue dañado por un incendio en 1940 y destruido por una voladura de las tropas alemanas en 1944.
+
+[23 - Expert]
+Question: ¿Qué galleta similar a Speculoos se hace en Aire-sur-la-Lys ?
+A > mastel *
+B > Snickerdoodles
+C > gimblette
+D > Kouign amann
+Anecdote: Este pequeño pastel seco elaborado con almendras en polvo, azúcar moreno y azahar fue creado a finales del siglo XVIII por Cyrille Faes.
+
+[24 - Expert]
+Question: ¿Cuál fue el primer nombre artístico de Line Renaud, nacida en Armentières ?
+A > Rayo Jacqueline *
+B > Josette Dayde
+C > Jane Todos
+D > Juan Aubert
+Anecdote: The Line Renaud Road en Las Vegas está cerca de las calles que llevan el nombre de sus amigos Frank Sinatra y Dean Martin.
+
+[25 - Expert]
+Question: Capital mundial de la achicoria, ¿qué ciudad ofrece un museo dedicado a ella ?
+A > orquideas *
+B > duai
+C > Leclusa
+D > Bouvignies
+Anecdote: Orchies es la sede de la Compañía Leroux. Esta empresa es líder mundial en la producción y procesamiento de achicoria.
+
+[26 - Expert]
+Question: ¿En qué género musical es especialista Didier Lockwood, natural de Calais ?
+A > Jazz *
+B > País
+C > reggae
+D > electro
+Anecdote: Es cofundador del Festival des Puces, un festival de jazz gitano que se celebra todos los años en el Puces de Saint-Ouen.
+
+[27 - Expert]
+Question: ¿Qué famoso boxeador, nativo de Hénin-Beaumont, fue apodado el 
+A > Carlos Húmez *
+B > Mauricio Holtzer
+C > Alfonso Halimi
+D > Steve Herelio
+Anecdote: Tuvo que detener su carrera tras una lesión durante la defensa de su título de campeón de Europa en Berlín el 4 de octubre de 1958.
+
+[28 - Expert]
+Question: ¿Qué antiguo puerto de Paso de Calais evoca Dante en la « Divine Comédie » ?
+A > Wissant *
+B > Calais
+C > Bolonia
+D > Brest
+Anecdote: La « Commedia » es la obra más famosa de Dante y uno de los testimonios más importantes de la civilización medieval.
+
+[29 - Expert]
+Question: ¿Qué Roubaisien ganó la París-Roubaix en 1912 y 1914 ?
+A > Carlos Crupelandt *
+B > Enrique Pelissier
+C > Juan Alavoine
+D > Achille Souchard
+Anecdote: Fallecido en 1955, Charles Crupelandt fue apodado el Toro del Norte por su excepcional tamaño y sobre todo por sus sprints.
+
+[30 - Expert]
+Question: ¿Cuál es el espacio más caro del « Monopoly » de Nord-Pas-de-Calais ?
+A > Lila *
+B > Dunkerque
+C > Roubaix
+D > Turismo
+Anecdote: Monopoly es un juego de mesa en curso cuyo objetivo es, a través de la compra y venta de propiedades, arruinar a los oponentes.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: La cicoria si è diffusa al Nord per mancanza di quale materia prima ?
+A > Caffè *
+B > cacao
+C > Tè
+D > Orzo
+Anecdote: E' la radice della cicoria industriale, tagliata a fettine o grattugiata, poi essiccata, tostata e macinata, che viene utilizzata.
+
+[2 - Débutant]
+Question: Quale fiume, passando per Tournai, attraversa anche la città di Valenciennes ?
+A > Schelda *
+B > sciarpa
+C > yzer
+D > Delè
+Anecdote: La Schelda è un fiume lungo 355 km che attraversa tre paesi (Francia, Belgio e Paesi Bassi) prima di sfociare nel Mare del Nord.
+
+[3 - Débutant]
+Question: Che bevanda è per la gente del nord che cosa è il sidro per i bretoni ?
+A > Birra *
+B > Armagnac
+C > Kirsch
+D > Triplo secondo
+Anecdote: La maggior parte della produzione viene svolta in Alsazia, Lorena, Nord-Passo di Calais, Bretagna e Borgogna.
+
+[4 - Débutant]
+Question: In quale mese i ciclisti lasciano Parigi per raggiungere Roubaix ?
+A > giugno *
+B > luglio
+C > agosto
+D > settembre
+Anecdote: La Parigi-Roubaix è una corsa ciclistica creata nel 1896 da Théodore Vienne dopo l'apertura del nuovo velodromo di Roubaix.
+
+[5 - Débutant]
+Question: Cosa assapori se chiedi una bionda al nord ?
+A > Una birra *
+B > Un dolce
+C > Un digestivo
+D > Un cocktail
+Anecdote: Viene spesso confuso tra il termine lager, che designa il colore della birra, e le tipologie di birra in senso stretto.
+
+[6 - Débutant]
+Question: In quale città del nord puoi ammirare il chiaro di luna di passaggio ?
+A > Maubeuge *
+B > Cambria
+C > duai
+D > Bethune
+Anecdote: Un tassista, Pierre Perrin è noto per « Un clair de lune à Maubeuge » (1962), una canzone che è rimasta in classifica per nove settimane.
+
+[7 - Débutant]
+Question: Quanti metri si erge Cap Gris-Nez al di sopra dell'oceano ?
+A > 45 metri *
+B > 35 metri
+C > 25 metri
+D > 55 metri
+Anecdote: Situato a circa 15 km a nord di Boulogne-sur-Mer, è il punto più vicino della costa francese all'Inghilterra (30,3 km).
+
+[8 - Débutant]
+Question: Quale architetto costruì la cittadella di Lille e le fortificazioni di Dunkerque ?
+A > Vauban *
+B > ducreto
+C > Beausire
+D > ringhiatore
+Anecdote: Battezzata dallo stesso Vauban regina delle cittadelle, la cittadella di Lille è una struttura militare notevole per le sue dimensioni.
+
+[9 - Débutant]
+Question: In quale città del nord l'industria del cristallo ha conosciuto un notevole boom ?
+A > archi *
+B > Sant'Omer
+C > buca
+D > Clety
+Anecdote: La città di Arques è anche famosa per il suo vecchio impianto di risalita delle Fontinettes, oggi unico in Francia.
+
+[10 - Débutant]
+Question: Quale zucchero di canna grezzo è una specialità belga e settentrionale ?
+A > zucchero di canna *
+B > Wasabon
+C > cosumare
+D > pannello
+Anecdote: Viene utilizzato principalmente sulle frittelle, nella ricotta, nel budino di riso, nelle mele al forno o semplicemente sul pane.
+
+[11 - Confirmé]
+Question: A Tourcoing, quale edificio del 1905 è elencato nell'inventario dei monumenti storici ?
+A > stazione *
+B > Municipio
+C > Casinò
+D > Campanile
+Anecdote: La stazione di Tourcoing è stata l'ambientazione per la scena di apertura del film « Le Corps de mon ennemi » (1976), diretto da Henri Verneuil.
+
+[12 - Confirmé]
+Question: In quale anno è stato aperto al pubblico l'Eurotunnel di Coquelles ?
+A > 1994 *
+B > 1996
+C > 1998
+D > 2000
+Anecdote: Getlink trasporta 20 milioni di passeggeri, 1,6 milioni di camion e 2 miliardi di tonnellate di merci ogni anno.
+
+[13 - Confirmé]
+Question: Quale parco divertimenti si trova nella foresta di Merlimont ?
+A > sciocchezza *
+B > Acquanor
+C > Zigofolis
+D > Scenoparco
+Anecdote: Composto da una quarantina di attrazioni, giochi e spettacoli a pagamento, è il più antico parco divertimenti attivo in Francia.
+
+[14 - Confirmé]
+Question: Quale motivo floreale si trova sullo stemma della città di Lille ?
+A > Fiore di giglio *
+B > Croce
+C > Aquila
+D > Leone
+Anecdote: Presente nel mondo romano bizantino, il giglio è una delle quattro figure più popolari insieme alle croci, all'aquila e al leone.
+
+[15 - Confirmé]
+Question: Come si chiama la terrina locale di coniglio, vitello, maiale e pollo ?
+A > Potjevlesch *
+B > Touffay
+C > budino di pane
+D > Pintxos
+Anecdote: Questo piatto è nato nel Westhoek nel Medioevo, ma alcuni ne collocano l'origine più precisamente nella regione di Dunkerque.
+
+[16 - Confirmé]
+Question: Quale pianta perenne semiacquatica è ampiamente coltivata nella regione ?
+A > crescione *
+B > rucola
+C > Cerfoglio
+D > Spinaci
+Anecdote: Il crescione ha un livello record di ferro e calcio, oltre a molta vitamina C, il che lo rende un alimento preferito.
+
+[17 - Confirmé]
+Question: Qual è stata l'ultima grande città francese ad essere liberata il 9 maggio 1945 ?
+A > Dunkerque *
+B > Roubaix
+C > Tourcoing
+D > Calais
+Anecdote: La città di Dunkerque ha dato il nome a una delle canzoni del gruppo Indochine, che appare nell'album « Paradize » pubblicato nel 2002.
+
+[18 - Confirmé]
+Question: Il decotto di quale radice ha effetti benefici sui reni e sullo stomaco ?
+A > cicoria *
+B > Carciofo
+C > Bardana
+D > cardo
+Anecdote: La cicoria, sotto forma di bevanda abbinata o meno al caffè, è molto popolare in Belgio, così come nel Nord-Pas-de-Calais.
+
+[19 - Confirmé]
+Question: Che varietà di pesci puoi accarezzare nella piscina tattile Nausicaa ?
+A > Raggi *
+B > squali
+C > tartarughe
+D > salmone
+Anecdote: Con oltre 600.000 visitatori all'anno, è il secondo sito turistico più trafficato a nord di Parigi dopo il Parc Astérix.
+
+[20 - Confirmé]
+Question: In quale città della Francia si trova uno dei due terminal dell'Eurotunnel ?
+A > scarafaggi *
+B > Coulogne
+C > Borsina
+D > Marco
+Anecdote: Coquelles si trova vicino al porto di Calais, il principale porto francese per il traffico passeggeri tra Francia e Inghilterra.
+
+[21 - Expert]
+Question: Per quale gigante di 6,25 metri è ormai famosa la città di Kassel ?
+A > Reuze Papà *
+B > Bella Elena
+C > cestino
+D > T'chio Blaise
+Anecdote: Il carnevale del lunedì di Pasqua è l'occasione di una grande festa quando Reuze Papa e Reuze Maman tornano all'ovile.
+
+[22 - Expert]
+Question: Quale animale è rappresentato sulla banderuola del campanile di Bergues ?
+A > Leone *
+B > rondine
+C > Gallo
+D > Orso
+Anecdote: Il Campanile di Bergues fu danneggiato da un incendio nel 1940 e distrutto da un'esplosione dalle truppe tedesche nel 1944.
+
+[23 - Expert]
+Question: Quale biscotto simile a Speculoos viene prodotto ad Aire-sur-la-Lys ?
+A > mastello *
+B > Snickerdoodles
+C > Gimblette
+D > Kouign amann
+Anecdote: Questa piccola torta secca a base di polvere di mandorle, zucchero di canna e fiori d'arancio è stata creata alla fine del 18° secolo da Cyrille Faes.
+
+[24 - Expert]
+Question: Qual è stato il primo nome d'arte di Line Renaud, nata ad Armentières ?
+A > Jacqueline Ray *
+B > Josette Dayde
+C > Jane Tutti
+D > Jean Aubert
+Anecdote: La Line Renaud Road a Las Vegas si trova vicino alle strade intitolate ai suoi amici Frank Sinatra e Dean Martin.
+
+[25 - Expert]
+Question: Capitale mondiale della cicoria, quale città offre un museo ad essa dedicato ?
+A > orchidee *
+B > duai
+C > Lecluse
+D > Bouvignies
+Anecdote: Orchies è la sede della Leroux Company. Questa azienda è leader mondiale nella produzione e lavorazione della cicoria.
+
+[26 - Expert]
+Question: Di che genere musicale è Didier Lockwood, originario di Calais, specialista ?
+A > Jazz *
+B > Paese
+C > Reggae
+D > Elettro
+Anecdote: È co-fondatore del Festival des Puces, un festival jazz gitano che si tiene ogni anno al Puces de Saint-Ouen.
+
+[27 - Expert]
+Question: Quale famoso pugile, originario di Hénin-Beaumont, era soprannominato il 
+A > Carlo Humez *
+B > Maurice Holtzer
+C > Alfonso Halimi
+D > Steve Herelius
+Anecdote: Ha dovuto interrompere la sua carriera dopo un infortunio durante la difesa del suo titolo di campionato europeo a Berlino il 4 ottobre 1958.
+
+[28 - Expert]
+Question: Quale antico porto di Pas-de-Calais evoca Dante nella « Divine Comédie » ?
+A > saggio *
+B > Calais
+C > Boulogne
+D > Brest
+Anecdote: La « Commedia » è l'opera più famosa di Dante e una delle più importanti testimonianze della civiltà medievale.
+
+[29 - Expert]
+Question: Quale Roubaisien vinse la Parigi-Roubaix nel 1912 e nel 1914 ?
+A > Charles Crupelandt *
+B > Henri Pelissier
+C > Giovanni Alavoine
+D > Achille Souchard
+Anecdote: Morto nel 1955, Charles Crupelandt fu soprannominato il Toro del Nord per le sue eccezionali dimensioni e soprattutto per i suoi sprint.
+
+[30 - Expert]
+Question: Qual è lo spazio più costoso del « Monopoly » del Nord-Passo di Calais ?
+A > Lilla *
+B > Dunkerque
+C > Roubaix
+D > Tourcoing
+Anecdote: Il monopolio è un gioco da tavolo in corso il cui obiettivo è, attraverso l'acquisto e la vendita di proprietà, rovinare gli avversari.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Witlof verspreidde zich in het noorden door gebrek aan welke grondstof ?
+A > Koffie *
+B > Cacao
+C > Thee
+D > Gerst
+Anecdote: Het is de wortel van industrieel cichorei, in cossettes gesneden of geraspt, vervolgens gedroogd, geroosterd en gemalen, die wordt gebruikt.
+
+[2 - Débutant]
+Question: Welke rivier die door Doornik stroomt, doorkruist ook de stad Valenciennes ?
+A > Schelde *
+B > sjaal
+C > yzer
+D > Deule
+Anecdote: De Schelde is een 355 km lange rivier die drie landen (Frankrijk, België en Nederland) doorkruist alvorens uit te monden in de Noordzee.
+
+[3 - Débutant]
+Question: Welke drank is voor de mensen in het noorden wat cider is voor de Bretons ?
+A > Bier *
+B > Armagnac
+C > kirsch
+D > Drie seconden
+Anecdote: Het grootste deel van de productie vindt plaats in de Elzas, Lotharingen, Nord-Pas-de-Calais, Bretagne en Bourgondië.
+
+[4 - Débutant]
+Question: In welke maand verlaten fietsers Parijs om Roubaix te bereiken ?
+A > juni *
+B > juli
+C > augustus
+D > september
+Anecdote: Paris-Roubaix is een wielerwedstrijd die in 1896 werd opgericht door Théodore Vienne na de opening van de nieuwe wielerbaan van Roubaix.
+
+[5 - Débutant]
+Question: Waar geniet je van als je om een blondine in het noorden vraagt ?
+A > Een biertje *
+B > Een toetje
+C > Een spijsvertering
+D > Een cocktail
+Anecdote: Het wordt vaak verward tussen de term pils, die de kleur van het bier aangeeft, en de soorten bier strikt genomen.
+
+[6 - Débutant]
+Question: In welke stad in het noorden kun je het maanlicht bewonderen tijdens het passeren ?
+A > Maubeuge *
+B > Cambria
+C > duai
+D > Bethune
+Anecdote: Pierre Perrin, een taxichauffeur, staat bekend om « Un clair de lune à Maubeuge » (1962), een nummer dat negen weken in de hitlijsten stond.
+
+[7 - Débutant]
+Question: Hoeveel meter steekt Cap Gris-Nez boven de oceaan uit ?
+A > 45 meter *
+B > 35 meter
+C > 25 meter
+D > 55 meter
+Anecdote: Het ligt ongeveer 15 km ten noorden van Boulogne-sur-Mer en is het dichtstbijzijnde punt aan de Franse kust naar Engeland (30,3 km).
+
+[8 - Débutant]
+Question: Welke architect bouwde de citadel van Lille en de vestingwerken van Duinkerke ?
+A > Vauban *
+B > ducret
+C > Beausire
+D > grommer
+Anecdote: De citadel van Lille, gedoopt door Vauban zelf, de koningin van de citadellen, is een militair bouwwerk dat opmerkelijk is vanwege zijn afmetingen.
+
+[9 - Débutant]
+Question: In welke stad in het noorden heeft de kristalindustrie een opmerkelijke bloei doorgemaakt ?
+A > bogen *
+B > Sint Omer
+C > huis
+D > Clety
+Anecdote: De stad Arques is ook beroemd om zijn oude Fontinettes-bootlift, nu uniek in Frankrijk.
+
+[10 - Débutant]
+Question: Welke ongeraffineerde bruine suiker is een Belgische en noordelijke specialiteit ?
+A > bruine suiker *
+B > Wasabon
+C > cosumar
+D > panela
+Anecdote: Het wordt voornamelijk gebruikt op pannenkoeken, in kwark, rijstpudding, gebakken appels of gewoon op brood.
+
+[11 - Confirmé]
+Question: Welk gebouw uit 1905 staat in Tourcoing op de inventaris van historische monumenten ?
+A > Station *
+B > Stadhuis
+C > Casino's
+D > Belfort
+Anecdote: Station Tourcoing diende als decor voor de openingsscène van de film « Le Corps de mon ennemi » (1976), geregisseerd door Henri Verneuil.
+
+[12 - Confirmé]
+Question: In welk jaar werd de Eurotunnel in Coquelles voor het grote publiek geopend ?
+A > 1994 *
+B > 1996
+C > 1998
+D > 2000
+Anecdote: Getlink vervoert jaarlijks 20 miljoen passagiers, 1,6 miljoen vrachtwagens en 2 miljard ton goederen.
+
+[13 - Confirmé]
+Question: Welk pretpark ligt in het bos van Merlimont ?
+A > Kleinigheid *
+B > Aquanor
+C > Zygofolis
+D > Scenoparc
+Anecdote: Met een veertigtal attracties, betalende spelletjes en shows is het het oudste actieve pretpark van Frankrijk.
+
+[14 - Confirmé]
+Question: Welk bloemmotief staat op het wapen van de stad Lille ?
+A > Lelie Bloem *
+B > Kruis
+C > Adelaar
+D > Leeuw
+Anecdote: Aanwezig in de Byzantijnse Romeinse wereld, is de fleur-de-lis een van de vier meest populaire figuren, samen met de kruisen, de adelaar en de leeuw.
+
+[15 - Confirmé]
+Question: Hoe heet de lokale konijnen-, kalfs-, varkens- en kippenterrine ?
+A > Potjevlesch *
+B > Touffaye
+C > broodpudding
+D > Pintxos
+Anecdote: Dit gerecht werd in de middeleeuwen in de Westhoek geboren, maar sommigen vinden zijn oorsprong meer bepaald in de regio van Duinkerken.
+
+[16 - Confirmé]
+Question: Welke meerjarige, semi-aquatische plant wordt op grote schaal in de regio gekweekt ?
+A > Waterkers *
+B > rucola
+C > Kervel
+D > Spinazie
+Anecdote: Waterkers heeft een recordgehalte aan ijzer en calcium, evenals veel vitamine C, waardoor het een voedsel bij uitstek is.
+
+[17 - Confirmé]
+Question: Wat was de laatste grote stad in Frankrijk die op 9 mei 1945 werd bevrijd ?
+A > Duinkerken *
+B > Roubaix
+C > Tourcoing
+D > Calais
+Anecdote: De stad Duinkerken gaf zijn naam aan een van de nummers van de groep Indochine, die verscheen op het album « Paradize » dat in 2002 werd uitgebracht.
+
+[18 - Confirmé]
+Question: Het afkooksel van welke wortel heeft gunstige effecten op de nieren en maag ?
+A > Witlof *
+B > Artisjok
+C > Klis
+D > Distel
+Anecdote: Witlof, in de vorm van een drankje, al dan niet gecombineerd met koffie, is erg populair in België, maar ook in Nord-Pas-de-Calais.
+
+[19 - Confirmé]
+Question: Welke soorten vissen kun je aaien in de Nausicaa touch pool ?
+A > Stralen *
+B > Haaien
+C > Schildpadden
+D > Zalm
+Anecdote: Met meer dan 600.000 bezoekers per jaar is het na Parc Astérix de drukste toeristische trekpleister ten noorden van Parijs.
+
+[20 - Confirmé]
+Question: In welke stad in Frankrijk bevindt zich een van de twee Eurotunnel-terminals ?
+A > Kakkerlakken *
+B > Coulogne
+C > Boursine
+D > Markeer
+Anecdote: Coquelles ligt vlakbij de haven van Calais, de belangrijkste Franse haven voor passagiersvervoer tussen Frankrijk en Engeland.
+
+[21 - Expert]
+Question: Om welke reus van 6,25 meter is de stad Kassel nu beroemd ?
+A > Reuze Papa *
+B > Mooie Helena
+C > binbin
+D > T'chio Blaise
+Anecdote: Het carnaval van Paasmaandag is de gelegenheid van een groot feest wanneer Reuze Papa en Reuze Maman terugkeren naar de kudde.
+
+[22 - Expert]
+Question: Welk dier staat afgebeeld op de windwijzer van het belfort van Bergues ?
+A > Leeuw *
+B > slikken
+C > Haan
+D > Beer
+Anecdote: Het Belfort van Bergues werd in 1940 door brand beschadigd en in 1944 verwoest door explosies door Duitse troepen.
+
+[23 - Expert]
+Question: Welk koekje vergelijkbaar met Speculoos wordt gemaakt in Aire-sur-la-Lys ?
+A > mastel *
+B > Snickerdoodles
+C > Gimblette
+D > Kouign amann
+Anecdote: Deze kleine droge cake gemaakt van amandelpoeder, bruine suiker en oranjebloesem werd aan het einde van de 18e eeuw gemaakt door Cyrille Faes.
+
+[24 - Expert]
+Question: Wat was de eerste artiestennaam van Line Renaud, geboren in Armentières ?
+A > Jacqueline Ray *
+B > Josette Dayde
+C > Jane Iedereen
+D > Jean Aubert
+Anecdote: The Line Renaud Road in Las Vegas ligt in de buurt van de straten die zijn vernoemd naar zijn vrienden Frank Sinatra en Dean Martin.
+
+[25 - Expert]
+Question: Wereldhoofdstad van cichorei, in welke stad is een museum gewijd ?
+A > orchideeën *
+B > duai
+C > Lecluse
+D > Bouvignies
+Anecdote: Orchies is het hoofdkantoor van de Leroux Company. Dit bedrijf is wereldleider in de productie en verwerking van witlof.
+
+[26 - Expert]
+Question: In welk muziekgenre is Didier Lockwood, geboren in Calais, een specialist ?
+A > Jazz *
+B > Land
+C > Reggae
+D > Elektro
+Anecdote: Hij is mede-oprichter van het Festival des Puces, een zigeunerjazzfestival dat elk jaar in de Puces de Saint-Ouen wordt gehouden.
+
+[27 - Expert]
+Question: Welke beroemde bokser, afkomstig uit Hénin-Beaumont, kreeg de bijnaam 
+A > Charles Humez *
+B > Maurice Holtzer
+C > Alphonse Halimi
+D > Steve Herelius
+Anecdote: Hij moest zijn loopbaan stopzetten na een blessure tijdens een verdediging van zijn Europese kampioenstitel in Berlijn op 4 oktober 1958.
+
+[28 - Expert]
+Question: Welke oude havenstad van Pas-de-Calais roept Dante op in « Divine Comédie » ?
+A > wissant *
+B > Calais
+C > Boulogne
+D > Brest
+Anecdote: De « Commedia » is Dantes beroemdste werk en een van de belangrijkste getuigenissen van de middeleeuwse beschaving.
+
+[29 - Expert]
+Question: Welke Roubaisien won de Parijs-Roubaix in 1912 en 1914 ?
+A > Charles Crupelandt *
+B > Henri Pelissier
+C > John Alavoine
+D > Achille Souchard
+Anecdote: Charles Crupelandt stierf in 1955 en kreeg de bijnaam de Stier van het Noorden vanwege zijn uitzonderlijke grootte en vooral zijn sprints.
+
+[30 - Expert]
+Question: Wat is de duurste ruimte in het « Monopoly » van Nord-Pas-de-Calais ?
+A > Rijsel *
+B > Duinkerken
+C > Roubaix
+D > Tourcoing
+Anecdote: Monopoly is een bordspel op de baan waarvan het doel is, door het kopen en verkopen van eigendommen, tegenstanders te ruïneren.
+
+* = Bonne réponse

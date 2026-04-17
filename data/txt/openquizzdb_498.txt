@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Twitch francophone
+** [ Streaming vidéo en direct ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Jaubert
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Avant de streamer sur Twitch, quel domaine vulgarisait Angle Droit sur Youtube ?
+A > Juridique *
+B > Chimie
+C > Politique
+D > Mathématiques
+Anecdote: Née le 19 décembre 1993 à Clermont-Ferrand, Florence est titulaire d'un BAC +5 avec un Master en Droit du Travail.
+
+[2 - Débutant]
+Question: Quelle est la principale passion de LittleBigWhale sur Twitch ?
+A > Chant *
+B > Bijouterie
+C > Moto
+D > Maquettes
+Anecdote: La jeune streameuse, prénommée Marianne, possède plusieurs surnoms tels que LittleBigWhale ou encore Trivia.
+
+[3 - Débutant]
+Question: À quel festival de jeux vidéo DamDam a-t-elle contribuée à la création en 2005 ?
+A > Stunfest *
+B > Paris Games Week
+C > Festival JV
+D > Bordeaux Geek Fest
+Anecdote: Engagée dans le milieu événementiel et associatif, originaire de Rennes, DamDam fera partie de la création du Stunfest en 2005.
+
+[4 - Débutant]
+Question: Qui a co-animé une émission avec Pierre Lapin sur la chaîne Twitch d'Arte ?
+A > Horty *
+B > LittleBigWhale
+C > PV Nova
+D > MisterMV
+Anecdote: Hortense est une streameuse gaming sur Twitch proposant du multigaming et un univers 3D rempli de très nombreux effets visuels.
+
+[5 - Débutant]
+Question: Sur Twitch, quelle est la principale passion de LadySundae ?
+A > Cosplay *
+B > Astrologie
+C > Terrariums
+D > Bonsaïs
+Anecdote: Grâce à Maxildan, qui la contacte via Twitter, elle fera sa première émission sur la Web TV Lestream lors d'un récap le 5 juillet 2020.
+
+[6 - Débutant]
+Question: Qui a créé le marathon caritatif connu sous le titre de Zevent ?
+A > Zerator *
+B > Zankioh
+C > Zouloux
+D > Zwave
+Anecdote: En 2021, Le Zevent d'Adrien Nougaret est parvenu à lever plus de dix millions d'Euros pour l'association « Action contre la Faim ».
+
+[7 - Débutant]
+Question: Quel est le nom de l'émission hebdomadaire de divertissement diffusée par Domingo ?
+A > « Popcorn » *
+B > « Couch et Soda »
+C > « Le Prime Time »
+D > « Showtime »
+Anecdote: Fin 2017, Pierre-Alexis Bizot avait sa propre libre antenne sur NRJ, accompagné des streamers Zankioh, Doigby et Aayley.
+
+[8 - Débutant]
+Question: Quel est le surnom de Corentin Houssein, connu sous le pseudo de Gotaga ?
+A > The French Monster *
+B > Virtual Assassin
+C > Phenom
+D > Da Pixel Prodigy
+Anecdote: Gotaga a connu une forte popularité avec son niveau monstrueux en devenant le joueur français le plus titré sur « Call of Duty » (console).
+
+[9 - Débutant]
+Question: Quel est le nom de la WebTV créée par Squeezie et Cyprien en 2017 ?
+A > « LeStream » *
+B > « LaGamingZone »
+C > « GamerCentralTV »
+D > « StreamGaming »
+Anecdote: Au fil du temps, Squeezie s'est diversifié avec du divertissement et des clips, devenant le premier youtubeur français devant Cyprien.
+
+[10 - Débutant]
+Question: Quel est le surnom de Xavier Dang aka MisterMV, le doyen du stream ?
+A > Vieux monsieur *
+B > Barbe blanche
+C > Croulant
+D > Papy
+Anecdote: Pour certains, ce n'est qu'un étrange quadragénaire dans le paysage du Twitch français. Pour d'autres, c'est simplement le meilleur.
+
+[11 - Confirmé]
+Question: Quel est le nom de l'émission consacrée à l'Esport créée par Laure Valée ?
+A > PXL Perfect *
+B > PXL Prodigies
+C > PXL Overload
+D > PXL Masters
+Anecdote: Laure Valée fera des études littéraire, puis continuera dans l'histoire de l'art, avec pour objectif de devenir commissaire-priseur.
+
+[12 - Confirmé]
+Question: En 2023 sur Twitch, avec quel véhicule Trinity a-t-elle lancé un tour du monde ?
+A > Van *
+B > Bus impérial
+C > Tracteur
+D > Fiat 500
+Anecdote: Végétarienne, militante de premier plan sur l'écologie, Trinity affirme qu'elle polluera moins dans son van que dans son appartement.
+
+[13 - Confirmé]
+Question: En 2021 et 2022, quel a été l'important projet de stream de Nahomay sur Twitch ?
+A > Rando sur le GR34 *
+B > Voyages culinaires
+C > Marathon caritatif
+D > Soirées urbex
+Anecdote: Anciennement infirmière et fan de MMO, Marion s'est reconvertie dans le streaming pour vivre de sa passion qui est le jeu vidéo.
+
+[14 - Confirmé]
+Question: Quel était le nom de l'émission de Maghla sur LeStream, arrêtée en 2019 ?
+A > « La Peur » *
+B > « Cauchemars »
+C > « Le Frisson »
+D > « L'Effroi »
+Anecdote: En 2019, Barbara (Maghla) participera une nouvelle fois au Zevent au profit de l'institut Pasteur et verra son audience exploser.
+
+[15 - Confirmé]
+Question: Combien d'abonnements Twitch CruellaDK a-t-elle enregistré en 8 jours de subathon ?
+A > 6 600 *
+B > 660
+C > 16 660
+D > 26 660
+Anecdote: Originaire de Paris, Louise Martinez est une joueuse compétitive et expérimentée sur WoW, faisant partie de la guilde Method.
+
+[16 - Confirmé]
+Question: Quel est le nom de l'émission politique diffusée par Jean Massiet sur Twitch ?
+A > « Backseat » *
+B > « Popcorn »
+C > « Showtime »
+D > « Backlash »
+Anecdote: L'objectif principal de ce vulgarisateur politique est de réconcilier les jeunes avec la politique, et surtout de la rendre plus amusante.
+
+[17 - Confirmé]
+Question: Dans quelle catégorie la course « GP Explorer » fut-elle organisée par Squeezie ?
+A > Formule 4 *
+B > Formule 3
+C > Formule 2
+D > Formule E
+Anecdote: Le vidéaste français, qui a préparé cet évènement depuis de nombreux mois, a été à la hauteur des espérances de tous ses fans.
+
+[18 - Confirmé]
+Question: Quel est le nom de la partie de jeu de rôle diffusée par AlphaCast sur Twitch ?
+A > « TableQuest » *
+B > « RealmChronicles »
+C > « Adventurer'sGuild »
+D > « DiceMasters »
+Anecdote: Après l'annonce de Blizzard en 2014 pour leur nouveau jeu Overwatch, Sébastien Ferez en deviendra plus tard un expert.
+
+[19 - Confirmé]
+Question: Quel talk-show, consacré aux nouvelles technologies, est diffusé par Micode ?
+A > « Underscore_ » *
+B > « TechTalk »
+C > « Bits »
+D > « Hackerspace »
+Anecdote: Les sujets débattus sont nombreux : Hacking, scams, internet en prison, jeux-vidéos, triche, et bien sûr une petite chronique.
+
+[20 - Confirmé]
+Question: Qui a organisé le 3v3 contest, tournoi de basket avec entre autres Tony Parker ?
+A > Domingo *
+B > Pape San
+C > Pauleta
+D > Crocodyle
+Anecdote: En 2012, Domingo a découvert « League of Legends », le jeu qui va devenir important dans sa future carrière de streamer sur Twitch.
+
+[21 - Expert]
+Question: Qui a mis en avant les femmes dans le monde du streaming avec Stream'Her ?
+A > Chloe Live *
+B > Ultia
+C > Maghla
+D > Nat'ali
+Anecdote: La mission du collectif Stream'Her est d'atteindre une meilleure représentativité des streameuses et de créer des « roles models ».
+
+[22 - Expert]
+Question: En 2023, qui a terminé Super Mario 64 et Super Mario Sunshine simultanément ?
+A > Niniste *
+B > Jarm0u
+C > Vicky Spleen
+D > Bloupeuh
+Anecdote: Speedrunneuse, youtubeuse, smasheuse et voyageuse, Niniste vous invite à passer de bons moments en live sur sa chaîne.
+
+[23 - Expert]
+Question: Quelle streameuse est à l'origine du célèbre meme « Ouais ouais ouais » ?
+A > Baghera Jones *
+B > Rivenzi
+C > Ultia
+D > Zerator
+Anecdote: Originaire de Neuchâtel en Suisse, la graphiste Justine Noguera est devenue une streameuse faisant du multigaming sur Twitch.
+
+[24 - Expert]
+Question: Quel événement fut organisé par Maghla et Jeel lors du Zevent 2020 ?
+A > Faux mariage *
+B > Flashmob
+C > Course de karts
+D > Tournoi de mini-foot
+Anecdote: Les streams de Maghla respirent la bonne ambiance, avec pleins de moments drôles saupoudrés d'une énergie débordante.
+
+[25 - Expert]
+Question: Sur quel jeu LyeGaia a-t-elle donné des cours de coaching via la eGG-one school ?
+A > « Hearthstone » *
+B > « League of Legends »
+C > « PUBG »
+D > « Trackmania »
+Anecdote: Passionnée de photographie, Elsa Müller obtiendra un diplôme en photographie et techniques de l'image à l'école CE3P de Paris.
+
+[26 - Expert]
+Question: Quel est le nom du gagnant de la première édition solo de la ZLAN, en 2023 ?
+A > Lockness *
+B > Oslo
+C > Artsnif
+D > Nykho
+Anecdote: Pendant quatre jours, pas moins de 200 joueurs et joueuses se sont affrontés au cours de ce véritable marathon vidéoludique.
+
+[27 - Expert]
+Question: Quel club Esport a été créé par Squeezie, Gotaga et Brawks ?
+A > Gentle Mates *
+B > Friendly Flames
+C > Kindred Knights
+D > Serenity Squad
+Anecdote: Au vu de l'audience gigantesque des trois fondateurs en France, la structure est d'ores et déjà promise à une immense popularité.
+
+[28 - Expert]
+Question: Quel talk-show est animé sur Twitch par Maxime Biaggi et Grimkujow ?
+A > « Zen » *
+B > « Chill »
+C > « Serenity »
+D > « Stillness »
+Anecdote: Le 9 mars 2023, Grimkujow a organisé son premier gros évènement avec « Flop Singer », un remix de l'émission Mask Singer.
+
+[29 - Expert]
+Question: Qui organise régulièrement un tournoi de culture générale intitulé « Le Maître des fleurs » ?
+A > Ponce *
+B > Shaunz
+C > Zankioh
+D > Bob Lennon
+Anecdote: Sur Twitch, Aurélien Gilles aka Ponce est en live sur Twitch cinq à six jours par semaine, souvent à partir de 10h30 le matin.
+
+[30 - Expert]
+Question: Quel streameur organise la compétition de foot connue sous le nom de Five Club ?
+A > Aminematue *
+B > Domingo
+C > Rivenzi
+D > Sowdred
+Anecdote: Avec plus de 100 000 viewers en moyenne, Amine est devenu l'un des streamers français les plus populaires sur la plateforme.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Before streaming on Twitch, which domain popularized Angle Droit on Youtube ?
+A > Legal *
+B > Chemistry
+C > Politics
+D > Mathematics
+Anecdote: Born on December 19, 1993 in Clermont-Ferrand, Florence holds a BAC +5 with a Masters in Labor Law.
+
+[2 - Débutant]
+Question: What is LittleBigWhale's main passion on Twitch ?
+A > Singing *
+B > Jewelery
+C > Motorcycle
+D > Models
+Anecdote: The young streamer has several nicknames such as LittleBigWhale or Trivia, but her real name is Marianne.
+
+[3 - Débutant]
+Question: What video game festival did DamDam help create in 2005 ?
+A > Stunfest *
+B > Paris Games Week
+C > JV-Festival
+D > Bordeaux Geek Fest
+Anecdote: Committed to events and associations, originally from Rennes, DamDam was part of the creation of Stunfest in 2005.
+
+[4 - Débutant]
+Question: Who co-hosted a show with Pierre Lapin on Arte's Twitch channel ?
+A > Horty *
+B > LittleBigWhale
+C > PV Nova
+D > MisterMV
+Anecdote: Hortense is a gaming streamer on Twitch offering multigaming and a 3D universe filled with many visual effects.
+
+[5 - Débutant]
+Question: On Twitch, what is LadySundae's main passion ?
+A > Cosplay *
+B > Astrology
+C > Terraria
+D > Bonsai
+Anecdote: Thanks to Maxildan, who contacted her via Twitter, she will make her first broadcast on Web TV Lestream during a recap on July 5, 2020.
+
+[6 - Débutant]
+Question: Who created the charity marathon known as Zevent ?
+A > Zerator *
+B > Zankioh
+C > Zouloux
+D > Zwave
+Anecdote: In 2021, Adrien Nougaret's Le Zevent managed to raise more than ten million Euros for the association « Action contre la Faim ».
+
+[7 - Débutant]
+Question: What is the name of the weekly entertainment show broadcast by Domingo ?
+A > « Popcorn » *
+B > « Couch and Soda »
+C > « The Prime Time »
+D > « Showtime »
+Anecdote: At the end of 2017, Pierre-Alexis Bizot had his own free antenna on NRJ, accompanied by streamers Zankioh, Doigby and Aayley.
+
+[8 - Débutant]
+Question: What is the nickname of Corentin Houssein, known as Gotaga ?
+A > The French Monster *
+B > Virtual Assassin
+C > Pheno
+D > Da Pixel Prodigy
+Anecdote: Gotaga enjoyed strong popularity with his monstrous level by becoming the most successful French player on « Call of Duty » (console).
+
+[9 - Débutant]
+Question: What is the name of the WebTV created by Squeezie and Cyprien in 2017 ?
+A > « LeStream » *
+B > « LaGamingZone »
+C > « GamerCentralTV »
+D > « StreamGaming »
+Anecdote: Over time, Squeezie has diversified with entertainment and music videos, becoming the first French youtuber ahead of Cyprien.
+
+[10 - Débutant]
+Question: What is the nickname of Xavier Dang aka MisterMV, the dean of the stream ?
+A > old gentleman *
+B > white beard
+C > crumbling
+D > Grandpa
+Anecdote: For some, he is just a strange forties in the French Twitch landscape. For others, it's simply the best.
+
+[11 - Confirmé]
+Question: What is the name of the show dedicated to Esport created by Laure Valée ?
+A > PXL Perfect *
+B > PXL Prodigies
+C > PXL Overload
+D > PXL Masters
+Anecdote: Laure Valée will study literature, then continue in art history, with the aim of becoming an auctioneer.
+
+[12 - Confirmé]
+Question: In 2023 on Twitch, with which vehicle did Trinity launch a trip around the world ?
+A > Van *
+B > Imperial Bus
+C > Tractor
+D > Fiat 500
+Anecdote: A vegetarian and leading environmental activist, Trinity says she will pollute less in her van than in her apartment.
+
+[13 - Confirmé]
+Question: In 2021 and 2022, what was Nahomay's major streaming project on Twitch ?
+A > Hike on the GR34 *
+B > Culinary journeys
+C > Charity Marathon
+D > urbex evenings
+Anecdote: Formerly a nurse and MMO fan, Marion converted to streaming to make a living from her passion, which is video games.
+
+[14 - Confirmé]
+Question: What was the name of Maghla's show on LeStream, which ended in 2019 ?
+A > « Fear » *
+B > « Nightmares »
+C > « The Thrill »
+D > « Dread »
+Anecdote: In 2019, Barbara (Maghla) will once again participate in the Zevent for the benefit of the Pasteur Institute and will see her audience explode.
+
+[15 - Confirmé]
+Question: How many Twitch subscriptions did CruellaDK register in 8 days of subathon ?
+A > 6,600 *
+B > 660
+C > 16,660
+D > 26,660
+Anecdote: Originally from Paris, Louise Martinez is a competitive and experienced WoW player, part of the Method guild.
+
+[16 - Confirmé]
+Question: What is the name of the political show broadcast by Jean Massiet on Twitch ?
+A > « Backseat » *
+B > « Popcorn »
+C > « Showtime »
+D > « Backlash »
+Anecdote: The main objective of this political popularizer is to reconcile young people with politics, and above all to make it more fun.
+
+[17 - Confirmé]
+Question: In which category was the « GP Explorer » race organized by Squeezie ?
+A > Formula 4 *
+B > Formula 3
+C > Formula 2
+D > Formula E
+Anecdote: The French videographer, who has been preparing for this event for many months, lived up to the expectations of all his fans.
+
+[18 - Confirmé]
+Question: What is the name of the roleplaying game broadcast by AlphaCast on Twitch ?
+A > « TableQuest » *
+B > « RealmChronicles »
+C > « Adventurer'sGuild »
+D > « DiceMasters »
+Anecdote: After Blizzard's announcement in 2014 for their new Overwatch game, Sébastien Ferez would later become an expert on it.
+
+[19 - Confirmé]
+Question: What talk show dedicated to new technologies is broadcast by Micode ?
+A > « Underscore_ » *
+B > « TechTalk »
+C > « Bits »
+D > « Hackerspace »
+Anecdote: The topics discussed are numerous : Hacking, scams, internet in prison, video games, cheating, and of course a small column.
+
+[20 - Confirmé]
+Question: Who organized the 3v3 contest, a basketball tournament with, among others, Tony Parker ?
+A > domingo *
+B > Pope San
+C > pauletta
+D > crocodile
+Anecdote: In 2012, Domingo discovered « League of Legends », the game that would become important in his future career as a Twitch streamer.
+
+[21 - Expert]
+Question: Who highlighted women in the world of streaming with Stream'Her ?
+A > Chloe Live *
+B > Ultia
+C > maghla
+D > Nat'ali
+Anecdote: The mission of the Stream'Her collective is to achieve better representation of female streamers and to create « role models ».
+
+[22 - Expert]
+Question: In 2023, who finished Super Mario 64 and Super Mario Sunshine simultaneously ?
+A > Niniste *
+B > Jarm0u
+C > Vicky Spleen
+D > Bloopuh
+Anecdote: Speedrunner, youtuber, smasher and traveler, Niniste invites you to have a good time live on her channel.
+
+[23 - Expert]
+Question: Which streamer is behind the famous meme « Yeah yeah yeah » ?
+A > Baghera Jones *
+B > Rivenzi
+C > Ultia
+D > Zerator
+Anecdote: Originally from Neuchâtel, Switzerland, graphic designer Justine Noguera became a streamer doing multigaming on Twitch.
+
+[24 - Expert]
+Question: What event was organized by Maghla and Jeel during Zevent 2020 ?
+A > Fake marriage *
+B > flash mob
+C > Kart racing
+D > Mini-football tournament
+Anecdote: Maghla's streams exude good vibes, with lots of funny moments sprinkled with boundless energy.
+
+[25 - Expert]
+Question: What game did LyeGaia give coaching lessons on through the eGG-one school ?
+A > « Hearthstone » *
+B > « League of Legends »
+C > « PUBG »
+D > « Trackmania »
+Anecdote: Passionate about photography, Elsa Müller will obtain a diploma in photography and image techniques at the CE3P school in Paris.
+
+[26 - Expert]
+Question: What is the name of the winner of the first solo edition of the ZLAN, in 2023 ?
+A > Lockness *
+B > Oslo
+C > Artsnif
+D > Nykho
+Anecdote: For four days, no less than 200 players competed in this veritable video game marathon.
+
+[27 - Expert]
+Question: Which Esport club was created by Squeezie, Gotaga and Brawks ?
+A > Gentle Mates *
+B > Friendly Flames
+C > Kindred Knights
+D > Serenity Squad
+Anecdote: In view of the gigantic audience of the three founders in France, the structure is already promised immense popularity.
+
+[28 - Expert]
+Question: What talk show is hosted on Twitch by Maxime Biaggi and Grimkujow ?
+A > « Zen » *
+B > « Chill »
+C > « Serenity »
+D > « Stillness »
+Anecdote: On March 9, 2023, Grimkujow held his first big event with « Flop Singer », a remix of the show Mask Singer.
+
+[29 - Expert]
+Question: Who regularly organizes a general knowledge tournament called « The Master of Flowers » ?
+A > Ponce *
+B > Shaunz
+C > Zankioh
+D > Bob Lennon
+Anecdote: On Twitch, Aurélien Gilles aka Ponce is live on Twitch five to six days a week, often from 10 :30 in the morning.
+
+[30 - Expert]
+Question: Which streamer organizes the football competition known as Five Club ?
+A > Aminematue *
+B > Domingo
+C > Rivenzi
+D > Sowdred
+Anecdote: With more than 100,000 viewers on average, Amine has become one of the most popular French streamers on the platform.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welche Domain hat Angle Droit auf YouTube bekannt gemacht, bevor er auf Twitch gestreamt wurde ?
+A > Rechtlich *
+B > Chemie
+C > Politik
+D > Mathematik
+Anecdote: Florence wurde am 19. Dezember 1993 in Clermont-Ferrand geboren und verfügt über einen BAC  5 und einen Master in Arbeitsrecht.
+
+[2 - Débutant]
+Question: Was ist die größte Leidenschaft von LittleBigWhale auf Twitch ?
+A > Gesang *
+B > Schmuck
+C > Motorrad
+D > Modelle
+Anecdote: Die junge Streamerin hat mehrere Spitznamen wie LittleBigWhale oder Trivia, aber ihr richtiger Name ist Marianne.
+
+[3 - Débutant]
+Question: Welches Videospielfestival hat DamDam 2005 mitgestaltet ?
+A > Stunfest *
+B > Pariser Spielewoche
+C > JV-Festival
+D > Bordeaux Geek Fest
+Anecdote: DamDam engagiert sich für Veranstaltungen und Vereine und stammt ursprünglich aus Rennes. Im Jahr 2005 war es Teil der Gründung von Stunfest.
+
+[4 - Débutant]
+Question: Wer hat zusammen mit Pierre Lapin eine Show auf dem Twitch-Kanal von Arte moderiert ?
+A > Horty *
+B > LittleBigWhale
+C > PV Nova
+D > MisterMV
+Anecdote: Hortense ist ein Gaming-Streamer auf Twitch, der Multigaming und ein 3D-Universum voller visueller Effekte bietet.
+
+[5 - Débutant]
+Question: Was ist LadySundaes größte Leidenschaft auf Twitch ?
+A > Cosplay *
+B > Astrologie
+C > Terrarien
+D > Bonsai
+Anecdote: Dank Maxildan, der sie über Twitter kontaktiert, wird sie am 5. Juli 2020 im Rahmen einer Zusammenfassung ihre erste Sendung auf Web TV Lestream machen.
+
+[6 - Débutant]
+Question: Wer hat den Wohltätigkeitsmarathon Zevent ins Leben gerufen ?
+A > Zerator *
+B > Zankioh
+C > Zouloux
+D > Zwave
+Anecdote: Im Jahr 2021 gelang es Adrien Nougarets Le Zevent, mehr als zehn Millionen Euro für den Verein « Action contre la Faim » zu sammeln.
+
+[7 - Débutant]
+Question: Wie heißt die wöchentliche Unterhaltungssendung von Domingo ?
+A > « Popcorn » *
+B > « Couch und Soda »
+C > « Die Hauptsendezeit »
+D > « Showtime »
+Anecdote: Ende 2017 hatte Pierre-Alexis Bizot seine eigene kostenlose Antenne auf NRJ, begleitet von den Streamern Zankioh, Doigby und Aayley.
+
+[8 - Débutant]
+Question: Wie lautet der Spitzname von Corentin Houssein, bekannt als Gotaga ?
+A > Das französische Monster *
+B > Virtueller Attentäter
+C > Phänomen
+D > Da Pixel Prodigy
+Anecdote: Gotaga erfreute sich mit seinem monströsen Niveau großer Beliebtheit und wurde zum erfolgreichsten französischen Spieler bei « Call of Duty » (Konsole).
+
+[9 - Débutant]
+Question: Wie heißt das WebTV, das 2017 von Squeezie und Cyprien erstellt wurde ?
+A > « LeStream » *
+B > « LaGamingZone »
+C > « GamerCentralTV »
+D > « StreamGaming »
+Anecdote: Im Laufe der Zeit hat sich Squeezie mit Unterhaltungs- und Musikvideos diversifiziert und ist vor Cyprien der erste französische YouTuber geworden.
+
+[10 - Débutant]
+Question: Wie lautet der Spitzname von Xavier Dang alias MisterMV, dem Dekan des Streams ?
+A > alter Herr *
+B > weißer Bart
+C > bröckelt
+D > Opa
+Anecdote: Für manche ist er nur ein seltsamer Vierziger in der französischen Twitch-Landschaft. Für andere ist es einfach das Beste.
+
+[11 - Confirmé]
+Question: Wie heißt die von Laure Valée kreierte Show zum Thema Esport ?
+A > PXL Perfekt *
+B > PXL-Wunderkinder
+C > PXL-Überlastung
+D > PXL Masters
+Anecdote: Laure Valée wird zunächst Literatur studieren und anschließend Kunstgeschichte studieren, mit dem Ziel, Auktionatorin zu werden.
+
+[12 - Confirmé]
+Question: Mit welchem Fahrzeug startete Trinity im Jahr 2023 auf Twitch eine Weltreise ?
+A > Van *
+B > Imperialer Bus
+C > Traktor
+D > Fiat 500
+Anecdote: Als Vegetarierin und führende Umweltaktivistin sagt Trinity, dass sie in ihrem Van weniger die Umwelt verschmutzen wird als in ihrer Wohnung.
+
+[13 - Confirmé]
+Question: Was war Nahomays größtes Streaming-Projekt auf Twitch in den Jahren 2021 und 2022 ?
+A > Wanderung auf dem GR34 *
+B > Kulinarische Reisen
+C > Wohltätigkeitsmarathon
+D > Urbex-Abende
+Anecdote: Früher Krankenschwester und MMO-Fan, wechselte Marion zum Streaming, um von ihrer Leidenschaft, den Videospielen, leben zu können.
+
+[14 - Confirmé]
+Question: Wie hieß Maghlas Show auf LeStream, die 2019 endete ?
+A > « Angst » *
+B > « Albträume »
+C > « Der Nervenkitzel »
+D > « Angst »
+Anecdote: Im Jahr 2019 wird Barbara (Maghla) erneut am Zevent zugunsten des Pasteur-Instituts teilnehmen und ihr Publikum explodieren sehen.
+
+[15 - Confirmé]
+Question: Wie viele Twitch-Abonnements hat CruellaDK in den 8 Tagen des Subathons registriert ?
+A > 6.600 *
+B > 660
+C > 16.660
+D > 26.660
+Anecdote: Louise Martinez stammt ursprünglich aus Paris und ist eine wettbewerbsorientierte und erfahrene WoW-Spielerin, die der Method-Gilde angehört.
+
+[16 - Confirmé]
+Question: Wie heißt die politische Show, die Jean Massiet auf Twitch sendet ?
+A > « Backseat » *
+B > « Popcorn »
+C > « Showtime »
+D > « Backlash »
+Anecdote: Das Hauptziel dieses politischen Popularisierers besteht darin, junge Menschen mit der Politik zu versöhnen und sie vor allem unterhaltsamer zu gestalten.
+
+[17 - Confirmé]
+Question: In welcher Kategorie wurde das von Squeezie organisierte « GP Explorer »-Rennen durchgeführt ?
+A > Formel 4 *
+B > Formel 3
+C > Formel 2
+D > Formel E
+Anecdote: Der französische Videofilmer, der sich seit vielen Monaten auf dieses Event vorbereitet, hat die Erwartungen aller seiner Fans erfüllt.
+
+[18 - Confirmé]
+Question: Wie heißt das von AlphaCast auf Twitch ausgestrahlte Rollenspiel ?
+A > « TableQuest » *
+B > « RealmChronicles »
+C > « Adventurer'sGuild »
+D > « DiceMasters »
+Anecdote: Nach der Ankündigung von Blizzard im Jahr 2014 für ihr neues Overwatch-Spiel wurde Sébastien Ferez später zum Experten dafür.
+
+[19 - Confirmé]
+Question: Welche Talkshow über neue Technologien wird von Micode ausgestrahlt ?
+A > « Underscore_ » *
+B > « TechTalk »
+C > « Bits »
+D > « Hackerspace »
+Anecdote: Die behandelten Themen sind zahlreich : Hacking, Betrug, Internet im Gefängnis, Videospiele, Betrug und natürlich eine kleine Kolumne.
+
+[20 - Confirmé]
+Question: Wer hat den 3v3-Wettbewerb organisiert, ein Basketballturnier unter anderem mit Tony Parker ?
+A > Domingo *
+B > Papst San
+C > pauletta
+D > Krokodil
+Anecdote: Im Jahr 2012 entdeckte Domingo « League of Legends », das Spiel, das für seine zukünftige Karriere als Twitch-Streamer wichtig werden sollte.
+
+[21 - Expert]
+Question: Wer hat mit Stream'Her Frauen in der Welt des Streamings hervorgehoben ?
+A > Chloe Live *
+B > Ultia
+C > maghla
+D > Nat'ali
+Anecdote: Die Mission des Stream'Her-Kollektivs besteht darin, eine bessere Vertretung weiblicher Streamer zu erreichen und « Vorbilder » zu schaffen.
+
+[22 - Expert]
+Question: Wer hat im Jahr 2023 Super Mario 64 und Super Mario Sunshine gleichzeitig beendet ?
+A > Niniste *
+B > Jarm0u
+C > Vicky Spleen
+D > Bloopuh
+Anecdote: Speedrunnerin, Youtuberin, Smasherin und Reisende : Niniste lädt Sie ein, live auf ihrem Kanal eine gute Zeit zu haben.
+
+[23 - Expert]
+Question: Welcher Streamer steckt hinter dem berühmten Meme « Yeah yeah » ?
+A > Baghera Jones *
+B > Rivenzi
+C > Ultia
+D > Zerator
+Anecdote: Die ursprünglich aus Neuchâtel in der Schweiz stammende Grafikdesignerin Justine Noguera wurde eine Streamerin, die Multigaming auf Twitch betreibt.
+
+[24 - Expert]
+Question: Welche Veranstaltung wurde von Maghla und Jeel während Zevent 2020 organisiert ?
+A > Scheinehe *
+B > Flashmob
+C > Kartrennen
+D > Mini-Fußballturnier
+Anecdote: Maghlas Streams versprühen gute Stimmung, mit vielen lustigen Momenten gespickt mit grenzenloser Energie.
+
+[25 - Expert]
+Question: Zu welchem Spiel hat LyeGaia in der eGG-one-Schule Trainerunterricht gegeben ?
+A > « Hearthstone » *
+B > « League of Legends »
+C > « PUBG »
+D > « Trackmania »
+Anecdote: Als leidenschaftliche Fotografin wird Elsa Müller ein Diplom in Fotografie und Bildtechnik an der CE3P-Schule in Paris erwerben.
+
+[26 - Expert]
+Question: Wie heißt der Gewinner der ersten Solo-Ausgabe des ZLAN im Jahr 2023 ?
+A > Lockness *
+B > Oslo
+C > Artsnif
+D > Nykho
+Anecdote: Vier Tage lang traten nicht weniger als 200 Spieler bei diesem wahren Videospiel-Marathon an.
+
+[27 - Expert]
+Question: Welcher Esport-Club wurde von Squeezie, Gotaga und Brawks gegründet ?
+A > Sanfte Freunde *
+B > Freundliche Flammen
+C > Verwandte Ritter
+D > Serenity Squad
+Anecdote: Angesichts des gigantischen Publikums der drei Gründer in Frankreich verspricht sich das Bauwerk schon jetzt immensen Zuspruch.
+
+[28 - Expert]
+Question: Welche Talkshow wird auf Twitch von Maxime Biaggi und Grimkujow moderiert ?
+A > « Zen » *
+B > « Chill »
+C > « Serenity »
+D > « Stillness »
+Anecdote: Am 9. März 2023 veranstaltete Grimkujow seine erste große Veranstaltung mit « Flop Singer », einem Remix der Show Mask Singer.
+
+[29 - Expert]
+Question: Wer organisiert regelmäßig ein Allgemeinwissensturnier mit dem Titel « Der Meister der Blumen » ?
+A > Ponce *
+B > Shaunz
+C > Zankioh
+D > Bob Lennon
+Anecdote: Auf Twitch ist Aurélien Gilles alias Ponce fünf bis sechs Tage die Woche live auf Twitch, oft ab 10 :30 Uhr morgens.
+
+[30 - Expert]
+Question: Welcher Streamer organisiert den Fußballwettbewerb Five Club ?
+A > Aminematue *
+B > Domingo
+C > Rivenzi
+D > Sowdred
+Anecdote: Mit durchschnittlich mehr als 100.000 Zuschauern hat sich Amine zu einem der beliebtesten französischen Streamer auf der Plattform entwickelt.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: Antes de transmitir en Twitch, ¿qué dominio popularizó Angle Droit en Youtube ?
+A > legales *
+B > Química
+C > Política
+D > Matemáticas
+Anecdote: Nacida el 19 de diciembre de 1993 en Clermont-Ferrand, Florence tiene un BAC +5 con una Maestría en Derecho Laboral.
+
+[2 - Débutant]
+Question: ¿Cuál es la principal pasión de LittleBigWhale en Twitch ?
+A > Canto *
+B > Joyería
+C > Motocicleta
+D > Modelos
+Anecdote: La joven streamer tiene varios apodos como LittleBigWhale o Trivia, pero su verdadero nombre es Marianne.
+
+[3 - Débutant]
+Question: ¿Qué festival de videojuegos ayudó a crear DamDam en 2005 ?
+A > Fiesta de aturdimiento *
+B > Semana de los Juegos de París
+C > Festival JV
+D > Festival friki de Burdeos
+Anecdote: Comprometida con eventos y asociaciones, originaria de Rennes, DamDam formó parte de la creación de Stunfest en 2005.
+
+[4 - Débutant]
+Question: ¿Quién copresentó un programa con Pierre Lapin en el canal Twitch de Arte ?
+A > Horty *
+B > LittleBigWhale
+C > PV Nova
+D > MisterMV
+Anecdote: Hortense es un transmisor de juegos en Twitch que ofrece multijuegos y un universo 3D lleno de muchos efectos visuales.
+
+[5 - Débutant]
+Question: En Twitch, ¿cuál es la principal pasión de LadySundae ?
+A > Cosplay *
+B > Astrología
+C > Terrarios
+D > Bonsái
+Anecdote: Gracias a Maxildan, quien la contactó a través de Twitter, hará su primera transmisión en Web TV Lestream durante un resumen el 5 de julio de 2020.
+
+[6 - Débutant]
+Question: ¿Quién creó el maratón benéfico conocido como Zevent ?
+A > Zerator *
+B > Zankioh
+C > Zouloux
+D > Zwave
+Anecdote: En 2021, Le Zevent de Adrien Nougaret logró recaudar más de diez millones de euros para la asociación « Action contre la Faim ».
+
+[7 - Débutant]
+Question: ¿Cómo se llama el programa de entretenimiento semanal que emite Domingo ?
+A > « Palomitas » *
+B > « Sofá y refresco »
+C > « La hora de máxima audiencia »
+D > « Hora del espectáculo »
+Anecdote: A finales de 2017, Pierre-Alexis Bizot tenía su propia antena gratuita en NRJ, acompañado de los streamers Zankioh, Doigby y Aayley.
+
+[8 - Débutant]
+Question: ¿Cuál es el apodo de Corentin Houssein, conocido como Gotaga ?
+A > El monstruo francés *
+B > Asesino virtual
+C > Feno
+D > El prodigio de píxeles
+Anecdote: Gotaga disfrutó de una gran popularidad con su monstruoso nivel al convertirse en el jugador francés más exitoso en « Call of Duty » (consola).
+
+[9 - Débutant]
+Question: ¿Cómo se llama la WebTV creada por Squeezie y Cyprien en 2017 ?
+A > « LeStream » *
+B > « LaGamingZone »
+C > « GamerCentralTV »
+D > « StreamGaming »
+Anecdote: Con el tiempo, Squeezie se ha diversificado con entretenimiento y videos musicales, convirtiéndose en el primer youtuber francés por delante de Cyprien.
+
+[10 - Débutant]
+Question: ¿Cuál es el apodo de Xavier Dang, también conocido como MisterMV, el decano de la transmisión ?
+A > anciano *
+B > barba blanca
+C > desmoronándose
+D > abuelo
+Anecdote: Para algunos, es solo un extraño cuarentón en el panorama francés de Twitch. Para otros, es simplemente el mejor.
+
+[11 - Confirmé]
+Question: ¿Cómo se llama el espectáculo dedicado a los Esport creado por Laure Valée ?
+A > PXL Perfecto *
+B > Prodigios PXL
+C > Sobrecarga PXL
+D > Maestros PXL
+Anecdote: Laure Valée estudiará literatura, luego continuará en historia del arte, con el objetivo de convertirse en subastadora.
+
+[12 - Confirmé]
+Question: En 2023 en Twitch, ¿con qué vehículo lanzó Trinity un viaje alrededor del mundo ?
+A > Furgoneta *
+B > Autobús imperial
+C > Tractores
+D > Fiat 500
+Anecdote: Trinity, vegetariana y destacada activista medioambiental, dice que contaminará menos en su furgoneta que en su apartamento.
+
+[13 - Confirmé]
+Question: En 2021 y 2022, ¿cuál fue el principal proyecto de transmisión de Nahomay en Twitch ?
+A > Caminata por el GR34 *
+B > Viajes culinarios
+C > Maratón solidario
+D > tardes urbex
+Anecdote: Anteriormente enfermera y fanática de los MMO, Marion se convirtió al streaming para ganarse la vida con su pasión, que son los videojuegos.
+
+[14 - Confirmé]
+Question: ¿Cuál era el nombre del programa de Maghla en LeStream, que finalizó en 2019 ?
+A > « Miedo » *
+B > « Pesadillas »
+C > « La emoción »
+D > « Pavor »
+Anecdote: En 2019, Barbara (Maghla) volverá a participar en el Zevent a beneficio del Instituto Pasteur y verá explotar su audiencia.
+
+[15 - Confirmé]
+Question: ¿Cuántas suscripciones de Twitch registró CruellaDK en 8 días de subatón ?
+A > 6.600 *
+B > 660
+C > 16,660
+D > 26,660
+Anecdote: Originaria de París, Louise Martinez es una jugadora de WoW competitiva y experimentada, parte del gremio Method.
+
+[16 - Confirmé]
+Question: ¿Cómo se llama el programa político que transmite Jean Massiet en Twitch ?
+A > « Backseat » *
+B > « Popcorn »
+C > « Showtime »
+D > « Backlash »
+Anecdote: El principal objetivo de este divulgador político es conciliar a los jóvenes con la política, y sobre todo hacerla más divertida.
+
+[17 - Confirmé]
+Question: ¿En qué categoría fue la carrera « GP Explorer » organizada por Squeezie ?
+A > Fórmula 4 *
+B > Fórmula 3
+C > Fórmula 2
+D > Fórmula E
+Anecdote: El videógrafo francés, que lleva muchos meses preparándose para este evento, estuvo a la altura de las expectativas de todos sus fans.
+
+[18 - Confirmé]
+Question: ¿Cuál es el nombre del juego de rol transmitido por AlphaCast en Twitch ?
+A > « TableQuest » *
+B > « RealmChronicles »
+C > « Adventurer'sGuild »
+D > « DiceMasters »
+Anecdote: Después del anuncio de Blizzard en 2014 de su nuevo juego Overwatch, Sébastien Ferez se convertiría más tarde en un experto en él.
+
+[19 - Confirmé]
+Question: ¿Qué programa de entrevistas dedicado a las nuevas tecnologías emite Micode ?
+A > « Underscore_ » *
+B > « TechTalk »
+C > « Bits »
+D > « Hackerspace »
+Anecdote: Los temas tratados son numerosos : Hacking, estafas, internet en prisión, videojuegos, trampas y por supuesto una pequeña columna.
+
+[20 - Confirmé]
+Question: ¿Quién organizó el concurso 3v3, un torneo de baloncesto con, entre otros, Tony Parker ?
+A > domingo *
+B > Papa San
+C > pauleta
+D > cocodrilo
+Anecdote: En 2012, Domingo descubrió « League of Legends », el juego que sería importante en su futura carrera como streamer de Twitch.
+
+[21 - Expert]
+Question: ¿Quién destacó a las mujeres en el mundo del streaming con Stream'Her ?
+A > Cloe en vivo *
+B > Ultia
+C > maghla
+D > Nat'ali
+Anecdote: La misión del colectivo Stream'Her es lograr una mejor representación de las streamers femeninas y crear « modelos a seguir ».
+
+[22 - Expert]
+Question: En 2023, ¿quién terminó Super Mario 64 y Super Mario Sunshine simultáneamente ?
+A > Niniste *
+B > Jarm0u
+C > Vicky Bazo
+D > Bloopuh
+Anecdote: Speedrunner, youtuber, smasher y viajera, Niniste te invita a pasar un buen rato en directo en su canal.
+
+[23 - Expert]
+Question: ¿Qué streamer está detrás del famoso meme « Yeah yeah yeah » ?
+A > Baghera-Jones *
+B > Rivenzi
+C > Ultia
+D > Zerator
+Anecdote: Originaria de Neuchâtel, Suiza, la diseñadora gráfica Justine Noguera se convirtió en streamer haciendo multijuegos en Twitch.
+
+[24 - Expert]
+Question: ¿Qué evento organizaron Maghla y Jeel durante Zevent 2020 ?
+A > Matrimonio falso *
+B > flash mob
+C > Carreras de karts
+D > Torneo de minifútbol
+Anecdote: Las transmisiones de Maghla emanan buenas vibraciones, con muchos momentos divertidos salpicados de energía ilimitada.
+
+[25 - Expert]
+Question: ¿En qué juego LyeGaia dio lecciones de entrenamiento a través de la escuela eGG-one ?
+A > « Hearthstone » *
+B > « League of Legends »
+C > « PUBG »
+D > « Trackmania »
+Anecdote: Apasionada de la fotografía, Elsa Müller obtendrá un diploma en técnicas de fotografía y imagen en la escuela CE3P de París.
+
+[26 - Expert]
+Question: ¿Cómo se llama el ganador de la primera edición en solitario de la ZLAN, en 2023 ?
+A > Lockness *
+B > Oslo
+C > Artsnif
+D > Nykho
+Anecdote: Durante cuatro días nada menos que 200 jugadores compitieron en esta auténtica maratón de videojuegos.
+
+[27 - Expert]
+Question: ¿Qué club de Esport fue creado por Squeezie, Gotag y Brawks ?
+A > Compañeros gentiles *
+B > Llamas amigas
+C > Caballeros afines
+D > Escuadrón de la serenidad
+Anecdote: En vista de la gigantesca audiencia de los tres fundadores en Francia, la estructura ya promete una inmensa popularidad.
+
+[28 - Expert]
+Question: ¿Qué programa de entrevistas está presentado en Twitch por Maxime Biaggi y Grimkujow ?
+A > « Zen » *
+B > « Chill »
+C > « Serenity »
+D > « Stillness »
+Anecdote: El 9 de marzo de 2023, Grimkujow realizó su primer gran evento con « Flop Singer », un remix del programa Mask Singer.
+
+[29 - Expert]
+Question: ¿Quién organiza regularmente un torneo de cultura general llamado « El maestro de las flores » ?
+A > Ponce *
+B > Shaunz
+C > Zankioh
+D > Bob Lennon
+Anecdote: En Twitch, Aurélien Gilles, también conocido como Ponce, está en vivo en Twitch de cinco a seis días a la semana, a menudo desde las 10 :30 de la mañana.
+
+[30 - Expert]
+Question: ¿Qué streamer organiza la competición de fútbol conocida como Five Club ?
+A > Aminematue *
+B > Domingo
+C > Rivenzi
+D > Sowdred
+Anecdote: Con más de 100.000 espectadores de media, Amine se ha convertido en uno de los streamers franceses más populares de la plataforma.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Prima dello streaming su Twitch, quale dominio ha reso popolare Angle Droit su Youtube ?
+A > Legale *
+B > Chimica
+C > Politica
+D > Matematica
+Anecdote: Nato il 19 dicembre 1993 a Clermont-Ferrand, Firenze ha conseguito un BAC +5 con un Master in Diritto del Lavoro.
+
+[2 - Débutant]
+Question: Qual è la principale passione di LittleBigWhale su Twitch ?
+A > Canto *
+B > Gioielli
+C > Moto
+D > Modelli
+Anecdote: La giovane streamer ha diversi soprannomi come LittleBigWhale o Trivia, ma il suo vero nome è Marianne.
+
+[3 - Débutant]
+Question: Quale festival di videogiochi ha contribuito a creare DamDam nel 2005 ?
+A > Stunfest *
+B > Settimana dei Giochi di Parigi
+C > JV-Festival
+D > Bordeaux Geek Festival
+Anecdote: Impegnato in eventi e associazioni, originario di Rennes, DamDam ha fatto parte della creazione di Stunfest nel 2005.
+
+[4 - Débutant]
+Question: Chi ha co-ospitato uno spettacolo con Pierre Lapin sul canale Twitch di Arte ?
+A > Horty *
+B > LittleBigWhale
+C > PV Nova
+D > MisterMV
+Anecdote: Hortense è uno streamer di giochi su Twitch che offre multigaming e un universo 3D pieno di molti effetti visivi.
+
+[5 - Débutant]
+Question: Su Twitch, qual è la passione principale di LadySundae ?
+A > Cosplay *
+B > Astrologia
+C > Terrario
+D > Bonsai
+Anecdote: Grazie a Maxildan, che l'ha contattata via Twitter, farà la sua prima trasmissione su Web TV Lestream durante un recap il 5 luglio 2020.
+
+[6 - Débutant]
+Question: Chi ha creato la maratona di beneficenza nota come Zevent ?
+A > Zerotor *
+B > Zankioh
+C > Zouloux
+D > Zwave
+Anecdote: Nel 2021, Le Zevent di Adrien Nougaret è riuscito a raccogliere più di dieci milioni di euro per l'associazione « Action contre la Faim ».
+
+[7 - Débutant]
+Question: Come si chiama lo spettacolo settimanale di intrattenimento trasmesso da Domingo ?
+A > « Popcorn » *
+B > « Divano en Soda »
+C > « Il Prime Time »
+D > « Ora dello spettacolo »
+Anecdote: Alla fine del 2017, Pierre-Alexis Bizot aveva la sua antenna gratuita su NRJ, accompagnato dagli streamer Zankioh, Doigby e Aayley.
+
+[8 - Débutant]
+Question: Qual è il soprannome di Corentin Houssein, detto Gotaga ?
+A > Il mostro francese *
+B > Assassino virtuale
+C > Feno
+D > Da Pixel Prodigio
+Anecdote: Gotaga ha goduto di una forte popolarità con il suo livello mostruoso diventando il giocatore francese di maggior successo su « Call of Duty » (console).
+
+[9 - Débutant]
+Question: Come si chiama la WebTV creata da Squeezie e Cyprien nel 2017 ?
+A > « LeStream » *
+B > « LaGamingZone »
+C > « GamerCentralTV »
+D > « StreamGaming »
+Anecdote: Nel corso del tempo, Squeezie si è diversificato con video di intrattenimento e musicali, diventando il primo youtuber francese davanti a Cyprien.
+
+[10 - Débutant]
+Question: Qual è il soprannome di Xavier Dang aka MisterMV, il decano dello stream ?
+A > vecchio signore *
+B > barba bianca
+C > fatiscente
+D > Nonno
+Anecdote: Per alcuni, è solo uno strano quarantenne nel panorama francese di Twitch. Per altri, è semplicemente il migliore.
+
+[11 - Confirmé]
+Question: Come si chiama lo show dedicato all'Esport ideato da Laure Valée ?
+A > PXL perfetto *
+B > Prodigi PXL
+C > PXL sovraccarico
+D > Maestri PXL
+Anecdote: Laure Valée studierà lettere, poi proseguirà nella storia dell'arte, con l'obiettivo di diventare una banditrice.
+
+[12 - Confirmé]
+Question: Nel 2023 su Twitch, con quale veicolo Trinity ha lanciato un viaggio intorno al mondo ?
+A > furgone *
+B > Autobus imperiale
+C > Trattore
+D > Fiat 50
+Anecdote: Vegetariana e attivista ambientale leader, Trinity dice che inquinerà meno nel suo furgone che nel suo appartamento.
+
+[13 - Confirmé]
+Question: Nel 2021 e nel 2022, qual è stato il principale progetto di streaming di Nahomay su Twitch ?
+A > Escursione sul GR34 *
+B > Viaggi culinari
+C > Maratona di beneficenza
+D > serate urbex
+Anecdote: Precedentemente infermiera e fan degli MMO, Marion si è convertita allo streaming per guadagnarsi da vivere con la sua passione, i videogiochi.
+
+[14 - Confirmé]
+Question: Come si chiamava lo spettacolo di Maghla su LeStream, terminato nel 2019 ?
+A > « Paura » *
+B > « Incubi »
+C > « Il brivido »
+D > « Terrore »
+Anecdote: Nel 2019, Barbara (Maghla) parteciperà ancora una volta allo Zevent a beneficio dell'Istituto Pasteur e vedrà esplodere il suo pubblico.
+
+[15 - Confirmé]
+Question: Quanti abbonamenti Twitch ha registrato CruellaDK in 8 giorni di subathon ?
+A > 6.60 *
+B > 66
+C > 16.66
+D > 26.66
+Anecdote: Originaria di Parigi, Louise Martinez è una giocatrice competitiva ed esperta di WoW, parte della gilda Method.
+
+[16 - Confirmé]
+Question: Come si chiama lo show politico trasmesso da Jean Massiet su Twitch ?
+A > « Backseat » *
+B > « Popcorn »
+C > « Showtime »
+D > « Backlash »
+Anecdote: L'obiettivo principale di questo divulgatore politico è riconciliare i giovani con la politica, e soprattutto renderla più divertente.
+
+[17 - Confirmé]
+Question: In quale categoria era la gara « GP Explorer » organizzata da Squeezie ?
+A > Formula 4 *
+B > Formula 3
+C > Formula 2
+D > Formula E
+Anecdote: Il videografo francese, che si stava preparando per questo evento da molti mesi, è stato all'altezza delle aspettative di tutti i suoi fan.
+
+[18 - Confirmé]
+Question: Come si chiama il gioco di ruolo trasmesso da AlphaCast su Twitch ?
+A > « TableQuest » *
+B > « RealmChronicles »
+C > « Adventurer'sGuild »
+D > « DiceMasters »
+Anecdote: Dopo l'annuncio di Blizzard nel 2014 per il loro nuovo gioco Overwatch, Sébastien Ferez ne sarebbe poi diventato un esperto.
+
+[19 - Confirmé]
+Question: Quale talk show dedicato alle nuove tecnologie va in onda su Micode ?
+A > « Underscore_ » *
+B > « TechTalk »
+C > « Bits »
+D > « Hackerspace »
+Anecdote: Gli argomenti trattati sono numerosi : Hacking, truffe, internet in carcere, videogiochi, imbrogli, e ovviamente una piccola rubrica.
+
+[20 - Confirmé]
+Question: Chi ha organizzato il concorso 3v3, un torneo di basket con, tra gli altri, Tony Parker ?
+A > domenico *
+B > Papa San
+C > pauletta
+D > coccodrillo
+Anecdote: Nel 2012, Domingo ha scoperto « League of Legends », il gioco che sarebbe diventato importante nella sua futura carriera come streamer di Twitch.
+
+[21 - Expert]
+Question: Chi ha messo in risalto le donne nel mondo dello streaming con Stream'Her ?
+A > Chloe dal vivo *
+B > Ulzia
+C > magla
+D > Nat'ali
+Anecdote: La missione del collettivo Stream'Her è ottenere una migliore rappresentazione delle streamer donne e creare « modelli di riferimento ».
+
+[22 - Expert]
+Question: Nel 2023, chi ha finito contemporaneamente Super Mario 64 e Super Mario Sunshine ?
+A > Niniste *
+B > Jarm0u
+C > Vicky Milza
+D > Bloopuh
+Anecdote: Speedrunner, youtuber, smasher e viaggiatrice, Niniste ti invita a divertirti in diretta sul suo canale.
+
+[23 - Expert]
+Question: Quale streamer è dietro il famoso meme « Yeah yeah yeah » ?
+A > Baghera Jones *
+B > Rivenzi
+C > Ultia
+D > Zerotor
+Anecdote: Originaria di Neuchâtel, in Svizzera, la graphic designer Justine Noguera è diventata una streamer facendo multigaming su Twitch.
+
+[24 - Expert]
+Question: Quale evento è stato organizzato da Maghla e Jeel durante Zevent 2020 ?
+A > Matrimonio falso *
+B > flashmob
+C > Gara di kart
+D > Torneo di calcetto
+Anecdote: Gli stream di Maghla trasudano buone vibrazioni, con molti momenti divertenti cosparsi di un'energia illimitata.
+
+[25 - Expert]
+Question: Su quale gioco LyeGaia ha tenuto lezioni di coaching attraverso la scuola eGG-one ?
+A > « Hearthstone » *
+B > « League of Legends »
+C > « PUBG »
+D > « Trackmania »
+Anecdote: Appassionata di fotografia, Elsa Müller conseguirà un diploma in fotografia e tecniche dell'immagine presso la scuola CE3P di Parigi.
+
+[26 - Expert]
+Question: Come si chiama il vincitore della prima edizione in solitaria dello ZLAN, nel 2023 ?
+A > Lockness *
+B > Oslo
+C > Artsnif
+D > Nykho
+Anecdote: Per quattro giorni, non meno di 200 giocatori si sono sfidati in questa vera e propria maratona di videogiochi.
+
+[27 - Expert]
+Question: Quale club Esport è stato creato da Squeezie, Gotaga e Brawks ?
+A > Compagni gentili *
+B > Fiamme amiche
+C > Cavalieri affini
+D > Serenità Squadra
+Anecdote: Vista la gigantesca platea dei tre fondatori in Francia, la struttura promette già un'immensa popolarità.
+
+[28 - Expert]
+Question: Quale talk show è ospitato su Twitch da Maxime Biaggi e Grimkujow ?
+A > « Zen » *
+B > « Chill »
+C > « Serenity »
+D > « Stillness »
+Anecdote: Il 9 marzo 2023, Grimkujow ha tenuto il suo primo grande evento con « Flop Singer », un remix dello spettacolo Mask Singer.
+
+[29 - Expert]
+Question: Chi organizza regolarmente un torneo di cultura generale chiamato « The Master of Flowers » ?
+A > Ponce *
+B > Shaunz
+C > Zankioh
+D > Bob Lennon
+Anecdote: Su Twitch, Aurélien Gilles aka Ponce è in diretta su Twitch da cinque a sei giorni alla settimana, spesso dalle 10 :30 del mattino.
+
+[30 - Expert]
+Question: Quale streamer organizza la competizione calcistica nota come Five Club ?
+A > Aminematue *
+B > Domingo
+C > Rivenzi
+D > Sowdred
+Anecdote: Con una media di oltre 100.000 spettatori, Amine è diventato uno degli streamer francesi più popolari sulla piattaforma.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Voor het streamen op Twitch, welk domein maakte Angle Droit populair op YouTube ?
+A > Juridisch *
+B > Chemie
+C > Politiek
+D > Wiskunde
+Anecdote: Florence, geboren op 19 december 1993 in Clermont-Ferrand, heeft een BAC +5 met een master in arbeidsrecht.
+
+[2 - Débutant]
+Question: Wat is de grootste passie van LittleBigWhale op Twitch ?
+A > Zingen *
+B > Sieraden
+C > Motorfiets
+D > Modellen
+Anecdote: De jonge streamer heeft verschillende bijnamen zoals LittleBigWhale of Trivia, maar haar echte naam is Marianne.
+
+[3 - Débutant]
+Question: Welk videogamefestival heeft DamDam in 2005 helpen creëren ?
+A > Stomfeest *
+B > Spelweek van Parijs
+C > JV-Festival
+D > Bordeaux Geek Fest
+Anecdote: Toegewijd aan evenementen en verenigingen, oorspronkelijk afkomstig uit Rennes, maakte DamDam deel uit van de oprichting van Stunfest in 2005.
+
+[4 - Débutant]
+Question: Wie organiseerde samen met Pierre Lapin een show op het Twitch-kanaal van Arte ?
+A > Horty *
+B > LittleBigWhale
+C > PV Nova
+D > Mijnheer MV
+Anecdote: Hortense is een gaming-streamer op Twitch die multigaming en een 3D-universum met veel visuele effecten biedt.
+
+[5 - Débutant]
+Question: Wat is LadySundae's grootste passie op Twitch ?
+A > Cosplay *
+B > Astrologie
+C > Terraria
+D > Bonsai
+Anecdote: Dankzij Maxildan, die via Twitter contact met haar heeft opgenomen, zal ze op 5 juli 2020 haar eerste uitzending maken op Web TV Lestream tijdens een recap.
+
+[6 - Débutant]
+Question: Wie creëerde de liefdadigheidsmarathon die bekend staat als Zevent ?
+A > Zerator *
+B > Zankioh
+C > Zouloux
+D > Zwave
+Anecdote: In 2021 wist Le Zevent van Adrien Nougaret ruim tien miljoen euro op te halen voor de vereniging « Action contre la Faim ».
+
+[7 - Débutant]
+Question: Wat is de naam van de wekelijkse entertainmentshow die wordt uitgezonden door Domingo ?
+A > « Popcorn » *
+B > « Couch en Soda »
+C > « De primetime »
+D > « Toontijd »
+Anecdote: Eind 2017 had Pierre-Alexis Bizot zijn eigen gratis antenne op NRJ, vergezeld van streamers Zankioh, Doigby en Aayley.
+
+[8 - Débutant]
+Question: Wat is de bijnaam van Corentin Houssein, beter bekend als Gotaga ?
+A > Het Franse monster *
+B > Virtuele moordenaar
+C > Feno
+D > Da Pixel Prodigy
+Anecdote: Gotaga genoot een grote populariteit met zijn monsterlijke niveau door de meest succesvolle Franse speler op « Call of Duty » (console) te worden.
+
+[9 - Débutant]
+Question: Wat is de naam van de WebTV gemaakt door Squeezie en Cyprien in 2017 ?
+A > « LeStream » *
+B > « LaGamingZone »
+C > « GamerCentralTV »
+D > « StreamGaming »
+Anecdote: In de loop van de tijd heeft Squeezie zich gediversifieerd met entertainment en muziekvideo's en werd ze de eerste Franse youtuber vóór Cyprien.
+
+[10 - Débutant]
+Question: Wat is de bijnaam van Xavier Dang oftewel MisterMV, de decaan van de stream ?
+A > oude heer *
+B > witte baard
+C > afbrokkelend
+D > Opa
+Anecdote: Voor sommigen is hij gewoon een vreemde veertiger in het Franse Twitch-landschap. Voor anderen is het gewoon de beste.
+
+[11 - Confirmé]
+Question: Wat is de naam van de show gewijd aan Esport gemaakt door Laure Valée ?
+A > PXLPerfect *
+B > PXL wonderkinderen
+C > PXL-overbelasting
+D > PXL Masters
+Anecdote: Laure Valée gaat literatuur studeren en daarna kunstgeschiedenis, met als doel veilingmeester te worden.
+
+[12 - Confirmé]
+Question: Met welk voertuig lanceerde Trinity in 2023 op Twitch een wereldreis ?
+A > Bestelwagen *
+B > Keizerlijke bus
+C > Trekker
+D > Fiat 500
+Anecdote: Trinity, vegetariër en toonaangevend milieuactiviste, zegt dat ze minder zal vervuilen in haar busje dan in haar appartement.
+
+[13 - Confirmé]
+Question: Wat was Nahomay's grootste streamingproject op Twitch in 2021 en 2022 ?
+A > Wandeling op de GR34 *
+B > Culinaire reizen
+C > Liefdadigheidsmarathon
+D > urbex-avonden
+Anecdote: Marion, voorheen een verpleegster en MMO-fan, stapte over op streaming om de kost te verdienen met haar passie, namelijk videogames.
+
+[14 - Confirmé]
+Question: Wat was de naam van Maghla's show op LeStream, die eindigde in 2019 ?
+A > « Angst » *
+B > « Nachtmerries »
+C > « De sensatie »
+D > « Angst »
+Anecdote: Barbara (Maghla) zal in 2019 wederom deelnemen aan de Zevent ten voordele van het Pasteur Instituut en haar publiek zien ontploffen.
+
+[15 - Confirmé]
+Question: Hoeveel Twitch-abonnementen heeft CruellaDK geregistreerd in 8 dagen subathon ?
+A > 6.600 *
+B > 660
+C > 16.660
+D > 26.660
+Anecdote: Louise Martinez komt oorspronkelijk uit Parijs en is een competitieve en ervaren WoW-speler, onderdeel van de Method Guild.
+
+[16 - Confirmé]
+Question: Wat is de naam van de politieke show uitgezonden door Jean Massiet op Twitch ?
+A > « Backseat » *
+B > « Popcorn »
+C > « Showtime »
+D > « Backlash »
+Anecdote: Het belangrijkste doel van deze politieke popularisator is om jongeren met politiek te verzoenen, en vooral om het leuker te maken.
+
+[17 - Confirmé]
+Question: In welke categorie werd de « GP Explorer » race georganiseerd door Squeezie ?
+A > Formule 4 *
+B > Formule 3
+C > Formule 2
+D > Formule E
+Anecdote: De Franse videograaf, die zich al maanden op dit evenement voorbereidt, voldeed aan de verwachtingen van al zijn fans.
+
+[18 - Confirmé]
+Question: Wat is de naam van het rollenspel dat door AlphaCast op Twitch wordt uitgezonden ?
+A > « TableQuest » *
+B > « RealmChronicles »
+C > « Adventurer'sGuild »
+D > « DiceMasters »
+Anecdote: Na de aankondiging van Blizzard in 2014 voor hun nieuwe Overwatch-game, zou Sébastien Ferez er later een expert in worden.
+
+[19 - Confirmé]
+Question: Welke talkshow gewijd aan nieuwe technologieën wordt uitgezonden door Micode ?
+A > « Underscore_ » *
+B > « TechTalk »
+C > « Bits »
+D > « Hackerspace »
+Anecdote: De besproken onderwerpen zijn talrijk : hacken, oplichting, internet in de gevangenis, videogames, bedrog en natuurlijk een kleine column.
+
+[20 - Confirmé]
+Question: Wie organiseerde de 3v3-wedstrijd, een basketbaltoernooi met onder andere Tony Parker ?
+A > dom *
+B > Paus San
+C > paulette
+D > krokodil
+Anecdote: In 2012 ontdekte Domingo « League of Legends », de game die belangrijk zou worden in zijn toekomstige carrière als Twitch-streamer.
+
+[21 - Expert]
+Question: Wie zette vrouwen in de wereld van streaming in de kijker met Stream'Her ?
+A > Chloe Leef *
+B > Ultie
+C > maghla
+D > Nat'ali
+Anecdote: De missie van het collectief Stream'Her is om te komen tot een betere vertegenwoordiging van vrouwelijke streamers en om « rolmodellen » te creëren.
+
+[22 - Expert]
+Question: Wie heeft in 2023 Super Mario 64 en Super Mario Sunshine tegelijkertijd uitgespeeld ?
+A > Niniste *
+B > Jarm0u
+C > Vicky Milt
+D > Bloepuh
+Anecdote: Speedrunner, youtuber, smasher en reiziger, Niniste nodigt je uit voor een leuke tijd live op haar kanaal.
+
+[23 - Expert]
+Question: Welke streamer zit achter de beroemde meme « Yeah yeah yeah » ?
+A > Baghera Jones *
+B > Rivenzi
+C > Ultia
+D > Zerator
+Anecdote: Oorspronkelijk afkomstig uit Neuchâtel, Zwitserland, werd grafisch ontwerper Justine Noguera een streamer die multigaming deed op Twitch.
+
+[24 - Expert]
+Question: Welk evenement werd georganiseerd door Maghla en Jeel tijdens Zevent 2020 ?
+A > Nep huwelijk *
+B > flitsmeute
+C > Kartracen
+D > Minivoetbaltoernooi
+Anecdote: Maghla's streams stralen goede vibes uit, met veel grappige momenten besprenkeld met grenzeloze energie.
+
+[25 - Expert]
+Question: Over welk spel gaf LyeGaia coachinglessen via de eGG-one school ?
+A > « Hearthstone » *
+B > « League of Legends »
+C > « PUBG »
+D > « Trackmania »
+Anecdote: Gepassioneerd door fotografie, zal Elsa Müller een diploma fotografie en beeldtechniek behalen aan de CE3P-school in Parijs.
+
+[26 - Expert]
+Question: Hoe heet de winnaar van de eerste solo-editie van de ZLAN, in 2023 ?
+A > Lockness *
+B > Oslo
+C > Artsnif
+D > Nykho
+Anecdote: Vier dagen lang streden niet minder dan 200 spelers in deze heuse videogamemarathon.
+
+[27 - Expert]
+Question: Welke Esport-club is opgericht door Squeezie, Gotaga en Brawks ?
+A > Zachte vrienden *
+B > Vriendelijke Vlammen
+C > Verwante Ridders
+D > Serenity-ploeg
+Anecdote: Gezien het gigantische publiek van de drie oprichters in Frankrijk belooft de structuur nu al een immense populariteit.
+
+[28 - Expert]
+Question: Welke talkshow wordt op Twitch gehost door Maxime Biaggi en Grimkujow ?
+A > « Zen » *
+B > « Chill »
+C > « Serenity »
+D > « Stillness »
+Anecdote: Op 9 maart 2023 hield Grimkujow zijn eerste grote evenement met « Flop Singer », een remix van de show Mask Singer.
+
+[29 - Expert]
+Question: Wie organiseert er regelmatig een algemeen kennistoernooi genaamd « The Master of Flowers » ?
+A > Ponce *
+B > Shaunz
+C > Zankioh
+D > Bob Lennon
+Anecdote: Op Twitch is Aurélien Gilles aka Ponce vijf tot zes dagen per week live op Twitch, vaak vanaf 10.30 uur 's ochtends.
+
+[30 - Expert]
+Question: Welke streamer organiseert de voetbalcompetitie Five Club ?
+A > Aminematue *
+B > Domingo
+C > Rivenzi
+D > Sowdred
+Anecdote: Met gemiddeld meer dan 100.000 kijkers is Amine uitgegroeid tot een van de populairste Franse streamers op het platform.
+
+* = Bonne réponse

@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Miss France
+** [ Reines de beauté pour une année ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 2 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quelle taille faut-il avoir au minimum pour participer au concours Miss France ?
+A > 1,70 m *
+B > 1,65 m
+C > 1,75 m
+D > 1,80 m
+Anecdote: Camille Cerf mesure 1.80 m, Flora Coquerel 1.82 m, Laury Thilleman 1.79 m, Chloé Mortaud 1,80 m et Cindy Fabre 1.78 m.
+
+[2 - Débutant]
+Question: Qui a succédé à Xavier de Fontenay en 2007 à la direction de Miss France SAS ?
+A > Sylvie Tellier *
+B > Laury Thilleman
+C > Élodie Gossuin
+D > Iris Mittenaere
+Anecdote: Sylvie Tellier est actuellement directrice générale de la société Miss France et de Miss Europe Organisation.
+
+[3 - Débutant]
+Question: Combien de dauphines sont désignées lors de la finale de l'élection Miss France ?
+A > Quatre *
+B > Quinze
+C > Quatorze
+D > Quarante
+Anecdote: Seul le vote des téléspectateurs permet de classer les 5 finalistes restantes et ainsi de désigner la Miss France et ses 4 dauphines.
+
+[4 - Débutant]
+Question: Quel statut civil devez-vous avoir pour prétendre participer au concours Miss France ?
+A > Célibataire *
+B > Mariée
+C > Divorcée
+D > Veuve
+Anecdote: Vous devez de plus être née de sexe féminin, de nationalité française, avoir entre 18 et 24 ans et posséder un casier vierge.
+
+[5 - Débutant]
+Question: Qui fut nommé président à vie du jury lors de l'élection de Miss France 2012 ?
+A > Alain Delon *
+B > Jean Rochefort
+C > Claude Brasseur
+D > Jean-Paul Belmondo
+Anecdote: En octobre 2013, il sera mis en cause par la société Miss France à la suite de ses déclarations en faveur du Front national.
+
+[6 - Débutant]
+Question: Quelle Miss France est devenue l'épouse de Jean-Pierre Pernaut ?
+A > Nathalie Marquay *
+B > Valérie Pascal
+C > Sylvie Bertin
+D > Joëlle Lévy
+Anecdote: L'élection de Miss France 1987 a connu un cafouillage de la régie d'Europe 1 lors de la désignation des dauphines et de Miss France.
+
+[7 - Débutant]
+Question: Quelle ancienne Miss France a participé à « La Ferme Célébrités » sur TF1 ?
+A > Élodie Gossuin *
+B > Stéphanie Faby
+C > Marine Clouet
+D > Élise Duboquet
+Anecdote: En juillet 2016, Elodie Gossuin est choisie comme égérie de la marque de produit minceur XL-S Medical (groupe Omega Pharma).
+
+[8 - Débutant]
+Question: Combien de candidates sont sélectionnées en seconde partie de la finale Miss France ?
+A > Cinq *
+B > Six
+C > Quatre
+D > Huit
+Anecdote: Le jury et les téléspectateurs votent à 50 % chacun pour choisir les 5 finalistes parmi les 12 candidates ayant été présélectionnées.
+
+[9 - Débutant]
+Question: Quelle Miss Bretagne et Miss France est devenue journaliste sportive ?
+A > Laury Thilleman *
+B > Jenna Sylvestre
+C > Clémence Oleksy
+D > Anaïs Corrosine
+Anecdote: Le 14 juin 2012, elle sort un livre intitulé « Le métier de paraître » retraçant son parcours en tant que Miss France 2011.
+
+[10 - Débutant]
+Question: Quelle Miss France 2016 a également été élue Miss Univers la même année ?
+A > Iris Mittenaere *
+B > Morgane Edvige
+C > Julia Courtès
+D > Margaux Bourdin
+Anecdote: L'année de son élection au titre de Miss France, elle était étudiante en cinquième année à la faculté de chirurgie dentaire de Lille II.
+
+[11 - Confirmé]
+Question: Quel est l'âge maximum pour participer au concours Miss France ?
+A > 24 ans *
+B > 26 ans
+C > 28 ans
+D > 30 ans
+Anecdote: Maëva Coucke, Miss France 2018, a 23 ans et mesure 1,76 m. Elle est étudiante en licence de droit et a fait un BTS de commerce.
+
+[12 - Confirmé]
+Question: De quel groupe audiovisuel la société Miss France est-elle une filiale ?
+A > Endemol France *
+B > Magic TV
+C > Air Productions
+D > Be Aware
+Anecdote: Le 1er mai 2017, Endemol France a fusionné avec la société de production Shine France pour fonder EndemolShine France.
+
+[13 - Confirmé]
+Question: Quelle Miss France sera élue conseillère régionale de la Picardie en 2004 ?
+A > Élodie Gossuin *
+B > Karla Milinovic
+C > Veronica Martin
+D > Estelle Rouquette
+Anecdote: Le 8 décembre 2001, son année de Miss France se termine et elle remet la couronne à Sylvie Tellier, Miss Lyon élue Miss France 2002.
+
+[14 - Confirmé]
+Question: Quelle Miss France est devenue la juge Blanche en 2013 dans le jeu « Fort Boyard » ?
+A > Delphine Wespiser *
+B > Mathilde Couly
+C > Solène Froment
+D > Charlotte Murray
+Anecdote: Delphine Wespiser est marraine d'associations caritatives comme la Caravane de la vie, association pour le don de sang, et l'Apamad.
+
+[15 - Confirmé]
+Question: Quel animateur fut le premier à présenter le concours Miss France à la télévision ?
+A > Guy Lux *
+B > Sacha Distel
+C > Yves Lecocq
+D > Julien Lepers
+Anecdote: Guy Lux était accompagné de Céleste qui se tenait au standard d'Europe 1 et qui a eu bien du mal à fournir les bons résultats.
+
+[16 - Confirmé]
+Question: Combien de candidates sont sélectionnées en première partie de la finale Miss France ?
+A > 12 *
+B > 14
+C > 16
+D > 18
+Anecdote: Quelques jours avant le jour de la cérémonie nationale, la société Miss France présélectionne 12 Miss parmi les Miss régionales.
+
+[17 - Confirmé]
+Question: Quelle Miss France s'est évanouie en apprenant son élection ?
+A > Peggy Zlotkowski *
+B > Dorothée Lambert
+C > Pascale Meotti
+D > Corinne Luthringer
+Anecdote: Stupéfaits, l'animateur Sacha Distel et les grooms venus lui apporter des fleurs aideront la nouvelle Miss France à se relever.
+
+[18 - Confirmé]
+Question: Quel concours Geneviève de Fontenay a-t-elle organisé suite à sa démission en 2010 ?
+A > Miss Nationale *
+B > Miss Beauté
+C > Miss Hexagone
+D > Miss de Fontenay
+Anecdote: Le 10 novembre 2011, la justice interdit à Geneviève de Fontenay d'organiser son concours pour 2012 (qui aura lieu mais sans elle).
+
+[19 - Confirmé]
+Question: Quelle Miss France 2014 a subi des attaques racistes après son élection ?
+A > Flora Coquerel *
+B > Mehiata Riaria
+C > Aurianne Sinacola
+D > Chloé Deher
+Anecdote: Grâce à sa double nationalité franco-béninoise, elle a l'opportunité de s'investir dans des projets caritatifs depuis son plus jeune âge.
+
+[20 - Confirmé]
+Question: Qui est la première guyanaise à emporter la couronne de Miss France ?
+A > Alicia Aylies *
+B > Justine Kamara
+C > Vaea Ferrand
+D > Morgane Thérésine
+Anecdote: Alicia Aylies a triomphé devant 7,36 millions de téléspectateurs qui l'ont élue d'une courte tête devant Aurore Kichenin.
+
+[21 - Expert]
+Question: Qui fut la première en 1927 à porter le titre de Miss France ?
+A > Roberte Cusey *
+B > Raymonde Allain
+C > Germaine Laborde
+D > Yvette Labrousse
+Anecdote: Le terme Miss France (remplaçant la plus belle de France) fut officiellement inventé en 1927 par Robert et Jean Cousin.
+
+[22 - Expert]
+Question: Depuis quelle année le concours Miss France est-il diffusé à la télévision ?
+A > 1987 *
+B > 1990
+C > 1993
+D > 1996
+Anecdote: Nathalie Marquay a été la première Miss France à être élue en direct à la télévision française et sixième dauphine de Miss Monde 1987.
+
+[23 - Expert]
+Question: Qui a proclamé les résultats de l'élection de Miss France de 1989 à 2011 ?
+A > Yves Derisbourg *
+B > Alain Marschall
+C > Pierre Dorian
+D > Jacques Rouland
+Anecdote: En 1984, il co-anime « Ring Parade » avec Guy Lux et dès 1987, on le retrouve sur TF1, chroniqueur de l'émission « Super Sexy ».
+
+[24 - Expert]
+Question: Qui a fondé le comité Miss France chargé d'organiser les concours régionaux ?
+A > Guy Lévy *
+B > Thierry Baumann
+C > Serge Combier
+D > Jean Raibaud
+Anecdote: Guy Lévy et Louis de Fontenay avaient pour secrétaire administrative Geneviève Mulmann, la femme au chapeau.
+
+[25 - Expert]
+Question: Qui fut la première lauréate du concours de 1920, élue par une majorité de 114 994 voix ?
+A > Agnès Souret *
+B > Jeanne Juilla
+C > Lyne de Souza
+D > Simone Barillier
+Anecdote: Sur les 1 700 jeunes filles qui s'inscrivirent à ce premier concours national, 49 candidates furent sélectionnées par un jury.
+
+[26 - Expert]
+Question: Quelle Miss France 1935 a dû se retirer après deux heures de règne ?
+A > Élisabeth Pitz *
+B > Gisèle Préville
+C > Lyne Lassalle
+D > Jacqueline Janet
+Anecdote: Il lui fut reproché que la Sarre était redevenue allemande quatre mois auparavant. La couronne revient à Gisèle Préville, Miss Paris.
+
+[27 - Expert]
+Question: En quelle année le journaliste Maurice de Waleffe a-t-il créé le concours ?
+A > 1920 *
+B > 1930
+C > 1960
+D > 1950
+Anecdote: Le journaliste mondain, fondateur de Paris-Midi, mort en 1946, a créé le concours national de « la plus belle femme de France ».
+
+[28 - Expert]
+Question: Quelle Miss France est devenue présidente officielle du comité Miss Prestige National ?
+A > Christiane Lillio *
+B > Valérie Claisse
+C > Jeanne Beck
+D > Tania Faure
+Anecdote: Des voisins ont inscrit Christiane Lillio à l'élection de Miss Saint-Étienne 1967, sans la prévenir. Elle avait alors seize ans.
+
+[29 - Expert]
+Question: Qui a perdu son titre de Miss France 1983 après avoir posé dans Paris Match ?
+A > Isabelle Turpault *
+B > Sabrina Belleval
+C > Frédérique Leroy
+D > Christine Coste
+Anecdote: Isabelle Turpault a perdu son titre car l'article 12 du règlement du Comité Miss France interdit formellement toute exhibition équivoque.
+
+[30 - Expert]
+Question: Qui fut la première Miss France élue ayant pourtant une double nationalité ?
+A > Suzanne Iskandar *
+B > Sophie Hernandez
+C > Paulette Battet
+D > Christine Grégoire
+Anecdote: Originaires du Liban, Suzanne Iskandar et sa famille de huit enfants sont arrivés en France et se sont installés à Strasbourg.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What size must be at least to participate in the Miss France contest ?
+A > 1.70 m *
+B > 1.65 m
+C > 1.75 m
+D > 1.80 m
+Anecdote: Camille Cerf measures 1.82 m, Flora Coquerel 1.82 m, Laury Thilleman 1.79 m, Chloé Mortaud 1.80 m and Cindy Fabre 1.78 m.
+
+[2 - Débutant]
+Question: Who succeeded Xavier de Fontenay in 2007 at the direction of Miss France SAS ?
+A > Sylvie Tellier *
+B > Laury Thilleman
+C > Élodie Gossuin
+D > Iris Mittenaere
+Anecdote: Sylvie Tellier is currently Managing Director of Miss France and Miss Europe Organization.
+
+[3 - Débutant]
+Question: How many runners-up are designated in the final of the Miss France election ?
+A > Four *
+B > Three
+C > Two
+D > Five
+Anecdote: Only the vote of the viewers makes it possible to rank the 5 remaining finalists and thus to designate the Miss France and her 4 runners-up.
+
+[4 - Débutant]
+Question: What civil status do you have to have to claim to participate in the Miss France competition ?
+A > Single *
+B > Bride
+C > Divorced
+D > Widow
+Anecdote: You must also be born female, of French nationality, be between 18 and 24 years old and have a clean record.
+
+[5 - Débutant]
+Question: Who was named president for life of the jury during the election of Miss France 2012 ?
+A > Alain Delon *
+B > Jean Rochefort
+C > Claude Brasseur
+D > Jean-Paul Belmondo
+Anecdote: In October 2013, he will be questioned by the company Miss France following his statements in favor of the National Front.
+
+[6 - Débutant]
+Question: Which Miss France became the wife of Jean-Pierre Pernaut ?
+A > Nathalie Marquay *
+B > Valérie Pascal
+C > Sylvie Bertin
+D > Joëlle Lévy
+Anecdote: The election of Miss France 1987 experienced a mess of the management of Europe 1 during the designation of the runners-up and Miss France.
+
+[7 - Débutant]
+Question: Which former Miss France participated in « La Ferme Celebrities » on TF1 ?
+A > Élodie Gossuin *
+B > Stéphanie Faby
+C > Marine Clouet
+D > Élise Duboquet
+Anecdote: In July 2016, Elodie Gossuin was chosen as the face of the slimming product brand XL-S Medical (Omega Pharma group).
+
+[8 - Débutant]
+Question: How many candidates are selected in the second part of the Miss France final ?
+A > Five *
+B > Six
+C > Four
+D > Eight
+Anecdote: The jury and viewers vote 50% each to choose the 5 finalists from among the 12 shortlisted candidates.
+
+[9 - Débutant]
+Question: Which Miss Brittany and Miss France became a sports journalist ?
+A > Laury Thilleman *
+B > Jenna Sylvestre
+C > Clémence Oleksy
+D > Anaïs Corrosine
+Anecdote: On June 14, 2012, she released a book entitled « The profession of appearing » retracing her career as Miss France 2011.
+
+[10 - Débutant]
+Question: Which Miss France 2016 was also elected Miss Universe the same year ?
+A > Iris Mittenaere *
+B > Morgane Edvige
+C > Julia Courtès
+D > Margaux Bourdin
+Anecdote: The year of her election as Miss France, she was a fifth year student at the Faculty of Dental Surgery of Lille II.
+
+[11 - Confirmé]
+Question: What is the maximum age to participate in the Miss France contest ?
+A > 24 years old *
+B > 26 years old
+C > 28 years old
+D > 30 years
+Anecdote: Maëva Coucke, Miss France 2018, is 23 years old and measures 1.76 m. She is a student licensing student and has made a commerce bts.
+
+[12 - Confirmé]
+Question: Of which audiovisual group is Miss France a subsidiary ?
+A > Endemol France *
+B > Magic TV
+C > Air Productions
+D > Be Aware
+Anecdote: On May 1, 2017, Endemol France merged with production company Shine France to found EndemolShine France.
+
+[13 - Confirmé]
+Question: Which Miss France will be elected regional councilor for Picardy in 2004 ?
+A > Élodie Gossuin *
+B > Karla Milinovic
+C > Veronica Martin
+D > Estelle Rouquette
+Anecdote: On December 8, 2001, her year of Miss France ended and she handed the crown to Sylvie Tellier, Miss Lyon elected Miss France 2002.
+
+[14 - Confirmé]
+Question: Which Miss France became judge Blanche in 2013 in the game « Fort Boyard » ?
+A > Delphine Wespiser *
+B > Mathilde Couly
+C > Solène Froment
+D > Charlotte Murray
+Anecdote: Delphine Wespiser is the godmother of charitable associations such as the Caravane de la vie, an association for blood donation, and Apamad.
+
+[15 - Confirmé]
+Question: Which host was the first to present the Miss France contest on television ?
+A > Guy Lux *
+B > Sacha Distel
+C > Yves Lecocq
+D > Julien Lepers
+Anecdote: Guy Lux was accompanied by Céleste who kept to the standard of Europe 1 and who struggled to provide good results.
+
+[16 - Confirmé]
+Question: How many candidates are selected in the first part of the Miss France final ?
+A > 12 *
+B > 14
+C > 16
+D > 18
+Anecdote: A few days before the day of the national ceremony, the company Miss France preselects 12 Miss from among the regional Misses.
+
+[17 - Confirmé]
+Question: Which Miss France fainted upon learning of her election ?
+A > Peggy Zlotkowski *
+B > Dorothée Lambert
+C > Pascale Meotti
+D > Corinne Luthringer
+Anecdote: Stunned, the host Sacha Distel and the grooms who came to bring him flowers will help the new Miss France to get up.
+
+[18 - Confirmé]
+Question: What competition did Geneviève de Fontenay organize following her resignation in 2010 ?
+A > Miss National *
+B > Miss Beauty
+C > Miss Hexagon
+D > Miss de Fontenay
+Anecdote: On November 10, 2011, justice prohibited Geneviève de Fontenay from organizing her competition for 2012 (which will take place but without her).
+
+[19 - Confirmé]
+Question: Which Miss France 2014 suffered racist attacks after her election ?
+A > Flora Coquerel *
+B > Mehiata Riaria
+C > Aurianne Sinacola
+D > Chloe Deher
+Anecdote: Thanks to her dual Franco-Beninese nationality, she has the opportunity to get involved in charitable projects from an early age.
+
+[20 - Confirmé]
+Question: Who is the first Guyanese woman to win the crown of Miss France ?
+A > Alicia Aylies *
+B > Justine Kamara
+C > Vaea Ferrand
+D > Morgane Theresine
+Anecdote: Alicia Aylies triumphed before 7.36 million viewers who elected him with a short head before Aurore Kichenin.
+
+[21 - Expert]
+Question: Who was the first in 1927 to wear the title of Miss France ?
+A > Roberte Cusey *
+B > Raymonde Allain
+C > Germaine Laborde
+D > Yvette Labrousse
+Anecdote: The term Miss France (replacing the most beautiful in France) was officially invented in 1927 by Robert and Jean Cousin.
+
+[22 - Expert]
+Question: Since which year has the Miss France competition been broadcast on television ?
+A > 1987 *
+B > 1990
+C > 1993
+D > 1996
+Anecdote: Nathalie Marquay was the first Miss France to be elected live on French television and sixth runner-up in Miss World 1987.
+
+[23 - Expert]
+Question: What proclaimed the results of the Miss France election from 1989 to 2011 ?
+A > Yves Derisbourg *
+B > Alain Marschall
+C > Pierre Dorian
+D > Jacques Rouland
+Anecdote: In 1984, he co-hosted « Ring Parade » with Guy Lux and from 1987, we find him on TF1, columnist of the show « Super Sexy ».
+
+[24 - Expert]
+Question: Who founded the Miss France committee responsible for organizing the regional competitions ?
+A > Guy Lévy *
+B > Thierry Baumann
+C > Serge Combier
+D > Jean Raibaud
+Anecdote: Guy Lévy dit Guy Rinaldo and Louis de Fontenay had as administrative secretary Geneviève Mulmann, the woman in the hat.
+
+[25 - Expert]
+Question: Who was the first winner of the 1920 competition, elected by a majority of 114,994 votes ?
+A > Agnès Souret *
+B > Jeanne Juilla
+C > Lyne de Souza
+D > Simone Barillier
+Anecdote: Of the 1,700 young girls who registered for this first national competition, 49 candidates were selected by a jury.
+
+[26 - Expert]
+Question: Which Miss France 1935 had to withdraw after two hours of reign ?
+A > Elisabeth Pitz *
+B > Gisèle Préville
+C > Lyne Lassalle
+D > Jacqueline Janet
+Anecdote: He was criticized for her Sarre to be German again four months ago. The crown returns to Gisèle Prévault, Miss Paris.
+
+[27 - Expert]
+Question: In which year did journalist Maurice de Waleffe create the competition ?
+A > 1920 *
+B > 1930
+C > 1960
+D > 1950
+Anecdote: The social journalist, founder of Paris-Midi, who died in 1946, created the national competition for the most beautiful woman in France.
+
+[28 - Expert]
+Question: Which Miss France became official president of the Miss Prestige National committee ?
+A > Christiane Lillio *
+B > Valérie Claisse
+C > Jeanne Beck
+D > Tania Faure
+Anecdote: Neighbors registered Christiane Lillio in the election of Miss Saint-Étienne 1967, without warning her.
+
+[29 - Expert]
+Question: Who lost their title of Miss France 1983 after posing in Paris Match ?
+A > Isabelle Turpault *
+B > Sabrina Belleval
+C > Frédérique Leroy
+D > Christine Coste
+Anecdote: Isabelle Turpault lost her title because article 12 of the regulations of the Miss France Committee formally prohibits any ambiguous exhibition.
+
+[30 - Expert]
+Question: Who was the first Miss France elected yet having dual nationality ?
+A > Suzanne Iskandar *
+B > Sophie Hernandez
+C > Paulette Battet
+D > Christine Grégoire
+Anecdote: Originally from Lebanon, Suzanne Iskandar and her family of eight children arrived in France and settled in Strasbourg.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Wie groß muss man mindestens sein, um am Miss France-Wettbewerb teilnehmen zu können ?
+A > 1,70 m *
+B > 1,65 m
+C > 1,75 m
+D > 1,80 m
+Anecdote: Camille Cerf ist 1,80 m, Flora Coquerel 1,82 m, Laury Thilleman 1,79 m, Chloé Mortaud 1,80 m und Cindy Fabre 1,78 m.
+
+[2 - Débutant]
+Question: Wer trat 2007 die Nachfolge von Xavier de Fontenay in der Regie von Miss France SAS an ?
+A > Sylvie Tellier *
+B > Laury Thilleman
+C > Élodie Gossuin
+D > Iris Mittenaere
+Anecdote: Sylvie Tellier ist derzeit Managing Director von Miss France und Miss Europe Organization.
+
+[3 - Débutant]
+Question: Wie viele Zweitplatzierte werden im Finale der Wahl zur Miss France nominiert ?
+A > Vier *
+B > Drei
+C > Zwei
+D > Fünf
+Anecdote: Erst das Votum der Fernsehzuschauer ermöglicht es, die 5 verbleibenden Finalisten zu klassifizieren und somit die Miss France und ihre 4 Zweitplatzierten zu bestimmen.
+
+[4 - Débutant]
+Question: Welchen Zivilstand muss man vorweisen, um am Wettbewerb Miss France teilnehmen zu können ?
+A > Single *
+B > Braut
+C > Geschieden
+D > Witwe
+Anecdote: Sie müssen außerdem weiblich geboren sein, französische Staatsangehörigkeit besitzen, zwischen 18 und 24 Jahre alt sein und einen sauberen Lebenslauf haben.
+
+[5 - Débutant]
+Question: Wer wurde bei der Wahl zur Miss France 2012 zum Präsidenten der Jury auf Lebenszeit ernannt ?
+A > Alain Delon *
+B > Jean Rochefort
+C > Claude Brasseur
+D > Jean-Paul Belmondo
+Anecdote: Im Oktober 2013 wird er nach seinen Aussagen zu Gunsten des Front National von der Firma Miss France befragt.
+
+[6 - Débutant]
+Question: Welche Miss France wurde die Frau von Jean-Pierre Pernaut ?
+A > Nathalie Marquay *
+B > Valérie Pascal
+C > Sylvie Bertin
+D > Joëlle Levy
+Anecdote: Die Wahl zur Miss France 1987 erlebte ein Durcheinander des Managements von Europe 1 bei der Ernennung der Vizemeisterin und Miss France.
+
+[7 - Débutant]
+Question: Welche ehemalige Miss France hat bei « La Ferme Stars » auf TF1 teilgenommen ?
+A > Élodie Gossuin *
+B > Stéphanie Faby
+C > Marine Clouet
+D > Élise Duboquet
+Anecdote: Im Juli 2016 wurde Elodie Gossuin zum Gesicht der Schlankheitsproduktmarke XL-S Medical (Omega Pharma Group) gewählt.
+
+[8 - Débutant]
+Question: Wie viele Kandidaten werden im zweiten Teil des Miss France-Finale ausgewählt ?
+A > Fünf *
+B > Sechs
+C > Vier
+D > Acht
+Anecdote: Jury und Zuschauer stimmen jeweils zu 50 % ab, um die 5 Finalisten aus den 12 nominierten Kandidaten auszuwählen.
+
+[9 - Débutant]
+Question: Welche Miss Brittany und Miss France wurden Sportjournalistin ?
+A > Laury Thilleman *
+B > Jenna Sylvestre
+C > Clémence Oleksy
+D > Anaïs Corrosine
+Anecdote: Am 14. Juni 2012 veröffentlichte sie ein Buch mit dem Titel « Den Job », der seine Karriere als Fehlfrankreich 2011 wiederholt.
+
+[10 - Débutant]
+Question: Welche Miss France 2016 wurde im selben Jahr auch zur Miss Universe gewählt ?
+A > Iris Mittenaere *
+B > Morgane Edvige
+C > Julia Courtès
+D > Margaux Bourdin
+Anecdote: Im Jahr ihrer Wahl zur Miss France war sie Studentin im fünften Jahr an der Fakultät für Zahnchirurgie von Lille II.
+
+[11 - Confirmé]
+Question: Was ist das Höchstalter, um am Wettbewerb Miss France teilzunehmen ?
+A > 24 Jahre alt *
+B > 26 Jahre alt
+C > 28 Jahre alt
+D > 30 Jahre
+Anecdote: Maëva Coucke, Miss France 2018, ist 23 Jahre alt und misst 1,76 m. Sie ist ein Studentenlizenzstudent und hat einen Commerce-BTS gemacht.
+
+[12 - Confirmé]
+Question: Zu welcher audiovisuellen Gruppe gehört Miss France ?
+A > Endemol Frankreich *
+B > Zauberfernseher
+C > Luftproduktionen
+D > Seien Sie sich bewusst
+Anecdote: Am 1. Mai 2017 fusionierte Endemol Frankreich mit der Produktionsfirma Shine France, um endemolshine Frankreich zu fand.
+
+[13 - Confirmé]
+Question: Welche Miss France wird 2004 zur Regionalrätin der Picardie gewählt ?
+A > Élodie Gossuin *
+B > Karla Milinovic
+C > Veronika Martin
+D > Estelle Rouquette
+Anecdote: Am 8. Dezember 2001 endet sein Jahr von Miss France und kam die Krone an Sylvie-Tellier zurück, Miss Lyon hat Miss France 2002 gewählt.
+
+[14 - Confirmé]
+Question: Welche Miss France wurde 2013 Richterin Blanche im Spiel « Fort Boyard » ?
+A > Delphine Wespiser *
+B > Mathilde Couly
+C > Solène Froment
+D > Charlotte Murray
+Anecdote: Delphine Wespiser ist die Patin von gemeinnützigen Vereinen wie der Caravane de la vie, einem Verein für Blutspenden, und Apamad.
+
+[15 - Confirmé]
+Question: Welcher Moderator hat den Miss France-Wettbewerb als erster im Fernsehen präsentiert ?
+A > Guy Lux *
+B > Sacha Distel
+C > Yves Lecocq
+D > Julien Lepers
+Anecdote: Guy Lux wurde von Céleste begleitet, die den Standard von Europa 1 hielt und sich bemühte, gute Ergebnisse zu erzielen.
+
+[16 - Confirmé]
+Question: Wie viele Kandidaten werden im ersten Teil des Finales der Miss France ausgewählt ?
+A > 12 *
+B > 14
+C > 16
+D > 18
+Anecdote: Einige Tage vor dem Tag der nationalen Zeremonie wählt das Unternehmen Miss France 12 Miss aus den regionalen Misses aus.
+
+[17 - Confirmé]
+Question: Welche Miss France wurde ohnmächtig, als sie von ihrer Wahl erfuhr ?
+A > Peggy Zlotkowski *
+B > Dorothée Lambert
+C > Pascale Meotti
+D > Corinne Luthringer
+Anecdote: Fassungslos helfen der Gastgeber Sacha Distel und die Pfleger, die ihm Blumen bringen, der neuen Miss France beim Aufstehen.
+
+[18 - Confirmé]
+Question: Welchen Wettbewerb organisierte Geneviève de Fontenay nach ihrem Rücktritt im Jahr 2010 ?
+A > Miss National *
+B > Fräulein Schönheit
+C > Miss Hexagon
+D > Fräulein de Fontenay
+Anecdote: Am 10. November 2011 verbietet Justice Genevieve de Fontenay, um seinen Wettbewerb für 2012 zu organisieren (was jedoch ohnesional erfolgt).
+
+[19 - Confirmé]
+Question: Welche Miss France 2014 wurde nach ihrer Wahl rassistisch angegriffen ?
+A > Flora Coquerel *
+B > Mehiata Riaria
+C > Aurianne Sinacola
+D > Chloe Deher
+Anecdote: Dank ihrer doppelten französisch-beninischen Staatsangehörigkeit hat sie schon früh die Möglichkeit, sich für gemeinnützige Projekte zu engagieren.
+
+[20 - Confirmé]
+Question: Wer ist die erste Guyanerin, die die Krone von Miss France gewinnt ?
+A > Alicia Aylies *
+B > Justine Kamara
+C > Vaea Ferrand
+D > Morgane Theresine
+Anecdote: Alicia Aylies triumphierte vor 7,36 Millionen Zuschauern, die sie mit kurzem Kopf vor Aurore Kichenin wählten.
+
+[21 - Expert]
+Question: Wer trug 1927 als erster den Titel Miss France ?
+A > Roberte Cusey *
+B > Raymonde Allain
+C > Germaine Laborde
+D > Yvette Labrousse
+Anecdote: Der Begriff Miss Frankreich (ersetzt das schönste in Frankreich) wurde 1927 von Robert und Jean Cousin offiziell erfunden.
+
+[22 - Expert]
+Question: Seit welchem Jahr wird der Wettbewerb Miss France im Fernsehen übertragen ?
+A > 1987 *
+B > 1990
+C > 1993
+D > 1996
+Anecdote: Nathalie Marquay war die erste Miss France, die live im französischen Fernsehen gewählt wurde, und wurde 1987 die sechste Zweitplatzierte bei der Miss World.
+
+[23 - Expert]
+Question: Was verkündete die Ergebnisse der Wahlen zur Miss France von 1989 bis 2011 ?
+A > Yves Derisbourg *
+B > Alain Marschall
+C > Pierre Dorian
+D > Jacques Rouland
+Anecdote: 1984 moderierte er zusammen mit Guy Lux die « Ring Parade » und ab 1987 finden wir ihn auf TF1, Kolumnist der Show « Super Sexy ».
+
+[24 - Expert]
+Question: Wer hat das Miss France-Komitee gegründet, das für die Organisation der regionalen Wettbewerbe verantwortlich ist ?
+A > Guy Levy *
+B > Thierry Baumann
+C > Serge Combier
+D > Jean Raibaud
+Anecdote: Guy Lévy sagt Guy Rinaldo und Louis de Fontenay hatten als Verwaltungssekretär Geneviève Mulmann, die Frau mit dem Hut.
+
+[25 - Expert]
+Question: Wer war die erste Gewinnerin des Wettbewerbs von 1920, die mit einer Mehrheit von 114 994 Stimmen gewählt wurde ?
+A > Agnès Souret *
+B > Jeanne Juilla
+C > Lyne de Souza
+D > Simone Barillier
+Anecdote: Von den 1.700 Mädchen, die sich für diesen ersten nationalen Wettbewerb angemeldet haben, wurden 49 Kandidaten von einer Jury ausgewählt.
+
+[26 - Expert]
+Question: Welche Miss France 1935 musste sich nach zwei Stunden Regierungszeit zurückziehen ?
+A > Elisabeth Pitz *
+B > Gisèle Préville
+C > Lyne Lassalle
+D > Jacqueline Janet
+Anecdote: Er wurde kritisiert, bis ihr Sarre vor vier Monaten Deutsch ist. Die Krone kehrt nach Gisèle Prévault zurück, Miss Paris.
+
+[27 - Expert]
+Question: In welchem Jahr hat der Journalist Maurice de Waleffe den Wettbewerb ins Leben gerufen ?
+A > 1920 *
+B > 1930
+C > 1960
+D > 1950
+Anecdote: Die 1946 verstorbene Sozialjournalistin, Gründerin von Paris-Midi, hat den nationalen Wettbewerb für die schönste Frau Frankreichs ins Leben gerufen.
+
+[28 - Expert]
+Question: Welche Miss France wurde offizielle Präsidentin des Miss Prestige Nationalkomitees ?
+A > Christiane Lillio *
+B > Valérie Claisse
+C > Jeanne Beck
+D > Tania Faure
+Anecdote: Nachbarn meldeten Christiane Lillio bei der Wahl von Miss Saint-Étienne 1967 an, ohne sie vorzuwarnen.
+
+[29 - Expert]
+Question: Wer verlor 1983 seinen Titel als Miss France, nachdem er im Paris Match posiert hatte ?
+A > Isabelle Turpault *
+B > Sabrina Belleval
+C > Frédérique Leroy
+D > Christine Coste
+Anecdote: Isabelle Turpault verlor ihren Titel, weil Artikel 12 des Reglements des Miss France Committee formell jede mehrdeutige Ausstellung verbietet.
+
+[30 - Expert]
+Question: Wer war die erste gewählte Miss France, die jedoch die doppelte Staatsbürgerschaft hatte ?
+A > Suzanne Iskandar *
+B > Sophie Hernández
+C > Paulette Battet
+D > Christine Grégoire
+Anecdote: Die aus dem Libanon stammende Suzanne Iskandar und ihre achtköpfige Familie kamen nach Frankreich und ließen sich in Straßburg nieder.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué tamaño debe tener al menos para participar en el concurso Miss Francia ?
+A > 1,70 m *
+B > 1,65 m
+C > 1,75 m
+D > 1,80 m
+Anecdote: Camille Cerf mide 1,80 m, Flora Coquerel 1,82 m, Laury Thilleman 1,79 m, Chloé Mortaud 1,80 my Cindy Fabre 1,78 m.
+
+[2 - Débutant]
+Question: ¿Quién sucedió a Xavier de Fontenay en 2007 bajo la dirección de Miss France SAS ?
+A > Sylvie Tellier *
+B > Laury Thilleman
+C > Élodie Gossuin
+D > Iris Mittenaere
+Anecdote: Sylvie Tellier es actualmente la directora general de Miss Francia y Miss Europa.
+
+[3 - Débutant]
+Question: ¿Cuántos finalistas se designan en la final de las elecciones de Miss Francia ?
+A > Cuatro *
+B > Tres
+C > Dos
+D > Cinco
+Anecdote: Solo el voto de los televidentes permite clasificar a las 5 finalistas restantes y así designar a la Miss Francia y sus 4 finalistas.
+
+[4 - Débutant]
+Question: ¿Qué estado civil tienes que tener para reclamar para participar en el concurso Miss Francia ?
+A > Soltero *
+B > Bride
+C > Divorciado
+D > Viuda
+Anecdote: También debes nacer mujer, de nacionalidad francesa, tener entre 18 y 24 años y tener un historial limpio.
+
+[5 - Débutant]
+Question: ¿Quién fue nombrado presidente vitalicio del jurado durante la elección de Miss Francia 2012 ?
+A > Alain Delon *
+B > Jean Rochefort
+C > Claude Brasseur
+D > Jean-Paul Belmondo
+Anecdote: En octubre de 2013 será interrogado por la empresa Miss France tras sus declaraciones a favor del Frente Nacional.
+
+[6 - Débutant]
+Question: ¿Qué Miss Francia se convirtió en la esposa de Jean-Pierre Pernaut ?
+A > Nathalie Marquay *
+B > Valérie Pascal
+C > Sylvie Bertin
+D > Joëlle Lévy
+Anecdote: La elección de Miss Francia 1987 experimentó un lío en la gestión de Europa 1 durante la designación de las subcampeonas y Miss Francia.
+
+[7 - Débutant]
+Question: ¿Qué ex Miss Francia participó en « La Ferme Celebridades » en TF1 ?
+A > Élodie Gossuin *
+B > Stéphanie Faby
+C > Marine Clouet
+D > Élise Duboquet
+Anecdote: En julio de 2016, Elodie Gossuin fue elegida como el rostro de la marca de productos adelgazantes XL-S Medical (grupo Omega Pharma).
+
+[8 - Débutant]
+Question: ¿Cuántas candidatas se seleccionan en la segunda parte de la final de Miss Francia ?
+A > Cinco *
+B > Seis
+C > Cuatro
+D > Ocho
+Anecdote: El jurado y los espectadores votan al 50% cada uno para elegir a los 5 finalistas de entre los 12 candidatos preseleccionados.
+
+[9 - Débutant]
+Question: ¿Qué Miss Brittany y Miss France se convirtieron en periodista deportiva ?
+A > Laury Thilleman *
+B > Jenna Sylvestre
+C > Clémence Oleksy
+D > Anaïs Corrosine
+Anecdote: El 14 de junio de 2012, publicó un libro titulado « La profesión de aparecer » que describe su carrera como Miss Francia 2011.
+
+[10 - Débutant]
+Question: ¿Qué Miss Francia 2016 también fue elegida Miss Universo el mismo año ?
+A > Iris Mittenaere *
+B > Morgane Edvige
+C > Julia Courtès
+D > Margaux Bourdin
+Anecdote: El año de su elección como Miss Francia, era estudiante de quinto año en la Facultad de Cirugía Dental de Lille II.
+
+[11 - Confirmé]
+Question: ¿Cuál es la edad máxima para participar en el concurso Miss Francia ?
+A > 24 años *
+B > 26 años
+C > 28 años
+D > 30 años
+Anecdote: Maëva Coucke, Miss France 2018, tiene 23 años y mide 1,76 m. Ella es una estudiante de licencia de estudiantes y ha hecho un comercio BTS.
+
+[12 - Confirmé]
+Question: ¿De qué grupo audiovisual es filial Miss Francia ?
+A > Endemol Francia *
+B > Magic TV
+C > Producciones de aire
+D > Sea consciente
+Anecdote: El 1 de mayo de 2017, Endemol France se fusionó con la productora Shine France para fundar EndemolShine France.
+
+[13 - Confirmé]
+Question: ¿Qué Miss Francia será elegida consejera regional de Picardía en 2004 ?
+A > Élodie Gossuin *
+B > Karla Milinovic
+C > Veronica Martin
+D > Estelle Rouquette
+Anecdote: El 8 de diciembre de 2001, terminó su año de Miss Francia y le entregó la corona a Sylvie Tellier, Miss Lyon elegida Miss Francia 2002.
+
+[14 - Confirmé]
+Question: ¿Qué Miss Francia se convirtió en juez Blanche en 2013 en el juego « Fort Boyard » ?
+A > Delphine Wespiser *
+B > Mathilde Couly
+C > Solène Froment
+D > Charlotte Murray
+Anecdote: Delphine Wespiser es la madrina de asociaciones benéficas como Caravane de la vie, una asociación para la donación de sangre, y Apamad.
+
+[15 - Confirmé]
+Question: ¿Qué presentadora fue la primera en presentar el concurso Miss Francia en televisión ?
+A > Guy Lux *
+B > Sacha Distel
+C > Yves Lecocq
+D > Julien Lepers
+Anecdote: Guy Lux estuvo acompañado por Céleste que se mantuvo al nivel de Europa 1 y que luchó por dar buenos resultados.
+
+[16 - Confirmé]
+Question: ¿Cuántas candidatas se seleccionan en la primera parte de la final de Miss Francia ?
+A > 12 *
+B > 14
+C > 16
+D > 18
+Anecdote: Unos días antes del día de la ceremonia nacional, la empresa Miss Francia preselecciona a 12 Miss entre las Misses regionales.
+
+[17 - Confirmé]
+Question: ¿Qué Miss Francia se desmayó al enterarse de su elección ?
+A > Peggy Zlotkowski *
+B > Dorothée Lambert
+C > Pascale Meotti
+D > Corinne Luthringer
+Anecdote: Atónita, la anfitriona Sacha Distel y los novios que vinieron a traerle flores ayudarán a levantarse a la nueva Miss Francia.
+
+[18 - Confirmé]
+Question: ¿Qué concurso organizó Geneviève de Fontenay tras su dimisión en 2010 ?
+A > Miss Nacional *
+B > Señorita belleza
+C > Miss Hexagon
+D > Miss de Fontenay
+Anecdote: El 10 de noviembre de 2011, la justicia prohibió a Geneviève de Fontenay organizar su concurso para 2012 (que tendrá lugar pero sin ella).
+
+[19 - Confirmé]
+Question: ¿Qué Miss Francia 2014 sufrió ataques racistas después de su elección ?
+A > Flora Coquerel *
+B > Mehiata Riaria
+C > Aurianne Sinacola
+D > Chloe Deher
+Anecdote: Gracias a su doble nacionalidad franco-beninesa, tiene la oportunidad de involucrarse en proyectos solidarios desde temprana edad.
+
+[20 - Confirmé]
+Question: ¿Quién es la primera mujer guyanesa en ganar la corona de Miss Francia ?
+A > Alicia Aylies *
+B > Justine Kamara
+C > Vaea Ferrand
+D > Morgane Theresine
+Anecdote: Alicia Aylies triunfó frente a 7,36 millones de espectadores que la eligieron con una cabeza corta por delante de Aurore Kichenin.
+
+[21 - Expert]
+Question: ¿Quién fue la primera en 1927 en llevar el título de Miss Francia ?
+A > Roberte Cusey *
+B > Raymonde Allain
+C > Germaine Laborde
+D > Yvette Labrousse
+Anecdote: El término Miss Francia (reemplazando a la más bella en Francia) se inventó oficialmente en 1927 por Robert y Jean Cousin.
+
+[22 - Expert]
+Question: ¿Desde qué año se emite por televisión el concurso Miss Francia ?
+A > 1987 *
+B > 1990
+C > 1993
+D > 1996
+Anecdote: Nathalie Marquay fue la primera Miss Francia en ser elegida en vivo por la televisión francesa y sexta finalista en Miss Mundo 1987.
+
+[23 - Expert]
+Question: ¿Qué proclamó los resultados de las elecciones de Miss Francia de 1989 a 2011 ?
+A > Yves Derisbourg *
+B > Alain Marschall
+C > Pierre Dorian
+D > Jacques Rouland
+Anecdote: En 1984, fue coanfitrión de « Ring Parade » con Guy Lux y desde 1987, lo encontramos en TF1, columnista del programa « Super Sexy ».
+
+[24 - Expert]
+Question: ¿Quién fundó el comité de Miss Francia responsable de organizar las competencias regionales ?
+A > Guy Lévy *
+B > Thierry Baumann
+C > Serge Combier
+D > Jean Raibaud
+Anecdote: Guy Lévy connocido como Guy Rinaldo y Louis de Fontenay tuvieron como secretaria administrativa a Geneviève Mulmann, la mujer del sombrero.
+
+[25 - Expert]
+Question: Quien fue el primer ganador de la competencia de 1920, elegida por una mayoría de 114,994 votos ?
+A > Agnès Souret *
+B > Jeanne Juilla
+C > Lyne de Souza
+D > Simone Barillier
+Anecdote: De las 1,700 niñas que se inscribieron en esta primera competencia nacional, 49 candidatos fueron seleccionados por un jurado.
+
+[26 - Expert]
+Question: ¿Qué Miss France 1935 tuvo que retirarse tras dos horas de reinado ?
+A > Elisabeth Pitz *
+B > Gisèle Préville
+C > Lyne Lassalle
+D > Jacqueline Janet
+Anecdote: Fue criticado por que su Sarre fuera alemán de nuevo hace cuatro meses. La corona regresa a Gisèle Prévault, señorita Paris.
+
+[27 - Expert]
+Question: ¿En qué año creó el concurso el periodista Maurice de Waleffe ?
+A > 1920 *
+B > 1930
+C > 1960
+D > 1950
+Anecdote: El periodista social, fundador de Paris-Midi, fallecido en 1946, creó el concurso nacional de la mujer más bella de Francia.
+
+[28 - Expert]
+Question: ¿Qué Miss Francia se convirtió en presidenta oficial del comité nacional de Miss Prestige ?
+A > Christiane Lillio *
+B > Valérie Claisse
+C > Jeanne Beck
+D > Tania Faure
+Anecdote: Los vecinos inscribieron a Christiane Lillio en la elección de Miss Saint-Étienne 1967, sin avisarla.
+
+[29 - Expert]
+Question: ¿Quién perdió su título de Miss Francia 1983 después de posar en Paris Match ?
+A > Isabelle Turpault *
+B > Sabrina Belleval
+C > Frédérique Leroy
+D > Christine Coste
+Anecdote: Isabelle Turpault perdió su título porque el artículo 12 del reglamento del Comité Miss Francia prohíbe formalmente cualquier exhibición ambigua.
+
+[30 - Expert]
+Question: ¿Quién fue la primera Miss Francia elegida que aún tiene doble nacionalidad ?
+A > Suzanne Iskandar *
+B > Sophie Hernandez
+C > Paulette Battet
+D > Christine Grégoire
+Anecdote: Originaria del Líbano, Suzanne Iskandar y su familia de ocho hijos llegaron a Francia y se establecieron en Estrasburgo.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Che taglia deve essere almeno per partecipare al concorso Miss Francia ?
+A > 1,70 m *
+B > 1,65 m
+C > 1,75 m
+D > 1,80 m
+Anecdote: Camille Cerf è 1,80 m, Flora Coquerel 1,82 m, Laury Thilleman 1,79 m, Chloé Mortaud 1,80 m e Cindy Fabre 1,78 m.
+
+[2 - Débutant]
+Question: Chi è succeduto a Xavier de Fontenay nel 2007 alla direzione di Miss France SAS ?
+A > Sylvie Tellier *
+B > Laury Thilleman
+C > Élodie Gossuin
+D > Iris Mittenaere
+Anecdote: Sylvie Tellier è attualmente amministratore delegato di Miss Francia e Miss Europa Organization.
+
+[3 - Débutant]
+Question: Quante seconde sono designate nella finale dell'elezione di Miss Francia ?
+A > Quattro *
+B > Tre
+C > Due
+D > Cinque
+Anecdote: Solo il voto dei telespettatori consente di classificare le 5 finaliste rimaste e quindi di designare la Miss Francia e le sue 4 seconde.
+
+[4 - Débutant]
+Question: Quale stato civile devi avere per richiedere di partecipare al concorso Miss Francia ?
+A > Singolo *
+B > Sposa
+C > Divorziato
+D > vedova
+Anecdote: Devi anche essere nata femmina, di nazionalità francese, avere tra i 18 ei 24 anni e avere la fedina penale pulita.
+
+[5 - Débutant]
+Question: Chi è stato nominato presidente a vita della giuria durante l'elezione di Miss Francia 2012 ?
+A > Alain Delon *
+B > Jean Rochefort
+C > Claude Brasseur
+D > Jean-Paul Belmondo
+Anecdote: Nell'ottobre 2013, sarà interrogato dalla società Miss Francia in seguito alle sue dichiarazioni a favore del Fronte Nazionale.
+
+[6 - Débutant]
+Question: Quale Miss Francia è diventata la moglie di Jean-Pierre Pernaut ?
+A > Nathalie Marquay *
+B > Valerie Pascal
+C > Sylvie Bertin
+D > Joëlle Lévy
+Anecdote: L'elezione di Miss Francia 1987 ha registrato un pasticcio della gestione di Europa 1 durante la designazione della seconda classificata e di Miss Francia.
+
+[7 - Débutant]
+Question: Quale ex Miss Francia ha partecipato a « La Ferme Celebrities » su TF1 ?
+A > Élodie Gossuin *
+B > Stéphanie Faby
+C > Marine Clouet
+D > Élise Duboquet
+Anecdote: Nel luglio 2016, Elodie Gossuin è stata scelta come testimonial del marchio di prodotti dimagranti XL-S Medical (gruppo Omega Pharma).
+
+[8 - Débutant]
+Question: Quanti candidati vengono selezionati nella seconda parte della finale di Miss Francia ?
+A > Cinque *
+B > Sei
+C > Quattro
+D > Otto
+Anecdote: La giuria e gli spettatori votano al 50% ciascuno per scegliere i 5 finalisti tra i 12 candidati finalisti.
+
+[9 - Débutant]
+Question: Quale Miss Bretagna e Miss Francia sono diventate una giornalista sportiva ?
+A > Laury Thilleman *
+B > Jenna Sylvestre
+C > Clémence Oleksy
+D > Anaïs Corrosine
+Anecdote: Il 14 giugno 2012 ha pubblicato un libro intitolato « La professione di apparire » che ripercorre la sua carriera di Miss Francia 2011.
+
+[10 - Débutant]
+Question: Quale Miss Francia 2016 è stata eletta anche Miss Universo lo stesso anno ?
+A > Iris Mittenaere *
+B > Morgane Edvige
+C > Julia Courtès
+D > Margaux Bourdin
+Anecdote: L'anno della sua elezione a Miss Francia, era una studentessa del quinto anno presso la Facoltà di Chirurgia Odontoiatrica di Lille II.
+
+[11 - Confirmé]
+Question: Qual è l'età massima per partecipare al concorso Miss Francia ?
+A > 24 anni *
+B > 26 anni
+C > 28 anni
+D > 30 anni
+Anecdote: Maëva Coucke, Miss France 2018, ha 23 anni e misura 1,76 m. È uno studente di licenza per studenti e ha fatto un Commercio BTS.
+
+[12 - Confirmé]
+Question: Di quale gruppo audiovisivo Miss France è una filiale ?
+A > Endemol Francia *
+B > Magic TV
+C > Produzioni aeree
+D > Sii consapevole
+Anecdote: Il 1° maggio 2017, Endemol France si è fusa con la società di produzione Shine France per fondare EndemolShine France.
+
+[13 - Confirmé]
+Question: Quale Miss Francia sarà eletta consigliere regionale della Piccardia nel 2004 ?
+A > Élodie Gossuin *
+B > Karla Milinovic
+C > Veronica Martin
+D > Estelle Rouquette
+Anecdote: L'8 dicembre 2001 si è concluso il suo anno di Miss Francia e ha consegnato la corona a Sylvie Tellier, Miss Lyon eletta Miss Francia 2002.
+
+[14 - Confirmé]
+Question: Quale Miss Francia è diventata giudice Blanche nel 2013 nel gioco « Fort Boyard » ?
+A > Delphine Wespiser *
+B > Mathilde Couly
+C > Solene Froment
+D > Charlotte Murray
+Anecdote: Delphine Wespiser è la madrina di associazioni caritative come la Caravane de la vie, associazione per la donazione del sangue, e Apamad.
+
+[15 - Confirmé]
+Question: Quale conduttrice è stata la prima a presentare in televisione il concorso di Miss Francia ?
+A > Guy Lux *
+B > Sacha Distel
+C > Yves Lecocq
+D > Julien Lepers
+Anecdote: Guy Lux è stato accompagnato da Céleste che ha mantenuto gli standard di Europa 1 e che ha lottato per fornire buoni risultati.
+
+[16 - Confirmé]
+Question: Quante candidate vengono selezionate nella prima parte della finale di Miss Francia ?
+A > 12 *
+B > 14
+C > 16
+D > 18
+Anecdote: A pochi giorni dal giorno della cerimonia nazionale, l'azienda Miss Francia preseleziona 12 Miss tra le Miss regionali.
+
+[17 - Confirmé]
+Question: Quale Miss Francia è svenuta dopo aver appreso della sua elezione ?
+A > Peggy Zlotkowski *
+B > Dorothée Lambert
+C > Pascale Meotti
+D > Corinne Luthringer
+Anecdote: Stordito, l'ospite Sacha Distel e gli sposi che sono venuti a portargli dei fiori aiuteranno la nuova Miss Francia a rialzarsi.
+
+[18 - Confirmé]
+Question: Quale concorso ha organizzato Geneviève de Fontenay dopo le sue dimissioni nel 2010 ?
+A > Miss Nazionale *
+B > signorina bellezza
+C > Miss Hexagon
+D > Miss de Fontenay
+Anecdote: Il 10 novembre 2011, la giustizia ha vietato a Geneviève de Fontenay di organizzare il suo concorso per il 2012 (che si svolgerà ma senza di lei).
+
+[19 - Confirmé]
+Question: Quale Miss Francia 2014 ha subito attacchi razzisti dopo la sua elezione ?
+A > Flora Coquerel *
+B > Mehiata Riaria
+C > Aurianne Sinacola
+D > Chloe Deher
+Anecdote: Grazie alla sua doppia nazionalità franco-beninese, ha l'opportunità di impegnarsi in progetti di beneficenza fin dalla tenera età.
+
+[20 - Confirmé]
+Question: Chi è la prima donna della Guyana a vincere la corona di Miss Francia ?
+A > Alicia Aylies *
+B > Justine Kamara
+C > Vaea Ferrand
+D > Morgane Theresine
+Anecdote: Alicia Aylies ha trionfato davanti a 7,36 milioni di telespettatori che l'hanno eletta a testa corta davanti ad Aurore Kichenin.
+
+[21 - Expert]
+Question: Chi fu la prima nel 1927 a indossare il titolo di Miss Francia ?
+A > Roberte Cusey *
+B > Raymonde Allain
+C > Germaine Laborde
+D > Yvette Labrousse
+Anecdote: Il termine Miss France (sostituendo il più bello in Francia) è stato ufficialmente inventato nel 1927 da Robert e Jean Cousin.
+
+[22 - Expert]
+Question: Da quale anno viene trasmesso in televisione il concorso di Miss Francia ?
+A > 1987 *
+B > 1990
+C > 1993
+D > 1996
+Anecdote: Nathalie Marquay è stata la prima Miss Francia ad essere eletta in diretta dalla televisione francese e la sesta classificata a Miss Mondo 1987.
+
+[23 - Expert]
+Question: Cosa ha proclamato i risultati delle elezioni di Miss Francia dal 1989 al 2011 ?
+A > Yves Derisbourg *
+B > Alain Marschall
+C > Pierre Dorian
+D > Jacques Rouland
+Anecdote: Nel 1984, ha co-condotto « Ring Parade » con Guy Lux e dal 1987 lo troviamo su TF1, editorialista dello spettacolo « Super Sexy ».
+
+[24 - Expert]
+Question: Chi ha fondato il comitato di Miss Francia responsabile dell'organizzazione dei concorsi regionali ?
+A > Guy Lévy *
+B > Thierry Baumann
+C > Serge Combier
+D > Jean Raibaud
+Anecdote: Guy Lévy detto Guy Rinaldo e Louis de Fontenay avevano come segretaria amministrativa Geneviève Mulmann, la donna con il cappello.
+
+[25 - Expert]
+Question: Cui è stato il primo vincitore della competizione del 1920, eletto da una maggioranza di 114.994 voti ?
+A > Agnès Souret *
+B > Jeanne Juilla
+C > Lyne de Souza
+D > Simone Barillier
+Anecdote: Delle 1.700 ragazze che hanno registrato per questa prima competizione nazionale, 49 candidati sono stati selezionati da una giuria.
+
+[26 - Expert]
+Question: Quale Miss Francia 1935 ha dovuto ritirarsi dopo due ore di regno ?
+A > Elisabeth Pitz *
+B > Gisèle Préville
+C > Lyne Lassalle
+D > Jacqueline Janet
+Anecdote: È stato criticato per il suo Sarre ad essere tedesco di nuovo quattro mesi fa. La corona ritorna a Gisèle Prévault, Miss Paris.
+
+[27 - Expert]
+Question: In quale anno il giornalista Maurice de Waleffe ha creato il concorso ?
+A > 1920 *
+B > 1930
+C > 1960
+D > 1950
+Anecdote: Il giornalista sociale, fondatore di Paris-Midi, morto nel 1946, ha creato il concorso nazionale per la donna più bella di Francia.
+
+[28 - Expert]
+Question: Quale Miss Francia è diventata presidente ufficiale del comitato Miss Prestige National ?
+A > Christiane Lillio *
+B > Valerie Claisse
+C > Jeanne Beck
+D > Tania Faure
+Anecdote: I vicini hanno registrato Christiane Lillio nell'elezione di Miss Saint-Étienne 1967, senza avvisarla.
+
+[29 - Expert]
+Question: Chi ha perso il titolo di Miss Francia 1983 dopo aver posato a Paris Match ?
+A > Isabelle Turpault *
+B > Sabrina Belleval
+C > Frédérique Leroy
+D > Christine Coste
+Anecdote: Isabelle Turpault ha perso il suo titolo perché l'articolo 12 del regolamento del Comitato di Miss Francia vieta formalmente qualsiasi esibizione ambigua.
+
+[30 - Expert]
+Question: Chi è stata la prima Miss Francia eletta ad avere la doppia nazionalità ?
+A > Suzanne Iskandar *
+B > Sophie Hernandez
+C > Paulette Battet
+D > Christine Grégoire
+Anecdote: Originaria del Libano, Suzanne Iskandar e la sua famiglia di otto figli sono arrivate in Francia e si sono stabilite a Strasburgo.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke maat moet minimaal zijn om deel te nemen aan de Miss France-wedstrijd ?
+A > 1,70 m *
+B > 1,65 m
+C > 1,75 m
+D > 1,80 m
+Anecdote: Camille Cerf Maatregelen 1.82 m, Flora Coquerel 1.82 m, Laury Thilleman 1.79 m, Chloé Mortaud 1.80 m en Cindy Fabre 1.78 m.
+
+[2 - Débutant]
+Question: Wie volgde in 2007 Xavier de Fontenay op in de richting van Miss France SAS ?
+A > Sylvie Tellier *
+B > Laury Thilleman
+C > Elodie Gossuin
+D > Iris Mittenaere
+Anecdote: Sylvie Tellier is momenteel Managing Director van Miss France en Miss Europe Organization.
+
+[3 - Débutant]
+Question: Hoeveel tweedeprijswinnaars zijn aangewezen in de finale van de Miss France-verkiezingen ?
+A > Vier *
+B > Drie
+C > Twee
+D > Vijf
+Anecdote: Alleen de stem van de televisiekijkers maakt het mogelijk om de 5 overgebleven finalisten te classificeren en zo de Miss France en haar 4 runners-up aan te wijzen.
+
+[4 - Débutant]
+Question: Welke burgerlijke staat moet u claimen om deel te nemen aan de Miss France-wedstrijd ?
+A > Single *
+B > Bruid
+C > Gescheiden
+D > weduwe
+Anecdote: U moet ook als vrouw geboren zijn, de Franse nationaliteit hebben, tussen 18 en 24 jaar oud zijn en een blanco strafblad hebben.
+
+[5 - Débutant]
+Question: Wie werd benoemd tot voorzitter voor het leven van de jury tijdens de verkiezing van Miss France 2012 ?
+A > Alain Delon *
+B > Jean Rochefort
+C > Claude Brasseur
+D > Jean-Paul Belmondo
+Anecdote: In oktober 2013 wordt hij ondervraagd door het bedrijf Miss France naar aanleiding van zijn verklaringen ten gunste van het Front National.
+
+[6 - Débutant]
+Question: Welke Miss France werd de vrouw van Jean-Pierre Pernaut ?
+A > Nathalie Marquay *
+B > Valérie Pascal
+C > Sylvie Bertin
+D > Joëlle Lévy
+Anecdote: De verkiezing van Miss Frankrijk 1987 beleefde een puinhoop van het management van Europa 1 tijdens de benoeming van de runners-up en Miss Frankrijk.
+
+[7 - Débutant]
+Question: Welke voormalige Miss France nam deel aan « La Ferme Célébrités » op TF1 ?
+A > Elodie Gossuin *
+B > Stephanie Faby
+C > Marine Clouet
+D > Elise Duboquet
+Anecdote: In juli 2016 werd Elodie Gossuin gekozen als het gezicht van het afslankproductmerk XL-S Medical (Omega Pharma-groep).
+
+[8 - Débutant]
+Question: Hoeveel kandidaten worden er geselecteerd voor het tweede deel van de Miss France-finale ?
+A > Vijf *
+B > Zes
+C > Vier
+D > Acht
+Anecdote: De jury en kijkers stemmen elk 50% om de 5 finalisten te kiezen uit de 12 kandidaten op de shortlist.
+
+[9 - Débutant]
+Question: Welke Miss Bretagne en Miss France werd sportjournalist ?
+A > Laury Thilleman *
+B > Jenna Sylvestre
+C > Clémence Oleksy
+D > Anaïs Corrosine
+Anecdote: Op 14 juni 2012 bracht ze een boek uit met de titel « Het beroep van verschijnen » en beschrijft haar carrière als Miss France 2011.
+
+[10 - Débutant]
+Question: Welke Miss France 2016 werd datzelfde jaar ook verkozen tot Miss Universe ?
+A > Iris Mittenaere *
+B > Morgane Edvige
+C > Julia Courtès
+D > Margaux Bourdin
+Anecdote: In het jaar van haar verkiezing tot Miss Frankrijk, was ze een vijfdejaarsstudent aan de Faculteit Tandheelkunde van Lille II.
+
+[11 - Confirmé]
+Question: Wat is de maximale leeftijd om deel te nemen aan de Miss France-wedstrijd ?
+A > 24 jaar oud *
+B > 26 jaar
+C > 28 jaar
+D > 30 jaar
+Anecdote: Maëva Coucke, Miss France 2018, is 23 jaar oud en meet 1,76 m. Ze is een student voor studentenlicentie en heeft een commerciële BTS gemaakt.
+
+[12 - Confirmé]
+Question: Van welke audiovisuele groep is Miss France een dochteronderneming ?
+A > Endemol Frankrijk *
+B > Magische TV
+C > Luchtproducties
+D > Let op
+Anecdote: Op 1 mei 2017 fuseerde Endemol France met productiebedrijf Shine France om EndemolShine France op te richten.
+
+[13 - Confirmé]
+Question: Welke Miss France wordt in 2004 gekozen tot regionaal raadslid voor Picardië ?
+A > Elodie Gossuin *
+B > Karla Milinovic
+C > Veronica Martin
+D > Estelle Rouquette
+Anecdote: Op 8 december 2001 eindigde haar jaar van Miss Frankrijk en overhandigde ze de kroon aan Sylvie Tellier, Miss Lyon verkozen tot Miss Frankrijk 2002.
+
+[14 - Confirmé]
+Question: Welke Miss France werd in 2013 jurylid Blanche in de wedstrijd « Fort Boyard » ?
+A > Delphine Wespiser *
+B > Mathilde Couly
+C > Solène Froment
+D > Charlotte Murray
+Anecdote: Delphine Wespiser is de meter van liefdadigheidsverenigingen zoals de Caravane de la vie, een vereniging voor bloeddonatie, en Apamad.
+
+[15 - Confirmé]
+Question: Welke presentator presenteerde als eerste de Miss France-wedstrijd op televisie ?
+A > Guy Lux *
+B > Sacha Distel
+C > Yves Lecocq
+D > Julien Lepers
+Anecdote: Guy Lux werd vergezeld door Céleste die zich aan de standaard van Europa 1 hield en moeite had om goede resultaten te behalen.
+
+[16 - Confirmé]
+Question: Hoeveel kandidaten worden geselecteerd in het eerste deel van de Miss France-finale ?
+A > 12 *
+B > 14
+C > 16
+D > 18
+Anecdote: Een paar dagen voor de dag van de nationale ceremonie selecteert het bedrijf Miss France 12 Miss uit de regionale Missen.
+
+[17 - Confirmé]
+Question: Welke Miss France viel flauw toen ze hoorde van haar verkiezing ?
+A > Peggy Zlotkowski *
+B > Dorothée Lambert
+C > Pascale Meotti
+D > Corinne Luthringer
+Anecdote: Verbijsterd zullen de gastheer Sacha Distel en de bruidegoms die hem bloemen kwamen brengen de nieuwe Miss France helpen opstaan.
+
+[18 - Confirmé]
+Question: Welke wedstrijd organiseerde Geneviève de Fontenay na haar ontslag in 2010 ?
+A > Miss Nationaal *
+B > Miss Beauty
+C > juffrouw zeshoek
+D > Juffrouw de Fontenay
+Anecdote: Op 10 november 2011 verbood justitie Geneviève de Fontenay om haar wedstrijd voor 2012 te organiseren (die zal plaatsvinden maar zonder haar).
+
+[19 - Confirmé]
+Question: Welke Miss France 2014 kreeg na haar verkiezing racistische aanvallen te verduren ?
+A > Flora Coquerel *
+B > Mehiata Riaria
+C > Aurianne Sinacola
+D > Chloe Deher
+Anecdote: Dankzij haar dubbele Frans-Beninese nationaliteit heeft ze de mogelijkheid om al op jonge leeftijd betrokken te zijn bij liefdadigheidsprojecten.
+
+[20 - Confirmé]
+Question: Wie is de eerste Guyanese vrouw die de kroon van Miss France wint ?
+A > Alicia Aylies *
+B > Justine Kamara
+C > Vaea Ferrand
+D > Morgane Theresine
+Anecdote: Alicia Aylies zegevierde voor 7,36 miljoen kijkers die haar verkozen met een korte kop voorsprong op Aurore Kichenin.
+
+[21 - Expert]
+Question: Wie droeg in 1927 als eerste de titel van Miss Frankrijk ?
+A > Roberte Cusey *
+B > Raymonde Allain
+C > Germaine Laborde
+D > Yvette Labrousse
+Anecdote: De term Miss France (vervanging van het mooiste in Frankrijk) werd officieel uitgevonden in 1927 door Robert en Jean Cousin.
+
+[22 - Expert]
+Question: Sinds welk jaar wordt de Miss France-wedstrijd op televisie uitgezonden ?
+A > 1987 *
+B > 1990
+C > 1993
+D > 1996
+Anecdote: Nathalie Marquay was de eerste Miss Frankrijk die live werd gekozen op de Franse televisie en zesde runner-up in Miss World 1987.
+
+[23 - Expert]
+Question: Wat maakte de resultaten bekend van de Miss France-verkiezingen van 1989 tot 2011 ?
+A > Yves Derisbourg *
+B > Alain Marschall
+C > Pierre Dorian
+D > Jacques Rouland
+Anecdote: In 1984 was hij samen met Guy Lux de gastheer van « Ring Parade » en vanaf 1987 vinden we hem op TF1, columnist van de show « Super Sexy ».
+
+[24 - Expert]
+Question: Wie heeft het Miss France-comité opgericht dat verantwoordelijk is voor de organisatie van de regionale wedstrijden ?
+A > Guy Lévy *
+B > Thierry Baumann
+C > Serge Combier
+D > Jean Raibaud
+Anecdote: Guy Lévy bekend als Guy Rinaldo en Louis de Fontenay hadden als administratief secretaris Geneviève Mulmann, de vrouw met de hoed.
+
+[25 - Expert]
+Question: Wie was de eerste winnaar van de competitie van 1920, gekozen met een meerderheid van 114.994 stemmen ?
+A > Agnes Souret *
+B > Jeanne Juilla
+C > Lyne de Souza
+D > Simone Barillier
+Anecdote: Van de 1.700 meisjes die zich aanmelden voor deze eerste nationale competitie, werden 49 kandidaten geselecteerd door een jury.
+
+[26 - Expert]
+Question: Welke Miss France 1935 moest zich na twee uur regeerperiode terugtrekken ?
+A > Elisabeth Pitz *
+B > Gisèle Preville
+C > Lyne Lassalle
+D > Jacqueline Janet
+Anecdote: Hij werd bekritiseerd voor haar Sarre om vier maanden geleden opnieuw Duits te zijn. De kroon keert terug naar Gisèle Prévault, Miss Paris.
+
+[27 - Expert]
+Question: In welk jaar creëerde journalist Maurice de Waleffe de wedstrijd ?
+A > 1920 *
+B > 1930
+C > 1960
+D > 1950
+Anecdote: De sociaal journalist, oprichter van Paris-Midi, die in 1946 stierf, creëerde de nationale wedstrijd voor de mooiste vrouw van Frankrijk.
+
+[28 - Expert]
+Question: Welke Miss France werd officieel voorzitter van het Miss Prestige National Committee ?
+A > Christiane Lillio *
+B > Valérie Claisse
+C > Jeanne Beck
+D > Tania Fauré
+Anecdote: Buren registreerden Christiane Lillio bij de verkiezing van Miss Saint-Étienne 1967, zonder haar te waarschuwen.
+
+[29 - Expert]
+Question: Wie verloor hun titel van Miss France 1983 na het poseren in Paris Match ?
+A > Isabelle Turpault *
+B > Sabrina Belleval
+C > Frederique Leroy
+D > Christine Coste
+Anecdote: Isabelle Turpault verloor haar titel omdat artikel 12 van het reglement van het Miss France-comité elke dubbelzinnige tentoonstelling formeel verbiedt.
+
+[30 - Expert]
+Question: Wie was de eerste Miss Frankrijk die werd gekozen en toch een dubbele nationaliteit had ?
+A > Suzanne Iskandar *
+B > Sophie Hernández
+C > Paulette Battet
+D > Christine Grégoire
+Anecdote: Suzanne Iskandar, oorspronkelijk afkomstig uit Libanon, arriveerde met haar gezin van acht kinderen in Frankrijk en vestigde zich in Straatsburg.
+
+* = Bonne réponse

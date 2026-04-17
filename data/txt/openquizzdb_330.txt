@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Cap sur l'Australie
+** [ Le pays aux 500 parcs nationaux ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Que couvre une grande partie de la superficie de l'Australie ?
+A > Océanie *
+B > Afro-Eurasie
+C > Amérique
+D > Antarctique
+Anecdote: Le continent océanien est peuplé depuis des millénaires par différents groupes ethniques, dont les Aborigènes et les Papous.
+
+[2 - Débutant]
+Question: Quelle est la langue nationale parlée en Australie ?
+A > Anglais *
+B > Français
+C > Espagnol
+D > Italien
+Anecdote: L'anglais est la langue officielle de facto de l'Australie, bien que l'italien, le cantonais et le grec soient encore très largement parlés.
+
+[3 - Débutant]
+Question: Quel animal sauteur est l'emblème et animal national de l'Australie ?
+A > Kangourou *
+B > Cacatoès
+C > Capucin
+D > Diable de Tasmanie
+Anecdote: On trouve des kangourous à l'état sauvage en Australie ainsi qu'en Nouvelle-Guinée, pour les kangourous arboricoles.
+
+[4 - Débutant]
+Question: Quelle monnaie est utilisée sur tout le territoire australien ?
+A > Dollar australien *
+B > Rouble australien
+C > Lire australienne
+D > Franc australien
+Anecdote: Monnaie matière première, le dollar australien est notamment lié aux exportations de métaux, de denrées alimentaires ou de gaz naturel.
+
+[5 - Débutant]
+Question: Dans quelle ville d'Australie retrouve-t-on le plus grand nombre d'habitants ?
+A > Sydney *
+B > Brisbane
+C > Perth
+D > Newcastle
+Anecdote: Sydney est connue aussi bien pour son quartier central historique, baptisé The Rocks, que pour son opéra et le Harbour Bridge.
+
+[6 - Débutant]
+Question: Quel outil volant était utilisé pour la chasse par les aborigènes d'Australie ?
+A > Boomerang *
+B > Sarbacane
+C > Shuriken
+D > Javeline
+Anecdote: Le boomerang n'est pas spécifique à l'Australie: un bâton de jet vieux de 23 000 ans a été retrouvé lors de fouilles en Pologne.
+
+[7 - Débutant]
+Question: Quel célèbre bâtiment de Syndey fut conçu en 1973 par Jorn Utzon ?
+A > Opéra *
+B > Hôtel de Ville
+C > Gare
+D > Tour Utzon
+Anecdote: Son architecture originale, qui ressemble à un voilier ou à un coquillage, a été imaginée par le Danois Jorn Utzon.
+
+[8 - Débutant]
+Question: Quelle chanteuse australienne fut la petite amie de Jason Donovan ?
+A > Kylie Minogue *
+B > Tina Arena
+C > Olivia Newton-John
+D > Samantha Jade
+Anecdote: Kylie Minogue possède une des carrières à succès les plus durables de la musique pop, en Europe comme dans le reste du monde.
+
+[9 - Débutant]
+Question: Quel instrument de musique australien fait partie des aérophones ?
+A > Didgeridoo *
+B > Bhankora
+C > Sringa
+D > Conque
+Anecdote: Joué par les Aborigènes du Nord de l'Australie, son usage semble très ancien et pourrait remonter à l'âge de la pierre (20 000 ans).
+
+[10 - Débutant]
+Question: Quel film demeure le plus rentable de l'histoire du cinéma australien ?
+A > « Crocodile Dundee » *
+B > « Gods of Egypt »
+C > « Sweet Country »
+D > « Walkabout »
+Anecdote: Le héros du film est inspiré de Rodney Ansell, devenu célèbre en 1977 pour avoir survécu seul dans le désert australien.
+
+[11 - Confirmé]
+Question: Quelle ville verte est également la capitale de l'Australie ?
+A > Canberra *
+B > Sydney
+C > Melbourne
+D > Adélaïde
+Anecdote: Siège du gouvernement australien, Canberra abrite aussi le Parlement et la Haute Cour ainsi que de nombreux ministères.
+
+[12 - Confirmé]
+Question: À combien d'habitants est estimée la population de l'Australie ?
+A > 24 millions *
+B > 12 millions
+C > 36 millions
+D > 48 millions
+Anecdote: La population d'Australie est principalement concentrée dans les grandes villes côtières de Sydney, Melbourne, Brisbane et Perth.
+
+[13 - Confirmé]
+Question: Quelle île est le deuxième territoire insulaire par ordre d'importance ?
+A > Île de Tasmanie *
+B > Île McDonald
+C > Île Aspen
+D > Île Willis
+Anecdote: La Tasmanie, au sud-est du continent, possède un climat océanique, marqué par ses hivers doux (4°C) et ses étés frais (17°C).
+
+[14 - Confirmé]
+Question: En 2018, quelle reine d'Australie fut représentée par le gouverneur général ?
+A > Élisabeth II *
+B > Beatrice d'York
+C > Louise Windsor
+D > Princesse Anne
+Anecdote: En pratique, la reine Élisabeth II n'est venue que peu de fois en Australie et n'a jamais fait appel à ses pouvoirs.
+
+[15 - Confirmé]
+Question: Qui est le principal responsable du pays sur la scène internationale ?
+A > Premier ministre *
+B > Chef des armées
+C > Chancelier
+D > Président
+Anecdote: Le Premier ministre est choisi par un vote des membres du gouvernent et aucune limite n'existe sur la durée de son mandat.
+
+[16 - Confirmé]
+Question: Quelle capitale de l'Australie-Méridionale est appelée la ville des églises ?
+A > Adélaïde *
+B > Brisbane
+C > Darwin
+D > Alice Springs
+Anecdote: La ville, qui doit son nom à la reine Adélaïde, fut créée en 1836 pour n'accueillir que des Britanniques libres.
+
+[17 - Confirmé]
+Question: En quelle année les Jeux olympiques d'été se déroulèrent à Sydney ?
+A > 2000 *
+B > 1996
+C > 1992
+D > 2004
+Anecdote: Ces derniers jeux du millénaire sont les deuxièmes à se tenir en Australie, quarante-quatre ans après ceux de Melbourne en 1956.
+
+[18 - Confirmé]
+Question: Quel artiste pluridisciplinaire australien a chanté avec les Bad Seeds ?
+A > Nick Cave *
+B > Tom Waits
+C > Joe Strummer
+D > Merle Haggard
+Anecdote: Fasciné par la musique populaire américaine et ses racines, Nick Cave est en outre écrivain, poète, scénariste et acteur.
+
+[19 - Confirmé]
+Question: Quel est le plus grand festival consacré au film court au monde ?
+A > Tropfest *
+B > Otakuthon
+C > FanTasia
+D > Cinéfranco
+Anecdote: Pour pouvoir être proposé au Tropfest, ayant lieu chaque année à Sydney, un film doit avoir une durée de moins de sept minutes.
+
+[20 - Confirmé]
+Question: Qui est la plus grande star australienne de l'âge d'or d'Hollywood ?
+A > Errol Flynn *
+B > Bren Foster
+C > Russell Fletcher
+D > Tim Ferguson
+Anecdote: Marié à trois reprises, il sera également célèbre pour son tempérament d'homme à femmes et de séducteur prodigue.
+
+[21 - Expert]
+Question: Derrière quel pays l'Australie est-elle le pays le plus développé au monde ?
+A > Norvège *
+B > Suisse
+C > Allemagne
+D > Danemark
+Anecdote: L'indice de développement humain (IDH) est défini par le Programme des Nations unies pour le développement (PNUD).
+
+[22 - Expert]
+Question: Quel animal a été choisi pour être l'oiseau national de l'Australie ?
+A > Émeu *
+B > Autruche
+C > Casoar
+D > Kangourou
+Anecdote: L'émeu est le deuxième plus grand oiseau après l'autruche et le troisième plus lourd oiseau au monde après le casoar.
+
+[23 - Expert]
+Question: Quel explorateur fut le premier à faire le tour de l'Australie en bateau ?
+A > Matthew Flinders *
+B > William Bligh
+C > John Byron
+D > James Cook
+Anecdote: Ayant utilisé le mot Australie dans un de ses livres publié en 1814 et largement lu, le terme Australie devint de plus en plus utilisé.
+
+[24 - Expert]
+Question: Quel grand monolithe au nord de Perth se situe en Australie-Occidentale ?
+A > Mont Augustus *
+B > Mont Keira
+C > Mont Bogong
+D > Mont Majura
+Anecdote: Le mont Augustus est deux fois plus grand que le monolithe Uluru mais est quant à li composé de plusieurs types de roches.
+
+[25 - Expert]
+Question: Quel lac australien possède une couleur rose bonbon unique au monde ?
+A > Lac Hillier *
+B > Lac Toolibin
+C > Lac Barlee
+D > Lac Ballard
+Anecdote: Malgré sa teinte inhabituelle, l'eau du lac Hillier, sur l'île du Milieu, ne présente pas d'effets indésirables connus sur les humains.
+
+[26 - Expert]
+Question: Dans quelle agglomération s'élève la tour Q1 située à Surfers Paradise ?
+A > Gold Coast *
+B > Gladstone
+C > Rockhampton
+D > Townsville
+Anecdote: Dans les environs sont situés de nombreux parcs d'attractions, dont Dreamworld, Movie World, Sea World et Wet'n'Wild Water World.
+
+[27 - Expert]
+Question: Quelle entreprise publie le quotidien national « The Australian » ?
+A > News Corporation *
+B > Valladolid
+C > Roxbury Corp.
+D > Tribeca
+Anecdote: Le groupe News Corporation fut créé à Adélaïde et son premier journal était « The News » qui plus tard fusionna avec « The Advertiser ».
+
+[28 - Expert]
+Question: Quel monolithe australien est aussi connu sous le nom d'Ayers Rock ?
+A > Uluru *
+B > Gungartan
+C > Bluff Knoll
+D > Mont Pitt
+Anecdote: Uluru est un lieu sacré pour les peuples aborigènes, à la base duquel ils pratiquent parfois des rituels et réalisent des peintures rupestres.
+
+[29 - Expert]
+Question: Qui a donné son nom à la principale salle de l'Opéra de Sydney ?
+A > Joan Sutherland *
+B > Nellie Melba
+C > Lisa Gasteen
+D > Nicole Car
+Anecdote: Cette soprano, surnommée La Stupenda en raison de son timbre et de sa technique exceptionnels, est célèbre grâce au bel canto.
+
+[30 - Expert]
+Question: Qui est le grand homme de la musique country australienne ?
+A > Slim Dusty *
+B > Archie Roach
+C > Tex Morton
+D > Lee Kernaghan
+Anecdote: En 1964, Slim Dusty a commencé ses célèbres tournées de dix mois par an en Australie parcourant 48 280 kilomètres.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What does much of Australia's land area cover ?
+A > Oceania *
+B > Afro-Eurasia
+C > America
+D > Antarctica
+Anecdote: The Oceanian continent has been populated for millennia by different ethnic groups, including Aborigines and Papuans.
+
+[2 - Débutant]
+Question: What is the national language spoken in Australia ?
+A > English *
+B > French
+C > Spanish
+D > Italian
+Anecdote: English is the de facto official language of Australia, although Italian, Cantonese and Greek are still very widely spoken.
+
+[3 - Débutant]
+Question: Which jumping animal is Australia's emblem and national animal ?
+A > Kangaroo *
+B > Cockatoo
+C > Capuchin
+D > Tasmanian Devil
+Anecdote: Wild kangaroos are found in Australia as well as in New Guinea, for tree kangaroos.
+
+[4 - Débutant]
+Question: What currency is used throughout Australia ?
+A > Australian dollar *
+B > Australian ruble
+C > Australian Lira
+D > Australian franc
+Anecdote: A raw material currency, the Australian dollar is particularly linked to exports of metals, foodstuffs and natural gas.
+
+[5 - Débutant]
+Question: Which city in Australia has the largest population ?
+A > Sydney *
+B > Brisbane
+C > Perth
+D > Newcastle
+Anecdote: Sydney is known as much for its historic central district, called The Rocks, as for its opera house and the Harbor Bridge.
+
+[6 - Débutant]
+Question: What flying tool was used for hunting by Australian Aborigines ?
+A > boomerang *
+B > Sarbacane
+C > Shurikens
+D > javelin
+Anecdote: The boomerang is not specific to Australia : a 23,000-year-old throwing stick was found during excavations in Poland.
+
+[7 - Débutant]
+Question: Which famous building in Syndey was designed in 1973 by Jorn Utzon ?
+A > Opera *
+B > City Hall
+C > Station
+D > Utzon Tower
+Anecdote: Its original architecture, which looks like a sailboat or a shell, was designed by the Dane Jorn Utzon.
+
+[8 - Débutant]
+Question: Which Australian singer was Jason Donovan's girlfriend ?
+A > Kylie Minogue *
+B > Tina Arena
+C > Olivia Newton-John
+D > Samantha Jade
+Anecdote: Kylie Minogue has one of the most enduring successful careers in pop music, in Europe and around the world.
+
+[9 - Débutant]
+Question: Which Australian musical instrument is an aerophone ?
+A > Didgeridoo *
+B > bhankora
+C > Ringa
+D > Conch
+Anecdote: Played by the Aborigines of Northern Australia, its use seems very old and could date back to the Stone Age (20,000 years).
+
+[10 - Débutant]
+Question: Which film remains the most profitable in the history of Australian cinema ?
+A > « Crocodile Dundee » *
+B > « Gods of Egypt »
+C > « Sweet Country »
+D > « Walkabout »
+Anecdote: The hero of the film is inspired by Rodney Ansell, who became famous in 1977 for having survived alone in the Australian desert.
+
+[11 - Confirmé]
+Question: Which green city is also the capital of Australia ?
+A > Canberra *
+B > sydney
+C > melbourne
+D > Adelaide
+Anecdote: Seat of the Australian government, Canberra also houses the Parliament and the High Court as well as many ministries.
+
+[12 - Confirmé]
+Question: How many people is the estimated population of Australia ?
+A > 24 million *
+B > 12 million
+C > 36 million
+D > 48 million
+Anecdote: Australia's population is mainly concentrated in the major coastal cities of Sydney, Melbourne, Brisbane and Perth.
+
+[13 - Confirmé]
+Question: Which island is the second largest island territory ?
+A > Island of Tasmania *
+B > McDonald Island
+C > Aspen Island
+D > Willis Island
+Anecdote: Tasmania, in the southeast of the continent, has an oceanic climate, marked by its mild winters (4°C) and cool summers (17°C).
+
+[14 - Confirmé]
+Question: In 2018, which Queen of Australia was represented by the Governor General ?
+A > Elizabeth II *
+B > Beatrice of York
+C > Louise Windsor
+D > Princess Anne
+Anecdote: In practice, Queen Elizabeth II has only visited Australia a few times and has never used her powers.
+
+[15 - Confirmé]
+Question: Who is the main responsible for the country on the international scene ?
+A > Prime Minister *
+B > Chief of the armies
+C > Chancellor
+D > President
+Anecdote: The Prime Minister is chosen by a vote of the members of the government and there is no limit on the duration of his mandate.
+
+[16 - Confirmé]
+Question: Which South Australian capital is called the City of Churches ?
+A > Adelaide *
+B > Brisbane
+C > Darwin
+D > Alice Springs
+Anecdote: The city, which owes its name to Queen Adelaide, was created in 1836 to accommodate only free Britons.
+
+[17 - Confirmé]
+Question: In what year were the Summer Olympics held in Sydney ?
+A > 2000 *
+B > 1996
+C > 1992
+D > 2004
+Anecdote: These last games of the millennium are the second to be held in Australia, forty-four years after those of Melbourne in 1956.
+
+[18 - Confirmé]
+Question: Which Australian multidisciplinary artist sang with the Bad Seeds ?
+A > Nick Cave *
+B > Tom Waits
+C > Joe Strummer
+D > Merle Haggard
+Anecdote: Fascinated by American popular music and its roots, Nick Cave is also a writer, poet, screenwriter and actor.
+
+[19 - Confirmé]
+Question: What is the biggest short film festival in the world ?
+A > Tropfest *
+B > Otakuthon
+C > FanTasia
+D > Cinefranco
+Anecdote: To be eligible for entry into Tropfest, held annually in Sydney, a film must be less than seven minutes in length.
+
+[20 - Confirmé]
+Question: Who is Australia's biggest star from Hollywood's Golden Age ?
+A > Errol Flynn *
+B > Bren Foster
+C > Russell Fletcher
+D > Tim Ferguson
+Anecdote: Married three times, he will also be famous for his temperament as a ladies' man and prodigal seducer.
+
+[21 - Expert]
+Question: Behind which country is Australia the most developed country in the world ?
+A > Norway *
+B > Switzerland
+C > Germany
+D > Denmark
+Anecdote: The Human Development Index (HDI) is defined by the United Nations Development Program (UNDP).
+
+[22 - Expert]
+Question: What animal was chosen to be Australia's national bird ?
+A > Emu *
+B > Ostrich
+C > Cassowary
+D > Kangaroo
+Anecdote: The emu is the second largest bird after the ostrich and the third heaviest bird in the world after the cassowary.
+
+[23 - Expert]
+Question: Which explorer was the first to circumnavigate Australia by boat ?
+A > Matthew Flinders *
+B > William Bligh
+C > John Byron
+D > James Cook
+Anecdote: Having used the word Australia in one of his widely read books published in 1814, the term Australia came into widespread use.
+
+[24 - Expert]
+Question: Which large monolith north of Perth is in Western Australia ?
+A > Mount Augustus *
+B > Mount Keira
+C > Mount Bogong
+D > Mount Majura
+Anecdote: Mount Augustus is twice as large as the monolith Uluru but is composed of several types of rock.
+
+[25 - Expert]
+Question: Which Australian lake has a unique candy pink color in the world ?
+A > Hillier Lake *
+B > Toolibin Lake
+C > Lake Barlee
+D > Ballard Lake
+Anecdote: Despite its unusual tint, the water in Lake Hillier on Middle Island has no known adverse effects on humans.
+
+[26 - Expert]
+Question: In which city is the Q1 tower located in Surfers Paradise ?
+A > Gold Coast *
+B > gladstone
+C > Rockhampton
+D > Townsville
+Anecdote: In the vicinity are located many amusement parks, including Dreamworld, Movie World, Sea World and Wet'n'Wild Water World.
+
+[27 - Expert]
+Question: Which company publishes « The Australian » national newspaper ?
+A > News Corporation *
+B > Valladolid
+C > Roxbury Corp.
+D > Tribeca
+Anecdote: The News Corporation group was formed in Adelaide and its first newspaper was « The News » which later merged with « The Advertiser ».
+
+[28 - Expert]
+Question: Which Australian monolith is also known as Ayers Rock ?
+A > Uluru *
+B > gungartan
+C > Bluff Knoll
+D > Mount Pitt
+Anecdote: Uluru is a sacred place for the Aboriginal peoples, at the base of which they sometimes practice rituals and make rock paintings.
+
+[29 - Expert]
+Question: Who gave his name to the main hall of the Sydney Opera House ?
+A > Joan Sutherland *
+B > Nellie Melba
+C > Lisa Gasteen
+D > Nicole Car
+Anecdote: This soprano, nicknamed La Stupenda because of her exceptional timbre and technique, is famous for her bel canto.
+
+[30 - Expert]
+Question: Who is Australia's country music big man ?
+A > Slim Dusty *
+B > Archie Roach
+C > Tex Morton
+D > Lee Kernaghan
+Anecdote: In 1964, Slim Dusty began his famous ten-month-a-year tours of Australia covering 48,280 kilometres.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Was nimmt ein Großteil der Landfläche Australiens ein ?
+A > Ozeanien *
+B > Afro-Eurasien
+C > Amerika
+D > Antarktis
+Anecdote: Der ozeanische Kontinent ist seit Jahrtausenden von verschiedenen ethnischen Gruppen besiedelt, darunter Aborigines und Papuas.
+
+[2 - Débutant]
+Question: Welche Landessprache wird in Australien gesprochen ?
+A > Englisch *
+B > Französisch
+C > Spanisch
+D > Italienisch
+Anecdote: Englisch ist de facto die offizielle Sprache Australiens, obwohl Italienisch, Kantonesisch und Griechisch immer noch sehr weit verbreitet sind.
+
+[3 - Débutant]
+Question: Welches springende Tier ist Australiens Wahrzeichen und Nationaltier ?
+A > Känguru *
+B > Kakadu
+C > Kapuziner
+D > Tasmanischer Teufel
+Anecdote: Wilde Kängurus kommen in Australien sowie in Neuguinea für Baumkängurus vor.
+
+[4 - Débutant]
+Question: Welche Währung wird in ganz Australien verwendet ?
+A > Australischer Dollar *
+B > Australischer Rubel
+C > Australische Lira
+D > Australischer Franken
+Anecdote: Als Rohstoffwährung ist der Australische Dollar besonders an den Export von Metallen, Nahrungsmitteln und Erdgas gekoppelt.
+
+[5 - Débutant]
+Question: Welche Stadt in Australien hat die größte Bevölkerung ?
+A > Sydney *
+B > Brisbane
+C > Perth
+D > Newcastle
+Anecdote: Sydney ist sowohl für sein historisches Zentrum, The Rocks genannt, als auch für sein Opernhaus und die Harbour Bridge bekannt.
+
+[6 - Débutant]
+Question: Welches Fluggerät wurde von australischen Aborigines für die Jagd verwendet ?
+A > Bumerang *
+B > Sarbacane
+C > Shurikens
+D > Speer
+Anecdote: Der Bumerang ist nicht spezifisch für Australien: Bei Ausgrabungen in Polen wurde ein 23.000 Jahre alter Wurfstock gefunden.
+
+[7 - Débutant]
+Question: Welches berühmte Gebäude in Syndey wurde 1973 von Jorn Utzon entworfen ?
+A > Oper *
+B > Rathaus
+C > Bahnhof
+D > Utzon-Turm
+Anecdote: Seine ursprüngliche Architektur, die wie ein Segelboot oder eine Muschel aussieht, wurde vom Dänen Jorn Utzon entworfen.
+
+[8 - Débutant]
+Question: Welcher australische Sänger war die Freundin von Jason Donovan ?
+A > Kylie Minogue *
+B > Tina Arena
+C > Olivia Newton-John
+D > Samantha Jade
+Anecdote: Kylie Minogue hat eine der nachhaltigsten und erfolgreichsten Karrieren in der Popmusik, in Europa und auf der ganzen Welt.
+
+[9 - Débutant]
+Question: Welches australische Musikinstrument ist ein Aerophon ?
+A > Didgeridoo *
+B > bhankora
+C > Ringa
+D > Muschel
+Anecdote: Von den Aborigines Nordaustraliens gespielt, scheint seine Verwendung sehr alt zu sein und könnte bis in die Steinzeit (20.000 Jahre) zurückreichen.
+
+[10 - Débutant]
+Question: Welcher Film bleibt der profitabelste in der Geschichte des australischen Kinos ?
+A > « Crocodile Dundee » *
+B > « Gods of Egypt »
+C > « Sweet Country »
+D > « Walkabout »
+Anecdote: Der Held des Films ist von Rodney Ansell inspiriert, der 1977 berühmt wurde, weil er alleine in der australischen Wüste überlebt hatte.
+
+[11 - Confirmé]
+Question: Welche grüne Stadt ist auch die Hauptstadt von Australien ?
+A > Canberra *
+B > Sydney
+C > Melbourne
+D > Adelheid
+Anecdote: Als Sitz der australischen Regierung beherbergt Canberra auch das Parlament und den Obersten Gerichtshof sowie viele Ministerien.
+
+[12 - Confirmé]
+Question: Wie viele Menschen ist die geschätzte Bevölkerung Australiens ?
+A > 24 Millionen *
+B > 12 Millionen
+C > 36 Millionen
+D > 48 Millionen
+Anecdote: Australiens Bevölkerung konzentriert sich hauptsächlich auf die großen Küstenstädte Sydney, Melbourne, Brisbane und Perth.
+
+[13 - Confirmé]
+Question: Welche Insel ist das zweitgrößte Inselgebiet ?
+A > Insel Tasmanien *
+B > McDonald-Insel
+C > Aspen-Insel
+D > Willis-Insel
+Anecdote: Tasmanien im Südosten des Kontinents hat ein ozeanisches Klima mit milden Wintern (4°C) und kühlen Sommern (17°C).
+
+[14 - Confirmé]
+Question: Welche Königin von Australien wurde 2018 vom Generalgouverneur vertreten ?
+A > Elisabeth II. *
+B > Beatrice von York
+C > Louise Windsor
+D > Prinzessin Anne
+Anecdote: In der Praxis hat Königin Elizabeth II. Australien nur wenige Male besucht und ihre Kräfte nie eingesetzt.
+
+[15 - Confirmé]
+Question: Wer ist der Hauptverantwortliche für das Land auf der internationalen Bühne ?
+A > Ministerpräsident *
+B > Chef der Armeen
+C > Kanzler
+D > Präsident
+Anecdote: Der Premierminister wird durch eine Abstimmung der Regierungsmitglieder gewählt, und seine Amtszeit ist unbegrenzt.
+
+[16 - Confirmé]
+Question: Welche südaustralische Hauptstadt wird die Stadt der Kirchen genannt ?
+A > Adelheid *
+B > Brisbane
+C > Darwin
+D > Alice Springs
+Anecdote: Die Stadt, die ihren Namen Königin Adelaide verdankt, wurde 1836 gegründet, um nur freie Briten zu beherbergen.
+
+[17 - Confirmé]
+Question: In welchem Jahr fanden die Olympischen Sommerspiele in Sydney statt ?
+A > 2000 *
+B > 1996
+C > 1992
+D > 2004
+Anecdote: Diese letzten Spiele des Jahrtausends sind die zweiten, die in Australien ausgetragen werden, vierundvierzig Jahre nach denen von Melbourne im Jahr 1956.
+
+[18 - Confirmé]
+Question: Welcher australische multidisziplinäre Künstler hat bei den Bad Seeds gesungen ?
+A > Nick Cave *
+B > Tom Waits
+C > Joe Strummer
+D > Merle Haggard
+Anecdote: Fasziniert von der amerikanischen Popmusik und ihren Wurzeln, ist Nick Cave auch Schriftsteller, Dichter, Drehbuchautor und Schauspieler.
+
+[19 - Confirmé]
+Question: Welches ist das größte Kurzfilmfestival der Welt ?
+A > Tropffest *
+B > Otakuthon
+C > FanTasia
+D > Cinefranco
+Anecdote: Um zum Tropfest zugelassen zu werden, das jährlich in Sydney stattfindet, muss ein Film weniger als sieben Minuten lang sein.
+
+[20 - Confirmé]
+Question: Wer ist Australiens größter Star aus Hollywoods Goldenem Zeitalter ?
+A > Errol Flynn *
+B > Bren Foster
+C > Russell Fletcher
+D > Tim Ferguson
+Anecdote: Dreimal verheiratet, wird er auch für sein Temperament als Frauenheld und verschwenderischer Verführer berühmt sein.
+
+[21 - Expert]
+Question: Hinter welchem Land ist Australien das am weitesten entwickelte Land der Welt ?
+A > Norwegen *
+B > Schweiz
+C > Deutschland
+D > Dänemark
+Anecdote: Der Human Development Index (HDI) wird vom Entwicklungsprogramm der Vereinten Nationen (UNDP) definiert.
+
+[22 - Expert]
+Question: Welches Tier wurde zum Nationalvogel Australiens gewählt ?
+A > Emu *
+B > Strauß
+C > Kasuar
+D > Känguru
+Anecdote: Der Emu ist nach dem Strauß der zweitgrößte Vogel und nach dem Kasuar der drittschwerste Vogel der Welt.
+
+[23 - Expert]
+Question: Welcher Entdecker hat als erster Australien per Boot umrundet ?
+A > Matthew Flinders *
+B > William Bligh
+C > John Byron
+D > James Cook
+Anecdote: Nachdem er das Wort Australien in einem seiner vielgelesenen Bücher verwendet hatte, das 1814 veröffentlicht wurde, wurde der Begriff Australien weit verbreitet.
+
+[24 - Expert]
+Question: Welcher große Monolith nördlich von Perth liegt in Westaustralien ?
+A > Berg Augustus *
+B > Berg Keira
+C > Berg Bogong
+D > Berg Majura
+Anecdote: Der Mount Augustus ist doppelt so groß wie der Monolith Uluru, besteht aber aus mehreren Gesteinsarten.
+
+[25 - Expert]
+Question: Welcher australische See hat eine weltweit einzigartige bonbonrosa Farbe ?
+A > Hügeliger See *
+B > Toolibin-See
+C > See Barlee
+D > Ballard-See
+Anecdote: Trotz seiner ungewöhnlichen Färbung hat das Wasser im Lake Hillier auf Middle Island keine bekannten negativen Auswirkungen auf den Menschen.
+
+[26 - Expert]
+Question: In welcher Stadt steht der Q1 Tower in Surfers Paradise ?
+A > Goldküste *
+B > Gladstone
+C > Rockhamton
+D > Stadtville
+Anecdote: In der Nähe befinden sich viele Vergnügungsparks, darunter Dreamworld, Movie World, Sea World und Wet'n'Wild Water World.
+
+[27 - Expert]
+Question: Welches Unternehmen gibt die überregionale Zeitung « The Australian » heraus ?
+A > Nachrichtengesellschaft *
+B > Valladolid
+C > Roxbury Corp.
+D > Tribeca
+Anecdote: Die News Corporation Group wurde in Adelaide gegründet und ihre erste Zeitung war « The News », die später mit « The Advertiser » fusionierte.
+
+[28 - Expert]
+Question: Welcher australische Monolith ist auch als Ayers Rock bekannt ?
+A > Uluru *
+B > Gungartan
+C > Bluff-Hügel
+D > Mount Pitt
+Anecdote: Uluru ist ein heiliger Ort für die Ureinwohner, an dessen Fuß sie manchmal Rituale praktizieren und Felsmalereien anfertigen.
+
+[29 - Expert]
+Question: Wer gab der Haupthalle des Sydney Opera House seinen Namen ?
+A > Joan Sutherland *
+B > Nellie Melba
+C > Lisa Gasteen
+D > Nicole Car
+Anecdote: Diese Sopranistin, die wegen ihres außergewöhnlichen Timbres und ihrer Technik den Spitznamen La Stupenda trägt, ist berühmt für ihren Belcanto.
+
+[30 - Expert]
+Question: Wer ist der große Mann der australischen Country-Musik ?
+A > Slim Dusty *
+B > Archie Roach
+C > Tex Morton
+D > Lee Kernaghan
+Anecdote: 1964 begann Slim Dusty seine berühmten zehnmonatigen Touren durch Australien mit einer Gesamtlänge von 48.280 Kilometern.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué cubre gran parte de la superficie terrestre de Australia ?
+A > Oceanía *
+B > Afro-Eurasia
+C > América
+D > Antártida
+Anecdote: El continente de Oceanía ha estado poblado durante milenios por diferentes grupos étnicos, incluidos los aborígenes y los papúes.
+
+[2 - Débutant]
+Question: ¿Cuál es el idioma nacional que se habla en Australia ?
+A > inglés *
+B > francés
+C > español
+D > italiano
+Anecdote: El inglés es el idioma oficial de facto de Australia, aunque todavía se habla mucho el italiano, el cantonés y el griego.
+
+[3 - Débutant]
+Question: ¿Qué animal saltador es el emblema de Australia y el animal nacional ?
+A > canguro *
+B > Cacatúa
+C > capuchino
+D > Demonio de Tasmania
+Anecdote: Los canguros salvajes se encuentran tanto en Australia como en Nueva Guinea, para los canguros de árbol.
+
+[4 - Débutant]
+Question: ¿Qué moneda se usa en Australia ?
+A > dólar australiano *
+B > rublo australiano
+C > lira australiana
+D > franco australiano
+Anecdote: Moneda de materia prima, el dólar australiano está especialmente vinculado a las exportaciones de metales, alimentos y gas natural.
+
+[5 - Débutant]
+Question: ¿Qué ciudad de Australia tiene la mayor población ?
+A > Sídney *
+B > Brisbane
+C > Perth
+D > Newcastle
+Anecdote: Sydney es conocida tanto por su histórico distrito central, llamado The Rocks, como por su ópera y el Harbour Bridge.
+
+[6 - Débutant]
+Question: ¿Qué herramienta voladora usaban los aborígenes australianos para cazar ?
+A > bumerang *
+B > Sarbacán
+C > Shurikens
+D > jabalina
+Anecdote: El boomerang no es específico de Australia: se encontró un palo arrojadizo de 23.000 años de antigüedad durante las excavaciones en Polonia.
+
+[7 - Débutant]
+Question: ¿Qué edificio famoso en Syndey fue diseñado en 1973 por Jorn Utzon ?
+A > Ópera *
+B > Ayuntamiento
+C > Estación
+D > Torre Utzon
+Anecdote: Su arquitectura original, que parece un velero o una concha, fue diseñada por el danés Jorn Utzon.
+
+[8 - Débutant]
+Question: ¿Qué cantante australiana fue la novia de Jason Donovan ?
+A > Kylie Minogue *
+B > Tina Arena
+C > Olivia Newton-John
+D > Samantha Jade
+Anecdote: Kylie Minogue tiene una de las carreras exitosas más duraderas en la música pop, en Europa y en todo el mundo.
+
+[9 - Débutant]
+Question: ¿Qué instrumento musical australiano es un aerófono ?
+A > Didgeridoo *
+B > bhankora
+C > Ringa
+D > Concha
+Anecdote: Jugado por los aborígenes del norte de Australia, su uso parece muy antiguo y podría remontarse a la Edad de Piedra (20.000 años).
+
+[10 - Débutant]
+Question: ¿Qué película sigue siendo la más rentable en la historia del cine australiano ?
+A > « Crocodile Dundee » *
+B > « Gods of Egypt »
+C > « Sweet Country »
+D > « Walkabout »
+Anecdote: El héroe de la película está inspirado en Rodney Ansell, quien se hizo famoso en 1977 por haber sobrevivido solo en el desierto australiano.
+
+[11 - Confirmé]
+Question: ¿Qué ciudad verde es también la capital de Australia ?
+A > Canberra *
+B > Sídney
+C > melbourne
+D > Adelaida
+Anecdote: Sede del gobierno australiano, Canberra también alberga el Parlamento y el Tribunal Superior, así como muchos ministerios.
+
+[12 - Confirmé]
+Question: ¿Cuántas personas es la población estimada de Australia ?
+A > 24 millones *
+B > 12 millones
+C > 36 millones
+D > 48 millones
+Anecdote: La población de Australia se concentra principalmente en las principales ciudades costeras de Sydney, Melbourne, Brisbane y Perth.
+
+[13 - Confirmé]
+Question: ¿Qué isla es el segundo territorio insular más grande ?
+A > Isla de Tasmania *
+B > Isla McDonald
+C > isla de álamo temblón
+D > Isla Willis
+Anecdote: Tasmania, en el sureste del continente, tiene un clima oceánico, marcado por inviernos templados (4°C) y veranos frescos (17°C).
+
+[14 - Confirmé]
+Question: En 2018, ¿qué reina de Australia estuvo representada por el gobernador general ?
+A > Isabel II *
+B > Beatriz de York
+C > Luisa Windsor
+D > Princesa Ana
+Anecdote: En la práctica, la reina Isabel II solo ha visitado Australia unas pocas veces y nunca ha usado sus poderes.
+
+[15 - Confirmé]
+Question: ¿Quién es el principal responsable del país en el panorama internacional ?
+A > Primer Ministro *
+B > Jefe de los ejércitos
+C > Canciller
+D > Presidente
+Anecdote: El Primer Ministro es elegido por votación de los miembros del gobierno y no hay límite en la duración de su mandato.
+
+[16 - Confirmé]
+Question: ¿Qué capital del sur de Australia se llama la Ciudad de las Iglesias ?
+A > Adelaida *
+B > Brisbane
+C > Darwin
+D > Alice Springs
+Anecdote: La ciudad, que debe su nombre a la reina Adelaida, fue creada en 1836 para albergar únicamente a los británicos libres.
+
+[17 - Confirmé]
+Question: ¿En qué año se celebraron los Juegos Olímpicos de Verano en Sydney ?
+A > 2000 *
+B > 1996
+C > 1992
+D > 2004
+Anecdote: Estos últimos juegos del milenio son los segundos que se celebran en Australia, cuarenta y cuatro años después de los de Melbourne en 1956.
+
+[18 - Confirmé]
+Question: ¿Qué artista multidisciplinar australiano cantó con Bad Seeds ?
+A > Nick Cave *
+B > Tom Waits
+C > Joe Strummer
+D > Merle Haggard
+Anecdote: Fascinado por la música popular estadounidense y sus raíces, Nick Cave también es escritor, poeta, guionista y actor.
+
+[19 - Confirmé]
+Question: ¿Cuál es el mayor festival de cortometrajes del mundo ?
+A > Tropfest *
+B > Otakuthon
+C > FanTasia
+D > Cinefranco
+Anecdote: Para ser elegible para ingresar al Tropfest, que se realiza anualmente en Sydney, una película debe tener menos de siete minutos de duración.
+
+[20 - Confirmé]
+Question: ¿Quién es la estrella más grande de Australia de la Edad de Oro de Hollywood ?
+A > Errol Flynn *
+B > Bren Foster
+C > Russell Fletcher
+D > Tim Ferguson
+Anecdote: Casado tres veces, también será famoso por su temperamento de mujeriego y pródigo seductor.
+
+[21 - Expert]
+Question: ¿Detrás de qué país está Australia el país más desarrollado del mundo ?
+A > Noruega *
+B > Suiza
+C > Alemania
+D > Dinamarca
+Anecdote: El Índice de Desarrollo Humano (IDH) es definido por el Programa de las Naciones Unidas para el Desarrollo (PNUD).
+
+[22 - Expert]
+Question: ¿Qué animal fue elegido para ser el ave nacional de Australia ?
+A > Emú *
+B > avestruz
+C > casuario
+D > canguro
+Anecdote: El emú es la segunda ave más grande después del avestruz y la tercera ave más pesada del mundo después del casuario.
+
+[23 - Expert]
+Question: ¿Qué explorador fue el primero en circunnavegar Australia en barco ?
+A > Matthew Flinders *
+B > William Bligh
+C > John Byron
+D > James Cook
+Anecdote: Habiendo usado la palabra Australia en uno de sus libros ampliamente leídos publicado en 1814, el término Australia se generalizó.
+
+[24 - Expert]
+Question: ¿Qué gran monolito al norte de Perth se encuentra en Australia Occidental ?
+A > Monte Augusto *
+B > Monte Keira
+C > Monte Bogong
+D > Monte Majura
+Anecdote: El monte Augusto es dos veces más grande que el monolito Uluru, pero está compuesto por varios tipos de rocas.
+
+[25 - Expert]
+Question: ¿Qué lago australiano tiene un color rosa caramelo único en el mundo ?
+A > Lago Hillier *
+B > Lago Toolibin
+C > Lago Barlee
+D > Lago Ballard
+Anecdote: A pesar de su tinte inusual, el agua del lago Hillier en Middle Island no tiene efectos adversos conocidos en los humanos.
+
+[26 - Expert]
+Question: ¿En qué ciudad está ubicada la torre Q1 en Surfers Paradise ?
+A > costa dorada *
+B > piedra preciosa
+C > Rockhampton
+D > Ciudad de México
+Anecdote: En las inmediaciones se encuentran muchos parques de atracciones, incluidos Dreamworld, Movie World, Sea World y Wet'n'Wild Water World.
+
+[27 - Expert]
+Question: ¿Qué empresa publica el periódico nacional « The Australian » ?
+A > Corporación de noticias *
+B > Valladolid
+C > corporación roxbury
+D > Tribeca
+Anecdote: El grupo News Corporation se formó en Adelaide y su primer periódico fue « The News », que luego se fusionó con « The Advertiser ».
+
+[28 - Expert]
+Question: ¿Qué monolito australiano también se conoce como Ayers Rock ?
+A > Uluru *
+B > gungartán
+C > Loma de Bluff
+D > Monte Pitt
+Anecdote: Uluru es un lugar sagrado para los pueblos aborígenes, en cuya base a veces practican rituales y realizan pinturas rupestres.
+
+[29 - Expert]
+Question: ¿Quién dio su nombre a la sala principal de la Ópera de Sydney ?
+A > Joan Sutherland *
+B > Nellie Melba
+C > Lisa Gasteen
+D > Nicole Car
+Anecdote: Esta soprano, apodada La Stupenda por su excepcional timbre y técnica, es famosa por su bel canto.
+
+[30 - Expert]
+Question: ¿Quién es el gran hombre de la música country de Australia ?
+A > Slim Dusty *
+B > Archie Roach
+C > Tex Morton
+D > Lee Kernaghan
+Anecdote: En 1964, Slim Dusty comenzó sus famosas giras de diez meses al año por Australia, cubriendo 48.280 kilómetros.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Cosa copre gran parte della superficie terrestre dell'Australia ?
+A > Oceania *
+B > Afro-Eurasia
+C > America
+D > Antartide
+Anecdote: Il continente oceanico è stato popolato per millenni da diverse etnie, tra cui aborigeni e papuani.
+
+[2 - Débutant]
+Question: Qual è la lingua nazionale parlata in Australia ?
+A > Inglese *
+B > francese
+C > spagnolo
+D > Italiano
+Anecdote: L'inglese è di fatto la lingua ufficiale dell'Australia, anche se l'italiano, il cantonese e il greco sono ancora molto diffusi.
+
+[3 - Débutant]
+Question: Quale animale che salta è l'emblema e l'animale nazionale dell'Australia ?
+A > Canguro *
+B > Cacatua
+C > cappuccino
+D > Diavolo della Tasmania
+Anecdote: I canguri selvatici si trovano in Australia e in Nuova Guinea, per i canguri arboricoli.
+
+[4 - Débutant]
+Question: Quale valuta viene utilizzata in tutta l'Australia ?
+A > Dollaro australiano *
+B > Rublo australiano
+C > Lira australiana
+D > Franco australiano
+Anecdote: Valuta di materia prima, il dollaro australiano è particolarmente legato alle esportazioni di metalli, derrate alimentari e gas naturale.
+
+[5 - Débutant]
+Question: Quale città in Australia ha la popolazione più numerosa ?
+A > sydney *
+B > Brisbane
+C > Perth
+D > Newcastle
+Anecdote: Sydney è conosciuta tanto per il suo storico quartiere centrale, chiamato The Rocks, quanto per il suo teatro dell'opera e l'Harbour Bridge.
+
+[6 - Débutant]
+Question: Quale attrezzo volante veniva usato per la caccia dagli aborigeni australiani ?
+A > boomerang *
+B > Sarbacane
+C > Shuriken
+D > giavellotto
+Anecdote: Il boomerang non è specifico dell'Australia: durante gli scavi in  ? ?Polonia è stato trovato un bastone da lancio di 23.000 anni fa.
+
+[7 - Débutant]
+Question: Quale famoso edificio di Syndey è stato progettato nel 1973 da Jorn Utzon ?
+A > Opera *
+B > Municipio
+C > Stazione
+D > Torre di Utzon
+Anecdote: La sua architettura originale, che ricorda una barca a vela o una conchiglia, è stata progettata dal danese Jorn Utzon.
+
+[8 - Débutant]
+Question: Quale cantante australiano era la ragazza di Jason Donovan ?
+A > Kylie Minogue *
+B > Tina Arena
+C > Olivia Newton-John
+D > Samantha Jade
+Anecdote: Kylie Minogue ha una delle carriere di successo più durature nella musica pop, in Europa e nel mondo.
+
+[9 - Débutant]
+Question: Quale strumento musicale australiano è un aerofono ?
+A > Didgeridoo *
+B > bhankora
+C > Anello
+D > Conchiglia
+Anecdote: Suonato dagli aborigeni dell'Australia settentrionale, il suo utilizzo sembra molto antico e potrebbe risalire all'età della pietra (20.000 anni).
+
+[10 - Débutant]
+Question: Quale film rimane il più redditizio nella storia del cinema australiano ?
+A > « Crocodile Dundee » *
+B > « Gods of Egypt »
+C > « Sweet Country »
+D > « Walkabout »
+Anecdote: Il protagonista del film si ispira a Rodney Ansell, diventato famoso nel 1977 per essere sopravvissuto da solo nel deserto australiano.
+
+[11 - Confirmé]
+Question: Quale città verde è anche la capitale dell'Australia ?
+A > Canberra *
+B > sydney
+C > melbourne
+D > Adelaide
+Anecdote: Sede del governo australiano, Canberra ospita anche il Parlamento e l'Alta Corte, oltre a molti ministeri.
+
+[12 - Confirmé]
+Question: Quante persone è la popolazione stimata dell'Australia ?
+A > 24 milioni *
+B > 12 milioni
+C > 36 milioni
+D > 48 milioni
+Anecdote: La popolazione australiana è concentrata principalmente nelle principali città costiere di Sydney, Melbourne, Brisbane e Perth.
+
+[13 - Confirmé]
+Question: Quale isola è il secondo territorio insulare più grande ?
+A > Isola di Tasmania *
+B > Isola McDonald
+C > Isola dell'Aspen
+D > Isola di Willis
+Anecdote: La Tasmania, nel sud-est del continente, ha un clima oceanico, caratterizzato da inverni miti (4°C) ed estati fresche (17°C).
+
+[14 - Confirmé]
+Question: Nel 2018, quale Regina d'Australia era rappresentata dal Governatore Generale ?
+A > Elisabetta II *
+B > Beatrice di York
+C > Luisa Windsor
+D > Principessa Anna
+Anecdote: In pratica, la regina Elisabetta II ha visitato l'Australia solo poche volte e non ha mai usato i suoi poteri.
+
+[15 - Confirmé]
+Question: Chi è il principale responsabile del Paese sulla scena internazionale ?
+A > Primo Ministro *
+B > Capo degli eserciti
+C > Cancelliere
+D > Presidente
+Anecdote: Il Primo Ministro è scelto con voto dei membri del governo e non c'è limite alla durata del suo mandato.
+
+[16 - Confirmé]
+Question: Quale capitale dell'Australia Meridionale è chiamata la Città delle Chiese ?
+A > Adelaide *
+B > Brisbane
+C > Darwin
+D > Alice Springs
+Anecdote: La città, che deve il suo nome alla regina Adelaide, fu creata nel 1836 per accogliere solo i britannici liberi.
+
+[17 - Confirmé]
+Question: In che anno si sono svolte a Sydney le Olimpiadi estive ?
+A > 2000 *
+B > 1996
+C > 1992
+D > 2004
+Anecdote: Questi ultimi giochi del millennio sono i secondi che si disputano in Australia, quarantaquattro anni dopo quelli di Melbourne del 1956.
+
+[18 - Confirmé]
+Question: Quale artista multidisciplinare australiano ha cantato con i Bad Seeds ?
+A > Nick Cave *
+B > Tom Waits
+C > Joe Strummer
+D > Merle Haggard
+Anecdote: Affascinato dalla musica popolare americana e dalle sue radici, Nick Cave è anche scrittore, poeta, sceneggiatore e attore.
+
+[19 - Confirmé]
+Question: Qual è il più grande festival di cortometraggi al mondo ?
+A > Tropfest *
+B > Otakuthon
+C > FanTasia
+D > Cinefranco
+Anecdote: Per poter partecipare al Tropfest, che si tiene ogni anno a Sydney, un film deve durare meno di sette minuti.
+
+[20 - Confirmé]
+Question: Chi è la più grande star australiana dell'età dell'oro di Hollywood ?
+A > Errol Flynn *
+B > Bren Foster
+C > Russell Fletcher
+D > Tim Ferguson
+Anecdote: Sposato tre volte, sarà famoso anche per il suo temperamento di donnaiolo e seduttore prodigo.
+
+[21 - Expert]
+Question: Dietro quale paese l'Australia è il paese più sviluppato al mondo ?
+A > Norvegia *
+B > Svizzera
+C > Germania
+D > Danimarca
+Anecdote: L'indice di sviluppo umano (HDI) è definito dal Programma di sviluppo delle Nazioni Unite (UNDP).
+
+[22 - Expert]
+Question: Quale animale è stato scelto per essere l'uccello nazionale dell'Australia ?
+A > Emù *
+B > Struzzo
+C > Casuario
+D > Canguro
+Anecdote: L'emù è il secondo uccello più grande dopo lo struzzo e il terzo uccello più pesante del mondo dopo il casuario.
+
+[23 - Expert]
+Question: Quale esploratore è stato il primo a circumnavigare l'Australia in barca ?
+A > Matthew Flinders *
+B > William Bligh
+C > John Byron
+D > James Cook
+Anecdote: Avendo usato la parola Australia in uno dei suoi libri molto letti pubblicati nel 1814, il termine Australia divenne di uso comune.
+
+[24 - Expert]
+Question: Quale grande monolite a nord di Perth si trova nell'Australia occidentale ?
+A > Monte Augusto *
+B > Monte Keira
+C > Monte Bogong
+D > Monte Majura
+Anecdote: Il monte Augustus è grande il doppio del monolite Uluru ma è composto da diversi tipi di roccia.
+
+[25 - Expert]
+Question: Quale lago australiano ha un colore rosa confetto unico al mondo ?
+A > Lago Hillier *
+B > Lago di Toolibin
+C > Lago Barlee
+D > Lago Ballard
+Anecdote: Nonostante la sua tinta insolita, l'acqua del lago Hillier a Middle Island non ha effetti negativi noti sugli esseri umani.
+
+[26 - Expert]
+Question: In quale città si trova la torre Q1 a Surfers Paradise ?
+A > Costa d'Oro *
+B > pietra
+C > Rockampton
+D > Townsville
+Anecdote: Nelle vicinanze si trovano molti parchi di divertimento, tra cui Dreamworld, Movie World, Sea World e Wet'n'Wild Water World.
+
+[27 - Expert]
+Question: Quale azienda pubblica il quotidiano nazionale « The Australian » ?
+A > Società di notizie *
+B > Valladolid
+C > Roxbury Corp.
+D > Tribeka
+Anecdote: Il gruppo News Corporation è stato formato ad Adelaide e il suo primo giornale è stato « The News », che in seguito si è fuso con « The Advertiser ».
+
+[28 - Expert]
+Question: Quale monolite australiano è conosciuto anche come Ayers Rock ?
+A > Ulurù *
+B > gungartan
+C > Bluff Knoll
+D > Monte Pitt
+Anecdote: Uluru è un luogo sacro per i popoli aborigeni, alla base del quale a volte praticano rituali e realizzano pitture rupestri.
+
+[29 - Expert]
+Question: Chi ha dato il suo nome alla sala principale della Sydney Opera House ?
+A > Joan Sutherland *
+B > Nellie Melba
+C > Lisa Gasteen
+D > Nicole Car
+Anecdote: Questa soprano, soprannominata La Stupenda per il suo timbro e la sua tecnica eccezionali, è famosa per il suo bel canto.
+
+[30 - Expert]
+Question: Chi è il pezzo grosso della musica country australiana ?
+A > Slim Dusty *
+B > Archie Roach
+C > Tex Morton
+D > Lee Kernaghan
+Anecdote: Nel 1964 Slim Dusty iniziò i suoi famosi tour di dieci mesi all'anno in Australia coprendo 48.280 chilometri.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wat beslaat een groot deel van het landoppervlak van Australië ?
+A > Oceanië *
+B > Afro-Eurazië
+C > Amerika
+D > Antarctica
+Anecdote: Het Oceanische continent wordt al duizenden jaren bevolkt door verschillende etnische groepen, waaronder Aboriginals en Papoea's.
+
+[2 - Débutant]
+Question: Wat is de nationale taal die in Australië wordt gesproken ?
+A > Engels *
+B > Frans
+C > Spaans
+D > Italiaans
+Anecdote: Engels is de de facto officiële taal van Australië, hoewel Italiaans, Kantonees en Grieks nog steeds zeer veel worden gesproken.
+
+[3 - Débutant]
+Question: Welk springend dier is het embleem en het nationale dier van Australië ?
+A > Kangoeroe *
+B > Kaketoe
+C > kapucijner
+D > Tasmaanse Duivel
+Anecdote: Wilde kangoeroes komen zowel in Australië als in Nieuw-Guinea voor bij boomkangoeroes.
+
+[4 - Débutant]
+Question: Welke valuta wordt in heel Australië gebruikt ?
+A > Australische dollar *
+B > Australische roebel
+C > Australische Lira
+D > Australische frank
+Anecdote: De Australische dollar, een grondstofvaluta, is vooral gekoppeld aan de export van metalen, voedingsmiddelen en aardgas.
+
+[5 - Débutant]
+Question: Welke stad in Australië heeft de meeste inwoners ?
+A > Sydney *
+B > Brisbane
+C > Perth
+D > Newcastle
+Anecdote: Sydney staat zowel bekend om zijn historische centrale wijk, genaamd The Rocks, als om zijn operagebouw en de Harbour Bridge.
+
+[6 - Débutant]
+Question: Welk vliegend gereedschap werd gebruikt voor de jacht door Australische Aboriginals ?
+A > boemerang *
+B > Sarbacane
+C > Shurikens
+D > speerwerpen
+Anecdote: De boemerang is niet specifiek voor Australië: bij opgravingen in Polen is een 23.000 jaar oude werpstok gevonden.
+
+[7 - Débutant]
+Question: Welk beroemd gebouw in Syndey werd in 1973 ontworpen door Jorn Utzon ?
+A > Oper *
+B > Stadhuis
+C > Station
+D > Utzon-toren
+Anecdote: De originele architectuur, die eruitziet als een zeilboot of een schelp, is ontworpen door de Deen Jorn Utzon.
+
+[8 - Débutant]
+Question: Welke Australische zanger was de vriendin van Jason Donovan ?
+A > Kylie Minogue *
+B > Tina Arena
+C > Olivia Newton-John
+D > Samantha Jade
+Anecdote: Kylie Minogue heeft een van de meest duurzame succesvolle carrières in de popmuziek, in Europa en de rest van de wereld.
+
+[9 - Débutant]
+Question: Welk Australisch muziekinstrument is een aerofoon ?
+A > Didgeridoo *
+B > bhankora
+C > Ring
+D > schelp
+Anecdote: Gespeeld door de Aboriginals van Noord-Australië, lijkt het gebruik ervan erg oud en zou het kunnen dateren uit het stenen tijdperk (20.000 jaar).
+
+[10 - Débutant]
+Question: Welke film blijft de meest winstgevende in de geschiedenis van de Australische cinema ?
+A > « Crocodile Dundee » *
+B > « Gods of Egypt »
+C > « Sweet Country »
+D > « Walkabout »
+Anecdote: De held van de film is geïnspireerd door Rodney Ansell, die in 1977 beroemd werd omdat hij alleen overleefde in de Australische woestijn.
+
+[11 - Confirmé]
+Question: Welke groene stad is ook de hoofdstad van Australië ?
+A > Canberra *
+B > Sydney
+C > Melbourne
+D > Adelheid
+Anecdote: Canberra, zetel van de Australische regering, herbergt ook het parlement en het hooggerechtshof, evenals vele ministeries.
+
+[12 - Confirmé]
+Question: Hoeveel mensen is de geschatte bevolking van Australië ?
+A > 24 miljoen *
+B > 12 miljoen
+C > 36 miljoen
+D > 48 miljoen
+Anecdote: De Australische bevolking is voornamelijk geconcentreerd in de grote kuststeden Sydney, Melbourne, Brisbane en Perth.
+
+[13 - Confirmé]
+Question: Welk eiland is het op één na grootste eilandgebied ?
+A > Eiland Tasmanië *
+B > McDonald-eiland
+C > Aspen-eiland
+D > Willis-eiland
+Anecdote: Tasmanië, in het zuidoosten van het continent, heeft een zeeklimaat, gekenmerkt door milde winters (4°C) en koele zomers (17°C).
+
+[14 - Confirmé]
+Question: Welke koningin van Australië werd in 2018 vertegenwoordigd door de gouverneur-generaal ?
+A > Elisabeth II *
+B > Beatrijs van York
+C > Louise Windsor
+D > Prinses Anne
+Anecdote: In de praktijk heeft koningin Elizabeth II Australië maar een paar keer bezocht en heeft ze haar krachten nooit gebruikt.
+
+[15 - Confirmé]
+Question: Wie is de hoofdverantwoordelijke voor het land op het internationale toneel ?
+A > minister-president *
+B > Leider van de legers
+C > Kanselier
+D > Voorzitter
+Anecdote: De premier wordt gekozen door een stemming van de leden van de regering en er is geen limiet aan de duur van zijn mandaat.
+
+[16 - Confirmé]
+Question: Welke Zuid-Australische hoofdstad wordt de City of Churches genoemd ?
+A > Adelheid *
+B > Brisbane
+C > Darwin
+D > Alice Springs
+Anecdote: De stad, die haar naam dankt aan koningin Adelaide, werd in 1836 gesticht om alleen vrije Britten te huisvesten.
+
+[17 - Confirmé]
+Question: In welk jaar werden de Olympische Zomerspelen gehouden in Sydney ?
+A > 2000 *
+B > 1996
+C > 1992
+D > 2004
+Anecdote: Deze laatste spelen van het millennium zijn de tweede die in Australië worden gehouden, vierenveertig jaar na die van Melbourne in 1956.
+
+[18 - Confirmé]
+Question: Welke Australische multidisciplinaire artiest zong met de Bad Seeds ?
+A > Nick Cave *
+B > Tom Waits
+C > Joe Strummer
+D > Merle Haggard
+Anecdote: Nick Cave is gefascineerd door Amerikaanse populaire muziek en zijn roots en is ook schrijver, dichter, scenarioschrijver en acteur.
+
+[19 - Confirmé]
+Question: Wat is het grootste kortfilmfestival ter wereld ?
+A > Tropfeest *
+B > Otakuthon
+C > FanTasia
+D > Cinefranco
+Anecdote: Om in aanmerking te komen voor deelname aan Tropfest, dat jaarlijks in Sydney wordt gehouden, moet een film minder dan zeven minuten duren.
+
+[20 - Confirmé]
+Question: Wie is de grootste ster van Australië uit de Gouden Eeuw van Hollywood ?
+A > Errol Flynn *
+B > Bren Foster
+C > Russell Fletcher
+D > Tim Ferguson
+Anecdote: Drie keer getrouwd, zal hij ook beroemd worden om zijn temperament als damesman en verloren verleider.
+
+[21 - Expert]
+Question: Achter welk land staat Australië het meest ontwikkelde land ter wereld ?
+A > Noorwegen *
+B > Zwitserland
+C > Duitsland
+D > Denemarken
+Anecdote: De Human Development Index (HDI) wordt gedefinieerd door het Ontwikkelingsprogramma van de Verenigde Naties (UNDP).
+
+[22 - Expert]
+Question: Welk dier werd gekozen als de nationale vogel van Australië ?
+A > Emoe *
+B > Struisvogel
+C > Kasuaris
+D > Kangoeroe
+Anecdote: De emoe is de tweede grootste vogel na de struisvogel en de derde zwaarste vogel ter wereld na de kasuaris.
+
+[23 - Expert]
+Question: Welke ontdekkingsreiziger was de eerste die per boot door Australië reisde ?
+A > Matthew Flinders *
+B > William Bligh
+C > John Byron
+D > James Cook
+Anecdote: Nadat hij het woord Australië had gebruikt in een van zijn veelgelezen boeken die in 1814 werden gepubliceerd, werd de term Australië wijdverspreid gebruikt.
+
+[24 - Expert]
+Question: Welke grote monoliet ten noorden van Perth ligt in West-Australië ?
+A > Augustusberg *
+B > Mount Keira
+C > Mount Bogong
+D > Mount Majura
+Anecdote: Mount Augustus is twee keer zo groot als de monoliet Uluru, maar bestaat uit verschillende soorten gesteente.
+
+[25 - Expert]
+Question: Welk Australisch meer heeft een unieke snoeproze kleur ter wereld ?
+A > Hilliermeer *
+B > Toolibin-meer
+C > Meer van Barlee
+D > Ballardmeer
+Anecdote: Ondanks zijn ongebruikelijke tint heeft het water in Lake Hillier op Middle Island geen bekende nadelige effecten op mensen.
+
+[26 - Expert]
+Question: In welke stad staat de Q1-toren in Surfers Paradise ?
+A > Goudkust *
+B > gladsteen
+C > Rockhampton
+D > Townsville
+Anecdote: In de nabije omgeving bevinden zich vele pretparken, waaronder Dreamworld, Movie World, Sea World en Wet'n'Wild Water World.
+
+[27 - Expert]
+Question: Welk bedrijf geeft « The Australian » nationale krant uit ?
+A > Nieuws Corporation *
+B > Valladolid
+C > Roxbury Corp.
+D > Tribeca
+Anecdote: De News Corporation-groep werd opgericht in Adelaide en de eerste krant was « The News », die later fuseerde met « The Advertiser ».
+
+[28 - Expert]
+Question: Welke Australische monoliet wordt ook wel Ayers Rock genoemd ?
+A > Uluru *
+B > gungartan
+C > Bluff Knoll
+D > Zet Pitt op
+Anecdote: Uluru is een heilige plek voor de Aboriginals, aan de basis waarvan ze soms rituelen beoefenen en rotstekeningen maken.
+
+[29 - Expert]
+Question: Wie gaf zijn naam aan de grote zaal van het Sydney Opera House ?
+A > Joan Sutherland *
+B > Nellie Melba
+C > Lisa Gasteen
+D > Nicole Car
+Anecdote: Deze sopraan, bijgenaamd La Stupenda vanwege haar uitzonderlijke klankkleur en techniek, staat bekend om haar belcanto.
+
+[30 - Expert]
+Question: Wie is de grote man van de countrymuziek in Australië ?
+A > Slim Dusty *
+B > Archie Voorn
+C > Tex Morton
+D > Lee Kernaghan
+Anecdote: In 1964 begon Slim Dusty aan zijn beroemde reizen van tien maanden per jaar door Australië, waarbij hij 48.280 kilometer aflegde.
+
+* = Bonne réponse

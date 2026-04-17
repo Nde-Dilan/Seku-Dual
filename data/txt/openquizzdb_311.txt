@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Foot 1960-1970
+** [ L'époque des grands champions ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Quel joueur néerlandais mythique est né 30 jours avant Frank Rijkaard ?
+A > Ruud Gullit *
+B > John Bosman
+C > Aron Winter
+D > Wim Kieft
+Anecdote: Surnommé la Tulipe Noire, Ruud Gullit est considéré comme l'un des meilleurs joueurs néerlandais de tous les temps.
+
+[2 - Débutant]
+Question: Quel gardien de but demeure le seul gardien lauréat du Ballon d'or ?
+A > Lev Yachine *
+B > Vladimir Gaboulov
+C > Maksym Levytskyy
+D > Dmitri Kharine
+Anecdote: Médaillé d'or aux JO de 1956, il a remporté le Championnat d'Europe en 1960 et disputé trois Coupes du monde avec l'URSS.
+
+[3 - Débutant]
+Question: Quel club italien fut le premier à remporter une Ligue des Champions ?
+A > Milan AC *
+B > Roma
+C > Parme
+D > Capri
+Anecdote: Le club conquiert la Coupe d'Europe des clubs champions au Wembley Stadium contre le SL Benfica d'Eusébio 2-1.
+
+[4 - Débutant]
+Question: Quel footballeur se cache derrière le nom d'Edson Arantes do Nascimento ?
+A > Pelé *
+B > Eusébio
+C > Deco
+D > Manecas
+Anecdote: Depuis sa retraite sportive, Pelé est l'ambassadeur pour l'ONU et l'UNESCO à l'Éducation, l'Écologie et l'Environnement.
+
+[5 - Débutant]
+Question: Sur quelle action Pelé a-t-il marqué son millième but le 19 novembre 1969 ?
+A > Penalty *
+B > Coup franc
+C > Corner
+D > Hors-jeu
+Anecdote: Homme de tous les records, six fois Peléa marqué cinq buts dans le même match, 30 fois quatre buts et 92 fois trois buts.
+
+[6 - Débutant]
+Question: Combien de buts Charly Loubet a-t-il inscrit en onze minutes seulement ?
+A > Trois *
+B > Quatre
+C > Cinq
+D > Six
+Anecdote: Charly Loubet marqua ce triplé à l'occasion du quart de finale de l'Euro 1968 contre le Luxembourg qui qualifia la France.
+
+[7 - Débutant]
+Question: Combien de matchs l'équipe du Brésil a-t-elle perdu avec Garrincha et Pelé ?
+A > Aucun *
+B > Un seul
+C > Deux
+D > Trois
+Anecdote: Au poste d'ailier droit, Mané Garrincha est considéré par certains comme le plus grand dribbleur de l'histoire du football.
+
+[8 - Débutant]
+Question: Quel joueur brésilien avait la jambe droite plus longue de dix centimètres ?
+A > Garrincha *
+B > Pelé
+C > Silva
+D > Bellini
+Anecdote: Son handicap physique ne le prédestinant pas à être un footballeur de haut niveau, Garrincha sera ignoré des recruteurs.
+
+[9 - Débutant]
+Question: Quel club anglais fut le premier à remporter une coupe européenne ?
+A > Tottenham *
+B > Chelsea
+C > Liverpool
+D > Arsenal
+Anecdote: Le club est désigné sous le nom de Tottenham ou des Spurs, alors que ses propres supporters les appellent les Lillywhites.
+
+[10 - Débutant]
+Question: Quel trophée exposé au Central Hall de Westminster a été volé ?
+A > Jules Rimet *
+B > Arthur Drewry
+C > Stanley Rous
+D > Sepp Blatter
+Anecdote: Une demande de rançon sera exigée mais le trophée sera finalement retrouvé par un chien dans un parc londonien.
+
+[11 - Confirmé]
+Question: Quel futur président de la République française a joué pour le FC Rouen ?
+A > François Hollande *
+B > Nicolas Sarkozy
+C > Jacques Chirac
+D > François Mitterrand
+Anecdote: François Gérard Georges Nicolas Hollande est né le 12 août 1954 à Rouen d'une famille religieuse catholique pratiquante.
+
+[12 - Confirmé]
+Question: Quel surnom fut donné au portugais Eusébio dans les années 1960 ?
+A > Panthère noire *
+B > Lion rugissant
+C > Tigre blanc
+D > Jaguar volant
+Anecdote: Eusébio a commencé le football à l'âge de quinze ans dans un club de Lourenço-Marquès, le SC Lourenço Marques.
+
+[13 - Confirmé]
+Question: Qui a dédié son millième but à tous les enfants pauvres du Brésil ?
+A > Pelé *
+B > Bebeto
+C > Rivaldo
+D > Molina
+Anecdote: Le 19 novembre 1969, Pelé effectuera alors un tour d'honneur, le match étant interrompu vingt minutes avant de reprendre.
+
+[14 - Confirmé]
+Question: Combien de penaltys Lev Yachine aurait-il arrêté durant sa carrière ?
+A > 150 *
+B > 120
+C > 90
+D > 60
+Anecdote: Après sa carrière internationale de gardien de but, Lev Yachine est devenu vice-président de la Fédération d'URSS de football.
+
+[15 - Confirmé]
+Question: Quel joueur du Standard de Liège était surnommé le George Best belge ?
+A > Roger Claessen *
+B > Franz Carlier
+C > Jérôme Colinet
+D > Jean-Paul Colonval
+Anecdote: Adulé par le public liégeois, Roger Claessen étaitt surnommé Roger-la-Honte à cause de ses frasques légendaires dans Le Carré.
+
+[16 - Confirmé]
+Question: Durant quel Mondial le dopage a-t-il été testé pour la première fois ?
+A > 1966 *
+B > 1962
+C > 1970
+D > 1958
+Anecdote: Cette Coupe du monde a vu le fameux but validé de Geoffrey Hurst en prolongation de la finale Angleterre-Allemagne.
+
+[17 - Confirmé]
+Question: Quel joueur allemand né en 1960 a élégamment porté la moustache ?
+A > Rudi Völler *
+B > Timo Werner
+C > Herbert Wimmer
+D > Alexander Zickler
+Anecdote: En raison de son efficacité à attendre la balle décisive plutôt que de participer au jeu, il était surnommé le Renard des Surfaces.
+
+[18 - Confirmé]
+Question: Quel pays a éliminé les Pays-Bas en éliminatoires de l'Euro 1964 ?
+A > Luxembourg *
+B > Espagne
+C > Hongrie
+D > Danemark
+Anecdote: Le Danemark marquera la surprise du tournoi final, où se retrouvent également l'Union soviétique, l'Espagne et la Hongrie.
+
+[19 - Confirmé]
+Question: À quel âge Stanley Matthews a-t-il terminé sa carrière en 1966 ?
+A > 50 ans *
+B > 40 ans
+C > 60 ans
+D > 70 ans
+Anecdote: Stanley Matthews reste un joueur légendaire du football anglais grâce à ses talents de dribbleur et à son exceptionnelle longévité.
+
+[20 - Confirmé]
+Question: Quelle équipe transportait le vol 609 qui s'écrasa près de Munich en 1958 ?
+A > Manchester United *
+B > Milan AC
+C > Tottenham
+D > AS Roma
+Anecdote: Lors de la troisième tentative de décollage, sur une piste enneigée, le Airspeed AS.57 Ambassador s'écrase en bout de piste.
+
+[21 - Expert]
+Question: Quel gardien de but a encaissé sur penalty le 1000e but de Pelé ?
+A > Edgardo Andrada *
+B > Ivo Viktor
+C > Fernando Argila
+D > Marco Barrero
+Anecdote: Il sera plus tard accusé de l'enlèvement et de la mort d'Osvaldo Cambiasso et d'Edourdo Pereyra durant la dictature argentine.
+
+[22 - Expert]
+Question: Quel pays a étonnamment remporté la Coupe d'Afrique des nations en 1962 ?
+A > Éthiopie *
+B > Ouganda
+C > Tunisie
+D > Rép. Arabe unie
+Anecdote: C'est le tout premier titre de champion d'Afrique de l'histoire des Antilopes Walya, dirigés par le futur président de la CAF.
+
+[23 - Expert]
+Question: Quel match international de 1952 a été peint par Nicolas de Staël ?
+A > France-Suède *
+B > Espagne-Italie
+C > Allemagne-France
+D > Portugal-Suisse
+Anecdote: En cinq tableaux intitulés « Le Parc des Princes », il étale la peinture sur une toile tendue sur châssis de 200 × 350 cm.
+
+[24 - Expert]
+Question: De quel pays était natif Eusébio, star du Benfica et Ballon d'or 1965 ?
+A > Mozambique *
+B > Botswana
+C > Angola
+D > Swaziland
+Anecdote: Eusébio effectua sa carrière dans le club du SL Benfica avec qui il remporte la Coupe des clubs champions européens en 1962.
+
+[25 - Expert]
+Question: Quelle autre carrière que footballeur Johan Cruyff a-t-il entamé en 1969 ?
+A > Chanteur *
+B > Danseur
+C > Cascadeur
+D > Coiffeur
+Anecdote: Il enregistra le disque « Oei Oei Oei » qui a tout de même culminé à la 21ème place des charts néerlandais à sa sortie.
+
+[26 - Expert]
+Question: Avec quel club le Racing Club de Paris a-t-il fusionné en 1966 ?
+A > Sedan *
+B > Rouen
+C > Guingamp
+D > Nogent
+Anecdote: Même si plusieurs joueurs parisiens suivent leur ancien président Dehaye, le club sedanais n'a de parisien que le nom.
+
+[27 - Expert]
+Question: Quel footballeur anglais fut le premier à se faire expulser de l'Euro 1968 ?
+A > Alan Mullery *
+B > Joseph Keegan
+C > Emlyn Hugues
+D > Kenny Burns
+Anecdote: Alan Mullery a marqué un seul but lors de ses trente-cinq sélections avec l'équipe d'Angleterre entre 1964 et 1971.
+
+[28 - Expert]
+Question: Quel pays est le seul à avoir participé aux trois premières éditions de l'Euro ?
+A > URSS *
+B > Luxembourg
+C > Espagne
+D > Hongrie
+Anecdote: Créé en 1960, il est organisé par l'UEFA tous les 4 ans, lors des années paires durant lesquelles il n'y a pas de Coupe du monde.
+
+[29 - Expert]
+Question: Quel arbitre a inventé les cartons jaunes et rouges après le Mondial 1968 ?
+A > Ken Aston *
+B > Antoine Blavier
+C > Bob Davidson
+D > Karol Galba
+Anecdote: Il arbitra en Coupe du monde de 1962 le match violent entre l'Italie et le Chili connu sous le nom de la bataille de Santiago.
+
+[30 - Expert]
+Question: Quels sont les prénoms des frères Charlton, vainqueurs du Mondial 1966 ?
+A > Bobby et Jack *
+B > Jules et Jim
+C > Matt et Dennis
+D > Greg et Edward
+Anecdote: Avec Manchester United, Bobby Charlton forma une ligne offensive de légende aux côtés de Denis Law et George Best.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: Which legendary Dutch player was born 30 days before Frank Rijkaard ?
+A > Ruud Gullit *
+B > John Bosman
+C > Aron Winter
+D > Wim Kieft
+Anecdote: Nicknamed the Black Tulip, Ruud Gullit is considered one of the best Dutch players of all time.
+
+[2 - Débutant]
+Question: Which goalkeeper remains the only Ballon d'Or winner ?
+A > Lev Yachine *
+B > Vladimir Gaboulov
+C > Maksym Levytskyy
+D > Dmitri Kharine
+Anecdote: Gold medalist at the 1956 Olympics, he won the European Championship in 1960 and played in three World Cups with the USSR.
+
+[3 - Débutant]
+Question: Which Italian club was the first to win a Champions League ?
+A > AC Milan *
+B > Roma
+C > Parma
+D > capri
+Anecdote: The club conquers the European Champion Clubs' Cup at Wembley Stadium against SL Benfica d'Eusebio 2-1.
+
+[4 - Débutant]
+Question: Which footballer is hiding behind the name Edson Arantes do Nascimento ?
+A > Pele *
+B > Eusebio
+C > Deco
+D > Maneca
+Anecdote: Since his retirement from sport, Pelé has been the ambassador for the UN and UNESCO for Education, Ecology and the Environment.
+
+[5 - Débutant]
+Question: On which action did Pelé score his thousandth goal on November 19, 1969 ?
+A > penalty *
+B > Free kick
+C > Corner
+D > Offside
+Anecdote: Man of all records, six times Peléa scored five goals in the same match, 30 times four goals and 92 times three goals.
+
+[6 - Débutant]
+Question: How many goals has Charly Loubet scored in just eleven minutes ?
+A > Three *
+B > Four
+C > Five
+D > Six
+Anecdote: Charly Loubet scored this hat-trick in the quarter-final of Euro 1968 against Luxembourg, which qualified France.
+
+[7 - Débutant]
+Question: How many matches did the Brazil team lose with Garrincha and Pelé ?
+A > None *
+B > A single
+C > Two
+D > Three
+Anecdote: As a right winger, Mané Garrincha is considered by some to be the greatest dribbler in the history of football.
+
+[8 - Débutant]
+Question: Which Brazilian player had a ten centimeter longer right leg ?
+A > garríncha *
+B > Pele
+C > silva
+D > Bellini
+Anecdote: His physical handicap did not predestine him to be a high-level footballer, Garrincha will be ignored by recruiters.
+
+[9 - Débutant]
+Question: Which English club was the first to win a European Cup ?
+A > Tottenham *
+B > Chelsea
+C > Liverpool
+D > Arsenal
+Anecdote: The club is referred to as Tottenham or Spurs, while its own supporters call them the Lillywhites.
+
+[10 - Débutant]
+Question: Which trophy on display in Westminster's Central Hall was stolen ?
+A > Jules Rimet *
+B > Arthur Drewry
+C > Stanley Rouss
+D > Sepp Blatter
+Anecdote: A ransom demand will be demanded but the trophy will finally be found by a dog in a London park.
+
+[11 - Confirmé]
+Question: Which future President of the French Republic played for FC Rouen ?
+A > Francois Hollande *
+B > Nicolas Sarkozy
+C > Jacques Chirac
+D > Francois Mitterrand
+Anecdote: François Gérard Georges Nicolas Hollande was born on August 12, 1954 in Rouen to a practicing Catholic religious family.
+
+[12 - Confirmé]
+Question: What nickname was given to the Portuguese Eusébio in the 1960s ?
+A > Black Panther *
+B > Roaring lion
+C > white tiger
+D > Flying Jaguar
+Anecdote: Eusébio started playing football at the age of fifteen at a club in Lourenço-Marquès, SC Lourenço Marques.
+
+[13 - Confirmé]
+Question: Who dedicated their thousandth goal to all the poor children in Brazil ?
+A > Pele *
+B > baby
+C > Rivaldo
+D > moline
+Anecdote: On November 19, 1969, Pelé will then perform a lap of honor, the match being interrupted twenty minutes before resuming.
+
+[14 - Confirmé]
+Question: How many penalties would Lev Yachine have saved during his career ?
+A > 150 *
+B > 120
+C > 90
+D > 60
+Anecdote: After his international career as a goalkeeper, Lev Yashin became vice-president of the USSR Football Federation.
+
+[15 - Confirmé]
+Question: Which Standard de Liège player was nicknamed the Belgian George Best ?
+A > Roger Claessen *
+B > Franz Carlier
+C > Jerome Colinet
+D > Jean-Paul Colonval
+Anecdote: Adored by the Liège public, Roger Claessen was nicknamed Roger-la-Honte because of his legendary escapades in Le Carré.
+
+[16 - Confirmé]
+Question: During which World Cup was doping tested for the first time ?
+A > 1966 *
+B > 1962
+C > 1970
+D > 1958
+Anecdote: This World Cup saw the famous validated goal of Geoffrey Hurst in extra time of the England-Germany final.
+
+[17 - Confirmé]
+Question: Which German player born in 1960 elegantly sported a mustache ?
+A > Rudi Völler *
+B > Timo Werner
+C > Herbert Wimmer
+D > Alexander Zickler
+Anecdote: Because of his efficiency in waiting for the decisive ball rather than participating in the game, he was nicknamed the Surface Fox.
+
+[18 - Confirmé]
+Question: Which country eliminated the Netherlands in Euro 1964 qualifying ?
+A > Luxemburg *
+B > Spain
+C > Hungary
+D > Denmark
+Anecdote: Denmark will mark the surprise of the final tournament, where the Soviet Union, Spain and Hungary also meet.
+
+[19 - Confirmé]
+Question: At what age did Stanley Matthews end his career in 1966 ?
+A > 50 years *
+B > 40 years
+C > 60 years
+D > 70 years
+Anecdote: Stanley Matthews remains a legendary player in English football thanks to his dribbling skills and exceptional longevity.
+
+[20 - Confirmé]
+Question: Which team carried Flight 609 which crashed near Munich in 1958 ?
+A > Manchester United *
+B > AC Milan
+C > Tottenham
+D > AS Roma
+Anecdote: During the third take-off attempt, on a snowy runway, the Airspeed AS.57 Ambassador crashed at the end of the runway.
+
+[21 - Expert]
+Question: Which goalkeeper conceded Pelé's 1000th goal from a penalty ?
+A > Edgardo Andrada *
+B > Ivo Viktor
+C > Fernando Argila
+D > Marco Barrero
+Anecdote: He will later be accused of the kidnapping and death of Osvaldo Cambiasso and Edourdo Pereyra during the Argentine dictatorship.
+
+[22 - Expert]
+Question: Which country surprisingly won the African Cup of Nations in 1962 ?
+A > Ethiopia *
+B > Uganda
+C > Tunisia
+D > United arab republic
+Anecdote: This is the very first African championship title in the history of the Walya Antelopes, led by the future president of CAF.
+
+[23 - Expert]
+Question: Which 1952 international match was painted by Nicolas de Staël ?
+A > France-Sweden *
+B > Spain-Italy
+C > Germany-France
+D > Portugal-Switzerland
+Anecdote: In five paintings entitled « Le Parc des Princes », he spreads the paint on a canvas stretched on a 200 × 350 cm frame.
+
+[24 - Expert]
+Question: What country was Eusébio, star of Benfica and Ballon d'Or 1965, from ?
+A > Mozambique *
+B > Botswana
+C > Angola
+D > Swaziland
+Anecdote: Eusébio spent his career with SL Benfica, with whom he won the European Champion Clubs' Cup in 1962.
+
+[25 - Expert]
+Question: What career other than footballer Johan Cruyff started in 1969 ?
+A > Singer *
+B > Dancer
+C > Stuntman
+D > Hairdresser
+Anecdote: He recorded the disc « Oei Oei Oei » which nevertheless peaked at number 21 on the Dutch charts when it was released.
+
+[26 - Expert]
+Question: Which club did Racing Club de Paris merge with in 1966 ?
+A > Sedans *
+B > Rouen
+C > Guingamp
+D > Nogent
+Anecdote: Even if several Parisian players follow their former president Dehaye, the Sedan club is only Parisian in name.
+
+[27 - Expert]
+Question: Which English footballer was the first to be expelled from Euro 1968 ?
+A > Alan Mullery *
+B > Joseph Keegan
+C > Emlyn Hugues
+D > Kenny Burns
+Anecdote: Alan Mullery scored just one goal in his 35 caps with the England team between 1964 and 1971.
+
+[28 - Expert]
+Question: Which country is the only one to have participated in the first three editions of the Euro ?
+A > USSR *
+B > Luxemburg
+C > Spain
+D > Hungary
+Anecdote: Created in 1960, it is organized by UEFA every 4 years, during even years during which there is no World Cup.
+
+[29 - Expert]
+Question: Which referee invented the yellow and red cards after the 1968 World Cup ?
+A > Ken Aston *
+B > Antoine Blavier
+C > Bob Davidson
+D > Karol Galba
+Anecdote: He refereed the violent match between Italy and Chile known as the Battle of Santiago in the 1962 World Cup.
+
+[30 - Expert]
+Question: What are the first names of the Charlton brothers, winners of the 1966 World Cup ?
+A > Bobby and Jack *
+B > Jules and Jim
+C > Matt and Dennis
+D > Greg and Edward
+Anecdote: With Manchester United, Bobby Charlton formed a legendary offensive line alongside Denis Law and George Best.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welcher legendäre niederländische Spieler wurde 30 Tage vor Frank Rijkaard geboren ?
+A > Ruud Gullit *
+B > John Bosman
+C > Aron Winter
+D > Wim Kieft
+Anecdote: Ruud Gullit, der den Spitznamen Black Tulpe trägt, gilt als einer der besten niederländischen Spieler aller Zeiten.
+
+[2 - Débutant]
+Question: Welcher Torhüter bleibt der einzige Gewinner des Ballon d'Or ?
+A > Lev Yachine *
+B > Vladimir Gaboulov
+C > Maksym Levytskyy
+D > Dmitri Kharine
+Anecdote: Er war Goldmedaillengewinner bei den Olympischen Spielen 1956, gewann 1960 die Europameisterschaft und nahm mit der UdSSR an drei Weltmeisterschaften teil.
+
+[3 - Débutant]
+Question: Welcher italienische Klub hat als erster die Champions League gewonnen ?
+A > AC Mailand *
+B > Rom
+C > Parmas
+D > Capri
+Anecdote: Der Verein gewinnt den Pokal der europäischen Meistervereine im Wembley-Stadion gegen SL Benfica d'Eusebio mit 2-1.
+
+[4 - Débutant]
+Question: Welcher Fußballer verbirgt sich hinter dem Namen Edson Arantes do Nascimento ?
+A > Pelé *
+B > Eusebio
+C > Deko
+D > Maneka
+Anecdote: Seit seinem Rücktritt vom Sport ist Pelé Botschafter der UNO und der UNESCO für Bildung, Ökologie und Umwelt.
+
+[5 - Débutant]
+Question: Bei welcher Aktion erzielte Pelé am 19. November 1969 sein tausendstes Tor ?
+A > Strafe *
+B > Freistoß
+C > Ecke
+D > Abseits
+Anecdote: Der Mann aller Rekorde, sechs Mal erzielte Peléa fünf Tore im selben Spiel, 30 Mal vier Tore und 92 Mal drei Tore.
+
+[6 - Débutant]
+Question: Wie viele Tore hat Charly Loubet in nur elf Minuten geschossen ?
+A > Drei *
+B > Vier
+C > Fünf
+D > Sechs
+Anecdote: Charly Loubet erzielte diesen Hattrick im Viertelfinale der Euro 1968 gegen Luxemburg, das sich für Frankreich qualifizierte.
+
+[7 - Débutant]
+Question: Wie viele Spiele hat die brasilianische Mannschaft mit Garrincha und Pelé verloren ?
+A > Keine *
+B > Ein einzelnes
+C > Zwei
+D > Drei
+Anecdote: Als Rechtsaußen gilt Mané Garrincha manchen als der größte Dribbler der Fußballgeschichte.
+
+[8 - Débutant]
+Question: Welcher brasilianische Spieler hatte ein zehn Zentimeter längeres rechtes Bein ?
+A > garrincha *
+B > Pelé
+C > Silva
+D > Bellini
+Anecdote: Sein körperliches Handicap prädestinierte ihn nicht zum Spitzenfußballer, Garrincha wird von Recruitern ignoriert.
+
+[9 - Débutant]
+Question: Welcher englische Klub hat als erster den Europapokal gewonnen ?
+A > Tottenham *
+B > Chelsea
+C > Liverpool
+D > Waffenarsenal
+Anecdote: Der Verein wird als Tottenham oder Spurs bezeichnet, während seine eigenen Fans sie Lillywhites nennen.
+
+[10 - Débutant]
+Question: Welche in der Central Hall von Westminster ausgestellte Trophäe wurde gestohlen ?
+A > Jules Rimet *
+B > Arthur Drewry
+C > Stanley Rouss
+D > Sepp Blatter
+Anecdote: Es wird eine Lösegeldforderung verlangt, aber die Trophäe wird schließlich von einem Hund in einem Londoner Park gefunden.
+
+[11 - Confirmé]
+Question: Welcher zukünftige Präsident der Französischen Republik spielte für den FC Rouen ?
+A > François Hollande *
+B > Nicolas Sarkozy
+C > Jacques Chirac
+D > François Mitterrand
+Anecdote: François Gérard Georges Nicolas Hollande wurde am 12. August 1954 in Rouen in eine praktizierende katholische Ordensfamilie geboren.
+
+[12 - Confirmé]
+Question: Welchen Spitznamen erhielt der Portugiese Eusébio in den 1960er Jahren ?
+A > Schwarzer Panther *
+B > Brüllender Löwe
+C > weißer Tiger
+D > Fliegender Jaguar
+Anecdote: Eusébio begann mit dem Fußballspielen im Alter von fünfzehn Jahren bei einem Verein in Lourenço-Marquès, SC Lourenço Marques.
+
+[13 - Confirmé]
+Question: Wer hat sein tausendstes Tor allen armen Kindern in Brasilien gewidmet ?
+A > Pelé *
+B > Schätzchen
+C > Rivaldo
+D > moline
+Anecdote: Am 19. November 1969 legte Pelé dann eine Ehrenrunde hin, wobei das Spiel zwanzig Minuten vor der Wiederaufnahme unterbrochen wurde.
+
+[14 - Confirmé]
+Question: Wie viele Elfmeter hätte Lev Yachine in seiner Karriere gespart ?
+A > 150 *
+B > 120
+C > 90
+D > 60
+Anecdote: Nach seiner internationalen Karriere als Torhüter wurde Lev Yashin Vizepräsident des Fußballverbandes der UdSSR.
+
+[15 - Confirmé]
+Question: Welcher Spieler von Standard de Liège wurde der Belgier George Best genannt ?
+A > Roger Claessen *
+B > Franz Carlier
+C > Jerome Colinet
+D > Jean-Paul Colonval
+Anecdote: Der vom Lütticher Publikum verehrte Roger Claessen erhielt wegen seiner legendären Eskapaden in Le Carré den Spitznamen Roger-la-Honte.
+
+[16 - Confirmé]
+Question: Bei welcher WM wurde zum ersten Mal auf Doping getestet ?
+A > 1966 *
+B > 1962
+C > 1970
+D > 1958
+Anecdote: Diese Weltmeisterschaft sah das berühmte bestätigte Tor von Geoffrey Hurst in der Verlängerung des Endspiels England-Deutschland.
+
+[17 - Confirmé]
+Question: Welcher deutsche Spieler, Jahrgang 1960, trug elegant einen Schnurrbart ?
+A > Rudi Völler *
+B > Timo Werner
+C > Herbert Wimmer
+D > Alexander Zickler
+Anecdote: Wegen seiner Effizienz beim Warten auf den entscheidenden Ball, anstatt am Spiel teilzunehmen, erhielt er den Spitznamen Oberflächenfuchs.
+
+[18 - Confirmé]
+Question: Welches Land hat die Niederlande in der Qualifikation zur Euro 1964 eliminiert ?
+A > Luxemburg *
+B > Spanien
+C > Ungarn
+D > Dänemark
+Anecdote: Dänemark wird die Überraschung der Endrunde markieren, wo auch die Sowjetunion, Spanien und Ungarn aufeinandertreffen.
+
+[19 - Confirmé]
+Question: In welchem Alter beendete Stanley Matthews 1966 seine Karriere ?
+A > 50 Jahre *
+B > 40 Jahre
+C > 60 Jahre
+D > 70 Jahre
+Anecdote: Stanley Matthews bleibt dank seiner Dribbling-Fähigkeiten und seiner außergewöhnlichen Langlebigkeit ein legendärer Spieler im englischen Fußball.
+
+[20 - Confirmé]
+Question: Welches Team beförderte Flug 609, der 1958 in der Nähe von München abstürzte ?
+A > Manchester United *
+B > AC Mailand
+C > Tottenham
+D > AS Roma
+Anecdote: Beim dritten Startversuch stürzte die Airspeed AS.57 Ambassador auf einer verschneiten Landebahn am Ende der Landebahn ab.
+
+[21 - Expert]
+Question: Welcher Torhüter kassierte Pelés 1000. Elfmetertor ?
+A > Edgardo Andrada *
+B > Ivo Viktor
+C > Fernando Argila
+D > Marco Barrero
+Anecdote: Ihm wird später die Entführung und der Tod von Osvaldo Cambiasso und Edourdo Pereyra während der argentinischen Diktatur vorgeworfen.
+
+[22 - Expert]
+Question: Welches Land gewann 1962 überraschend den Afrikanischen Nationen-Pokal ?
+A > Äthiopien *
+B > Uganda
+C > Tunesien
+D > Vereinigte Arabische Republik
+Anecdote: Dies ist der allererste afrikanische Meistertitel in der Geschichte der Walya-Antilopen, angeführt vom zukünftigen Präsidenten der CAF.
+
+[23 - Expert]
+Question: Welches Länderspiel von 1952 wurde von Nicolas de Staël gemalt ?
+A > Frankreich-Schweden *
+B > Spanien-Italien
+C > Deutschland-Frankreich
+D > Portugal-Schweiz
+Anecdote: In fünf Gemälden mit dem Titel « Le Parc des Princes » verteilt er die Farbe auf einer Leinwand, die auf einen 200 × 350 cm großen Rahmen gespannt ist.
+
+[24 - Expert]
+Question: Aus welchem Land stammte Eusébio, Star von Benfica und Ballon d'Or 1965 ?
+A > Mosambik *
+B > Botsuana
+C > Angola
+D > Swasiland
+Anecdote: Eusébio verbrachte seine Karriere bei SL Benfica, mit dem er 1962 den Pokal der europäischen Meistervereine gewann.
+
+[25 - Expert]
+Question: Welche andere Karriere als der Fußballer Johan Cruyff begann 1969 ?
+A > Sänger *
+B > Tänzer
+C > Stuntmann
+D > Friseur
+Anecdote: Er nahm die Platte « Oei Oei Oei » auf, die bei ihrer Veröffentlichung dennoch auf Platz 21 der niederländischen Charts kletterte.
+
+[26 - Expert]
+Question: Mit welchem Verein fusionierte der Racing Club de Paris 1966 ?
+A > Limousinen *
+B > Rouen
+C > Guingamp
+D > Nogent
+Anecdote: Auch wenn mehrere Pariser Spieler ihrem ehemaligen Präsidenten Dehaye folgen, ist der Sedan-Club nur dem Namen nach Pariser.
+
+[27 - Expert]
+Question: Welcher englische Fußballer wurde als erster von der Euro 1968 ausgeschlossen ?
+A > Alan Müller *
+B > Joseph Keegan
+C > Emlyn Hugues
+D > Kenny Burns
+Anecdote: Alan Mullery erzielte zwischen 1964 und 1971 in seinen 35 Länderspielen mit der englischen Mannschaft nur ein Tor.
+
+[28 - Expert]
+Question: Welches Land hat als einziges an den ersten drei Ausgaben des Euro teilgenommen ?
+A > UdSSR *
+B > Luxemburg
+C > Spanien
+D > Ungarn
+Anecdote: Es wurde 1960 gegründet und wird von der UEFA alle 4 Jahre organisiert, in geraden Jahren, in denen keine Weltmeisterschaft stattfindet.
+
+[29 - Expert]
+Question: Welcher Schiedsrichter erfand nach der WM 1968 die gelben und roten Karten ?
+A > Ken Aston *
+B > Antoine Blavier
+C > Bob Davidson
+D > Karl Galba
+Anecdote: Er leitete das gewalttätige Spiel zwischen Italien und Chile, bekannt als die Schlacht von Santiago bei der Weltmeisterschaft 1962.
+
+[30 - Expert]
+Question: Wie lauten die Vornamen der Charlton-Brüder, Gewinner der Weltmeisterschaft 1966 ?
+A > Bobby und Jack *
+B > Jules und Jim
+C > Matt und Dennis
+D > Gregor und Edward
+Anecdote: Bei Manchester United bildete Bobby Charlton neben Denis Law und George Best eine legendäre Offensivreihe.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué legendario jugador holandés nació 30 días antes que Frank Rijkaard ?
+A > Ruud Gullit *
+B > John Bosman
+C > Aron Winter
+D > Wim Kieft
+Anecdote: Apodado el Tulipán Negro, Ruud Gullit es considerado uno de los mejores jugadores holandeses de todos los tiempos.
+
+[2 - Débutant]
+Question: ¿Qué portero sigue siendo el único ganador del Balón de Oro ?
+A > Lev Yachine *
+B > Vladimir Gaboulov
+C > Maksym Levytskyy
+D > Dmitri Kharine
+Anecdote: Medallista de oro en los Juegos Olímpicos de 1956, ganó el Campeonato de Europa en 1960 y disputó tres Copas del Mundo con la URSS.
+
+[3 - Débutant]
+Question: ¿Qué club italiano fue el primero en ganar una Champions League ?
+A > AC Milán *
+B > Roma
+C > parma
+D > capri
+Anecdote: El club conquista la Copa de Europa de los Clubes Campeones en el estadio de Wembley ante el SL Benfica d'Eusebio por 2-1.
+
+[4 - Débutant]
+Question: ¿Qué futbolista se esconde detrás del nombre de Edson Arantes do Nascimento ?
+A > Pelé *
+B > Eusebio
+C > Decoración
+D > Maneca
+Anecdote: Desde su retiro del deporte, Pelé es embajador de la ONU y la UNESCO para la Educación, la Ecología y el Medio Ambiente.
+
+[5 - Débutant]
+Question: ¿En qué acción marcó Pelé su gol número mil el 19 de noviembre de 1969 ?
+A > pena *
+B > Tiro libre
+C > Esquina
+D > Fuera de juego
+Anecdote: Hombre de todos los récords, Peléa anotó seis veces cinco goles en el mismo partido, 30 veces cuatro goles y 92 veces tres goles.
+
+[6 - Débutant]
+Question: ¿Cuántos goles ha marcado Charly Loubet en solo once minutos ?
+A > Tres *
+B > Cuatro
+C > Cinco
+D > Seis
+Anecdote: Charly Loubet anotó este hat-trick en los cuartos de final de la Eurocopa de 1968 ante Luxemburgo, que clasificó a Francia.
+
+[7 - Débutant]
+Question: ¿Cuántos partidos perdió la selección de Brasil con Garrincha y Pelé ?
+A > Ninguno *
+B > un solo
+C > Dos
+D > Tres
+Anecdote: Como lateral derecho, Mané Garrincha es considerado por algunos como el mayor regateador de la historia del fútbol.
+
+[8 - Débutant]
+Question: ¿Qué jugador brasileño tenía una pierna derecha diez centímetros más larga ?
+A > garrincha *
+B > Pelé
+C > silva
+D > Bellini
+Anecdote: Su minusvalía física no lo predestinaba a ser un futbolista de alto nivel, Garrincha será ignorado por los reclutadores.
+
+[9 - Débutant]
+Question: ¿Qué club inglés fue el primero en ganar una Copa de Europa ?
+A > Tottenham *
+B > chelsea
+C > Liverpool
+D > Arsenal
+Anecdote: El club se conoce como Tottenham o Spurs, mientras que sus propios seguidores los llaman Lillywhites.
+
+[10 - Débutant]
+Question: ¿Qué trofeo que se exhibe en el Salón Central de Westminster fue robado ?
+A > Julio Rimet *
+B > Arturo Drewry
+C > Stanley Rouss
+D > Sepp Blatter
+Anecdote: Se exigirá un rescate, pero finalmente un perro encontrará el trofeo en un parque de Londres.
+
+[11 - Confirmé]
+Question: ¿Qué futuro presidente de la República Francesa jugó en el FC Rouen ?
+A > François Hollande *
+B > Nicolás Sarkozy
+C > Jacques Chirac
+D > François Mitterrand
+Anecdote: François Gérard Georges Nicolas Hollande nació el 12 de agosto de 1954 en Rouen en el seno de una familia religiosa católica practicante.
+
+[12 - Confirmé]
+Question: ¿Qué apodo se le dio al portugués Eusébio en la década de 1960 ?
+A > Pantera Negra *
+B > león rugiente
+C > tigre blanco
+D > Jaguar volador
+Anecdote: Eusébio empezó a jugar al fútbol a los quince años en un club de Lourenço-Marquès, SC Lourenço Marques.
+
+[13 - Confirmé]
+Question: ¿Quién dedicó su gol número mil a todos los niños pobres de Brasil ?
+A > Pelé *
+B > bebe
+C > Rivaldo
+D > molina
+Anecdote: El 19 de noviembre de 1969, Pelé dará entonces una vuelta de honor, siendo interrumpido el partido veinte minutos antes de reanudarse.
+
+[14 - Confirmé]
+Question: ¿Cuántos penaltis habría salvado Lev Yachine durante su carrera ?
+A > 150 *
+B > 120
+C > 90
+D > 60
+Anecdote: Después de su carrera internacional como portero, Lev Yashin se convirtió en vicepresidente de la Federación de Fútbol de la URSS.
+
+[15 - Confirmé]
+Question: ¿Qué jugador del Standard de Liège fue apodado el George Best belga ?
+A > Roger Claessen *
+B > Francisco Carlier
+C > Jerónimo Colinet
+D > Jean-Paul Colonval
+Anecdote: Adorado por el público de Lieja, Roger Claessen fue apodado Roger-la-Honte debido a sus legendarias aventuras en Le Carré.
+
+[16 - Confirmé]
+Question: ¿En qué Copa del Mundo se realizó un control antidopaje por primera vez ?
+A > 1966 *
+B > 1962
+C > 1970
+D > 1958
+Anecdote: Esta Copa del Mundo vio el famoso gol validado de Geoffrey Hurst en la prórroga de la final Inglaterra-Alemania.
+
+[17 - Confirmé]
+Question: ¿Qué jugador alemán nacido en 1960 lucía elegantemente un bigote ?
+A > Rudi Voller *
+B > Timo Werner
+C > Herbert Wimmer
+D > Alejandro Zickler
+Anecdote: Debido a su eficiencia al esperar la pelota decisiva en lugar de participar en el juego, fue apodado Surface Fox.
+
+[18 - Confirmé]
+Question: ¿Qué país eliminó a Holanda en la clasificación para la Eurocopa 1964 ?
+A > Luxemburgo *
+B > España
+C > Hungría
+D > Dinamarca
+Anecdote: Dinamarca marcará la sorpresa del torneo final, donde también se medirán la Unión Soviética, España y Hungría.
+
+[19 - Confirmé]
+Question: ¿A qué edad terminó Stanley Matthews su carrera en 1966 ?
+A > 50 años *
+B > 40 años
+C > 60 años
+D > 70 años
+Anecdote: Stanley Matthews sigue siendo un jugador legendario en el fútbol inglés gracias a sus habilidades de regate y longevidad excepcional.
+
+[20 - Confirmé]
+Question: ¿Qué equipo llevó el vuelo 609 que se estrelló cerca de Munich en 1958 ?
+A > Manchester United *
+B > AC Milán
+C > Tottenham
+D > AS Roma
+Anecdote: Durante el tercer intento de despegue, en una pista nevada, el Airspeed AS.57 Ambassador se estrelló al final de la pista.
+
+[21 - Expert]
+Question: ¿Qué portero concedió el gol número 1000 de Pelé de penalti ?
+A > Edgardo Andrada *
+B > Ivo Viktor
+C > Fernando Argila
+D > Marco Barrero
+Anecdote: Posteriormente será acusado del secuestro y muerte de Osvaldo Cambiasso y Edourdo Pereyra durante la dictadura argentina.
+
+[22 - Expert]
+Question: ¿Qué país ganó sorprendentemente la Copa Africana de Naciones en 1962 ?
+A > Etiopía *
+B > Uganda
+C > Túnez
+D > República árabe unida
+Anecdote: Este es el primer título de campeonato africano en la historia de los Antílopes Walya, liderados por el futuro presidente de la CAF.
+
+[23 - Expert]
+Question: ¿Qué partido internacional de 1952 pintó Nicolas de Staël ?
+A > Francia-Suecia *
+B > España-Italia
+C > Alemania-Francia
+D > Portugal-Suiza
+Anecdote: En cinco cuadros titulados « Le Parc des Princes », extiende la pintura sobre un lienzo estirado sobre un marco de 200 × 350 cm.
+
+[24 - Expert]
+Question: ¿De qué país era Eusébio, estrella del Benfica y Balón de Oro de 1965 ?
+A > Mozambique *
+B > Botsuana
+C > Angola
+D > Suazilandia
+Anecdote: Eusébio desarrolló su carrera en el SL Benfica, con el que ganó la Copa de Europa de Clubes en 1962.
+
+[25 - Expert]
+Question: ¿Qué carrera, aparte del futbolista, comenzó Johan Cruyff en 1969 ?
+A > Cantante *
+B > bailarina
+C > Especialista
+D > Peluquero
+Anecdote: Grabó el disco « Oei Oei Oei » que, sin embargo, alcanzó el puesto 21 en las listas holandesas cuando se lanzó.
+
+[26 - Expert]
+Question: ¿Con qué club se fusionó el Racing Club de París en 1966 ?
+A > Sedanes *
+B > Ruán
+C > Guingamp
+D > Nogente
+Anecdote: Incluso si varios jugadores parisinos siguen a su ex presidente Dehaye, el club Sedan solo es parisino de nombre.
+
+[27 - Expert]
+Question: ¿Qué futbolista inglés fue el primero en ser expulsado de la Eurocopa de 1968 ?
+A > Alan Mullery *
+B > José Keegan
+C > emlyn hugues
+D > Quemaduras de Kenny
+Anecdote: Alan Mullery anotó solo un gol en sus 35 partidos con la selección de Inglaterra entre 1964 y 1971.
+
+[28 - Expert]
+Question: ¿Qué país es el único que ha participado en las tres primeras ediciones de la Eurocopa ?
+A > URSS *
+B > Luxemburgo
+C > España
+D > Hungría
+Anecdote: Creado en 1960, es organizado por la UEFA cada 4 años, durante los años pares en los que no hay Mundial.
+
+[29 - Expert]
+Question: ¿Qué árbitro inventó las tarjetas amarilla y roja después del Mundial de 1968 ?
+A > Ken Aston *
+B > Antonio Blavier
+C > Bob Davidson
+D > karol galba
+Anecdote: Arbitró el violento partido entre Italia y Chile conocido como la Batalla de Santiago en la Copa Mundial de 1962.
+
+[30 - Expert]
+Question: ¿Cuáles son los nombres de pila de los hermanos Charlton, ganadores de la Copa del Mundo de 1966 ?
+A > bobby y jack *
+B > Julio y Jim
+C > Matt y Dennis
+D > Greg y Eduardo
+Anecdote: Con el Manchester United, Bobby Charlton formó una línea ofensiva legendaria junto a Denis Law y George Best.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale leggendario giocatore olandese è nato 30 giorni prima di Frank Rijkaard ?
+A > Ruud Gullit *
+B > John Bosman
+C > Aron Winter
+D > Wim Kieft
+Anecdote: Soprannominato il Tulipano Nero, Ruud Gullit è considerato uno dei migliori giocatori olandesi di tutti i tempi.
+
+[2 - Débutant]
+Question: Quale portiere resta l'unico vincitore del Pallone d'Oro ?
+A > Lev Yachine *
+B > Vladimir Gaboulov
+C > Maksym Levytskyy
+D > Dmitri Kharine
+Anecdote: Medaglia d'oro alle Olimpiadi del 1956, vinse il Campionato Europeo nel 1960 e giocò tre Coppe del Mondo con l'URSS.
+
+[3 - Débutant]
+Question: Quale club italiano è stato il primo a vincere una Champions League ?
+A > Milan *
+B > Roma
+C > Parma
+D > capri
+Anecdote: Il club conquista la Coppa dei Campioni allo stadio di Wembley contro l'SL Benfica d'Eusebio 2-1.
+
+[4 - Débutant]
+Question: Quale calciatore si nasconde dietro il nome Edson Arantes do Nascimento ?
+A > Pelè *
+B > Eusebio
+C > Deco
+D > Manca
+Anecdote: Dal suo ritiro dallo sport, Pelé è stato ambasciatore delle Nazioni Unite e dell'UNESCO per l'Educazione, l'Ecologia e l'Ambiente.
+
+[5 - Débutant]
+Question: Su quale azione Pelé segnò il suo millesimo gol il 19 novembre 1969 ?
+A > sanzione *
+B > Calcio di punizione
+C > angolo
+D > Fuorigioco
+Anecdote: Uomo di tutti i record, sei volte Peléa ha segnato cinque gol nella stessa partita, 30 volte quattro gol e 92 volte tre gol.
+
+[6 - Débutant]
+Question: Quanti gol ha segnato Charly Loubet in soli undici minuti ?
+A > Tre *
+B > Quattro
+C > Cinque
+D > Sei
+Anecdote: Charly Loubet ha segnato questa tripletta nei quarti di finale di Euro 1968 contro il Lussemburgo, che ha qualificato la Francia.
+
+[7 - Débutant]
+Question: Quante partite ha perso il Brasile con Garrincha e Pelé ?
+A > Nessuno *
+B > Un singolo
+C > Due
+D > Tre
+Anecdote: Come ala destra, Mané Garrincha è considerato da alcuni il più grande dribblatore nella storia del calcio.
+
+[8 - Débutant]
+Question: Quale giocatore brasiliano aveva una gamba destra più lunga di dieci centimetri ?
+A > garrincha *
+B > Pelè
+C > silva
+D > Bellini
+Anecdote: Il suo handicap fisico non lo ha predestinato ad essere un calciatore di alto livello, Garrincha sarà ignorato dai reclutatori.
+
+[9 - Débutant]
+Question: Quale club inglese è stato il primo a vincere una Coppa dei Campioni ?
+A > Tottenham *
+B > Chelsea
+C > Liverpool
+D > Arsenale
+Anecdote: Il club viene chiamato Tottenham o Spurs, mentre i suoi stessi tifosi li chiamano Lillywhites.
+
+[10 - Débutant]
+Question: Quale trofeo esposto nella Central Hall di Westminster è stato rubato ?
+A > Giulio Rimet *
+B > Arthur Drewry
+C > Stanley Rouss
+D > Sepp Blatter
+Anecdote: Verrà richiesta una richiesta di riscatto ma il trofeo verrà finalmente trovato da un cane in un parco di Londra.
+
+[11 - Confirmé]
+Question: Quale futuro presidente della Repubblica francese ha giocato per l'FC Rouen ?
+A > Francois Hollande *
+B > Nicolas Sarkozy
+C > Jacques Chirac
+D > Francois Mitterrand
+Anecdote: François Gérard Georges Nicolas Hollande è nato il 12 agosto 1954 a Rouen da una famiglia religiosa cattolica praticante.
+
+[12 - Confirmé]
+Question: Quale soprannome è stato dato al portoghese Eusébio negli anni '60 ?
+A > Pantera Nera *
+B > Leone ruggente
+C > tigre bianca
+D > Giaguaro volante
+Anecdote: Eusébio ha iniziato a giocare a calcio all'età di quindici anni in un club di Lourenço-Marquès, l'SC Lourenço Marques.
+
+[13 - Confirmé]
+Question: Chi ha dedicato il suo millesimo traguardo a tutti i bambini poveri del Brasile ?
+A > Pelè *
+B > bambino
+C > Rivaldo
+D > moline
+Anecdote: Il 19 novembre 1969 Pelé eseguirà quindi un giro d'onore, la partita viene interrotta venti minuti prima di riprendere.
+
+[14 - Confirmé]
+Question: Quanti rigori avrebbe parato Lev Yachine durante la sua carriera ?
+A > 150 *
+B > 120
+C > 90
+D > 60
+Anecdote: Dopo la sua carriera internazionale come portiere, Lev Yashin è diventato vicepresidente della Federcalcio dell'URSS.
+
+[15 - Confirmé]
+Question: Quale giocatore dello Standard de Liège è stato soprannominato il George Best belga ?
+A > Roger Claessen *
+B > Franz Carlier
+C > Girolamo Colinet
+D > Jean-Paul Colonval
+Anecdote: Adorato dal pubblico di Liegi, Roger Claessen fu soprannominato Roger-la-Honte per via delle sue leggendarie scappatelle a Le Carré.
+
+[16 - Confirmé]
+Question: Durante quale Coppa del Mondo è stato testato per la prima volta il doping ?
+A > 1966 *
+B > 1962
+C > 1970
+D > 1958
+Anecdote: Questa Coppa del Mondo ha visto il famoso gol convalidato di Geoffrey Hurst nei tempi supplementari della finale Inghilterra-Germania.
+
+[17 - Confirmé]
+Question: Quale giocatore tedesco classe 1960 sfoggiava elegantemente i baffi ?
+A > Rudi Völler *
+B > Timo Werner
+C > Herbert Wimmer
+D > Alexander Zickler
+Anecdote: A causa della sua efficienza nell'attesa della palla decisiva piuttosto che nel partecipare al gioco, è stato soprannominato Surface Fox.
+
+[18 - Confirmé]
+Question: Quale paese ha eliminato l'Olanda nelle qualificazioni a Euro 1964 ?
+A > Lussemburgo *
+B > Spagna
+C > Ungheria
+D > Danimarca
+Anecdote: La Danimarca segnerà la sorpresa della fase finale del torneo, dove si incontreranno anche Unione Sovietica, Spagna e Ungheria.
+
+[19 - Confirmé]
+Question: A che età Stanley Matthews ha concluso la sua carriera nel 1966 ?
+A > 50 anni *
+B > 40 anni
+C > 60 anni
+D > 70 anni
+Anecdote: Stanley Matthews rimane un giocatore leggendario nel calcio inglese grazie alle sue capacità di dribbling e alla sua eccezionale longevità.
+
+[20 - Confirmé]
+Question: Quale squadra ha trasportato il volo 609 che si è schiantato vicino a Monaco nel 1958 ?
+A > Manchester United *
+B > Milan
+C > Tottenham
+D > AS Roma
+Anecdote: Durante il terzo tentativo di decollo, su una pista innevata, l'Airspeed AS.57 Ambassador si schiantò alla fine della pista.
+
+[21 - Expert]
+Question: Quale portiere ha subito il 1000esimo gol di Pelé su rigore ?
+A > Edgardo Andrada *
+B > Ivo Vittorio
+C > Fernando Argila
+D > Marco Barrero
+Anecdote: Sarà poi accusato del rapimento e della morte di Osvaldo Cambiasso ed Edourdo Pereyra durante la dittatura argentina.
+
+[22 - Expert]
+Question: Quale paese ha vinto sorprendentemente la Coppa d'Africa nel 1962 ?
+A > Etiopia *
+B > Uganda
+C > Tunisia
+D > Repubblica araba unita
+Anecdote: Questo è il primo titolo del campionato africano nella storia delle Antilopi Walya, guidate dal futuro presidente della CAF.
+
+[23 - Expert]
+Question: Quale partita internazionale del 1952 è stata dipinta da Nicolas de Staël ?
+A > Francia-Svezia *
+B > Spagna-Italia
+C > Germania-Francia
+D > Portogallo-Svizzera
+Anecdote: In cinque dipinti intitolati « Le Parc des Princes », stende la pittura su una tela tesa su un telaio di 200×350 cm.
+
+[24 - Expert]
+Question: Da quale paese proveniva Eusébio, protagonista del Benfica e Pallone d'Oro 1965 ?
+A > Mozambico *
+B > Botswana
+C > Angola
+D > Swaziland
+Anecdote: Eusébio ha trascorso la sua carriera nell'SL Benfica, con il quale ha vinto la Coppa dei Campioni nel 1962.
+
+[25 - Expert]
+Question: Quale carriera oltre al calciatore Johan Cruyff ha iniziato nel 1969 ?
+A > Cantante *
+B > ballerino
+C > stuntman
+D > Parrucchiere
+Anecdote: Ha registrato il disco « Oei Oei Oei » che ha comunque raggiunto la posizione numero 21 delle classifiche olandesi quando è stato pubblicato.
+
+[26 - Expert]
+Question: Con quale club si è fuso il Racing Club de Paris nel 1966 ?
+A > berline *
+B > Rouen
+C > Guingamp
+D > Nogent
+Anecdote: Anche se diversi giocatori parigini seguono il loro ex presidente Dehaye, il club Sedan è solo parigino di nome.
+
+[27 - Expert]
+Question: Quale calciatore inglese è stato il primo ad essere espulso da Euro 1968 ?
+A > Alan Mullery *
+B > Giuseppe Keegan
+C > Emlyn Hugues
+D > Kenny Burns
+Anecdote: Alan Mullery ha segnato un solo gol nelle sue 35 presenze con la squadra inglese tra il 1964 e il 1971.
+
+[28 - Expert]
+Question: Quale Paese è l'unico ad aver partecipato alle prime tre edizioni dell'Euro ?
+A > URSS *
+B > Lussemburgo
+C > Spagna
+D > Ungheria
+Anecdote: Creato nel 1960, è organizzato dalla UEFA ogni 4 anni, durante gli anni pari durante i quali non ci sono Mondiali.
+
+[29 - Expert]
+Question: Quale arbitro ha inventato i cartellini gialli e rossi dopo i Mondiali del 1968 ?
+A > Ken Aston *
+B > Antonio Blavier
+C > Bob Davidson
+D > Carlo Galba
+Anecdote: Ha arbitrato la violenta partita tra Italia e Cile conosciuta come la battaglia di Santiago nella Coppa del Mondo del 1962.
+
+[30 - Expert]
+Question: Quali sono i primi nomi dei fratelli Charlton, vincitori della Coppa del Mondo del 1966 ?
+A > Bobby e Jack *
+B > Jules e Jim
+C > Matt e Dennis
+D > Greg ed Edoardo
+Anecdote: Con il Manchester United, Bobby Charlton ha formato una linea offensiva leggendaria insieme a Denis Law e George Best.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welke legendarische Nederlandse speler werd 30 dagen voor Frank Rijkaard geboren ?
+A > Ruud Gullit *
+B > John Bosman
+C > Aron Winter
+D > Wim Kieft
+Anecdote: Ruud Gullit, bijgenaamd de Zwarte Tulp, geldt als een van de beste Nederlandse spelers aller tijden.
+
+[2 - Débutant]
+Question: Welke keeper blijft de enige Ballon d'Or-winnaar ?
+A > Lev Yachine *
+B > Vladimir Gaboulov
+C > Maksym Levytskyy
+D > Dmitri Kharine
+Anecdote: Gouden medaillewinnaar op de Olympische Spelen van 1956, hij won het Europees kampioenschap in 1960 en speelde in drie Wereldbekers met de USSR.
+
+[3 - Débutant]
+Question: Welke Italiaanse club won als eerste een Champions League ?
+A > AC Milaan *
+B > Rome
+C > Parma
+D > driekwartsbroek
+Anecdote: De club verovert de European Champion Clubs' Cup in het Wembley Stadium tegen SL Benfica d'Eusebio met 2-1.
+
+[4 - Débutant]
+Question: Welke voetballer gaat er schuil achter de naam Edson Arantes do Nascimento ?
+A > Pelé *
+B > Eusebio
+C > Decoratie
+D > Maneca
+Anecdote: Sinds zijn pensionering van sport is Pelé de ambassadeur voor de VN en UNESCO voor Onderwijs, Ecologie en Milieu.
+
+[5 - Débutant]
+Question: Op welke actie scoorde Pelé op 19 november 1969 zijn duizendste doelpunt ?
+A > straf *
+B > Vrije trap
+C > Hoek
+D > Buitenspel
+Anecdote: Man van alle records, zes keer scoorde Peléa vijf keer in dezelfde wedstrijd, 30 keer vier keer en 92 keer drie keer.
+
+[6 - Débutant]
+Question: Hoeveel goals heeft Charly Loubet gescoord in slechts elf minuten ?
+A > drie *
+B > Vier
+C > vijf
+D > Zes
+Anecdote: Charly Loubet scoorde deze hattrick in de kwartfinale van Euro 1968 tegen Luxemburg, dat Frankrijk kwalificeerde.
+
+[7 - Débutant]
+Question: Hoeveel wedstrijden heeft het Braziliaanse team verloren met Garrincha en Pelé ?
+A > Geen *
+B > Een enkele
+C > Twee
+D > drie
+Anecdote: Als rechtsbuiten wordt Mané Garrincha door sommigen beschouwd als de grootste dribbelaar in de geschiedenis van het voetbal.
+
+[8 - Débutant]
+Question: Welke Braziliaanse speler had een tien centimeter langer rechterbeen ?
+A > garincha *
+B > Pelé
+C > silva
+D > Bellini
+Anecdote: Zijn fysieke handicap heeft hem niet voorbestemd om een voetballer op hoog niveau te zijn, Garrincha zal genegeerd worden door recruiters.
+
+[9 - Débutant]
+Question: Welke Engelse club won als eerste een Europacup I ?
+A > Tottenham *
+B > Chelsea
+C > Liverpool
+D > Arsenaal
+Anecdote: De club wordt Tottenham of Spurs genoemd, terwijl de eigen supporters hen de Lillywhites noemen.
+
+[10 - Débutant]
+Question: Welke trofee die in de centrale hal van Westminster te zien was, is gestolen ?
+A > Jules Rimet *
+B > Arthur Drewry
+C > Stanley Rouss
+D > Sepp Blatter
+Anecdote: Er zal losgeld worden geëist, maar de trofee zal uiteindelijk worden gevonden door een hond in een park in Londen.
+
+[11 - Confirmé]
+Question: Welke toekomstige president van de Franse Republiek speelde voor FC Rouen ?
+A > François Hollande *
+B > Nicolas Sarkozy
+C > Jacques Chirac
+D > François Mitterrand
+Anecdote: François Gérard Georges Nicolas Hollande werd geboren op 12 augustus 1954 in Rouen in een praktiserend katholiek religieus gezin.
+
+[12 - Confirmé]
+Question: Welke bijnaam kreeg de Portugees Eusébio in de jaren zestig ?
+A > Zwarte Panter *
+B > Brullende leeuw
+C > witte tijger
+D > Vliegende Jaguar
+Anecdote: Eusébio begon op vijftienjarige leeftijd met voetballen bij een club in Lourenço-Marquès, SC Lourenço Marques.
+
+[13 - Confirmé]
+Question: Wie droeg hun duizendste doel op aan alle arme kinderen in Brazilië ?
+A > Pelé *
+B > schat
+C > Rivaldo
+D > molien
+Anecdote: Op 19 november 1969 zal Pelé dan een ereronde houden, waarbij de wedstrijd twintig minuten voor hervatting wordt onderbroken.
+
+[14 - Confirmé]
+Question: Hoeveel penalty's zou Lev Yachine tijdens zijn carrière hebben bespaard ?
+A > 150 *
+B > 120
+C > 90
+D > 60
+Anecdote: Na zijn internationale carrière als keeper werd Lev Yashin vice-president van de USSR Football Federation.
+
+[15 - Confirmé]
+Question: Welke speler van Standard de Liège kreeg de bijnaam de Belg George Best ?
+A > Roger Claessen *
+B > Franz Carlier
+C > Jerome Colinet
+D > Jean-Paul Colonval
+Anecdote: Roger Claessen, aanbeden door het Luikse publiek, kreeg de bijnaam Roger-la-Honte vanwege zijn legendarische escapades in Le Carré.
+
+[16 - Confirmé]
+Question: Tijdens welk WK werd er voor het eerst op doping getest ?
+A > 1966 *
+B > 1962
+C > 1970
+D > 1958
+Anecdote: Dit WK zag het beroemde gevalideerde doelpunt van Geoffrey Hurst in de extra tijd van de finale Engeland-Duitsland.
+
+[17 - Confirmé]
+Question: Welke Duitse speler geboren in 1960 droeg elegant een snor ?
+A > Rudi Völler *
+B > Timo Werner
+C > Herbert Wimmer
+D > Alexander Zickler
+Anecdote: Vanwege zijn efficiëntie bij het wachten op de beslissende bal in plaats van deel te nemen aan het spel, kreeg hij de bijnaam Surface Fox.
+
+[18 - Confirmé]
+Question: Welk land schakelde Nederland uit in de kwalificatie voor het EK 1964 ?
+A > Luxemburg *
+B > Spanje
+C > Hongarije
+D > Denemarken
+Anecdote: Denemarken markeert de verrassing van het eindtoernooi, waar ook de Sovjet-Unie, Spanje en Hongarije elkaar ontmoeten.
+
+[19 - Confirmé]
+Question: Op welke leeftijd beëindigde Stanley Matthews zijn carrière in 1966 ?
+A > 50 jaar *
+B > 40 jaar
+C > 60 jaar
+D > 70 jaar
+Anecdote: Stanley Matthews blijft een legendarische speler in het Engelse voetbal dankzij zijn dribbelvaardigheden en uitzonderlijke levensduur.
+
+[20 - Confirmé]
+Question: Welk team vervoerde vlucht 609 die in 1958 in de buurt van München neerstortte ?
+A > Manchester United *
+B > AC Milaan
+C > Tottenham
+D > AS Roma
+Anecdote: Tijdens de derde startpoging, op een besneeuwde landingsbaan, stortte de Airspeed AS.57 Ambassador neer aan het einde van de landingsbaan.
+
+[21 - Expert]
+Question: Welke keeper kreeg het 1000e doelpunt van Pelé uit een penalty tegen ?
+A > Edgardo Andrada *
+B > Ivo Victor
+C > Fernando Argila
+D > Marco Barrero
+Anecdote: Hij wordt later beschuldigd van de ontvoering en dood van Osvaldo Cambiasso en Edourdo Pereyra tijdens de Argentijnse dictatuur.
+
+[22 - Expert]
+Question: Welk land won verrassend de African Cup of Nations in 1962 ?
+A > Ethiopië *
+B > Oeganda
+C > Tunesië
+D > Verenigde arabische republiek
+Anecdote: Dit is de allereerste Afrikaanse kampioenschapstitel in de geschiedenis van de Walya Antelopes, geleid door de toekomstige president van CAF.
+
+[23 - Expert]
+Question: Welke interland uit 1952 is geschilderd door Nicolas de Staël ?
+A > Frankrijk-Zweden *
+B > Spanje-Italië
+C > Duitsland-Frankrijk
+D > Portugal-Zwitserland
+Anecdote: In vijf schilderijen met de titel « Le Parc des Princes » verspreidt hij de verf op een doek gespannen op een frame van 200 × 350 cm.
+
+[24 - Expert]
+Question: Uit welk land kwam Eusébio, de ster van Benfica en Ballon d'Or 1965 ?
+A > Mozambique *
+B > Botswana
+C > Angola
+D > Swaziland
+Anecdote: Eusébio bracht zijn carrière door bij SL Benfica, met wie hij in 1962 de European Champion Clubs' Cup won.
+
+[25 - Expert]
+Question: Welke carrière anders dan voetballer Johan Cruijff begon in 1969 ?
+A > Zanger *
+B > Danser
+C > Stuntman
+D > Kapper
+Anecdote: Hij nam het schijfje « Oei Oei Oei » op, dat desalniettemin piekte op nummer 21 in de Nederlandse hitparade toen het uitkwam.
+
+[26 - Expert]
+Question: Met welke club fuseerde Racing Club de Paris in 1966 ?
+A > sedans *
+B > Rouaan
+C > Guingamp
+D > Nogent
+Anecdote: Zelfs als meerdere Parijse spelers hun voormalige president Dehaye volgen, is de Sedan-club alleen in naam Parijs.
+
+[27 - Expert]
+Question: Welke Engelse voetballer werd als eerste van Euro 1968 geschorst ?
+A > Alan Mullery *
+B > Joseph Keegan
+C > Emlyn Hugues
+D > Kenny Burns
+Anecdote: Alan Mullery scoorde slechts één doelpunt in zijn 35 interlands met het Engelse team tussen 1964 en 1971.
+
+[28 - Expert]
+Question: Welk land heeft als enige deelgenomen aan de eerste drie edities van de Euro ?
+A > USSR *
+B > Luxemburg
+C > Spanje
+D > Hongarije
+Anecdote: Het werd opgericht in 1960 en wordt om de 4 jaar georganiseerd door de UEFA, tijdens de even jaren waarin er geen Wereldbeker is.
+
+[29 - Expert]
+Question: Welke scheidsrechter vond de gele en rode kaarten uit na het WK van 1968 ?
+A > Ken Aston *
+B > Antoine Blavier
+C > Bob Davidson
+D > Karol Galba
+Anecdote: Hij floot de gewelddadige wedstrijd tussen Italië en Chili, bekend als de Slag om Santiago in het WK van 1962.
+
+[30 - Expert]
+Question: Wat zijn de voornamen van de gebroeders Charlton, winnaars van het WK 1966 ?
+A > Bobby en Jack *
+B > Jules en Jim
+C > Matt en Dennis
+D > Greg en Edward
+Anecdote: Met Manchester United vormde Bobby Charlton een legendarische aanvalslinie naast Denis Law en George Best.
+
+* = Bonne réponse

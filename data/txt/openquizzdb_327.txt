@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Protection active
+** [ Identifier, neutraliser et éliminer ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Que peut modifier ou supprimer un antivirus sur votre ordinateur ?
+A > Fichier *
+B > Ecran
+C > Clavier
+D > Souris
+Anecdote: Ce sont soit des documents stockés sur l'ordinateur infecté, soit des fichiers nécessaires au bon fonctionnement de l'ordinateur.
+
+[2 - Débutant]
+Question: En plus du disque dur, que peuvent balayer les antivirus ?
+A > Mémoire vive *
+B > Clavier
+C > Souris
+D > Écran
+Anecdote: Sont examinés les fichiers copiés à partir de supports amovibles tels que cédéroms, disquettes, connexions réseau ou clés USB.
+
+[3 - Débutant]
+Question: Dans quelle zone un fichier infecté peut-il être déplacé par un antivirus ?
+A > Quarantaine *
+B > Quartier
+C > Queue
+D > Quittance
+Anecdote: Ceci permet d'éviter que le virus se répande (par auto-réplication), et permet éventuellement de réparer le fichier ultérieurement.
+
+[4 - Débutant]
+Question: Qu'est-il conseillé de régulièrement apporter à son logiciel antivirus ?
+A > Mises à jour *
+B > Redémarrage
+C > Sauvegarde
+D > Octets
+Anecdote: Afin de maximiser le rendement de l'antivirus, il est essentiel d'effectuer de fréquentes mises à jour avec des versions récentes.
+
+[5 - Débutant]
+Question: Dans quelle liste place-t-on un logiciel fiable dépourvu de virus ?
+A > Liste blanche *
+B > Liste verte
+C > Liste bleue
+D > Liste noire
+Anecdote: Cette tâche peut être facilitée par l'utilisation d'outils d'automatisation des processus d'inventaire et de maintenance.
+
+[6 - Débutant]
+Question: Quel logiciel antivirus est édité par la société américaine Symantec ?
+A > Norton AntiVirus *
+B > VirusScan
+C > Bitdefender
+D > ClamWin
+Anecdote: Ce logiciel est souvent offert pour une période d'essai à l'achat d'un ordinateur, ce qui explique sa part de marché importante.
+
+[7 - Débutant]
+Question: Quel ver a réussi à infecter 10 % des ordinateurs connectés à Internet ?
+A > « I love you » *
+B > « Code Rouge »
+C > « Slame »
+D > « Sapphire »
+Anecdote: Le ver se faisait passer pour une lettre d'amour, notamment grâce à l'icône des fichiers de son type rappelant celui d'une lettre.
+
+[8 - Débutant]
+Question: Quel logiciel antivirus tchèque regroupe 233 millions d'utilisateurs actifs ?
+A > Avast Antivirus *
+B > Vienna
+C > Panda
+D > Zone Alarm
+Anecdote: À la différence de certains antivirus gratuits, les mises à jour d'Avast s'effectuent automatiquement dès la connexion à Internet.
+
+[9 - Débutant]
+Question: Quel antivirus libre est basé sur la base de données virales de ClamAV ?
+A > ClamWin *
+B > Sophos
+C > Spyware Doctor
+D > Sourcefire
+Anecdote: De 100 000 virus reconnus en mars 2007, la base virale possédera quatre ans plus tard plus d'un million de références à des virus.
+
+[10 - Débutant]
+Question: Comment se nomme le composant antivirus de Microsoft Windows ?
+A > Windows Defender *
+B > Windows Barrier
+C > Windows AV
+D > Windows Block
+Anecdote: Le logiciel a été transformé en un programme antivirus complet remplaçant « Microsoft Security Essentials » dans Windows 8.
+
+[11 - Confirmé]
+Question: Quel antivirus russe fut écrit en C++ et en Delphi dans sa version 8 ?
+A > Kaspersky *
+B > Sophos
+C > TrustPort
+D > Vienna
+Anecdote: Ars Technica classe Kaspersky Antivirus parmi les meilleurs logiciels de sécurité destinés aux plateformes Windows.
+
+[12 - Confirmé]
+Question: Quel antimalware fait office d'anti-virus depuis sa version 3.0 ?
+A > Malwarebytes *
+B > VirusBarrier
+C > Zone Alarm
+D > Fortinet
+Anecdote: MBAM a été créé pour trouver des logiciels malveillants que les autres anti-virus ou anti-spyware ne trouvent généralement pas.
+
+[13 - Confirmé]
+Question: Quelle base de définition virale contient les signatures de virus ?
+A > Dictionnaire *
+B > Memento
+C > Classeur
+D > Onglet
+Anecdote: Les créateurs de logiciels antivirus ont identifié et enregistré des informations sur des virus, comme le ferait un dictionnaire.
+
+[14 - Confirmé]
+Question: Quel logiciel antivirus est édité par la société américaine McAfee ?
+A > VirusScan *
+B > Norton AntiVirus
+C > Kaspersky
+D > Sophos
+Anecdote: Le 19 août 2010 Intel a annoncé avoir conclu un accord définitif du rachat de la société McAfee pour la transformer en Intel Security.
+
+[15 - Confirmé]
+Question: Quelle entreprise roumaine de sécurité a reçu de nombreux prix ?
+A > Bitdefender *
+B > Fortinet
+C > Kaspersky
+D > F-Secure
+Anecdote: La gamme « Bitdefender » comprend des solutions antimalware et antispam destinés aux particuliers et aux entreprises.
+
+[16 - Confirmé]
+Question: Quel logiciel antivirus a été créé par la société slovaque ESET ?
+A > NOD32 *
+B > Malwarebytes
+C > Kaspersky
+D > Bitdefender
+Anecdote: La version entreprise comprend le logiciel ESET Remote Admin permettant une gestion avancée depuis Windows Server.
+
+[17 - Confirmé]
+Question: Quel logiciel anti-espion pour Windows est développé par la société PC Tools ?
+A > Spyware Doctor *
+B > McAfee
+C > VirusBarrier
+D > Zone Alarm
+Anecdote: System Doctor, aujourd'hui classé comme rogue, est un logiciel espion qui semble usurper l'identité de Spyware Doctor.
+
+[18 - Confirmé]
+Question: Quel antivirus avait défini le fichier user32.dll comme un cheval de Troie ?
+A > AVG AntiVirus *
+B > Bitdefender
+C > VirusScan
+D > ClamWin
+Anecdote: Au démarrage de l'ordinateur, l'utilisateur a eu la mauvaise surprise de voir son ordinateur afficher un écran bleu sans pouvoir démarrer.
+
+[19 - Confirmé]
+Question: Quel antivirus édité par la société Intego est conçu pour pour Mac OS X ?
+A > VirusBarrier *
+B > TrustPort
+C > MacAV
+D > Apple Defender
+Anecdote: VirusBarrier fournit des fonctions de pare-feu bidirectionnel, anti-phishing, anti-spyware, et protège les Macs des intrusions.
+
+[20 - Confirmé]
+Question: Quel pare-feu est résistant face aux tentatives de fuites des chevaux de Troie ?
+A > Zone Alarm *
+B > Spyware Doctor
+C > NOD32
+D > VirusBarrier
+Anecdote: Zone Alarm Free Firewall, qui comprend le pare-feu élémentaire qui filtre le trafic entrant et sortant, permet de rester invisible.
+
+[21 - Expert]
+Question: Quelle méthode est la plus puissante pour détecter un code malveillant ?
+A > Heuristique *
+B > Biologique
+C > Antinomique
+D > Hiérarchique
+Anecdote: La méthode heuristique essaie de le détecter en analysant le code d'un programme inconnu, provoquant parfois de fausses alertes.
+
+[22 - Expert]
+Question: Qui a fait la première annonce publique de neutralisation d'un virus pour PC ?
+A > Bernd Fix *
+B > Hans Meuer
+C > Thomas Biskup
+D > Andreas Reuter
+Anecdote: En 1986, le hacker allemand Bernd Fix a rejoint le Chaos Computer Club (CCC) de Hambourg pour travailler sur des failles de sécurité.
+
+[23 - Expert]
+Question: Quel est le nom du premier virus neutralisé au début de l'année 1987 ?
+A > Vienna *
+B > Ping Pong
+C > Lehigh
+D > Surviv-3
+Anecdote: Les premières percées en matière d'antivirus ont eu lieu en mars 1988 avec la sortie de « Den Zuk », créé par Denny Yanuar Ramdhani.
+
+[24 - Expert]
+Question: Quel urgentologue a beaucoup participé à la détection de virus informatiques ?
+A > Peter Tippett *
+B > Steven Levy
+C > John Draper
+D > Ronald Rivest
+Anecdote: Peter Tippett est reconnu comme étant le premier développeur d'un logiciel antivirus, « Vaccine », revendu en 1992 à Symantec.
+
+[25 - Expert]
+Question: Quelle multinationale de Sunnyvale conçoit des services de cybersécurité ?
+A > Fortinet *
+B > Panda Security
+C > Sophos
+D > F-Secure
+Anecdote: Fortinet fournit de nombreux autres produits logiciels et matériels, y compris plus d'une douzaine dédiés à la commutation réseau.
+
+[26 - Expert]
+Question: Quel éditeur fut le premier à avoir exploité le potentiel du cloud computing ?
+A > Panda Security *
+B > Sophos
+C > F-Secure
+D > Sourcefire
+Anecdote: Panda Security a présenté en novembre 2009 des nouveaux services de sécurité cloud pour les particuliers et les entreprises.
+
+[27 - Expert]
+Question: Quelle société de sécurité fut fondée par Jan Hruska et Peter Lammer ?
+A > Sophos *
+B > Kaspersky
+C > Malwarebytes
+D > Symantec
+Anecdote: Les produits de Sophos s'étendent aux antivirus, anti-spywares, anti-spam, pare-feux, UTM et gestion des flottes mobiles.
+
+[28 - Expert]
+Question: Qui est le deuxième plus grand fournisseur de logiciels de sécurité en Chine ?
+A > Cheetah Mobile *
+B > Cigna
+C > Celestica
+D > Cummins
+Anecdote: En février 2016, Cheetah Mobile et Cubot ont lancé à Barcelone le CheetahPhone, un smartphone avec Android 6 Marshmallow.
+
+[29 - Expert]
+Question: Quelle entreprise finlandaise est spécialisée dans la protection de la vie privée ?
+A > F-Secure *
+B > Tekla
+C > Kesko
+D > Blancco
+Anecdote: Le laboratoire F-Secure, quant à lui, est à la fois localisé en Finlande, à Helsinki, et à Kuala Lumpur, en Malaisie.
+
+[30 - Expert]
+Question: Quelle société Cisco a-t-elle acquise pour 2,7 milliards de dollars ?
+A > Sourcefire *
+B > Outotec
+C > Ferratum
+D > Hesburger
+Anecdote: En 2007, Sourcefire avait acquis le projet de logiciel antivirus libre ClamAV, provoquant une crainte dans la communauté de l'antivirus.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What can an antivirus modify or remove on your computer ?
+A > File *
+B > Screen
+C > Keyboard
+D > Mouse
+Anecdote: These are either documents stored on the infected computer, or files necessary for the proper functioning of the computer.
+
+[2 - Débutant]
+Question: In addition to the hard drive, what can antivirus scan ?
+A > RAM *
+B > Keyboard
+C > Mouse
+D > Screen
+Anecdote: Files copied from removable media such as CD-ROMs, floppy disks, network connections or USB keys are examined.
+
+[3 - Débutant]
+Question: In which area can an infected file be moved by an antivirus ?
+A > Quarantine *
+B > Jail
+C > Bedroom
+D > Cell
+Anecdote: This prevents the virus from spreading (by self-replication), and possibly allows the file to be repaired later.
+
+[4 - Débutant]
+Question: What is it advisable to regularly add to your antivirus software ?
+A > Updates *
+B > Restart
+C > Backup
+D > Bytes
+Anecdote: In order to maximize the performance of the antivirus, it is essential to carry out frequent updates with recent versions.
+
+[5 - Débutant]
+Question: In which list do we place reliable virus-free software ?
+A > Whitelist *
+B > Green list
+C > Blue list
+D > Blacklist
+Anecdote: This task can be made easier by using inventory and maintenance process automation tools.
+
+[6 - Débutant]
+Question: What antivirus software is published by the American company Symantec ?
+A > Norton AntiVirus *
+B > VirusScan
+C > Bitdefender
+D > ClamWin
+Anecdote: This software is often offered for a trial period with the purchase of a computer, which explains its significant market share.
+
+[7 - Débutant]
+Question: Which worm managed to infect 10% of computers connected to the Internet ?
+A > « I love you » *
+B > « Code Rouge »
+C > « Slame »
+D > « Sapphire »
+Anecdote: The worm pretended to be a love letter, in particular thanks to the icon of the files of its type reminiscent of that of a letter.
+
+[8 - Débutant]
+Question: Which Czech antivirus software has 233 million active users ?
+A > Avast Antivirus *
+B > Vienna
+C > Panda
+D > Zone Alarm
+Anecdote: Unlike some free antiviruses, Avast updates are done automatically as soon as you connect to the Internet.
+
+[9 - Débutant]
+Question: Which free antivirus is based on the ClamAV virus database ?
+A > ClamWin *
+B > Sophos
+C > Spyware Doctor
+D > Sourcefire
+Anecdote: From 100,000 viruses recognized in March 2007, the viral database will have four years later more than a million references to viruses.
+
+[10 - Débutant]
+Question: What is the name of the antivirus component of Microsoft Windows ?
+A > Windows Defender *
+B > Windows Barrier
+C > Windows AV
+D > Windows Block
+Anecdote: The software has been transformed into a comprehensive antivirus program replacing « Microsoft Security Essentials » in Windows 8.
+
+[11 - Confirmé]
+Question: Which Russian antivirus was written in C++ and in Delphi in its version 8 ?
+A > Kaspersky *
+B > Sophos
+C > TrustPort
+D > Vienna
+Anecdote: Ars Technica ranks Kaspersky Antivirus among the best security software for Windows platforms.
+
+[12 - Confirmé]
+Question: Which antimalware acts as an anti-virus since its version 3.0 ?
+A > Malwarebytes *
+B > VirusBarrier
+C > Zone Alarm
+D > Fortinet
+Anecdote: MBAM was created to find malware that other anti-viruses or anti-spyware usually don't find.
+
+[13 - Confirmé]
+Question: Which virus definition base contains virus signatures ?
+A > Dictionary *
+B > Reminder
+C > Workbook
+D > Tab
+Anecdote: The creators of antivirus software have identified and recorded information about viruses, like a dictionary.
+
+[14 - Confirmé]
+Question: What antivirus software is published by the American company McAfee ?
+A > VirusScan *
+B > Norton AntiVirus
+C > Kaspersky
+D > Sophos
+Anecdote: On August 19, 2010 Intel announced that it had entered into a definitive agreement to acquire McAfee to transform it into Intel Security.
+
+[15 - Confirmé]
+Question: Which Romanian security company has received numerous awards ?
+A > Bitdefender *
+B > Fortinet
+C > Kaspersky
+D > F-Secure
+Anecdote: The « Bitdefender » range includes antimalware and antispam solutions for individuals and businesses.
+
+[16 - Confirmé]
+Question: What antivirus software was created by the Slovak company ESET ?
+A > NOD32 *
+B > Malwarebytes
+C > Kaspersky
+D > Bitdefender
+Anecdote: The enterprise version includes ESET Remote Admin software allowing advanced management from Windows Server.
+
+[17 - Confirmé]
+Question: What antispyware software for Windows is developed by the PC Tools company ?
+A > Spyware Doctor *
+B > McAfee
+C > VirusBarrier
+D > Zone Alarm
+Anecdote: System Doctor, now classified as a rogue, is spyware that appears to be impersonating Spyware Doctor.
+
+[18 - Confirmé]
+Question: What antivirus had defined the user32.dll file as a Trojan ?
+A > AVG AntiVirus *
+B > Bitdefender
+C > Virus Scan
+D > ClamWin
+Anecdote: When starting the computer, the user had the unpleasant surprise of seeing his computer display a blue screen without being able to start.
+
+[19 - Confirmé]
+Question: Which antivirus published by Intego company is designed for Mac OS X ?
+A > VirusBarrier *
+B > TrustPort
+C > MacAV
+D > Apple Defender
+Anecdote: VirusBarrier provides two-way firewall, anti-phishing, anti-spyware, and intrusion protection for Macs.
+
+[20 - Confirmé]
+Question: Which firewall is resistant to Trojan leak attempts ?
+A > Zone Alarm *
+B > Spyware Doctor
+C > NOD32
+D > VirusBarrier
+Anecdote: Zone Alarm Free Firewall, which includes the basic firewall that filters incoming and outgoing traffic, keeps you invisible.
+
+[21 - Expert]
+Question: Which method is the most powerful for detecting malicious code ?
+A > Heuristic *
+B > Organic
+C > Antinomic
+D > Hierarchical
+Anecdote: The heuristic method tries to detect it by analyzing the code of an unknown program, sometimes causing false alarms.
+
+[22 - Expert]
+Question: Who made the first public announcement of neutralizing a PC virus ?
+A > Bernd Fix *
+B > Hans Meuer
+C > Thomas Biskup
+D > Andreas Reuter
+Anecdote: In 1986, German hacker Bernd Fix joined the Chaos Computer Club (CCC) in Hamburg to work on security vulnerabilities.
+
+[23 - Expert]
+Question: What is the name of the first virus neutralized at the beginning of 1987 ?
+A > Vienna *
+B > Ping Pong
+C > Lehigh
+D > Surviv-3
+Anecdote: The first breakthroughs in antivirus came in March 1988 with the release of « Den Zuk », created by Denny Yanuar Ramdhani.
+
+[24 - Expert]
+Question: Which emergency physician has been heavily involved in the detection of computer viruses ?
+A > Peter Tippett *
+B > Steven Levy
+C > John Draper
+D > Ronald Rivest
+Anecdote: Peter Tippett is recognized as being the first developer of anti-virus software, « Vaccine », sold in 1992 to Symantec.
+
+[25 - Expert]
+Question: Which multinational company in Sunnyvale designs cybersecurity services ?
+A > Fortinet *
+B > Panda Security
+C > Sophos
+D > F-Secure
+Anecdote: Fortinet provides many other software and hardware products, including more than a dozen dedicated to network switching.
+
+[26 - Expert]
+Question: Which publisher was the first to exploit the potential of cloud computing ?
+A > Panda Security *
+B > Sophos
+C > F-Secure
+D > Sourcefire
+Anecdote: Panda Security introduced in November 2009 new cloud security services for individuals and businesses.
+
+[27 - Expert]
+Question: Which security company was founded by Jan Hruska and Peter Lammer ?
+A > Sophos *
+B > Kaspersky
+C > Malwarebytes
+D > Symantec
+Anecdote: Sophos products span antivirus, anti-spyware, anti-spam, firewalls, UTM and mobile fleet management.
+
+[28 - Expert]
+Question: Who is the second largest security software vendor in China ?
+A > Cheetah Mobile *
+B > Cigna
+C > Celestica
+D > Cummins
+Anecdote: In February 2016, Cheetah Mobile and Cubot launched the CheetahPhone, a smartphone with Android 6 Marshmallow, in Barcelona.
+
+[29 - Expert]
+Question: Which Finnish company specializes in privacy protection ?
+A > F-Secure *
+B > Tekla
+C > Kesko
+D > Blancco
+Anecdote: The F-Secure laboratory, meanwhile, is located both in Finland, in Helsinki, and in Kuala Lumpur, Malaysia.
+
+[30 - Expert]
+Question: Which Company Did Cisco Acquire for $2.7 Billion ?
+A > Sourcefire *
+B > Outotec
+C > Ferratum
+D > Hesburger
+Anecdote: In 2007, Sourcefire acquired the free antivirus software project ClamAV, causing fear in the antivirus community.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Was kann ein Antivirus auf Ihrem Computer ändern oder entfernen ?
+A > Datei *
+B > Bildschirm
+C > Tastatur
+D > Maus
+Anecdote: Dabei handelt es sich entweder um Dokumente, die auf dem infizierten Computer gespeichert sind, oder um Dateien, die für das ordnungsgemäße Funktionieren des Computers erforderlich sind.
+
+[2 - Débutant]
+Question: Was kann Antivirus neben der Festplatte scannen ?
+A > Arbeitsspeicher *
+B > Tastatur
+C > Maus
+D > Bildschirm
+Anecdote: Untersucht werden Dateien, die von Wechselmedien wie CD-ROMs, Disketten, Netzwerkverbindungen oder USB-Sticks kopiert wurden.
+
+[3 - Débutant]
+Question: In welchen Bereich kann eine infizierte Datei von einem Antivirus verschoben werden ?
+A > Quarantäne *
+B > Gefängnis
+C > Schlafzimmer
+D > Zelle
+Anecdote: Dies verhindert die Ausbreitung des Virus (durch Selbstreplikation) und ermöglicht möglicherweise eine spätere Reparatur der Datei.
+
+[4 - Débutant]
+Question: Was ist es ratsam, regelmäßig zu Ihrer Antivirensoftware hinzuzufügen ?
+A > Aktualisierungen *
+B > Neustart
+C > Sicherung
+D > Bytes
+Anecdote: Um die Leistung des Antivirus zu maximieren, ist es wichtig, häufige Updates mit neueren Versionen durchzuführen.
+
+[5 - Débutant]
+Question: In welcher Liste platzieren wir zuverlässige virenfreie Software ?
+A > Weiße Liste *
+B > Grüne Liste
+C > Blaue Liste
+D > Schwarze Liste
+Anecdote: Diese Aufgabe kann durch die Verwendung von Tools zur Automatisierung von Bestands- und Wartungsprozessen erleichtert werden.
+
+[6 - Débutant]
+Question: Welche Antivirensoftware wird von der amerikanischen Firma Symantec veröffentlicht ?
+A > Norton AntiVirus *
+B > VirusScan
+C > Bitdefender
+D > ClamWin
+Anecdote: Diese Software wird häufig beim Kauf eines Computers für einen Testzeitraum angeboten, was ihren erheblichen Marktanteil erklärt.
+
+[7 - Débutant]
+Question: Welcher Wurm hat es geschafft, 10 % der mit dem Internet verbundenen Computer zu infizieren ?
+A > « I love you » *
+B > « Code Rouge »
+C > « Slame »
+D > « Sapphire »
+Anecdote: Der Wurm gab vor, ein Liebesbrief zu sein, insbesondere dank des Symbols der Dateien seines Typs, das an das eines Briefes erinnert.
+
+[8 - Débutant]
+Question: Welche tschechische Antivirensoftware hat 233 Millionen aktive Benutzer ?
+A > Avast Antivirus *
+B > Vienna
+C > Panda
+D > Zone Alarm
+Anecdote: Im Gegensatz zu einigen kostenlosen Antivirenprogrammen werden Avast-Updates automatisch durchgeführt, sobald Sie eine Verbindung zum Internet herstellen.
+
+[9 - Débutant]
+Question: Welcher kostenlose Antivirus basiert auf der ClamAV-Virendatenbank ?
+A > ClamWin *
+B > Sophos
+C > Spyware Doctor
+D > Sourcefire
+Anecdote: Von 100.000 erkannten Viren im März 2007 wird die Virendatenbank vier Jahre später mehr als eine Million Verweise auf Viren enthalten.
+
+[10 - Débutant]
+Question: Wie heißt die Antivirus-Komponente von Microsoft Windows ?
+A > Windows Defender *
+B > Windows Barrier
+C > Windows-AV
+D > Windows Block
+Anecdote: Die Software wurde in ein umfassendes Antivirenprogramm umgewandelt, das « Microsoft Security Essentials » in Windows 8 ersetzt.
+
+[11 - Confirmé]
+Question: Welcher russische Antivirus wurde in C++ und in Delphi in Version 8 geschrieben ?
+A > Kaspersky *
+B > Sophos
+C > TrustPort
+D > Vienna
+Anecdote: Ars Technica stuft Kaspersky Antivirus als eine der besten Sicherheitssoftware für Windows-Plattformen ein.
+
+[12 - Confirmé]
+Question: Welche Antimalware fungiert seit Version 3.0 als Virenschutz ?
+A > Malwarebytes *
+B > VirusBarrier
+C > Zone Alarm
+D > Fortinet
+Anecdote: MBAM wurde entwickelt, um Malware zu finden, die andere Antiviren- oder Anti-Spyware-Programme normalerweise nicht finden.
+
+[13 - Confirmé]
+Question: Welche Virendefinitionsbasis enthält Virensignaturen ?
+A > Wörterbuch *
+B > Erinnerung
+C > Arbeitsheft
+D > Registerkarte
+Anecdote: Die Entwickler von Antivirensoftware haben Informationen über Viren wie ein Wörterbuch identifiziert und aufgezeichnet.
+
+[14 - Confirmé]
+Question: Welche Antivirensoftware wird von der amerikanischen Firma McAfee veröffentlicht ?
+A > VirusScan *
+B > Norton AntiVirus
+C > Kaspersky
+D > Sophos
+Anecdote: Am 19. August 2010 gab Intel bekannt, dass es eine endgültige Vereinbarung zur Übernahme von McAfee getroffen hat, um es in Intel Security umzuwandeln.
+
+[15 - Confirmé]
+Question: Welches rumänische Sicherheitsunternehmen hat zahlreiche Auszeichnungen erhalten ?
+A > Bitdefender *
+B > Fortinet
+C > Kaspersky
+D > F-Secure
+Anecdote: Das « Bitdefender »-Sortiment umfasst Antimalware- und Antispam-Lösungen für Privatpersonen und Unternehmen.
+
+[16 - Confirmé]
+Question: Welche Antivirensoftware wurde von der slowakischen Firma ESET entwickelt ?
+A > NOD32 *
+B > Malwarebytes
+C > Kaspersky
+D > Bitdefender
+Anecdote: Die Enterprise-Version enthält die ESET Remote Admin-Software, die eine erweiterte Verwaltung von Windows Server aus ermöglicht.
+
+[17 - Confirmé]
+Question: Welche Antispyware-Software für Windows wird von der Firma PC Tools entwickelt ?
+A > Spyware Doctor *
+B > McAfee
+C > VirusBarrier
+D > Zone Alarm
+Anecdote: System Doctor, jetzt als Rogue eingestuft, ist eine Spyware, die sich scheinbar als Spyware Doctor ausgibt.
+
+[18 - Confirmé]
+Question: Welches Antivirenprogramm hatte die Datei user32.dll als Trojaner definiert ?
+A > AVG AntiVirus *
+B > Bitdefender
+C > Virus Scan
+D > ClamWin
+Anecdote: Beim Starten des Computers erlebte der Benutzer die unangenehme Überraschung, dass sein Computer einen blauen Bildschirm anzeigte, ohne dass er gestartet werden konnte.
+
+[19 - Confirmé]
+Question: Welches von der Firma Intego veröffentlichte Antivirenprogramm wurde für Mac OS X entwickelt ?
+A > VirusBarrier *
+B > TrustPort
+C > MacAV
+D > Apple Defender
+Anecdote: VirusBarrier bietet Zwei-Wege-Firewall, Anti-Phishing, Anti-Spyware und Angriffsschutz für Macs.
+
+[20 - Confirmé]
+Question: Welche Firewall ist resistent gegen Trojaner-Leak-Versuche ?
+A > Zone Alarm *
+B > Spyware Doctor
+C > NOD32
+D > VirusBarrier
+Anecdote: Zone Alarm Free Firewall, die die Basis-Firewall enthält, die eingehenden und ausgehenden Datenverkehr filtert, hält Sie unsichtbar.
+
+[21 - Expert]
+Question: Welche Methode ist die leistungsfähigste, um bösartigen Code zu erkennen ?
+A > Heuristik *
+B > Organisch
+C > Antinomisch
+D > Hierarchisch
+Anecdote: Die heuristische Methode versucht, es zu erkennen, indem sie den Code eines unbekannten Programms analysiert, was manchmal zu Fehlalarmen führt.
+
+[22 - Expert]
+Question: Wer hat die erste öffentliche Ankündigung gemacht, einen PC-Virus zu neutralisieren ?
+A > Bernd Fix *
+B > Hans Meuer
+C > Thomas Biskup
+D > Andreas Reuter
+Anecdote: 1986 trat der deutsche Hacker Bernd Fix dem Chaos Computer Club (CCC) in Hamburg bei, um an Sicherheitslücken zu arbeiten.
+
+[23 - Expert]
+Question: Wie heißt das erste Virus, das Anfang 1987 neutralisiert wurde ?
+A > Vienna *
+B > Ping Pong
+C > Lehigh
+D > Surviv-3
+Anecdote: Der erste Durchbruch im Antivirenprogramm gelang im März 1988 mit der Veröffentlichung von « Den Zuk », das von Denny Yanuar Ramdhani entwickelt wurde.
+
+[24 - Expert]
+Question: Welcher Notarzt war maßgeblich an der Erkennung von Computerviren beteiligt ?
+A > Peter Tippett *
+B > Steven Levy
+C > John Draper
+D > Ronald Rivest
+Anecdote: Peter Tippett gilt als der erste Entwickler der Antivirus-Software « Vaccine », die 1992 an Symantec verkauft wurde.
+
+[25 - Expert]
+Question: Welches multinationale Unternehmen in Sunnyvale entwickelt Cybersicherheitsdienste ?
+A > Fortinet *
+B > Panda Security
+C > Sophos
+D > F-Secure
+Anecdote: Fortinet bietet viele andere Software- und Hardwareprodukte an, darunter mehr als ein Dutzend für Netzwerk-Switching.
+
+[26 - Expert]
+Question: Welcher Verlag hat als erster das Potenzial von Cloud Computing ausgeschöpft ?
+A > Panda Security *
+B > Sophos
+C > F-Secure
+D > Quellfeuer
+Anecdote: Panda Security führte im November 2009 neue Cloud-Sicherheitsdienste für Privatpersonen und Unternehmen ein.
+
+[27 - Expert]
+Question: Welche Sicherheitsfirma wurde von Jan Hruska und Peter Lammer gegründet ?
+A > Sophos *
+B > Kaspersky
+C > Malwarebytes
+D > Symantec
+Anecdote: Die Produkte von Sophos umfassen Antivirus, Anti-Spyware, Anti-Spam, Firewalls, UTM und Mobile Fleet Management.
+
+[28 - Expert]
+Question: Wer ist der zweitgrößte Anbieter von Sicherheitssoftware in China ?
+A > Cheetah Mobile *
+B > Cigna
+C > Celestica
+D > Cummins
+Anecdote: Im Februar 2016 brachten Cheetah Mobile und Cubot in Barcelona das CheetahPhone, ein Smartphone mit Android 6 Marshmallow, auf den Markt.
+
+[29 - Expert]
+Question: Welches finnische Unternehmen ist auf Datenschutz spezialisiert ?
+A > F-Secure *
+B > Tekla
+C > Kesko
+D > Blancco
+Anecdote: Das F-Secure-Labor befindet sich unterdessen sowohl in Finnland, in Helsinki, als auch in Kuala Lumpur, Malaysia.
+
+[30 - Expert]
+Question: Welches Unternehmen hat Cisco für 2,7 Milliarden US-Dollar übernommen ?
+A > Sourcefire *
+B > Outotec
+C > Ferratum
+D > Hesburger
+Anecdote: Im Jahr 2007 erwarb Sourcefire das kostenlose Antivirus-Softwareprojekt ClamAV, was in der Antivirus-Community Angst auslöste.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué puede modificar o eliminar un antivirus en tu computadora ?
+A > Archivo *
+B > Pantalla
+C > Teclado
+D > Ratón
+Anecdote: Estos son documentos almacenados en la computadora infectada o archivos necesarios para el correcto funcionamiento de la computadora.
+
+[2 - Débutant]
+Question: Además del disco duro, ¿qué puede escanear el antivirus ?
+A > RAM *
+B > Teclado
+C > Ratón
+D > Pantalla
+Anecdote: Se examinan los archivos copiados de medios extraíbles como CD-ROM, disquetes, conexiones de red o llaves USB.
+
+[3 - Débutant]
+Question: ¿A qué área puede mover un archivo infectado un antivirus ?
+A > Cuarentena *
+B > cárcel
+C > Dormitorio
+D > Celda
+Anecdote: Esto evita que el virus se propague (mediante la autorreplicación) y posiblemente permita que el archivo se repare más tarde.
+
+[4 - Débutant]
+Question: ¿Qué es recomendable agregar regularmente a su software antivirus ?
+A > Actualizaciones *
+B > Reiniciar
+C > Copia de seguridad
+D > bytes
+Anecdote: Para maximizar el rendimiento del antivirus, es fundamental realizar actualizaciones frecuentes con versiones recientes.
+
+[5 - Débutant]
+Question: ¿En qué lista colocamos software confiable libre de virus ?
+A > Lista blanca *
+B > Lista verde
+C > lista azul
+D > Lista negra
+Anecdote: Esta tarea puede facilitarse mediante el uso de herramientas de automatización de procesos de inventario y mantenimiento.
+
+[6 - Débutant]
+Question: ¿Qué software antivirus publica la empresa estadounidense Symantec ?
+A > Norton antivirus *
+B > VirusScan
+C > Bitdefender
+D > ClamWin
+Anecdote: Este software a menudo se ofrece por un período de prueba con la compra de una computadora, lo que explica su importante participación en el mercado.
+
+[7 - Débutant]
+Question: ¿Qué gusano logró infectar el 10% de las computadoras conectadas a Internet ?
+A > « I love you » *
+B > « Code Rouge »
+C > « Slame »
+D > « Sapphire »
+Anecdote: El gusano fingió ser una carta de amor, en particular gracias al icono de los archivos de su tipo que recuerda al de una carta.
+
+[8 - Débutant]
+Question: ¿Qué software antivirus checo tiene 233 millones de usuarios activos ?
+A > Avast antivirus *
+B > Vienna
+C > panda
+D > Zone Alarm
+Anecdote: A diferencia de algunos antivirus gratuitos, las actualizaciones de Avast se realizan automáticamente tan pronto como se conecta a Internet.
+
+[9 - Débutant]
+Question: ¿Qué antivirus gratuito se basa en la base de datos de virus ClamAV ?
+A > ClamWin *
+B > Sophos
+C > Spyware Doctor
+D > Sourcefire
+Anecdote: De 100.000 virus reconocidos en marzo de 2007, la base de datos viral tendrá cuatro años más tarde más de un millón de referencias a virus.
+
+[10 - Débutant]
+Question: ¿Cuál es el nombre del componente antivirus de Microsoft Windows ?
+A > Windows Defender *
+B > Windows Barrier
+C > Windows AV
+D > Windows Block
+Anecdote: El software se ha transformado en un completo programa antivirus que reemplaza a « Microsoft Security Essentials » en Windows 8.
+
+[11 - Confirmé]
+Question: ¿Qué antivirus ruso fue escrito en C++ y en Delphi en su versión 8 ?
+A > Kaspersky *
+B > Sophos
+C > TrustPort
+D > Vienna
+Anecdote: Ars Technica clasifica a Kaspersky Antivirus entre los mejores programas de seguridad para plataformas Windows.
+
+[12 - Confirmé]
+Question: ¿Qué antimalware actúa como antivirus desde su versión 3.0 ?
+A > Malwarebytes *
+B > VirusBarrier
+C > Zone Alarm
+D > Fortinet
+Anecdote: MBAM se creó para encontrar malware que otros antivirus o antispyware normalmente no encuentran.
+
+[13 - Confirmé]
+Question: ¿Qué base de definiciones de virus contiene firmas de virus ?
+A > Diccionario *
+B > Recordatorio
+C > Libro de trabajo
+D > Pestaña
+Anecdote: Los creadores de software antivirus han identificado y registrado información sobre virus, como un diccionario.
+
+[14 - Confirmé]
+Question: ¿Qué software antivirus publica la empresa estadounidense McAfee ?
+A > VirusScan *
+B > Norton antivirus
+C > kaspersky
+D > Sophos
+Anecdote: El 19 de agosto de 2010 Intel anunció que había llegado a un acuerdo definitivo para adquirir McAfee para transformarlo en Intel Security.
+
+[15 - Confirmé]
+Question: ¿Qué empresa de seguridad rumana ha recibido numerosos premios ?
+A > Bitdefender *
+B > Fortinet
+C > kaspersky
+D > F-Secure
+Anecdote: La gama « Bitdefender » incluye soluciones antimalware y antispam para particulares y empresas.
+
+[16 - Confirmé]
+Question: ¿Qué software antivirus fue creado por la empresa eslovaca ESET ?
+A > NOD32 *
+B > Malwarebytes
+C > kaspersky
+D > Bitdefender
+Anecdote: La versión empresarial incluye el software ESET Remote Admin que permite una gestión avanzada desde Windows Server.
+
+[17 - Confirmé]
+Question: ¿Qué software antispyware para Windows desarrolla la empresa PC Tools ?
+A > Spyware Doctor *
+B > McAfee
+C > VirusBarrier
+D > Zone Alarm
+Anecdote: System Doctor, ahora clasificado como pícaro, es un spyware que parece estar suplantando a Spyware Doctor.
+
+[18 - Confirmé]
+Question: ¿Qué antivirus había definido el archivo user32.dll como un troyano ?
+A > AVG AntiVirus *
+B > Bitdefender
+C > Virus Scan
+D > ClamWin
+Anecdote: Al iniciar la computadora, el usuario se llevó la desagradable sorpresa de ver que su computadora mostraba una pantalla azul sin poder iniciar.
+
+[19 - Confirmé]
+Question: ¿Qué antivirus publicado por la empresa Intego está diseñado para Mac OS X ?
+A > VirusBarrier *
+B > TrustPort
+C > MacAV
+D > Apple Defender
+Anecdote: VirusBarrier proporciona firewall bidireccional, antiphishing, antispyware y protección contra intrusiones para Mac.
+
+[20 - Confirmé]
+Question: ¿Qué firewall es resistente a los intentos de fuga de troyanos ?
+A > Zone Alarm *
+B > Spyware Doctor
+C > NOD32
+D > VirusBarrier
+Anecdote: Zone Alarm Free Firewall, que incluye el firewall básico que filtra el tráfico entrante y saliente, lo mantiene invisible.
+
+[21 - Expert]
+Question: ¿Qué método es el más poderoso para detectar código malicioso ?
+A > Heurística *
+B > Orgánico
+C > Antinómico
+D > Jerárquico
+Anecdote: El método heurístico intenta detectarlo analizando el código de un programa desconocido, provocando en ocasiones falsas alarmas.
+
+[22 - Expert]
+Question: ¿Quién hizo el primer anuncio público de neutralizar un virus de PC ?
+A > Arreglo de Bernd *
+B > Hans Meuer
+C > Thomas Biskup
+D > Andreas Reuter
+Anecdote: En 1986, el hacker alemán Bernd Fix se unió al Chaos Computer Club (CCC) en Hamburgo para trabajar en vulnerabilidades de seguridad.
+
+[23 - Expert]
+Question: ¿Cómo se llama el primer virus neutralizado a principios de 1987 ?
+A > Vienna *
+B > Ping Pong
+C > Lehigh
+D > Surviv-3
+Anecdote: Los primeros avances en antivirus llegaron en marzo de 1988 con el lanzamiento de « Den Zuk », creado por Denny Yanuar Ramdhani.
+
+[24 - Expert]
+Question: ¿Qué médico de urgencias ha estado muy involucrado en la detección de virus informáticos ?
+A > Peter Tippett *
+B > Steven Levy
+C > John Draper
+D > Ronald Rivest
+Anecdote: Peter Tippett es reconocido como el primer desarrollador de software antivirus, « Vaccine », vendido en 1992 a Symantec.
+
+[25 - Expert]
+Question: ¿Qué empresa multinacional en Sunnyvale diseña servicios de ciberseguridad ?
+A > Fortinet *
+B > Panda Security
+C > Sophos
+D > F-Secure
+Anecdote: Fortinet ofrece muchos otros productos de software y hardware, incluidos más de una docena dedicados a la conmutación de redes.
+
+[26 - Expert]
+Question: ¿Qué editor fue el primero en explotar el potencial de la computación en la nube ?
+A > Panda Security *
+B > Sophos
+C > F-Secure
+D > fuentefuego
+Anecdote: Panda Security presentó en noviembre de 2009 nuevos servicios de seguridad en la nube para particulares y empresas.
+
+[27 - Expert]
+Question: ¿Qué empresa de seguridad fue fundada por Jan Hruska y Peter Lammer ?
+A > Sophos *
+B > kaspersky
+C > Malwarebytes
+D > Symantec
+Anecdote: Los productos de Sophos abarcan antivirus, antispyware, antispam, cortafuegos, UTM y gestión de flotas móviles.
+
+[28 - Expert]
+Question: ¿Quién es el segundo mayor proveedor de software de seguridad en China ?
+A > Cheetah Mobile *
+B > Cigna
+C > Celestica
+D > Cummins
+Anecdote: En febrero de 2016, Cheetah Mobile y Cubot lanzaron en Barcelona el CheetahPhone, un smartphone con Android 6 Marshmallow.
+
+[29 - Expert]
+Question: ¿Qué empresa finlandesa se especializa en la protección de la privacidad ?
+A > F-Secure *
+B > Tekla
+C > Kesko
+D > Blancco
+Anecdote: El laboratorio de F-Secure, por su parte, está ubicado tanto en Finlandia, en Helsinki, como en Kuala Lumpur, Malasia.
+
+[30 - Expert]
+Question: ¿Qué empresa adquirió Cisco por 2700 millones de dólares ?
+A > Sourcefire *
+B > Outotec
+C > Ferratum
+D > Hesburger
+Anecdote: En 2007, Sourcefire adquirió el proyecto de software antivirus gratuito ClamAV, lo que provocó temor en la comunidad antivirus.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Cosa può modificare o rimuovere un antivirus sul tuo computer ?
+A > File *
+B > Schermo
+C > Tastiera
+D > Topo
+Anecdote: Questi sono documenti memorizzati sul computer infetto o file necessari per il corretto funzionamento del computer.
+
+[2 - Débutant]
+Question: Oltre al disco rigido, cosa può scansionare l'antivirus ?
+A > RAM *
+B > Tastiera
+C > Topo
+D > Schermo
+Anecdote: Vengono esaminati i file copiati da supporti rimovibili come CD-ROM, floppy disk, connessioni di rete o chiavi USB.
+
+[3 - Débutant]
+Question: In quale area un file infetto può essere spostato da un antivirus ?
+A > Quarantena *
+B > Prigione
+C > Camera da letto
+D > Cella
+Anecdote: Ciò impedisce la diffusione del virus (attraverso l'auto-replicazione) e consente eventualmente di riparare il file in un secondo momento.
+
+[4 - Débutant]
+Question: Cosa è consigliabile aggiungere regolarmente al proprio software antivirus ?
+A > Aggiornamenti *
+B > Riavvia
+C > Backup
+D > Byte
+Anecdote: Per massimizzare le prestazioni dell'antivirus è fondamentale effettuare aggiornamenti frequenti con versioni recenti.
+
+[5 - Débutant]
+Question: In quale elenco inseriamo un software affidabile privo di virus ?
+A > Lista bianca *
+B > Lista verde
+C > Lista blu
+D > Lista nera
+Anecdote: Questa attività può essere semplificata utilizzando gli strumenti di automazione dei processi di inventario e manutenzione.
+
+[6 - Débutant]
+Question: Quale software antivirus è pubblicato dalla società americana Symantec ?
+A > Norton antivirus *
+B > VirusScan
+C > Bitdefender
+D > ClamWin
+Anecdote: Questo software viene spesso offerto per un periodo di prova con l'acquisto di un computer, il che spiega la sua significativa quota di mercato.
+
+[7 - Débutant]
+Question: Quale worm è riuscito a infettare il 10% dei computer connessi a Internet ?
+A > « I love you » *
+B > « Code Rouge »
+C > « Slame »
+D > « Sapphire »
+Anecdote: Il worm fingeva di essere una lettera d'amore, in particolare grazie all'icona dei file del suo tipo che ricorda quella di una lettera.
+
+[8 - Débutant]
+Question: Quale software antivirus ceco ha 233 milioni di utenti attivi ?
+A > Antivirus Avast *
+B > Vienna
+C > Panda
+D > Zone Alarm
+Anecdote: A differenza di alcuni antivirus gratuiti, gli aggiornamenti di Avast vengono eseguiti automaticamente non appena ti connetti a Internet.
+
+[9 - Débutant]
+Question: Quale antivirus gratuito si basa sul database dei virus ClamAV ?
+A > ClamWin *
+B > Sophos
+C > Spyware Doctor
+D > Sourcefire
+Anecdote: Da 100.000 virus riconosciuti nel marzo 2007, il database virale avrà quattro anni dopo più di un milione di riferimenti ai virus.
+
+[10 - Débutant]
+Question: Qual è il nome del componente antivirus di Microsoft Windows ?
+A > Windows Defender *
+B > Windows Barrier
+C > Windows AV
+D > Windows Block
+Anecdote: Il software è stato trasformato in un programma antivirus completo che sostituisce « Microsoft Security Essentials » in Windows 8.
+
+[11 - Confirmé]
+Question: Quale antivirus russo è stato scritto in C++ e in Delphi nella sua versione 8 ?
+A > Kaspersky *
+B > Sophos
+C > TrustPort
+D > Vienna
+Anecdote: Ars Technica classifica Kaspersky Antivirus tra i migliori software di sicurezza per piattaforme Windows.
+
+[12 - Confirmé]
+Question: Quale antimalware funge da antivirus dalla sua versione 3.0 ?
+A > Malwarebytes *
+B > VirusBarrier
+C > Zone Alarm
+D > Fortinet
+Anecdote: MBAM è stato creato per trovare malware che altri antivirus o antispyware di solito non trovano.
+
+[13 - Confirmé]
+Question: Quale base di definizioni dei virus contiene le firme dei virus ?
+A > Dizionario *
+B > Promemoria
+C > Cartella di lavoro
+D > Scheda
+Anecdote: I creatori di software antivirus hanno identificato e registrato informazioni sui virus, come un dizionario.
+
+[14 - Confirmé]
+Question: Quale software antivirus è pubblicato dalla società americana McAfee ?
+A > VirusScan *
+B > Norton antivirus
+C > Kaspersky
+D > Sophos
+Anecdote: Il 19 agosto 2010 Intel ha annunciato di aver stipulato un accordo definitivo per l'acquisizione di McAfee per trasformarla in Intel Security.
+
+[15 - Confirmé]
+Question: Quale società di sicurezza rumena ha ricevuto numerosi premi ?
+A > Bitdefender *
+B > Fortinet
+C > Kaspersky
+D > F-Secure
+Anecdote: La gamma « Bitdefender » comprende soluzioni antimalware e antispam per privati aziende.
+
+[16 - Confirmé]
+Question: Quale software antivirus è stato creato dalla società slovacca ESET ?
+A > NOD32 *
+B > Malwarebytes
+C > Kaspersky
+D > Bitdefender
+Anecdote: La versione aziendale include il software ESET Remote Admin che consente la gestione avanzata da Windows Server.
+
+[17 - Confirmé]
+Question: Quale software antispyware per Windows è sviluppato dalla società PC Tools ?
+A > Spyware Doctor *
+B > McAfee
+C > VirusBarrier
+D > Zone Alarm
+Anecdote: System Doctor, ora classificato come canaglia, è uno spyware che sembra impersonare Spyware Doctor.
+
+[18 - Confirmé]
+Question: Quale antivirus aveva definito il file user32.dll come un trojan ?
+A > AVG AntiVirus *
+B > Bitdefender
+C > Virus Scan
+D > ClamWin
+Anecdote: All'avvio del computer, l'utente ha avuto la spiacevole sorpresa di vedere il suo computer visualizzare una schermata blu senza poterlo avviare.
+
+[19 - Confirmé]
+Question: Quale antivirus pubblicato dalla società Intego è progettato per Mac OS X ?
+A > VirusBarrier *
+B > TrustPort
+C > MacAV
+D > Apple Defender
+Anecdote: VirusBarrier fornisce firewall bidirezionale, anti-phishing, anti-spyware e protezione dalle intrusioni per i Mac.
+
+[20 - Confirmé]
+Question: Quale firewall è resistente ai tentativi di fuga di trojan ?
+A > Zone Alarm *
+B > Spyware Doctor
+C > NOD32
+D > VirusBarrier
+Anecdote: Zone Alarm Free Firewall, che include il firewall di base che filtra il traffico in entrata e in uscita, ti mantiene invisibile.
+
+[21 - Expert]
+Question: Qual è il metodo più potente per rilevare il codice dannoso ?
+A > Euristica *
+B > Biologico
+C > Antinomico
+D > Gerarchico
+Anecdote: Il metodo euristico cerca di rilevarlo analizzando il codice di un programma sconosciuto, provocando a volte falsi allarmi.
+
+[22 - Expert]
+Question: Chi ha fatto il primo annuncio pubblico di neutralizzare un virus per PC ?
+A > Bernd Fix *
+B > Hans Meuer
+C > Thomas Biskup
+D > Andrea Reuter
+Anecdote: Nel 1986, l'hacker tedesco Bernd Fix si è unito al Chaos Computer Club (CCC) di Amburgo per lavorare sulle vulnerabilità della sicurezza.
+
+[23 - Expert]
+Question: Come si chiama il primo virus neutralizzato all'inizio del 1987 ?
+A > Vienna *
+B > Ping Pong
+C > Lehigh
+D > Surviv-3
+Anecdote: I primi progressi nell'antivirus arrivarono nel marzo 1988 con il rilascio di « Den Zuk », creato da Denny Yanuar Ramdhani.
+
+[24 - Expert]
+Question: Quale medico di emergenza è stato fortemente coinvolto nel rilevamento di virus informatici ?
+A > Peter Tippett *
+B > Steven Levy
+C > John Draper
+D > Ronald Rivest
+Anecdote: Peter Tippett è riconosciuto come il primo sviluppatore del software antivirus, « Vaccine », venduto nel 1992 a Symantec.
+
+[25 - Expert]
+Question: Quale multinazionale di Sunnyvale progetta servizi di sicurezza informatica ?
+A > Fortinet *
+B > Panda Security
+C > Sophos
+D > F-Secure
+Anecdote: Fortinet fornisce molti altri prodotti software e hardware, tra cui più di una dozzina dedicati allo switching di rete.
+
+[26 - Expert]
+Question: Quale editore è stato il primo a sfruttare le potenzialità del cloud computing ?
+A > Panda Security *
+B > Sophos
+C > F-Secure
+D > Fontefuoco
+Anecdote: Panda Security ha introdotto nel novembre 2009 nuovi servizi di sicurezza cloud per privati aziende.
+
+[27 - Expert]
+Question: Quale società di sicurezza è stata fondata da Jan Hruska e Peter Lammer ?
+A > Sophos *
+B > Kaspersky
+C > Malwarebytes
+D > Symantec
+Anecdote: I prodotti Sophos comprendono antivirus, antispyware, antispam, firewall, UTM e gestione della flotta mobile.
+
+[28 - Expert]
+Question: Chi è il secondo più grande fornitore di software di sicurezza in Cina ?
+A > Cheetah Mobile *
+B > Cigna
+C > Celestica
+D > Cummins
+Anecdote: Nel febbraio 2016, Cheetah Mobile e Cubot hanno lanciato a Barcellona CheetahPhone, uno smartphone con Android 6 Marshmallow.
+
+[29 - Expert]
+Question: Quale azienda finlandese è specializzata nella protezione della privacy ?
+A > F-Secure *
+B > Tekla
+C > Kesko
+D > Blancco
+Anecdote: Il laboratorio F-Secure, nel frattempo, si trova sia in Finlandia, a Helsinki, sia a Kuala Lumpur, in Malesia.
+
+[30 - Expert]
+Question: Quale azienda ha acquisito Cisco per 2,7 miliardi di dollari ?
+A > Sourcefire *
+B > Outotec
+C > Ferratum
+D > Hesburger
+Anecdote: Nel 2007, Sourcefire ha acquisito il progetto di software antivirus gratuito ClamAV, causando timori nella comunità antivirus.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Wat kan een antivirus op uw computer wijzigen of verwijderen ?
+A > Bestand *
+B > Scherm
+C > Toetsenbord
+D > Muis
+Anecdote: Dit zijn ofwel documenten die op de geïnfecteerde computer zijn opgeslagen, ofwel bestanden die nodig zijn voor het goed functioneren van de computer.
+
+[2 - Débutant]
+Question: Wat kan behalve de harde schijf ook worden gescand door antivirus ?
+A > RAM-geheugen *
+B > Toetsenbord
+C > Muis
+D > Scherm
+Anecdote: Bestanden gekopieerd van verwisselbare media zoals cd-roms, diskettes, netwerkverbindingen of USB-sleutels worden onderzocht.
+
+[3 - Débutant]
+Question: In welk gebied kan een geïnfecteerd bestand worden verplaatst door een antivirusprogramma ?
+A > Quarantaine *
+B > Gevangenis
+C > Slaapkamer
+D > Cel
+Anecdote: Dit voorkomt dat het virus zich verspreidt (door zelfreplicatie) en maakt het mogelijk dat het bestand later kan worden gerepareerd.
+
+[4 - Débutant]
+Question: Wat is het raadzaam om regelmatig toe te voegen aan uw antivirussoftware ?
+A > Updates *
+B > Opnieuw opstarten
+C > Back-up
+D > bytes
+Anecdote: Om de prestaties van de antivirus te maximaliseren, is het essentieel om regelmatig updates uit te voeren met recente versies.
+
+[5 - Débutant]
+Question: In welke lijst plaatsen we betrouwbare virusvrije software ?
+A > Witte lijst *
+B > Groene lijst
+C > Blauwe lijst
+D > Zwarte lijst
+Anecdote: Deze taak kan eenvoudiger worden gemaakt door automatiseringstools voor inventarisatie en onderhoudsprocessen te gebruiken.
+
+[6 - Débutant]
+Question: Welke antivirussoftware wordt uitgegeven door het Amerikaanse bedrijf Symantec ?
+A > Norton AntiVirus *
+B > VirusScan
+C > Bitdefender
+D > ClamWin
+Anecdote: Deze software wordt vaak aangeboden voor een proefperiode bij de aankoop van een computer, wat het aanzienlijke marktaandeel verklaart.
+
+[7 - Débutant]
+Question: Welke worm slaagde erin om 10% van de computers die op het internet waren aangesloten te infecteren ?
+A > « I love you » *
+B > « Code Rouge »
+C > « Slame »
+D > « Sapphire »
+Anecdote: De worm deed zich voor als een liefdesbrief, met name dankzij het pictogram van de bestanden van zijn type dat doet denken aan dat van een brief.
+
+[8 - Débutant]
+Question: Welke Tsjechische antivirussoftware heeft 233 miljoen actieve gebruikers ?
+A > Avast-antivirus *
+B > Vienna
+C > Panda
+D > Zone Alarm
+Anecdote: In tegenstelling tot sommige gratis antivirusprogramma's, worden Avast-updates automatisch uitgevoerd zodra u verbinding maakt met internet.
+
+[9 - Débutant]
+Question: Welke gratis antivirus is gebaseerd op de ClamAV-virusdatabase ?
+A > ClamWin *
+B > Sophos
+C > Spyware Doctor
+D > Sourcefire
+Anecdote: Van de 100.000 virussen die in maart 2007 werden herkend, zal de virale database vier jaar later meer dan een miljoen verwijzingen naar virussen bevatten.
+
+[10 - Débutant]
+Question: Wat is de naam van de antiviruscomponent van Microsoft Windows ?
+A > Windows Defender *
+B > Windows Barrier
+C > Windows AV
+D > Windows Block
+Anecdote: De software is omgevormd tot een uitgebreid antivirusprogramma dat « Microsoft Security Essentials » in Windows 8 vervangt.
+
+[11 - Confirmé]
+Question: Welke Russische antivirus is geschreven in C++ en in Delphi in versie 8 ?
+A > Kaspersky *
+B > Sophos
+C > TrustPort
+D > Vienna
+Anecdote: Ars Technica rangschikt Kaspersky Antivirus als een van de beste beveiligingssoftware voor Windows-platforms.
+
+[12 - Confirmé]
+Question: Welke antimalware fungeert als antivirus sinds versie 3.0 ?
+A > Malwarebytes *
+B > VirusBarrier
+C > Zone Alarm
+D > Fortinet
+Anecdote: MBAM is gemaakt om malware te vinden die andere antivirusprogramma's of antispyware meestal niet vinden.
+
+[13 - Confirmé]
+Question: Welke virusdefinitiedatabase bevat virushandtekeningen ?
+A > Woordenboek *
+B > Herinnering
+C > Werkboek
+D > Tabblad
+Anecdote: De makers van antivirussoftware hebben informatie over virussen geïdentificeerd en vastgelegd, zoals een woordenboek.
+
+[14 - Confirmé]
+Question: Welke antivirussoftware wordt uitgegeven door het Amerikaanse bedrijf McAfee ?
+A > VirusScan *
+B > Norton-antivirus
+C > Kaspersky
+D > Sophos
+Anecdote: Op 19 augustus 2010 kondigde Intel aan dat het een definitieve overeenkomst had gesloten om McAfee over te nemen om het om te vormen tot Intel Security.
+
+[15 - Confirmé]
+Question: Welk Roemeens beveiligingsbedrijf heeft meerdere onderscheidingen ontvangen ?
+A > Bitdefender *
+B > Fortinet
+C > Kaspersky
+D > F-Secure
+Anecdote: Het « Bitdefender »-assortiment omvat antimalware- en antispamoplossingen voor particulieren en bedrijven.
+
+[16 - Confirmé]
+Question: Welke antivirussoftware is gemaakt door het Slowaakse bedrijf ESET ?
+A > NOD32 *
+B > Malwarebytes
+C > Kaspersky
+D > Bitdefender
+Anecdote: De enterprise-versie bevat ESET Remote Admin-software die geavanceerd beheer vanaf Windows Server mogelijk maakt.
+
+[17 - Confirmé]
+Question: Welke antispywaresoftware voor Windows is ontwikkeld door het bedrijf PC Tools ?
+A > Spyware Doctor *
+B > McAfee
+C > VirusBarrier
+D > Zone Alarm
+Anecdote: System Doctor, nu geclassificeerd als een schurk, is spyware die zich lijkt voor te doen als Spyware Doctor.
+
+[18 - Confirmé]
+Question: Welke antivirus had het bestand user32.dll gedefinieerd als een Trojaans paard ?
+A > AVG AntiVirus *
+B > Bitdefender
+C > Virus Scan
+D > ClamWin
+Anecdote: Bij het opstarten van de computer had de gebruiker de onaangename verrassing dat zijn computer een blauw scherm weergaf zonder te kunnen starten.
+
+[19 - Confirmé]
+Question: Welke antivirus gepubliceerd door het bedrijf Intego is ontworpen voor Mac OS X ?
+A > VirusBarrier *
+B > TrustPort
+C > MacAV
+D > Apple Defender
+Anecdote: VirusBarrier biedt een tweerichtingsfirewall, antiphishing-, antispyware- en inbraakbeveiliging voor Macs.
+
+[20 - Confirmé]
+Question: Welke firewall is bestand tegen pogingen om Trojaanse paarden te lekken ?
+A > Zone Alarm *
+B > Spyware Doctor
+C > NOD32
+D > VirusBarrier
+Anecdote: Zone Alarm Free Firewall, inclusief de basisfirewall die inkomend en uitgaand verkeer filtert, houdt u onzichtbaar.
+
+[21 - Expert]
+Question: Welke methode is het krachtigst voor het detecteren van schadelijke code ?
+A > Heuristiek *
+B > Biologisch
+C > Antinoom
+D > Hiërarchisch
+Anecdote: De heuristische methode probeert het te detecteren door de code van een onbekend programma te analyseren, wat soms valse alarmen veroorzaakt.
+
+[22 - Expert]
+Question: Wie deed de eerste openbare aankondiging van het neutraliseren van een pc-virus ?
+A > Bernd Fix *
+B > Hans Meuer
+C > Thomas Biskup
+D > Andreas Reuter
+Anecdote: In 1986 trad de Duitse hacker Bernd Fix toe tot de Chaos Computer Club (CCC) in Hamburg om te werken aan beveiligingsproblemen.
+
+[23 - Expert]
+Question: Hoe heet het eerste virus dat begin 1987 werd geneutraliseerd ?
+A > Vienna *
+B > Ping Pong
+C > Lehigh
+D > Surviv-3
+Anecdote: De eerste doorbraken in antivirus kwamen in maart 1988 met de release van « Den Zuk », gemaakt door Denny Yanuar Ramdhani.
+
+[24 - Expert]
+Question: Welke spoedarts is nauw betrokken geweest bij het opsporen van computervirussen ?
+A > Peter Tippett *
+B > Steven Levy
+C > John Draper
+D > Ronald Rivest
+Anecdote: Peter Tippett wordt gezien als de eerste ontwikkelaar van antivirussoftware, « Vaccine », die in 1992 aan Symantec werd verkocht.
+
+[25 - Expert]
+Question: Welke multinational in Sunnyvale ontwerpt cyberbeveiligingsdiensten ?
+A > Fortinet *
+B > Panda Security
+C > Sophos
+D > F-Secure
+Anecdote: Fortinet levert vele andere software- en hardwareproducten, waaronder meer dan een dozijn speciaal voor netwerkswitching.
+
+[26 - Expert]
+Question: Welke uitgever benutte als eerste het potentieel van cloud computing ?
+A > Panda Security *
+B > Sophos
+C > F-Secure
+D > Bronvuur
+Anecdote: Panda Security introduceerde in november 2009 nieuwe cloudbeveiligingsdiensten voor particulieren en bedrijven.
+
+[27 - Expert]
+Question: Welk beveiligingsbedrijf is opgericht door Jan Hruska en Peter Lammer ?
+A > Sophos *
+B > Kaspersky
+C > Malwarebytes
+D > Symantec
+Anecdote: De producten van Sophos omvatten antivirus, antispyware, antispam, firewalls, UTM en mobiel wagenparkbeheer.
+
+[28 - Expert]
+Question: Wie is de op een na grootste leverancier van beveiligingssoftware in China ?
+A > Cheetah Mobile *
+B > Cigna
+C > Celestica
+D > Cummins
+Anecdote: In februari 2016 lanceerden Cheetah Mobile en Cubot in Barcelona de CheetahPhone, een smartphone met Android 6 Marshmallow.
+
+[29 - Expert]
+Question: Welk Fins bedrijf is gespecialiseerd in privacybescherming ?
+A > F-Secure *
+B > Tekla
+C > Kesko
+D > Blancco
+Anecdote: Het F-Secure-laboratorium bevindt zich ondertussen zowel in Finland, in Helsinki, als in Kuala Lumpur, Maleisië.
+
+[30 - Expert]
+Question: Welk bedrijf heeft Cisco overgenomen voor $ 2,7 miljard ?
+A > Sourcefire *
+B > Outotec
+C > Ferratum
+D > Hesburger
+Anecdote: In 2007 verwierf Sourcefire het gratis antivirussoftwareproject ClamAV, wat angst veroorzaakte in de antivirusgemeenschap.
+
+* = Bonne réponse

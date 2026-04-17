@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Jeux de cartes
+** [ Traditionnelles ou spécifiques ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 4 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: Que jeu de cartes a fait son apparition sous le nom de 21 ?
+A > Blackjack *
+B > 8 américain
+C > Bataille
+D > Dame de Pique
+Anecdote: Au Canada, 50% des joueurs qui se connectent régulièrement sur un site de casino virtuel le font pour jouer au blackjack.
+
+[2 - Débutant]
+Question: Pour quel jeu de cartes Patrick Bruel a-t-il remporté de nombreuses compétitions ?
+A > Poker *
+B > Canasta
+C > Crapette
+D > Nain jaune
+Anecdote: Le but est de remporter les jetons de ses adversaires en constituant, avec le croupier, la meilleure combinaison de cinq cartes.
+
+[3 - Débutant]
+Question: Quel jeu de cartes à un seul joueur est aussi appelé la Ruée vers l'Or ?
+A > Solitaire *
+B > Bataille
+C > Rami
+D > Uno
+Anecdote: Si la distribution des cartes semble aléatoire sous Windows, elle est en réalité calculée en fonction de l'heure de l'horloge.
+
+[4 - Débutant]
+Question: Quel jeu s'apparente au jeu de cartes connu sous le nom de Crazy Eights ?
+A > 8 américain *
+B > 7 familles
+C > 1000 bornes
+D > Sept et Demi
+Anecdote: Ce jeu a été popularisé par le jeu Uno qui en reprend les principes dans une version commerciale, plus simple et plus attractive.
+
+[5 - Débutant]
+Question: Dans quel jeu de cartes ne faut-il pas prendre le valet de pique ?
+A > Pouilleux *
+B > Kilo de merde
+C > Baccara
+D > Janus
+Anecdote: Le pouilleux étant un jeu de hasard, il ne possède pas de technique particulière pour augmenter ses chances de gagner.
+
+[6 - Débutant]
+Question: Quel très ancien jeu de cartes de hasard peut se pratiquer à partir de 5 ans ?
+A > Bataille *
+B > Blackjack
+C > Gin rami
+D > Crib
+Anecdote: Par simulation numérique, on peut estimer à 90 % de chance de victoire une main initiale à la bataille contenant les quatre as.
+
+[7 - Débutant]
+Question: Dans quel jeu de cartes a-t-on parfois la possibilité de tirer la chasse ?
+A > Kilo de merde *
+B > 1000 bornes
+C > Canasta
+D > Citadelles
+Anecdote: Quand un joueur tire un 7, il a la possibilité de se débarrasser de tous ses kilos de merde qu'il remet sous le tas de merde.
+
+[8 - Débutant]
+Question: Quel jeu dérivé du barbu est l'un des jeux de cartes de base de Windows ?
+A > Dame de Pique *
+B > Canasta
+C > Mao
+D > Bang !
+Anecdote: La partie s'achève lorsqu'un joueur obtient un total de 100 points ou plus, le vainqueur étant celui qui a le moins de points.
+
+[9 - Débutant]
+Question: Quel jeu de cartes regroupe grand-père, grand-mère, père, mère, fils et fille ?
+A > 7 familles *
+B > 1000 bornes
+C > Bataille
+D > Solitaire
+Anecdote: Faisant intervenir la mémoire et l'observation, le gagnant est le joueur qui pose devant lui le plus de familles complètes.
+
+[10 - Débutant]
+Question: Que jeu utilise des cartes spéciales sur le thème de la course automobile ?
+A > 1000 bornes *
+B > Crapette
+C > Baccara
+D > Jungle Speed
+Anecdote: Il a été inventé en 1954 par Edmond Dujardin, un éditeur de matériel pour auto-écoles, illustré par Joseph Le Callennec.
+
+[11 - Confirmé]
+Question: Dans quel jeu de cartes faut-il totaliser au minimum 5 000 points ?
+A > Canasta *
+B > Rami
+C > Crapette
+D > Nain jaune
+Anecdote: Quand une canasta devient complète on forme une pile en mettant au-dessus une couleur indiquant la couleur de la canasta.
+
+[12 - Confirmé]
+Question: Quel jeu des communautés asiatiques est aussi appelé « Treize » ?
+A > Poker chinois *
+B > Crib
+C > Dixit
+D > Hanabi
+Anecdote: Il s'agit pour le joueur de disposer ses cartes en trois parties, chaque partie devant être moins forte que la précédente.
+
+[13 - Confirmé]
+Question: Quel jeu de cartes de combinaisons est d'origine indienne ?
+A > Rami *
+B > Janus
+C > Mao
+D > Vitou
+Anecdote: Le jeu du rami est directement inspiré d'un jeu dénommé Conquian apparu à la frontière du Mexique et des États-Unis.
+
+[14 - Confirmé]
+Question: Quel jeu de cartes s'apparente à une patience jouée en concurrence ?
+A > Crapette *
+B > Canasta
+C > Baccara
+D > Crib
+Anecdote: Se jouant avec deux jeux, les deux paquets de cartes auront un dos différent afin de faciliter leur reconstitution après la partie.
+
+[15 - Confirmé]
+Question: Quel jeu de cartes utilise un tableau composé de cinq cases ?
+A > Nain jaune *
+B > Poker
+C > Canasta
+D > Blackjack
+Anecdote: C'est un jeu de hasard raisonné car il mêle les aléas de la distribution des cartes et la stratégie de la construction des suites.
+
+[16 - Confirmé]
+Question: Que jeu de cartes édité par Mattel est basé sur les règles du 8 américain ?
+A > « Uno » *
+B > « Ultima »
+C > « Uncharted »
+D > « Urbex »
+Anecdote: Pour gagner une manche, il faut être le premier joueur à n'avoir plus de cartes en mains sur les 108 cartes qui composent le jeu.
+
+[17 - Confirmé]
+Question: Que jeu de cartes parodique met en scène des sociétés secrètes ?
+A > Illuminati *
+B > Dixit
+C > In extremis
+D > Citadelles
+Anecdote: On peut y jouer de 2 à 7 personnes pour des parties qui durent de une à cinq heures en fonction du nombre de joueurs présents.
+
+[18 - Confirmé]
+Question: Quel jeu de cartes se joue avec un banquier et des joueurs appelés pontes ?
+A > Baccara *
+B > Crib
+C > Mao
+D > Crapette
+Anecdote: Ce jeu est devenu renommé par le film « James Bond 007 contre Dr No », où le héros joue à ce jeu contre Sylvia Trench.
+
+[19 - Confirmé]
+Question: Quel jeu de cartes de mémoire est basé sur le thème de Rome ?
+A > Janus *
+B > Citadelles
+C > Hanabi
+D > In extremis
+Anecdote: Le jeu inventé par Lothar Hannappel et édité en 1996 se pratique avec des cartes spéciales qui ont deux faces différentes.
+
+[20 - Confirmé]
+Question: Quel jeu fut en 2010 le premier jeu de l'année en Allemagne d'un auteur français ?
+A > Dixit *
+B > Crib
+C > Mao
+D > Uno
+Anecdote: Créé en 2008 par Jean-Louis Roubira, « Dixit » proposa en octobre 2017 sa huitième extension, toujours avec des cartes sans texte.
+
+[21 - Expert]
+Question: Quel jeu de bluff médiéval a été créé en 2000 par Bruno Faidutti ?
+A > Citadelles *
+B > Mao
+C > Vitou
+D > Hanabi
+Anecdote: Le vainqueur sera le plus souvent celui qui aura su déduire ou sentir les personnages qu'allaient choisir ses adversaires.
+
+[22 - Expert]
+Question: De quel jeu de cartes Stu Ungar est-il le plus grand joueur de l'histoire ?
+A > Gin rami *
+B > Baccara
+C > Canasta
+D > Poker
+Anecdote: Une fois sa renommée faite, il ne trouvait d'ailleurs plus d'adversaire contre qui jouer tellement sa victoire était assurée.
+
+[23 - Expert]
+Question: Dans quel jeu l'objectif est-il d'être le premier à atteindre 121 points ?
+A > Crib *
+B > Jungle Speed
+C > Bang !
+D > Nain jaune
+Anecdote: Le Crib est un jeu de cartes inventé en 1630 par Sir John Suckling (1609-1642), un chevalier anglais et poète à ses heures.
+
+[24 - Expert]
+Question: Dans quel jeu inspiré du blackjack utilise-t-on seulement 44 cartes sur 52 ?
+A > Sept et Demi *
+B > Crapette
+C > Baccara
+D > Canasta
+Anecdote: Il existe plusieurs variantes de ce jeu notamment le Siete y media espagnol se jouant aux cartes ainsi qu'une version dés.
+
+[25 - Expert]
+Question: Dans quel jeu de cartes les règles s'inventent-elles au fur et à mesure ?
+A > Mao *
+B > Vitou
+C > Hanabi
+D > Bang !
+Anecdote: Lorsque l'on joue avec une personne qui n'a jamais joué au Mao, celle-ci n'est censée savoir qu'une seule chose sur le jeu : rien.
+
+[26 - Expert]
+Question: Quel jeu Niçois repose à la fois sur les enchères et sur le jeu de carte ?
+A > Vitou *
+B > Illuminati
+C > 7 familles
+D > Pouilleux
+Anecdote: Tout l'intérêt du jeu est dans le bluff (les enchères) mais aussi dans le jeu de la carte, le premier pli étant déterminant.
+
+[27 - Expert]
+Question: Dans quel jeu de cartes faut-il attraper un bouchon posé au centre de la table ?
+A > Jungle Speed *
+B > Hanabi
+C > Janus
+D > Illuminati
+Anecdote: Il existe une extension pour le Jungle Speed qui ajoute 80 cartes et symboles supplémentaires, augmentant le niveau de difficulté.
+
+[28 - Expert]
+Question: Dans quel jeu de cartes un mot doit-il commencer par une face verte ?
+A > In extremis *
+B > Dixit
+C > 8 américain
+D > Rami
+Anecdote: Le premier joueur à trouver un mot valable (tout sauf les verbes conjugués) remporte toutes les cartes posées sur la table.
+
+[29 - Expert]
+Question: Dans quel jeu original voit-on toutes les cartes sauf les siennes ?
+A > Hanabi *
+B > Mao
+C > Vitou
+D > Bang !
+Anecdote: Le jeu de base complet comporte 50 cartes : trois cartes 1, deux cartes 2, deux cartes 3, deux cartes 4 et une carte 5.
+
+[30 - Expert]
+Question: Quel jeu de cartes sur le thème du western est proposé par Emiliano Sciarra ?
+A > Bang ! *
+B > Crib
+C > Dixit
+D > Janus
+Anecdote: Le jeu a été complété par quatre extensions : « Dodge City » (2004), « High Noon » et « A Fistfull of cards » (2005), puis « Wild West Show » (2010).
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: What card game first appeared as 21 ?
+A > black jack *
+B > 8 American
+C > Battle
+D > Queen of Spades
+Anecdote: In Canada, 50% of players who regularly connect to a virtual casino site do so to play blackjack.
+
+[2 - Débutant]
+Question: For which card game did Patrick Bruel win many competitions ?
+A > Poker *
+B > Canasta
+C > Crapette
+D > Yellow Dwarf
+Anecdote: The goal is to win the chips of his opponents by constituting, with the dealer, the best combination of five cards.
+
+[3 - Débutant]
+Question: What single player card game is also called the Gold Rush ?
+A > solitary *
+B > Battle
+C > Rummy
+D > one
+Anecdote: If the distribution of the cards seems random under Windows, it is actually calculated according to the time of the clock.
+
+[4 - Débutant]
+Question: What game is akin to the card game known as Crazy Eights ?
+A > 8 American *
+B > 7 families
+C > 1000 terminals
+D > Seven and a Half
+Anecdote: This game was popularized by the game Uno which uses its principles in a commercial version, simpler and more attractive.
+
+[5 - Débutant]
+Question: In which card game should you not take the jack of spades ?
+A > lousy *
+B > Kilos of shit
+C > Baccarat
+D > janus
+Anecdote: Lousy being a game of chance, it does not have any particular technique to increase its chances of winning.
+
+[6 - Débutant]
+Question: What very old card game of chance can be played from 5 years old ?
+A > Battle *
+B > black jack
+C > Gin rummy
+D > crib
+Anecdote: By numerical simulation, we can estimate a 90% chance of victory for an initial hand in the battle containing the four aces.
+
+[7 - Débutant]
+Question: In which card game do you sometimes have the opportunity to flush ?
+A > Kilos of shit *
+B > 1000 terminals
+C > Canasta
+D > Citadels
+Anecdote: When a player rolls a 7, he has the opportunity to get rid of all his pounds of shit which he puts back under the pile of shit.
+
+[8 - Débutant]
+Question: Which game derived from the bearded man is one of the basic card games of Windows ?
+A > Queen of Spades *
+B > Canasta
+C > mao
+D > Bang !
+Anecdote: The game ends when one player scores a total of 100 points or more, with the winner being the one with the fewest points.
+
+[9 - Débutant]
+Question: What card game combines grandfather, grandmother, father, mother, son and daughter ?
+A > 7 families *
+B > 1000 terminals
+C > Battle
+D > solitary
+Anecdote: Using memory and observation, the winner is the player who places the most complete families in front of him.
+
+[10 - Débutant]
+Question: What game uses special car racing themed cards ?
+A > 1000 terminals *
+B > Crapette
+C > Baccarat
+D > Jungle Speed
+Anecdote: It was invented in 1954 by Edmond Dujardin, a publisher of equipment for driving schools, illustrated by Joseph Le Callennec.
+
+[11 - Confirmé]
+Question: In which card game do you have to total at least 5,000 points ?
+A > Canasta *
+B > Rummy
+C > Crapette
+D > Yellow Dwarf
+Anecdote: When a canasta becomes complete, a pile is formed by putting a color on top indicating the color of the canasta.
+
+[12 - Confirmé]
+Question: Which Asian communities game is also called « Thirteen » ?
+A > Chinese Poker *
+B > crib
+C > Says
+D > habi
+Anecdote: It is for the player to lay out his cards in three parts, each part having to be less strong than the preceding one.
+
+[13 - Confirmé]
+Question: Which combination card game is of Indian origin ?
+A > Rummy *
+B > janus
+C > mao
+D > Vitu
+Anecdote: The rummy game is directly inspired by a game called Conquian that appeared on the border between Mexico and the United States.
+
+[14 - Confirmé]
+Question: What card game is akin to patience played competitively ?
+A > Crapette *
+B > Canasta
+C > Baccarat
+D > crib
+Anecdote: Being played with two games, the two packs of cards will have a different back to facilitate their reconstitution after the game.
+
+[15 - Confirmé]
+Question: Which card game uses a tableau consisting of five squares ?
+A > Yellow Dwarf *
+B > Poker
+C > Canasta
+D > black jack
+Anecdote: It is a reasoned game of chance because it mixes the vagaries of the distribution of the cards and the strategy of the construction of the continuations.
+
+[16 - Confirmé]
+Question: What card game published by Mattel is based on the American 8 rules ?
+A > one *
+B > crib
+C > Seven and a Half
+D > In extremis
+Anecdote: To win a round, you must be the first player to have no more cards in hand out of the 108 cards that make up the game.
+
+[17 - Confirmé]
+Question: What parody card game features secret societies ?
+A > Illuminati *
+B > Says
+C > In extremis
+D > Citadels
+Anecdote: It can be played by 2 to 7 people for games that last from one to five hours depending on the number of players present.
+
+[18 - Confirmé]
+Question: What card game is played with a banker and players called pontes ?
+A > Baccarat *
+B > crib
+C > mao
+D > Crapette
+Anecdote: This game became famous by the movie « James Bond 007 vs. Dr No », where the hero plays this game against Sylvia Trench.
+
+[19 - Confirmé]
+Question: Which flashcard game is Rome-themed ?
+A > janus *
+B > Citadels
+C > habi
+D > In extremis
+Anecdote: The game invented by Lothar Hannappel and published in 1996 is played with special cards that have two different sides.
+
+[20 - Confirmé]
+Question: Which game was in 2010 the first game of the year in Germany by a French author ?
+A > Says *
+B > crib
+C > mao
+D > one
+Anecdote: Created in 2008 by Jean-Louis Roubira, « Dixit » offered its eighth expansion in October 2017, still with cards without text.
+
+[21 - Expert]
+Question: What medieval bluff game was created in 2000 by Bruno Faidutti ?
+A > Citadels *
+B > mao
+C > Vitu
+D > habi
+Anecdote: The winner will most often be the one who knows how to deduce or sense the characters that his adversaries were going to choose.
+
+[22 - Expert]
+Question: Which card game is Stu Ungar the greatest player in history ?
+A > Gin rummy *
+B > Baccarat
+C > Canasta
+D > Poker
+Anecdote: Once his fame was made, he no longer found an opponent against whom to play, his victory was so assured.
+
+[23 - Expert]
+Question: In which game is the goal to be the first to reach 121 points ?
+A > crib *
+B > Jungle Speed
+C > Bang !
+D > Yellow dwarf
+Anecdote: Crib is a card game invented in 1630 by Sir John Suckling (1609-1642), an English knight and occasional poet.
+
+[24 - Expert]
+Question: In which blackjack-inspired game do you only use 44 out of 52 cards ?
+A > Seven and a Half *
+B > Crapette
+C > Baccarat
+D > Canasta
+Anecdote: There are several variants of this game including the Spanish Siete y media played with cards as well as a dice version.
+
+[25 - Expert]
+Question: In which card game are the rules invented over time ?
+A > mao *
+B > Vitu
+C > habi
+D > Bang !
+Anecdote: When playing with someone who has never played Mao, they are only supposed to know one thing about the game : nothing.
+
+[26 - Expert]
+Question: Which Niçois game is based on both bidding and card games ?
+A > Vitu *
+B > Illuminati
+C > 7 families
+D > lousy
+Anecdote: All the interest of the game is in the bluff (bidding) but also in the game of the card, the first fold being decisive.
+
+[27 - Expert]
+Question: In which card game do you have to catch a cork placed in the center of the table ?
+A > Jungle Speed *
+B > habi
+C > janus
+D > Illuminati
+Anecdote: There is an extension for the Jungle Speed which adds 80 additional cards and symbols, increasing the level of difficulty.
+
+[28 - Expert]
+Question: In which card game must a word start with a green side ?
+A > In extremis *
+B > Says
+C > 8 American
+D > Rummy
+Anecdote: The first player to find a valid word (everything except conjugated verbs) wins all the cards on the table.
+
+[29 - Expert]
+Question: In which original game do we see all the cards except his own ?
+A > habi *
+B > mao
+C > Vitu
+D > Bang !
+Anecdote: The complete base game has 50 cards : three 1-cards, two 2-cards, two 3-cards, two 4-cards and one 5-card.
+
+[30 - Expert]
+Question: Which western-themed card game is offered by Emiliano Sciarra ?
+A > Bang ! *
+B > crib
+C > Says
+D > janus
+Anecdote: The game was completed by four extensions : « Dodge City » (2004), « High Noon » and « A Fistfull of cards » (2005), then « Wild West Show » (2010).
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: Welches Kartenspiel erschien zuerst als 21 ?
+A > schwarze Buchse *
+B > 8 amerikanisch
+C > Kampf
+D > Pik-Dame
+Anecdote: In Kanada verbinden sich 50 % der Spieler regelmäßig mit einer virtuellen Casinoseite, um Blackjack zu spielen.
+
+[2 - Débutant]
+Question: Für welches Kartenspiel hat Patrick Bruel viele Wettbewerbe gewonnen ?
+A > Schürhaken *
+B > Kanasta
+C > Krabbe
+D > Gelber Zwerg
+Anecdote: Das Ziel ist es, die Chips seiner Gegner zu gewinnen, indem er mit dem Dealer die beste Kombination aus fünf Karten bildet.
+
+[3 - Débutant]
+Question: Welches Einzelspieler-Kartenspiel wird auch Gold Rush genannt ?
+A > einsam *
+B > Kampf
+C > Rommé
+D > eins
+Anecdote: Wenn die Verteilung der Karten unter Windows zufällig erscheint, wird sie tatsächlich nach der Zeit der Uhr berechnet.
+
+[4 - Débutant]
+Question: Welches Spiel ähnelt dem Kartenspiel Crazy Eights ?
+A > 8 amerikanisch *
+B > 7 Familien
+C > 1000 Endgeräte
+D > Siebeneinhalb
+Anecdote: Dieses Spiel wurde durch das Spiel Uno populär, das seine Prinzipien in einer kommerziellen Version verwendet, einfacher und attraktiver.
+
+[5 - Débutant]
+Question: Bei welchem Kartenspiel sollte man den Pikbuben nicht nehmen ?
+A > mies *
+B > Kilo Scheiße
+C > Baccarat
+D > Janus
+Anecdote: Da es sich um ein Glücksspiel handelt, verfügt es nicht über eine bestimmte Technik, um seine Gewinnchancen zu erhöhen.
+
+[6 - Débutant]
+Question: Welches sehr alte Glückskartenspiel kann ab 5 Jahren gespielt werden ?
+A > Kampf *
+B > schwarze Buchse
+C > Gin Rommé
+D > Krippe
+Anecdote: Durch numerische Simulation können wir eine Siegchance von 90 % für eine erste Hand im Kampf mit den vier Assen schätzen.
+
+[7 - Débutant]
+Question: Bei welchem Kartenspiel hast du manchmal die Möglichkeit zu spülen ?
+A > Kilo Scheiße *
+B > 1000 Endgeräte
+C > Kanasta
+D > Zitadellen
+Anecdote: Wenn ein Spieler eine 7 würfelt, hat er die Möglichkeit, all seine Pfunde Scheiße loszuwerden, die er wieder unter den Scheißhaufen legt.
+
+[8 - Débutant]
+Question: Welches vom bärtigen Mann abgeleitete Spiel ist eines der grundlegenden Kartenspiele von Windows ?
+A > Pik-Dame *
+B > Kanasta
+C > Mao
+D > Knall !
+Anecdote: Das Spiel endet, wenn ein Spieler insgesamt 100 Punkte oder mehr erzielt, wobei der Gewinner derjenige mit den wenigsten Punkten ist.
+
+[9 - Débutant]
+Question: Welches Kartenspiel vereint Großvater, Großmutter, Vater, Mutter, Sohn und Tochter ?
+A > 7 Familien *
+B > 1000 Endgeräte
+C > Schlacht
+D > einsam
+Anecdote: Mit Gedächtnis und Beobachtung gewinnt der Spieler, der die vollständigsten Familien vor sich ablegt.
+
+[10 - Débutant]
+Question: Welches Spiel verwendet spezielle Autorennen-Themenkarten ?
+A > 1000 Endgeräte *
+B > Krabbe
+C > Baccarat
+D > Dschungelgeschwindigkeit
+Anecdote: Es wurde 1954 von Edmond Dujardin erfunden, einem Herausgeber von Ausrüstung für Fahrschulen, illustriert von Joseph Le Callennec.
+
+[11 - Confirmé]
+Question: Bei welchem Kartenspiel muss man mindestens 5.000 Punkte erreichen ?
+A > Kanasta *
+B > Rommé
+C > Krabbe
+D > Gelber Zwerg
+Anecdote: Wenn ein Canasta vollständig ist, wird ein Stapel gebildet, indem eine Farbe darauf gelegt wird, die die Farbe des Canasta angibt.
+
+[12 - Confirmé]
+Question: Welches asiatische Community-Spiel heißt auch « Thirteen » ?
+A > Chinesisches Poker *
+B > Krippe
+C > Sagt
+D > Habi
+Anecdote: Es ist Sache des Spielers, seine Karten in drei Teile auszulegen, wobei jeder Teil weniger stark sein muss als der vorhergehende.
+
+[13 - Confirmé]
+Question: Welches Kombinationskartenspiel ist indischen Ursprungs ?
+A > Rommé *
+B > Janus
+C > Mao
+D > Vitu
+Anecdote: Das Rommé-Spiel ist direkt von einem Spiel namens Conquian inspiriert, das an der Grenze zwischen Mexiko und den Vereinigten Staaten erschien.
+
+[14 - Confirmé]
+Question: Welches Kartenspiel ähnelt Geduld, das im Wettbewerb gespielt wird ?
+A > Krabbe *
+B > Kanasta
+C > Baccarat
+D > Krippe
+Anecdote: Da sie mit zwei Spielen gespielt werden, haben die beiden Kartenpakete eine unterschiedliche Rückseite, um ihre Wiederherstellung nach dem Spiel zu erleichtern.
+
+[15 - Confirmé]
+Question: Welches Kartenspiel verwendet ein Tableau, das aus fünf Feldern besteht ?
+A > Gelber Zwerg *
+B > Schürhaken
+C > Kanasta
+D > schwarze Buchse
+Anecdote: Es ist ein durchdachtes Glücksspiel, weil es die Launen der Verteilung der Karten und die Strategie der Konstruktion der Fortsetzungen vermischt.
+
+[16 - Confirmé]
+Question: Welches von Mattel veröffentlichte Kartenspiel basiert auf den American 8-Regeln ?
+A > eins *
+B > Krippe
+C > Siebeneinhalb
+D > Im Extremfall
+Anecdote: Um eine Runde zu gewinnen, müssen Sie der erste Spieler sein, der von den 108 Karten, aus denen das Spiel besteht, keine Karten mehr auf der Hand hat.
+
+[17 - Confirmé]
+Question: In welchem Parodie-Kartenspiel gibt es Geheimbünde ?
+A > Illuminaten *
+B > Sagt
+C > Im Extremfall
+D > Zitadellen
+Anecdote: Es kann von 2 bis 7 Personen für Spiele gespielt werden, die je nach Anzahl der anwesenden Spieler eine bis fünf Stunden dauern.
+
+[18 - Confirmé]
+Question: Welches Kartenspiel wird mit einem Bankier und Spielern namens Pontes gespielt ?
+A > Baccarat *
+B > Krippe
+C > Mao
+D > Krabbe
+Anecdote: Dieses Spiel wurde durch den Film « James Bond 007 gegen Dr. No » berühmt, in dem der Held dieses Spiel gegen Sylvia Trench spielt.
+
+[19 - Confirmé]
+Question: Welches Karteikartenspiel hat ein Rom-Thema ?
+A > Janus *
+B > Zitadellen
+C > Habi
+D > Im Extremfall
+Anecdote: Das von Lothar Hannappel erfundene und 1996 veröffentlichte Spiel wird mit Spezialkarten gespielt, die zwei unterschiedliche Seiten haben.
+
+[20 - Confirmé]
+Question: Welches Spiel war 2010 das erste Spiel des Jahres in Deutschland von einem französischen Autor ?
+A > Sagt *
+B > Krippe
+C > Mao
+D > eins
+Anecdote: « Dixit » wurde 2008 von Jean-Louis Roubira entwickelt und bot im Oktober 2017 seine achte Erweiterung an, immer noch mit Karten ohne Text.
+
+[21 - Expert]
+Question: Welches mittelalterliche Bluffspiel wurde im Jahr 2000 von Bruno Faidutti erfunden ?
+A > Zitadellen *
+B > Mao
+C > Vitu
+D > Habi
+Anecdote: Der Gewinner wird meistens derjenige sein, der weiß, wie man die Charaktere herleitet oder erahnt, die seine Gegner wählen würden.
+
+[22 - Expert]
+Question: Bei welchem Kartenspiel ist Stu Ungar der größte Spieler der Geschichte ?
+A > Gin Rommé *
+B > Baccarat
+C > Kanasta
+D > Schürhaken
+Anecdote: Sobald sein Ruhm gemacht war, fand er keinen Gegner mehr, gegen den er spielen konnte, sein Sieg war so sicher.
+
+[23 - Expert]
+Question: In welchem Spiel ist das Ziel, als Erster 121 Punkte zu erreichen ?
+A > Krippe *
+B > Dschungelgeschwindigkeit
+C > Knall !
+D > Gelber Zwerg
+Anecdote: Crib ist ein Kartenspiel, das 1630 von Sir John Suckling (1609-1642), einem englischen Ritter und Gelegenheitsdichter, erfunden wurde.
+
+[24 - Expert]
+Question: In welchem vom Blackjack inspirierten Spiel verwenden Sie nur 44 von 52 Karten ?
+A > Siebeneinhalb *
+B > Krabbe
+C > Baccarat
+D > Kanasta
+Anecdote: Es gibt mehrere Varianten dieses Spiels, darunter das spanische Siete y media, das mit Karten gespielt wird, sowie eine Würfelversion.
+
+[25 - Expert]
+Question: Bei welchem Kartenspiel werden die Regeln im Laufe der Zeit erfunden ?
+A > Mao *
+B > Vitu
+C > Habi
+D > Knall !
+Anecdote: Wenn man mit jemandem spielt, der noch nie Mao gespielt hat, soll er nur eines über das Spiel wissen : nichts.
+
+[26 - Expert]
+Question: Welches Niçois-Spiel basiert sowohl auf Gebots- als auch auf Kartenspielen ?
+A > Vitu *
+B > Illuminaten
+C > 7 Familien
+D > mies
+Anecdote: Das ganze Interesse des Spiels liegt im Bluff (Bieten), aber auch im Spiel der Karte, wobei das erste Fold entscheidend ist.
+
+[27 - Expert]
+Question: Bei welchem Kartenspiel muss man einen Korken fangen, der in der Mitte des Tisches liegt ?
+A > Dschungelgeschwindigkeit *
+B > Habi
+C > Janus
+D > Illuminaten
+Anecdote: Für Jungle Speed gibt es eine Erweiterung, die 80 zusätzliche Karten und Symbole hinzufügt und so den Schwierigkeitsgrad erhöht.
+
+[28 - Expert]
+Question: Bei welchem Kartenspiel muss ein Wort mit einer grünen Seite beginnen ?
+A > Im Extremfall *
+B > Sagt
+C > 8 amerikanisch
+D > Rommé
+Anecdote: Der erste Spieler, der ein gültiges Wort findet (alles außer konjugierten Verben), gewinnt alle Karten auf dem Tisch.
+
+[29 - Expert]
+Question: In welchem Originalspiel sehen wir alle Karten außer seiner eigenen ?
+A > Habi *
+B > Mao
+C > Vitu
+D > Knall !
+Anecdote: Das komplette Basisspiel hat 50 Karten : drei 1er-Karten, zwei 2er-Karten, zwei 3er-Karten, zwei 4er-Karten und eine 5er-Karte.
+
+[30 - Expert]
+Question: Welches Western-Kartenspiel bietet Emiliano Sciarra an ?
+A > Knall ! *
+B > Krippe
+C > Sagt
+D > Janus
+Anecdote: Das Spiel wurde mit vier Erweiterungen vervollständigt : « Dodge City » (2004), « High Noon » und « A Fistfull of Cards » (2005), dann « Wild-West-Show » (2010).
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿Qué juego de cartas apareció por primera vez como 21 ?
+A > gato negro *
+B > 8 americano
+C > Batalla
+D > Reina de Picas
+Anecdote: En Canadá, el 50 % de los jugadores que se conectan regularmente a un sitio de casino virtual lo hacen para jugar al blackjack.
+
+[2 - Débutant]
+Question: ¿Para qué juego de cartas Patrick Bruel ganó muchas competencias ?
+A > póquer *
+B > Canasta
+C > Crapette
+D > Enana amarilla
+Anecdote: El objetivo es ganar las fichas de sus oponentes constituyendo, con el crupier, la mejor combinación de cinco cartas.
+
+[3 - Débutant]
+Question: ¿Qué juego de cartas para un solo jugador también se llama Gold Rush ?
+A > solitario *
+B > Batalla
+C > Rummy
+D > uno
+Anecdote: Si la distribución de las tarjetas parece aleatoria en Windows, en realidad se calcula según la hora del reloj.
+
+[4 - Débutant]
+Question: ¿Qué juego es similar al juego de cartas conocido como Crazy Eights ?
+A > 8 americano *
+B > 7 familias
+C > 1000 terminales
+D > Siete y medio
+Anecdote: Este juego fue popularizado por el juego Uno que utiliza sus principios en una versión comercial, más simple y atractiva.
+
+[5 - Débutant]
+Question: ¿En qué juego de cartas no deberías tomar la jota de picas ?
+A > pésimo *
+B > Kilos de mierda
+C > Bacará
+D > janus
+Anecdote: Pésimo al ser un juego de azar, no tiene ninguna técnica en particular para aumentar sus posibilidades de ganar.
+
+[6 - Débutant]
+Question: ¿A qué viejísimo juego de cartas de azar se puede jugar a partir de los 5 años ?
+A > Batalla *
+B > gato negro
+C > Rummy de ginebra
+D > cuna
+Anecdote: Por simulación numérica, podemos estimar un 90% de posibilidades de victoria para una mano inicial en la batalla que contiene los cuatro ases.
+
+[7 - Débutant]
+Question: ¿En qué juego de cartas a veces tienes la oportunidad de tirar de color ?
+A > Kilos de mierda *
+B > 1000 terminales
+C > Canasta
+D > ciudadelas
+Anecdote: Cuando un jugador saca un 7, tiene la oportunidad de deshacerse de todos sus kilos de mierda que vuelve a poner debajo del montón de mierda.
+
+[8 - Débutant]
+Question: ¿Qué juego derivado del hombre barbudo es uno de los juegos de cartas básicos de Windows ?
+A > Reina de Picas *
+B > Canasta
+C > mao
+D > ¡Estallido !
+Anecdote: El juego termina cuando un jugador anota un total de 100 puntos o más, siendo el ganador el que tiene la menor cantidad de puntos.
+
+[9 - Débutant]
+Question: ¿Qué juego de cartas combina abuelo, abuela, padre, madre, hijo e hija ?
+A > 7 familias *
+B > 1000 terminales
+C > Batalla
+D > solitario
+Anecdote: Usando la memoria y la observación, el ganador es el jugador que coloca las familias más completas frente a él.
+
+[10 - Débutant]
+Question: ¿Qué juego usa cartas temáticas especiales de carreras de autos ?
+A > 1000 terminales *
+B > Crapette
+C > Bacará
+D > Velocidad de la jungla
+Anecdote: Fue inventado en 1954 por Edmond Dujardin, un editor de equipos para autoescuelas, ilustrado por Joseph Le Callennec.
+
+[11 - Confirmé]
+Question: ¿En qué juego de cartas tienes que sumar al menos 5.000 puntos ?
+A > Canasta *
+B > Rummy
+C > Crapette
+D > Enana amarilla
+Anecdote: Cuando se completa una canasta, se forma una pila poniendo un color encima que indica el color de la canasta.
+
+[12 - Confirmé]
+Question: ¿Qué juego de comunidades asiáticas también se llama « Trece » ?
+A > Póquer chino *
+B > cuna
+C > dice
+D > hab
+Anecdote: Corresponde al jugador disponer sus cartas en tres partes, cada parte debe ser menos fuerte que la anterior.
+
+[13 - Confirmé]
+Question: ¿Qué juego de cartas combinado es de origen indio ?
+A > Rummy *
+B > janus
+C > mao
+D > Vitu
+Anecdote: El juego de rummy está directamente inspirado en un juego llamado Conquian que apareció en la frontera entre México y Estados Unidos.
+
+[14 - Confirmé]
+Question: ¿Qué juego de cartas es similar a la paciencia jugado competitivamente ?
+A > Crapette *
+B > Canasta
+C > Bacará
+D > cuna
+Anecdote: Al jugarse con dos juegos, los dos mazos de cartas tendrán un dorso diferente para facilitar su reconstitución después del juego.
+
+[15 - Confirmé]
+Question: ¿Qué juego de cartas utiliza un cuadro que consta de cinco cuadrados ?
+A > Enana amarilla *
+B > póquer
+C > Canasta
+D > gato negro
+Anecdote: Es un juego de azar razonado porque mezcla los caprichos de la distribución de las cartas y la estrategia de construcción de las continuaciones.
+
+[16 - Confirmé]
+Question: ¿Qué juego de cartas publicado por Mattel se basa en las reglas del 8 americano ?
+A > uno *
+B > cuna
+C > Siete y medio
+D > in extremis
+Anecdote: Para ganar una ronda, debes ser el primer jugador en no tener más cartas en la mano de las 108 cartas que componen el juego.
+
+[17 - Confirmé]
+Question: ¿Qué juego de cartas de parodia presenta sociedades secretas ?
+A > Iluminati *
+B > dice
+C > in extremis
+D > ciudadelas
+Anecdote: Puede ser jugado por 2 a 7 personas para juegos que duran de una a cinco horas dependiendo de la cantidad de jugadores presentes.
+
+[18 - Confirmé]
+Question: ¿Qué juego de cartas se juega con un banquero y jugadores llamados pontes ?
+A > Bacará *
+B > cuna
+C > mao
+D > Crapette
+Anecdote: Este juego se hizo famoso por la película « James Bond 007 vs. Dr. No », donde el héroe juega este juego contra Sylvia Trench.
+
+[19 - Confirmé]
+Question: ¿Qué juego de tarjetas flash tiene el tema de Roma ?
+A > janus *
+B > ciudadelas
+C > hab
+D > in extremis
+Anecdote: El juego inventado por Lothar Hannappel y publicado en 1996 se juega con cartas especiales que tienen dos lados diferentes.
+
+[20 - Confirmé]
+Question: ¿Qué juego fue en 2010 el primer juego del año en Alemania de un autor francés ?
+A > dice *
+B > cuna
+C > mao
+D > uno
+Anecdote: Creado en 2008 por Jean-Louis Roubira, « Dixit » ofreció su octava expansión en octubre de 2017, todavía con tarjetas sin texto.
+
+[21 - Expert]
+Question: ¿Qué juego de farol medieval fue creado en 2000 por Bruno Faidutti ?
+A > ciudadelas *
+B > mao
+C > Vitu
+D > hab
+Anecdote: El ganador será más a menudo el que sepa deducir o intuir los personajes que sus adversarios iban a elegir.
+
+[22 - Expert]
+Question: ¿En qué juego de cartas Stu Ungar es el mejor jugador de la historia ?
+A > Rummy de ginebra *
+B > Bacará
+C > Canasta
+D > póquer
+Anecdote: Una vez hecha su fama, ya no encontraba un oponente contra el cual jugar, su victoria estaba tan asegurada.
+
+[23 - Expert]
+Question: ¿En qué juego el objetivo es ser el primero en llegar a 121 puntos ?
+A > Crib *
+B > Jungle Speed
+C > ¡Estallido !
+D > Enana amarilla
+Anecdote: Crib es un juego de cartas inventado en 1630 por Sir John Suckling (1609-1642), un caballero inglés y poeta ocasional.
+
+[24 - Expert]
+Question: ¿En qué juego inspirado en el blackjack solo usas 44 de 52 cartas ?
+A > Siete y Medio *
+B > Crapette
+C > Bacará
+D > Canasta
+Anecdote: Hay varias variantes de este juego, incluido el español Siete y los medios se juegan con cartas, así como una versión de dados.
+
+[25 - Expert]
+Question: ¿En qué juego de cartas se inventan las reglas con el tiempo ?
+A > mao *
+B > Vitu
+C > hab
+D > ¡Estallido !
+Anecdote: Cuando juegas con alguien que nunca ha jugado Mao, se supone que solo debe saber una cosa sobre el juego: nada.
+
+[26 - Expert]
+Question: ¿Qué juego de Niçois se basa tanto en las apuestas como en los juegos de cartas ?
+A > Vitu *
+B > Iluminati
+C > 7 familias
+D > pésimo
+Anecdote: Todo el interés del juego está en el bluff (subasta) pero también en el juego de la carta, siendo decisivo el primer fold.
+
+[27 - Expert]
+Question: ¿En qué juego de cartas tienes que atrapar un corcho colocado en el centro de la mesa ?
+A > Velocidad de la jungla *
+B > hab
+C > janus
+D > Iluminati
+Anecdote: Hay una extensión para Jungle Speed que agrega 80 cartas y símbolos adicionales, aumentando el nivel de dificultad.
+
+[28 - Expert]
+Question: ¿En qué juego de cartas una palabra debe comenzar con un lado verde ?
+A > in extremis *
+B > dice
+C > 8 americano
+D > Rummy
+Anecdote: El primer jugador que encuentre una palabra válida (todas excepto los verbos conjugados) gana todas las cartas de la mesa.
+
+[29 - Expert]
+Question: ¿En qué juego original vemos todas las cartas excepto la suya ?
+A > hab *
+B > mao
+C > Vitu
+D > ¡Estallido !
+Anecdote: El juego base completo tiene 50 cartas: tres cartas de 1, dos cartas de 2, dos cartas de 3, dos cartas de 4 y una carta de 5.
+
+[30 - Expert]
+Question: ¿Qué juego de cartas de temática occidental ofrece Emiliano Sciarra ?
+A > ¡Estallido ! *
+B > Crib
+C > Dixit
+D > Janus
+Anecdote: El juego se completó con cuatro extensiones : « Dodge City » (2004), « High Noon » y « A Fistfull of Cards » (2005), luego « Espectáculo del Salvaje Oeste » (2010).
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: Quale gioco di carte è apparso per la prima volta come 21 ?
+A > jack nero *
+B > 8 americano
+C > battaglia
+D > Regina di picche
+Anecdote: In Canada, il 50% dei giocatori che si connettono regolarmente a un sito di casinò virtuale lo fa per giocare a blackjack.
+
+[2 - Débutant]
+Question: Per quale gioco di carte Patrick Bruel ha vinto molte competizioni ?
+A > Poker *
+B > Canasta
+C > Crapette
+D > nana gialla
+Anecdote: L'obiettivo è vincere le chips dei suoi avversari costituendo, con il dealer, la migliore combinazione di cinque carte.
+
+[3 - Débutant]
+Question: Quale gioco di carte per giocatore singolo è anche chiamato Gold Rush ?
+A > solitario *
+B > battaglia
+C > Ramino
+D > uno
+Anecdote: Se la distribuzione delle carte sembra casuale in Windows, in realtà viene calcolata in base all'ora dell'orologio.
+
+[4 - Débutant]
+Question: Quale gioco è simile al gioco di carte conosciuto come Crazy Eights ?
+A > 8 americano *
+B > 7 famiglie
+C > 1000 terminali
+D > Sette e mezzo
+Anecdote: Questo gioco è stato reso popolare dal gioco Uno che ne usa i principi in una versione commerciale, più semplice e attraente.
+
+[5 - Débutant]
+Question: In quale gioco di carte non dovresti prendere il fante di picche ?
+A > schifoso *
+B > Chili di merda
+C > Baccarat
+D > janus
+Anecdote: Pessimo essendo un gioco d'azzardo, non ha nessuna tecnica particolare per aumentare le sue possibilità di vincita.
+
+[6 - Débutant]
+Question: A quale antichissimo gioco di carte d'azzardo si può giocare a partire dai 5 anni ?
+A > battaglia *
+B > jack nero
+C > Gin ramino
+D > culla
+Anecdote: Mediante la simulazione numerica, possiamo stimare una probabilità di vittoria del 90% per una mano iniziale nella battaglia contenente i quattro assi.
+
+[7 - Débutant]
+Question: In quale gioco di carte a volte hai l'opportunità di fare colore ?
+A > Chili di merda *
+B > 1000 terminali
+C > Canasta
+D > Cittadelle
+Anecdote: Quando un giocatore tira un 7, ha l'opportunità di sbarazzarsi di tutti i suoi chili di merda che rimette sotto il mucchio di merda.
+
+[8 - Débutant]
+Question: Quale gioco derivato dall'uomo barbuto è uno dei giochi di carte base di Windows ?
+A > Regina di picche *
+B > Canasta
+C > mao
+D > Scoppio !
+Anecdote: Il gioco termina quando un giocatore ottiene un totale di 100 punti o più, con il vincitore che è quello con il minor numero di punti.
+
+[9 - Débutant]
+Question: Quale gioco di carte unisce nonno, nonna, padre, madre, figlio e figlia ?
+A > 7 famiglie *
+B > 1000 terminali
+C > battaglia
+D > solitario
+Anecdote: Usando la memoria e l'osservazione, il vincitore è il giocatore che mette davanti a sé le famiglie più complete.
+
+[10 - Débutant]
+Question: Quale gioco utilizza carte speciali a tema di corse automobilistiche ?
+A > 1000 terminali *
+B > Crapette
+C > Baccarat
+D > Velocità nella giungla
+Anecdote: Fu inventato nel 1954 da Edmond Dujardin, editore di attrezzature per autoscuole, illustrato da Joseph Le Callennec.
+
+[11 - Confirmé]
+Question: In quale gioco di carte devi totalizzare almeno 5.000 punti ?
+A > Canasta *
+B > Ramino
+C > Crapette
+D > nana gialla
+Anecdote: Quando una canasta diventa completa, si forma una pila mettendo un colore sopra che indica il colore della canasta.
+
+[12 - Confirmé]
+Question: Quale gioco delle comunità asiatiche è anche chiamato « Tredici » ?
+A > Poker cinese *
+B > culla
+C > Dice
+D > habi
+Anecdote: Spetta al giocatore disporre le sue carte in tre parti, ciascuna parte deve essere meno forte della precedente.
+
+[13 - Confirmé]
+Question: Quale gioco di carte combinato è di origine indiana ?
+A > Ramino *
+B > janus
+C > mao
+D > Vitù
+Anecdote: Il gioco del ramino è direttamente ispirato da un gioco chiamato Conquian apparso al confine tra Messico e Stati Uniti.
+
+[14 - Confirmé]
+Question: Quale gioco di carte è simile alla pazienza giocato in modo competitivo ?
+A > Crapette *
+B > Canasta
+C > Baccarat
+D > culla
+Anecdote: Essendo giocati con due partite, i due mazzi di carte avranno un dorso diverso per facilitare la loro ricostituzione a fine partita.
+
+[15 - Confirmé]
+Question: Quale gioco di carte utilizza un tableau composto da cinque quadrati ?
+A > nana gialla *
+B > Poker
+C > Canasta
+D > jack nero
+Anecdote: È un gioco d'azzardo ragionato perché mescola i capricci della distribuzione delle carte e la strategia della costruzione dei seguiti.
+
+[16 - Confirmé]
+Question: Quale gioco di carte pubblicato da Mattel si basa sulle regole americane 8 ?
+A > uno *
+B > culla
+C > Sette e mezzo
+D > In extremis
+Anecdote: Per vincere un round, devi essere il primo giocatore a non avere più carte in mano delle 108 carte che compongono il gioco.
+
+[17 - Confirmé]
+Question: Quale gioco di carte parodia presenta società segrete ?
+A > Illuminati *
+B > Dice
+C > In extremis
+D > Cittadelle
+Anecdote: Può essere giocato da 2 a 7 persone per partite che durano da una a cinque ore a seconda del numero di giocatori presenti.
+
+[18 - Confirmé]
+Question: Quale gioco di carte si gioca con un banchiere e giocatori chiamati pontes ?
+A > Baccarat *
+B > culla
+C > mao
+D > Crapette
+Anecdote: Questo gioco è diventato famoso grazie al film « James Bond 007 vs. Dr No », in cui l'eroe gioca a questo gioco contro Sylvia Trench.
+
+[19 - Confirmé]
+Question: Quale gioco di flashcard è a tema Roma ?
+A > janus *
+B > Cittadelle
+C > habi
+D > In extremis
+Anecdote: Il gioco inventato da Lothar Hannappel e pubblicato nel 1996 si gioca con carte speciali che hanno due facce diverse.
+
+[20 - Confirmé]
+Question: Quale gioco è stato nel 2010 il primo gioco dell'anno in Germania di un autore francese ?
+A > Dice *
+B > culla
+C > mao
+D > uno
+Anecdote: Creato nel 2008 da Jean-Louis Roubira, « Dixit » ha offerto la sua ottava espansione nell'ottobre 2017, ancora con carte senza testo.
+
+[21 - Expert]
+Question: Quale gioco di bluff medievale è stato creato nel 2000 da Bruno Faidutti ?
+A > Cittadelle *
+B > mao
+C > Vitù
+D > habi
+Anecdote: Il vincitore sarà molto spesso colui che sa dedurre o intuire i personaggi che i suoi avversari avrebbero scelto.
+
+[22 - Expert]
+Question: Quale gioco di carte è Stu Ungar il più grande giocatore della storia ?
+A > Gin ramino *
+B > Baccarat
+C > Canasta
+D > Poker
+Anecdote: Una volta fatta la sua fama, non trovava più un avversario contro cui giocare, la sua vittoria era così assicurata.
+
+[23 - Expert]
+Question: In quale partita l'obiettivo è arrivare per primi a 121 punti ?
+A > culla *
+B > Velocità nella giungla
+C > Scoppio !
+D > Nano giallo
+Anecdote: Crib è un gioco di carte inventato nel 1630 da Sir John Suckling (1609-1642), cavaliere inglese e poeta occasionale.
+
+[24 - Expert]
+Question: In quale gioco ispirato al blackjack usi solo 44 carte su 52 ?
+A > Sette e mezzo *
+B > Crapette
+C > Baccarat
+D > Canasta
+Anecdote: Esistono diverse varianti di questo gioco, tra cui il media spagnolo Siete y giocato con le carte e una versione dei dadi.
+
+[25 - Expert]
+Question: In quale gioco di carte vengono inventate le regole nel tempo ?
+A > mao *
+B > Vitù
+C > habi
+D > Scoppio !
+Anecdote: Quando giocano con qualcuno che non ha mai giocato a Mao, dovrebbero sapere solo una cosa del gioco : niente.
+
+[26 - Expert]
+Question: Quale gioco di Niçois si basa sia sulle offerte che sui giochi di carte ?
+A > Vitù *
+B > Illuminati
+C > 7 famiglie
+D > schifoso
+Anecdote: Tutto l'interesse del gioco è nel bluff (bidding) ma anche nel gioco della carta, il primo fold è decisivo.
+
+[27 - Expert]
+Question: In quale gioco di carte devi prendere un tappo posto al centro del tavolo ?
+A > Velocità nella giungla *
+B > habi
+C > janus
+D > Illuminati
+Anecdote: C'è un'estensione per la Jungle Speed che aggiunge 80 carte e simboli aggiuntivi, aumentando il livello di difficoltà.
+
+[28 - Expert]
+Question: In quale gioco di carte una parola deve iniziare con un lato verde ?
+A > In extremis *
+B > Dice
+C > 8 americano
+D > Ramino
+Anecdote: Il primo giocatore che trova una parola valida (tutto tranne i verbi coniugati) vince tutte le carte sul tavolo.
+
+[29 - Expert]
+Question: In quale gioco originale vediamo tutte le carte tranne la sua ?
+A > habi *
+B > mao
+C > Vitù
+D > Scoppio !
+Anecdote: Il gioco base completo ha 50 carte : tre carte 1, due carte 2, due carte 3, due carte 4 e una carta 5.
+
+[30 - Expert]
+Question: Quale gioco di carte a tema western propone Emiliano Sciarra ?
+A > Scoppio ! *
+B > culla
+C > Dice
+D > janus
+Anecdote: Il gioco è stato completato con quattro espansioni : « Dodge City » (2004), « Mezzogiorno di fuoco » e « Un pugno di carte » (2005), quindi « Spettacolo del selvaggio West » (2010).
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: Welk kaartspel verscheen voor het eerst als 21 ?
+A > zwarte jack *
+B > 8 Amerikaans
+C > Strijd
+D > Schoppenvrouw
+Anecdote: In Canada doet 50% van de spelers die regelmatig verbinding maken met een virtuele casinosite dit om blackjack te spelen.
+
+[2 - Débutant]
+Question: Voor welk kaartspel won Patrick Bruel veel wedstrijden ?
+A > Poker *
+B > Canasta
+C > Tapijt
+D > Gele dwerg
+Anecdote: Het doel is om de chips van zijn tegenstanders te winnen door samen met de dealer de beste combinatie van vijf kaarten te vormen.
+
+[3 - Débutant]
+Question: Welk kaartspel voor één speler wordt ook wel de Gold Rush genoemd ?
+A > eenzaam *
+B > Strijd
+C > Rummy
+D > een
+Anecdote: Als de verdeling van de kaarten onder Windows willekeurig lijkt, wordt deze in feite berekend volgens de tijd van de klok.
+
+[4 - Débutant]
+Question: Welk spel is verwant aan het kaartspel dat bekend staat als Crazy Eights ?
+A > 8 Amerikaans *
+B > 7 gezinnen
+C > 1000 klemmen
+D > Zeven en een half
+Anecdote: Dit spel werd gepopulariseerd door het spel Uno dat zijn principes in een commerciële versie gebruikt, eenvoudiger en aantrekkelijker.
+
+[5 - Débutant]
+Question: In welk kaartspel mag je de schoppenboer niet nemen ?
+A > waardeloos *
+B > Kilo's stront
+C > Baccarat
+D > janus
+Anecdote: Omdat het een kansspel is, heeft het geen specifieke techniek om zijn winkansen te vergroten.
+
+[6 - Débutant]
+Question: Welk heel oud kaartspel kan er gespeeld worden vanaf 5 jaar ?
+A > Strijd *
+B > zwarte jack
+C > Gin rummy
+D > wieg
+Anecdote: Door numerieke simulatie kunnen we een kans van 90% op overwinning schatten voor een eerste hand in de strijd met de vier azen.
+
+[7 - Débutant]
+Question: In welk kaartspel heb je soms de mogelijkheid om te flushen ?
+A > Kilo's stront *
+B > 1000 klemmen
+C > Canasta
+D > citadellen
+Anecdote: Wanneer een speler een 7 gooit, heeft hij de mogelijkheid om al zijn kilo's stront kwijt te raken die hij terug onder de stapel stront legt.
+
+[8 - Débutant]
+Question: Welk spel afgeleid van de bebaarde man is een van de basiskaartspellen van Windows ?
+A > Schoppenvrouw *
+B > Canasta
+C > mao
+D > Knal !
+Anecdote: Het spel eindigt wanneer een speler in totaal 100 punten of meer scoort, waarbij de winnaar degene is met de minste punten.
+
+[9 - Débutant]
+Question: Welk kaartspel combineert opa, oma, vader, moeder, zoon en dochter ?
+A > 7 gezinnen *
+B > 1000 klemmen
+C > Strijd
+D > eenzaam
+Anecdote: Met behulp van geheugen en observatie is de winnaar de speler die de meest complete families voor zich neerzet.
+
+[10 - Débutant]
+Question: Welke game gebruikt speciale kaarten met autorace-thema ?
+A > 1000 klemmen *
+B > Tapijt
+C > Baccarat
+D > Jungle snelheid
+Anecdote: Het werd in 1954 uitgevonden door Edmond Dujardin, een uitgever van uitrusting voor rijscholen, geïllustreerd door Joseph Le Callennec.
+
+[11 - Confirmé]
+Question: In welk kaartspel moet je minimaal 5.000 punten hebben ?
+A > Canasta *
+B > Rummy
+C > Tapijt
+D > Gele dwerg
+Anecdote: Wanneer een canasta compleet is, wordt er een stapel gevormd door er een kleur bovenop te leggen die de kleur van de canasta aangeeft.
+
+[12 - Confirmé]
+Question: Welk spel uit de Aziatische gemeenschap wordt ook wel « Thirteen » genoemd ?
+A > Chinees poker *
+B > wieg
+C > zegt
+D > habi
+Anecdote: Het is aan de speler om zijn kaarten in drie delen neer te leggen, waarbij elk deel minder sterk moet zijn dan het voorgaande.
+
+[13 - Confirmé]
+Question: Welk combinatiekaartspel is van Indiase afkomst ?
+A > Rummy *
+B > janus
+C > mao
+D > Vitu
+Anecdote: Het rummy-spel is rechtstreeks geïnspireerd op een spel genaamd Conquian dat verscheen op de grens tussen Mexico en de Verenigde Staten.
+
+[14 - Confirmé]
+Question: Welk kaartspel is verwant aan geduld dat competitief wordt gespeeld ?
+A > Tapijt *
+B > Canasta
+C > Baccarat
+D > wieg
+Anecdote: Omdat ze met twee spellen worden gespeeld, hebben de twee pakjes kaarten een verschillende achterkant om hun reconstructie na het spel te vergemakkelijken.
+
+[15 - Confirmé]
+Question: Welk kaartspel gebruikt een tableau dat uit vijf vierkanten bestaat ?
+A > Gele dwerg *
+B > Poker
+C > Canasta
+D > zwarte jack
+Anecdote: Het is een beredeneerd kansspel omdat het de grillen van de verdeling van de kaarten en de strategie van de constructie van de voortzettingen vermengt.
+
+[16 - Confirmé]
+Question: Welk kaartspel uitgegeven door Mattel is gebaseerd op de Amerikaanse 8-regels ?
+A > een *
+B > wieg
+C > Zeven en een half
+D > In extremis
+Anecdote: Om een ronde te winnen, moet je de eerste speler zijn die geen kaarten meer in de hand heeft van de 108 kaarten waaruit het spel bestaat.
+
+[17 - Confirmé]
+Question: Welk parodiekaartspel bevat geheime genootschappen ?
+A > Illuminati *
+B > zegt
+C > In extremis
+D > citadellen
+Anecdote: Het kan gespeeld worden door 2 tot 7 personen voor spellen die één tot vijf uur duren, afhankelijk van het aantal aanwezige spelers.
+
+[18 - Confirmé]
+Question: Welk kaartspel wordt gespeeld met een bankier en spelers genaamd pontes ?
+A > Baccarat *
+B > wieg
+C > mao
+D > Tapijt
+Anecdote: Dit spel werd beroemd door de film « James Bond 007 vs. Dr No », waarin de held dit spel speelt tegen Sylvia Trench.
+
+[19 - Confirmé]
+Question: Welk flashcard-spel heeft een Rome-thema ?
+A > janus *
+B > citadellen
+C > habi
+D > In extremis
+Anecdote: Het spel uitgevonden door Lothar Hannappel en uitgegeven in 1996 wordt gespeeld met speciale kaarten die twee verschillende kanten hebben.
+
+[20 - Confirmé]
+Question: Welke game was in 2010 de eerste game van het jaar in Duitsland van een Franse auteur ?
+A > zegt *
+B > wieg
+C > mao
+D > een
+Anecdote: « Dixit », in 2008 gecreëerd door Jean-Louis Roubira, bood in oktober 2017 zijn achtste uitbreiding aan, nog steeds met kaarten zonder tekst.
+
+[21 - Expert]
+Question: Welk middeleeuws blufspel werd in 2000 gemaakt door Bruno Faidutti ?
+A > citadellen *
+B > mao
+C > Vitu
+D > habi
+Anecdote: De winnaar zal meestal degene zijn die de personages weet af te leiden of te voelen die zijn tegenstanders zouden kiezen.
+
+[22 - Expert]
+Question: Welk kaartspel is Stu Ungar de beste speler in de geschiedenis ?
+A > Gin rummy *
+B > Baccarat
+C > Canasta
+D > Poker
+Anecdote: Toen hij eenmaal bekend was, vond hij geen tegenstander meer om tegen te spelen, zo verzekerd was zijn overwinning.
+
+[23 - Expert]
+Question: In welk spel is het de bedoeling om als eerste 121 punten te behalen ?
+A > wieg *
+B > Jungle snelheid
+C > Knal !
+D > Gele dwerg
+Anecdote: Crib is een kaartspel dat in 1630 werd uitgevonden door Sir John Suckling (1609-1642), een Engelse ridder en gelegenheidsdichter.
+
+[24 - Expert]
+Question: In welk op blackjack geïnspireerd spel gebruik je maar 44 van de 52 kaarten ?
+A > Zeven en een half *
+B > Tapijt
+C > Baccarat
+D > Canasta
+Anecdote: Er zijn verschillende varianten van dit spel, waaronder de Spaanse Siete y media gespeeld met kaarten en een dobbelsteenversie.
+
+[25 - Expert]
+Question: In welk kaartspel zijn de regels in de loop van de tijd uitgevonden ?
+A > mao *
+B > Vitu
+C > habi
+D > Knal !
+Anecdote: Als je met iemand speelt die nog nooit Mao heeft gespeeld, wordt hij verondersteld maar één ding over het spel te weten : niets.
+
+[26 - Expert]
+Question: Welk Niçois-spel is gebaseerd op zowel bied- als kaartspellen ?
+A > Vitu *
+B > Illuminati
+C > 7 gezinnen
+D > waardeloos
+Anecdote: Alle interesse van het spel gaat uit naar het bluffen (bieden) maar ook naar het spel van de kaart, waarbij de eerste fold beslissend is.
+
+[27 - Expert]
+Question: In welk kaartspel moet je een kurk in het midden van de tafel vangen ?
+A > Jungle snelheid *
+B > habi
+C > janus
+D > Illuminati
+Anecdote: Er is een uitbreiding voor de Jungle Speed die 80 extra kaarten en symbolen toevoegt, waardoor de moeilijkheidsgraad toeneemt.
+
+[28 - Expert]
+Question: In welk kaartspel moet een woord beginnen met een groene kant ?
+A > In extremis *
+B > zegt
+C > 8 Amerikaans
+D > Rummy
+Anecdote: De eerste speler die een geldig woord vindt (alles behalve vervoegde werkwoorden) wint alle kaarten op tafel.
+
+[29 - Expert]
+Question: In welk origineel spel zien we alle kaarten behalve de zijne ?
+A > habi *
+B > mao
+C > Vitu
+D > Knal !
+Anecdote: Het volledige basisspel heeft 50 kaarten : drie 1-kaarten, twee 2-kaarten, twee 3-kaarten, twee 4-kaarten en één 5-kaart.
+
+[30 - Expert]
+Question: Welk kaartspel met een westers thema wordt aangeboden door Emiliano Sciarra ?
+A > Knal ! *
+B > wieg
+C > zegt
+D > janus
+Anecdote: Het spel werd aangevuld met vier uitbreidingen : « Dodge City » (2004), « High Noon » en « A Fistfull of cards » (2005), daarna « Wild West Show » (2010).
+
+* = Bonne réponse

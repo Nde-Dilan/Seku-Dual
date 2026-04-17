@@ -1,0 +1,1488 @@
+﻿**
+** OpenQuizzDB    
+** Fournisseur de contenu libre
+**
+** Quizz : Walibi Belgium
+** [ Le parc du patrimoine belge ]
+** Licence : CC BY-SA
+** Niveau de difficulté : 3 / 5
+** Rédacteur : Philippe Bresoux
+** 
+** https://www.openquizzdb.org
+**
+
+- - - - -
+ F R A N C A I S
+- - - - -
+
+[1 - Débutant]
+Question: En quelle année le parc d'attractions Walibi a-t-il été inauguré en Belgique ?
+A > 1975 *
+B > 1980
+C > 1970
+D > 1965
+Anecdote: À l'origine du Groupe Walibi, le parc et ses installations ont été l'objet à plusieurs reprises d'acquisitions par des groupes étrangers.
+
+[2 - Débutant]
+Question: Par quel homme d'affaires belge le parc d'attractions Walibi a-t-il été conçu ?
+A > Eddy Meeùs *
+B > Christian Jourquin
+C > André Bricout
+D > Rudy Provoost
+Anecdote: Eddy Meeùs est un homme d'affaires originaire d'Anvers qui a fait fortune au Zaïre dans les plantations de quinquina.
+
+[3 - Débutant]
+Question: Quel animal représente la mascotte du parc d'attractions Walibi ?
+A > Kangourou *
+B > Lion
+C > Ours
+D > Tortue
+Anecdote: Le mot Walibi étant assez proche de Wallaby, la mascotte du parc prend l'apparence d'un kangourou orange chaussant des skis.
+
+[4 - Débutant]
+Question: Quel complexe aquatique inauguré en 1987 est associé au parc Walibi ?
+A > Aqualibi *
+B > Océade
+C > Splash Works
+D > Plospaqua
+Anecdote: Dominique Fallon, adjoint au marketing et relations commerciales, proposera à Eddy Meeùs l'idée de construire un parc aquatique.
+
+[5 - Débutant]
+Question: Sous quel nouveau nom le parc Walibi a-t-il été rebaptisé en 2001 ?
+A > Six Flags Belgium *
+B > Walibi Belgium
+C > Océade
+D > Europa-Park
+Anecdote: Le groupe américain Premier Parks (devenu Six Flags Inc.) y a ainsi ajouté une quinzaine d'attractions et de nouveaux personnages.
+
+[6 - Débutant]
+Question: Quelle attraction fixe représenta le premier parcours de bûches construit en Belgique ?
+A > Rivière sauvage *
+B > Dino Splash
+C > Mississippi Boat
+D > Rio Bravo
+Anecdote: Comme ces nouvelles attractions sont désormais fixes, Meeùs a pu commencer à aménager le parc et à y planter des arbres.
+
+[7 - Débutant]
+Question: Quelle attraction longue de 220 mètres vous catapulte à 85 km/h ?
+A > Sirocco *
+B > Colorado
+C > Tornado
+D > Calypso
+Anecdote: Le train est catapulté à 85 km/h vers un looping vertical avant de se retrouver face à une portion inclinée à 70° et haute de 42 mètres.
+
+[8 - Débutant]
+Question: Quelle gare vous permet de vous rendre rapidement au parc Walibi ?
+A > Bierges *
+B > Visé
+C > Sprimont
+D > Aywaille
+Anecdote: En 1994, le point d'arrêt est réaménagé avec la construction d'un passage souterrain sous les voies permettant de rejoindre le parc.
+
+[9 - Débutant]
+Question: Quelle attraction a fait parler d'elle en 1997 suite à une avarie technique ?
+A > Sirocco *
+B > Octopus
+C > Tornado
+D > Bounty
+Anecdote: Les conclusions de l'enquête dévoileront qu'une pièce de sécurité du système de lancement a cassé, événement mécanique normal.
+
+[10 - Débutant]
+Question: Dans quel roller coaster les passagers ont-ils les pieds dans le vide ?
+A > Vampire *
+B > Screamer
+C > Cobra
+D > Calypso
+Anecdote: Les passagers ont les pieds dans le vide et subissent des accélérations de 4G pour une vitesse maximale de 80 km/h.
+
+[11 - Confirmé]
+Question: De combien d'automates était peuplée l'attraction « Le Temple du Soleil » ?
+A > 35 *
+B > 26
+C > 48
+D > 53
+Anecdote: A bord d'une barque, les passagers pouvaient découvrir différentes scènes avec les personnages et animaux des aventures de Tintin.
+
+[12 - Confirmé]
+Question: Quelles montagnes russes furent achetées en 1978 au forain Kinzler ?
+A > Jumbo Jet *
+B > Fun Explosia
+C > Inferno
+D > Insomnia
+Anecdote: En fonction à Wavre de 1978 à 1991, Jumbo Jet sont des montagnes russes Jet Star 3 du constructeur allemand Schwarzkopf.
+
+[13 - Confirmé]
+Question: Quelle princesse belge a inauguré l'attraction « Le Secret de la Licorne » ?
+A > Paola *
+B > Mathilde
+C > Fabiola
+D > Astrid
+Anecdote: Avec une capacité horaire à 1 000 personnes, l'idée de Meeùs de se décider à remplacer « Le Temple du Soleil » s'est avérée payante.
+
+[14 - Confirmé]
+Question: Quelle paratower de 35 mètres de haut fut installée en 1981 par Vekoma ?
+A > Big Yoyo *
+B > Himalaya
+C > Laserama
+D > Le Bidule
+Anecdote: L'attraction sera fermée en 1998 et remplacée par les Barriques folles, un manège de type Breakdance du constructeur Huss Rides.
+
+[15 - Confirmé]
+Question: Quelle attraction fut intégrée à la zone Ali Baba et inaugurée en 1988 ?
+A > Radja River *
+B > Wave Swinger
+C > Dragon Boats
+D > Melody Road
+Anecdote: Construite sur une superficie de 2.5 hectares, la Radja River s'impose comme l'une des attractions la plus importante en Europe.
+
+[16 - Confirmé]
+Question: À combien de visiteurs était fixé, en 1991, le seuil maximum de capacité ?
+A > 20 000 visiteurs *
+B > 10 000 visiteurs
+C > 30 000 visiteurs
+D > 40 000 visiteurs
+Anecdote: En 1991, une grande opération marketing avec la chaîne de supermarchés GB fut organisée, engendrant une marée imprévue.
+
+[17 - Confirmé]
+Question: Quelles montagnes russes proposaient deux vrilles sur un circuit long de 730 mètres ?
+A > Tornado *
+B > Asylum
+C > Quarantine
+D > Tornalloween
+Anecdote: Cette attraction de 23 mètres de hauteur devint vite l'objet de toutes les attentions et attisa la curiosité de nombreux visiteurs.
+
+[18 - Confirmé]
+Question: Quelle fut la plus haute Free Fall Tower du monde à être inaugurée en 1998 ?
+A > Dalton Terror *
+B > Sky Diver
+C > Little Swing
+D > SkunX Tour
+Anecdote: Cette Free Fall Tower du constructeur suisse Intamin a coûté à elle seule 125 millions de francs belges, soit environ 3 millions d'euros.
+
+[19 - Confirmé]
+Question: Quel circuit de montagnes russes en bois est placé en partie sur un lac ?
+A > Loup Garou *
+B > Himalaya
+C > Inferno
+D > Jumbo Jet
+Anecdote: Première en Belgique, le circuit fait 1 028 mètres de long et son sommet culmine à 32 mètres pour une vitesse de 80 km/h.
+
+[20 - Confirmé]
+Question: Combien de visiteurs se sont présentés dans le parc la première année de son exploitation ?
+A > 47 000 *
+B > 32 000
+C > 58 000
+D > 69 000
+Anecdote: Le nombre de visiteurs lors de cette première saison a permis de couvrir les frais de publicité, mais pas ceux du personnel.
+
+[21 - Expert]
+Question: Qui a donné en 1976 un concert pour l'inauguration de la deuxième saison du parc ?
+A > Claude François *
+B > Alain Chamfort
+C > Johnny Hallyday
+D > Eddy Mitchell
+Anecdote: Malgré une fréquentation en hausse en 1976 et 1977 (450 000 visiteurs), Eddy Meeùs est empêtré dans les soucis financiers.
+
+[22 - Expert]
+Question: Quelle attraction à sensations fortes fut fournie par Huss Rides en 1979 ?
+A > Enterprise *
+B > Silver Bullet
+C > G-Force
+D > Zodiac
+Anecdote: Conçu en 1972, le manège est une adaptation améliorée d'un produit proposé auparavant par Anton Schwarzkopf.
+
+[23 - Expert]
+Question: En quelle année le parc a-t-il dépassé la barre symbolique du million de visiteurs ?
+A > 1980 *
+B > 1985
+C > 1975
+D > 1990
+Anecdote: Cette année fut également marquée par une grande opération marketing avec la société Côte d'Or spécialisée dans le chocolat.
+
+[24 - Expert]
+Question: Qui a proposé à Eddy Meeús l'idée de construire un parc aquatique couvert ?
+A > Dominique Fallon *
+B > Xavier Lapère
+C > Frank Hrubetz
+D > Jean Roba
+Anecdote: Après une étude de marché et diverses visites dans des lieux similaires en Europe, le projet prend forme et est baptisé Aqualibi.
+
+[25 - Expert]
+Question: Quel train de la mine à six millions d'euros a nécessité trois ans de réflexion ?
+A > Colorado *
+B > La Via Roma
+C > Buzzsaw
+D > Spinning Vibe
+Anecdote: Construite dans un décor inspiré des montagnes rocheuses du Grand Canyon, l'attraction peut accueillir 1 000 personnes à l'heure.
+
+[26 - Expert]
+Question: Quel nouveau parcours de bûches a remplacé le Rio Grande en 1995 ?
+A > Flash Back *
+B > French Cancan
+C > Tempo Attack
+D > Tiki Trail
+Anecdote: L'attraction est thématisée avec l'aide d'une société belge, Original Factory, qui lui donne une fonction : c'est une usine à rajeunir.
+
+[27 - Expert]
+Question: Afin de l'insérer dans la thématique Lucky Luke, comment fut rebaptisé le Colorado ?
+A > Calamity Mine *
+B > Dalton Terror
+C > Loup Garou
+D > Vertigo
+Anecdote: Les Poneys sont aussi remis à neuf, le thème de Tintin en Amérique disparaissant au profit du fidèle compagnon de Lucky Luke.
+
+[28 - Expert]
+Question: Quelle version réduite des chaises volantes fut installée pour les enfants ?
+A > Abeilles Volantes *
+B > Petits Avions
+C > Tchou Tchou
+D > Tapis Volant
+Anecdote: L'ancien fast food de la zone Futura, le Jumbo Burger, sera détruit en 2000 pour être remplacé par une nouvelle zone enfants.
+
+[29 - Expert]
+Question: Quelle attraction se situe entre les montagnes russes et le téléphérique ?
+A > Vertigo *
+B > Matterhorn
+C > Monaco
+D > Paratroop
+Anecdote: Le circuit, composé d'un câble sur lequel circulent des véhicules suspendus, serpente au centre du parc à 55 mètres d'altitude.
+
+[30 - Expert]
+Question: Quelles montagnes russes installées en 2016 peuvent atteindre 100 km/h ?
+A > Pulsar *
+B > Piranha
+C > Sensorama
+D > Top Gun
+Anecdote: Le parcours de cette nouvelle attraction du modèle Power Splash ouverte le samedi 4 juin 2016 est innovant et unique au monde.
+
+* = Bonne réponse
+ 
+- - - - -
+ A N G L A I S
+- - - - -
+
+[1 - Débutant]
+Question: In what year was the Wailibi amusement park inaugurated in Belgium ?
+A > 1975 *
+B > 1980
+C > 1970
+D > 1965
+Anecdote: At the origin of the Walibi Group, the park and its facilities have been the object of acquisitions by foreign groups on several occasions.
+
+[2 - Débutant]
+Question: By which Belgian businessman was the Walibi amusement park designed ?
+A > Eddy Meeùs *
+B > Christian Jourquin
+C > André Bricout
+D > Rudy Provoost
+Anecdote: Eddy Meeùs is a businessman from Antwerp who made his fortune in Zaire in the cinchona plantations.
+
+[3 - Débutant]
+Question: Which animal represents the mascot of the Walibi amusement park ?
+A > Kangaroo *
+B > Lion
+C > Bear
+D > Turtle
+Anecdote: The word Walibi being quite close to Wallaby, the park's mascot takes on the appearance of an orange kangaroo putting on skis.
+
+[4 - Débutant]
+Question: Which aquatic complex uncovered in 1987 is associated with Walibi Park ?
+A > Aqualibi *
+B > Oceade
+C > Splash Works
+D > Plospaqua
+Anecdote: Dominique Fallon, marketing and commercial relations assistant, will propose to Eddy Meeùs the idea of building a water park.
+
+[5 - Débutant]
+Question: Under what new name was Walibi Park renamed in 2001 ?
+A > Six Flags Belgium *
+B > Walibi Belgium
+C > Oceade
+D > Europa-Park
+Anecdote: The American group first parks (now six Flags Inc.) added about fifteen attractions and new characters.
+
+[6 - Débutant]
+Question: Which fixed attraction represented the first log course built in Belgium ?
+A > Wild river *
+B > Dino Splash
+C > Mississippi Boat
+D > Rio Bravo
+Anecdote: As these new attractions are now fixed, Meeùs was able to start developing the park and planting trees there.
+
+[7 - Débutant]
+Question: Which 220-meter-long attraction catapults you at 85 km / h ?
+A > Sirocco *
+B > Colorado
+C > Tornado
+D > Calypso
+Anecdote: The train is catapulted at 85 km / h towards a vertical loop before finding itself facing a portion inclined at 70 ° and 42 meters high.
+
+[8 - Débutant]
+Question: Which station allows you to quickly go to Walibi Park ?
+A > Bierges *
+B > Targeted
+C > Sprimont
+D > Aywaille
+Anecdote: In 1994, the stopping point was redeveloped with the construction of an underground passage under the tracks leading to the park.
+
+[9 - Débutant]
+Question: What attraction made people talk about it in 1997 following a technical failure ?
+A > Sirocco *
+B > Octopus
+C > Tornado
+D > Bounty
+Anecdote: The findings of the investigation will reveal that a safety part of the launch system has broken, a normal mechanical event.
+
+[10 - Débutant]
+Question: In which roller coaster do passengers have their feet in the air ?
+A > Vampire *
+B > Screamer
+C > Cobra
+D > Calypso
+Anecdote: Passengers have their feet in the air and undergo accelerations of 4G for a maximum speed of 80 km / h.
+
+[11 - Confirmé]
+Question: How many automatons were populated by the « The Temple of the Sun » attraction ?
+A > 35 *
+B > 26
+C > 48
+D > 53
+Anecdote: On board a boat, passengers could discover different scenes with the characters and animals of Tintin's adventures.
+
+[12 - Confirmé]
+Question: Which roller coasters were bought in 1978 from the Kinzler fairground ?
+A > Jumbo Jet *
+B > Fun Explosia
+C > Inferno
+D > Insomnia
+Anecdote: In operation in Wavre from 1978 to 1991, Jumbo Jet are Jet Star 3 roller coasters from the German manufacturer Schwarzkopf.
+
+[13 - Confirmé]
+Question: Which Belgian princess inaugurated the « Secret of the Unicorn » attraction ?
+A > Paola *
+B > Mathilde
+C > Fabiola
+D > Astrid
+Anecdote: With an hourly capacity of 1,000 people, Meeùs' idea of deciding to replace « The Temple of the Sun » has paid off.
+
+[14 - Confirmé]
+Question: Which 35 meter paratower was installed in 1981 by Vekoma ?
+A > Big Yoyo *
+B > Himalayas
+C > Laserama
+D > The Bidule
+Anecdote: The attraction will be closed in 1998 and replaced by Les Barriques folles, a Breakdance-type merry-go-round from the manufacturer Huss Rides.
+
+[15 - Confirmé]
+Question: Which attraction was integrated into the Ali Baba area and inaugurated in 1988 ?
+A > Radja River *
+B > Wave Swinger
+C > Dragon Boats
+D > Melody Road
+Anecdote: Built on an area of 2.5 hectares, the Radja River is established as one of the most important attractions in Europe.
+
+[16 - Confirmé]
+Question: How many visitors was the maximum capacity threshold set in 1991 ?
+A > 20,000 visitors *
+B > 10,000 visitors
+C > 30,000 visitors
+D > 40,000 visitors
+Anecdote: In 1991, a major marketing campaign with the GB supermarket chain was organized, spawning an unexpected tide.
+
+[17 - Confirmé]
+Question: Which roller coaster offered two twists on a 730 meter long circuit ?
+A > Tornado *
+B > Asylum
+C > Quarantine
+D > Tornalloween
+Anecdote: This 23-meter-high attraction quickly became the object of attention and aroused the curiosity of many visitors.
+
+[18 - Confirmé]
+Question: What was the tallest Free Fall Tower in the world to be inaugurated in 1998 ?
+A > Dalton Terror *
+B > Sky Diver
+C > Little Swing
+D > SkunX Tour
+Anecdote: This Free Fall Tower from the Swiss manufacturer Intamin alone cost 125 million Belgian francs, or about 3 million euros.
+
+[19 - Confirmé]
+Question: Which wooden roller coaster circuit is partially placed on a lake ?
+A > Werewolf *
+B > Himalayas
+C > Inferno
+D > Jumbo Jet
+Anecdote: First in Belgium, the circuit is 1,028 meters long and its summit culminates 32 meters for a speed of 80 km/h.
+
+[20 - Confirmé]
+Question: How many visitors came to the park in the first year of its operation ?
+A > 47,000 *
+B > 32,000
+C > 58,000
+D > 69,000
+Anecdote: The number of visitors during this first season made it possible to cover the advertising costs, but not those of the staff.
+
+[21 - Expert]
+Question: Who gave a concert in 1976 for the inauguration of the park's second season ?
+A > Claude Francois *
+B > Alain Chamfort
+C > Johnny Hallyday
+D > Eddy Mitchell
+Anecdote: Despite an increase in attendance in 1976 and 1977 (450,000 visitors), Eddy Meeùs is entangled in financial worries.
+
+[22 - Expert]
+Question: What thrill ride was provided by Huss Rides in 1979 ?
+A > Enterprise *
+B > Silver Bullet
+C > G-Force
+D > Zodiac
+Anecdote: Designed in 1972, the merry-go-round is an improved adaptation of a product previously offered by Anton Schwarzkopf.
+
+[23 - Expert]
+Question: In what year did the park exceed the symbolic mark of one million visitors ?
+A > 1980 *
+B > 1985
+C > 1975
+D > 1990
+Anecdote: This year was also marked by a major marketing operation with the Côte d'Or company specializing in chocolate.
+
+[24 - Expert]
+Question: Who proposed to Eddy Meeús the idea of building an indoor water park ?
+A > Dominique Fallon *
+B > Xavier Lapère
+C > Frank Hrubetz
+D > Jean Roba
+Anecdote: After a market study and various visits to similar places in Europe, the project takes shape and is called Aqualibi.
+
+[25 - Expert]
+Question: Which mine train at 6 million euros required 3 years of reflection ?
+A > Colorado *
+B > The Via Roma
+C > Buzzsaw
+D > Spinning Vibe
+Anecdote: Built in a setting inspired by the rocky mountains of the Grand Canyon, the attraction can accommodate 1,000 people per hour.
+
+[26 - Expert]
+Question: What new log course replaced the Rio Grande in 1995 ?
+A > Flash Back *
+B > French Cancan
+C > Tempo Attack
+D > Tiki Trail
+Anecdote: The attraction is themed with the help of a Belgian company, Original Factory, which gives it a function : it is a factory to be rejuvenated.
+
+[27 - Expert]
+Question: In order to fit it into the Lucky Luke theme, How was the Colorado renamed ?
+A > Calamity Mine *
+B > Dalton Terror
+C > Werewolf
+D > Vertigo
+Anecdote: The Ponies are also refurbished, the theme of Tintin in America disappearing in favor of Lucky Luke's faithful companion.
+
+[28 - Expert]
+Question: What reduced version of the flying chairs was installed for the children ?
+A > Flying Bees *
+B > Small Planes
+C > Tchou Tchou
+D > Flying Carpet
+Anecdote: The former fast food restaurant in the Futura area, the Jumbo Burger, will be destroyed in 2000 to be replaced by a new children's area.
+
+[29 - Expert]
+Question: Which attraction is between the roller coaster and the cable car ?
+A > Vertigo *
+B > Matterhorn
+C > Monaco
+D > Paratroop
+Anecdote: The circuit, made up of a cable on which suspended vehicles circulate, winds through the center of the park at an altitude of 55 meters.
+
+[30 - Expert]
+Question: Which roller coasters installed in 2016 can reach 100 km / h ?
+A > Pulsar *
+B > Piranha
+C > Sensorama
+D > Top Gun
+Anecdote: The route of this new attraction of the Power Splash model open on Saturday June 4, 2016 is innovative and unique in the world.
+
+* = Bonne réponse
+
+- - - - -
+ A L L E M A N D
+- - - - -
+
+[1 - Débutant]
+Question: In welchem Jahr wurde der Vergnügungspark Wailibi in Belgien eingeweiht ?
+A > 1975 *
+B > 1980
+C > 1970
+D > 1965
+Anecdote: Am Ursprung der Walibi-Gruppe wurden der Park und seine Einrichtungen mehrmals von ausländischen Konzernen übernommen.
+
+[2 - Débutant]
+Question: Von welchem belgischen Geschäftsmann wurde der Vergnügungspark Walibi entworfen ?
+A > Eddy Meeùs *
+B > Christian Jourquin
+C > André Bricout
+D > Rudy Provoost
+Anecdote: Eddy Meeùs ist ein Geschäftsmann aus Antwerpen, der in Zaire auf den Chinarindenplantagen sein Vermögen gemacht hat.
+
+[3 - Débutant]
+Question: Welches Tier repräsentiert das Maskottchen des Vergnügungsparks Walibi ?
+A > Känguru *
+B > Löwe
+C > Bär
+D > Schildkröte
+Anecdote: Das Wort Walibi ist Wallaby sehr ähnlich und das Maskottchen des Parks sieht aus wie ein orangefarbenes Känguru, das Skier anzieht.
+
+[4 - Débutant]
+Question: Welcher Wasserkomplex, der 1987 entdeckt wurde, ist mit dem Walibi-Park verbunden ?
+A > Aqualibi *
+B > Oceade
+C > Splash Works
+D > Plospaqua
+Anecdote: Dominique Fallon, Assistentin für Marketing und Handelsbeziehungen, wird Eddy Mee die Idee vorschlagen, einen Wasserpark zu bauen.
+
+[5 - Débutant]
+Question: Unter welchen neuen Namen wurde Walibi Park 2001 umbenannt ?
+A > Six Flags Belgien *
+B > Walibi Belgien
+C > Oceade
+D > Europa-Park
+Anecdote: Die American Group First Parks (jetzt Six Flags Inc.) fügte ungefähr fünfzehn Sehenswürdigkeiten und neue Charaktere hinzu.
+
+[6 - Débutant]
+Question: Welche feste Attraktion war der erste in Belgien gebaute Rundholzplatz ?
+A > Wilder Fluss *
+B > Dino Splash
+C > Mississippi-Boot
+D > Rio Bravo
+Anecdote: Da diese neuen Attraktionen nun feststehen, konnte Meeùs mit der Entwicklung des Parks und dem Pflanzen von Bäumen beginnen.
+
+[7 - Débutant]
+Question: Welche 220 Meter lange Attraktion katapultiert dich mit 85 km/h ?
+A > Schirokko *
+B > Colorado
+C > Tornado
+D > Calypso
+Anecdote: Der Zug wird mit 85 km / h in Richtung einer vertikalen Schleife katapultiert, bevor er sich einem um 70° geneigten und 42 Meter hohen Abschnitt gegenübersieht.
+
+[8 - Débutant]
+Question: Welche Station ermöglicht es Ihnen, schnell zum Walibi Park zu gelangen ?
+A > Bierges *
+B > Gezielt
+C > Sprimont
+D > Aywaille
+Anecdote: 1994 wurde die Haltestelle mit dem Bau einer unterirdischen Passage unter den Gleisen zum Park saniert.
+
+[9 - Débutant]
+Question: Welche Anziehungskraft hat die Leute 1997 nach einem technischen Defekt dazu gebracht, darüber zu sprechen ?
+A > Schirokko *
+B > Oktopus
+C > Tornado
+D > Kopfgeld
+Anecdote: Die Untersuchungsergebnisse werden zeigen, dass ein Sicherheitsteil des Startsystems gebrochen ist, ein normales mechanisches Ereignis.
+
+[10 - Débutant]
+Question: In welcher Achterbahn haben die Fahrgäste die Füße in der Luft ?
+A > Vampir *
+B > Schreier
+C > Kobra
+D > Calypso
+Anecdote: Die Passagiere haben die Füße in der Luft und erfahren Beschleunigungen von 4G für eine Höchstgeschwindigkeit von 80 km/h.
+
+[11 - Confirmé]
+Question: Wie viele Automaten wurden von der Attraktion « Der Sonnentempel » bevölkert ?
+A > 35 *
+B > 26
+C > 48
+D > 53
+Anecdote: An Bord eines Bootes konnten die Passagiere verschiedene Szenen mit den Charakteren und Tieren von Tintins Abenteuern entdecken.
+
+[12 - Confirmé]
+Question: Welche Achterbahnen wurden 1978 vom Kinzler Festplatz gekauft ?
+A > Jumbo-Jet *
+B > Fun Explosia
+C > Inferno
+D > Schlaflosigkeit
+Anecdote: In Wavre von 1978 bis 1991 im Einsatz, Jumbo Jet sind Jet Star 3 Achterbahnen des deutschen Herstellers Schwarzkopf.
+
+[13 - Confirmé]
+Question: Welche belgische Prinzessin hat die Attraktion « Geheimnis des Einhorns » eröffnet ?
+A > Paola *
+B > Mathilde
+C > Fabiola
+D > Astrid
+Anecdote: Mit einer stündlichen Kapazität bei 1.000 Personen, die Idee von Mees, sich zu entscheiden, um « Den Tempel der Sonne zu » ersetzen, erwies sich als bezahlt.
+
+[14 - Confirmé]
+Question: Welcher 35 Meter hohe Fallschirmturm wurde 1981 von Vekoma installiert ?
+A > Großes Jojo *
+B > Himalaya
+C > Laserama
+D > Die Bidule
+Anecdote: Die Attraktion wird 1998 geschlossen und durch Les Barriques folles ersetzt, ein Breakdance-Karussell des Herstellers Huss Rides.
+
+[15 - Confirmé]
+Question: Welche Attraktion wurde in das Ali-Baba-Gebiet integriert und 1988 eingeweiht ?
+A > Fluss Radja *
+B > Wellenschwinger
+C > Drachenboote
+D > Melodiestraße
+Anecdote: Auf einer Fläche von 2,5 Hektar erbaut, sticht der Fluss Radja als eine der wichtigsten Attraktionen Europas hervor.
+
+[16 - Confirmé]
+Question: Wie viele Besucher wurde 1991 als maximale Kapazitätsgrenze festgelegt ?
+A > 20.000 Besucher *
+B > 10.000 Besucher
+C > 30.000 Besucher
+D > 40.000 Besucher
+Anecdote: 1991 wurde eine große Marketingkampagne mit der britischen Supermarktkette organisiert, die eine unerwartete Flut hervorrief.
+
+[17 - Confirmé]
+Question: Welche Achterbahn bot zwei Wendungen auf einem 730 Meter langen Rundkurs ?
+A > Tornado *
+B > Asyl
+C > Quarantäne
+D > Tornalloween
+Anecdote: Diese 23 Meter hohe Attraktion wurde schnell zum Objekt der Aufmerksamkeit und weckte die Neugier vieler Besucher.
+
+[18 - Confirmé]
+Question: Was war der höchste Free Fall Tower der Welt, der 1998 eingeweiht wurde ?
+A > Dalton Terror *
+B > Sky Diver
+C > Kleine Schaukel
+D > SkunX-Tour
+Anecdote: Allein dieser Free Fall Tower des Schweizer Herstellers Intamin hat 125 Millionen belgische Franken oder rund 3 Millionen Euro gekostet.
+
+[19 - Confirmé]
+Question: Welche Holzachterbahnstrecke liegt teilweise auf einem See ?
+A > Werwolf *
+B > Himalaya
+C > Inferno
+D > Jumbo-Jet
+Anecdote: Erst in Belgien ist der Kreislauf 1.028 Meter lang und der Gipfel ist 32 Meter für eine Geschwindigkeit von 80 km/h.
+
+[20 - Confirmé]
+Question: Wie viele Besucher kamen im ersten Betriebsjahr in den Park ?
+A > 47.000 *
+B > 32.000
+C > 58.000
+D > 69.000
+Anecdote: Die Besucherzahlen in dieser ersten Saison ermöglichten es, die Werbekosten zu decken, nicht aber die des Personals.
+
+[21 - Expert]
+Question: Wer gab 1976 ein Konzert zur Eröffnung der zweiten Saison des Parks ?
+A > Claude Francois *
+B > Alain Chamfort
+C > Johnny Hallyday
+D > Eddy Mitchell
+Anecdote: Trotz steigender Besucherzahlen in den Jahren 1976 und 1977 (450 000 Besucher) ist Eddy Meeùs in finanziellen Sorgen verstrickt.
+
+[22 - Expert]
+Question: Welche Nervenkitzelfahrt wurde 1979 von Huss Rides angeboten ?
+A > Unternehmen *
+B > Silberkugel
+C > G-Kraft
+D > Sternzeichen
+Anecdote: Das 1972 entworfene Karussell ist eine verbesserte Adaption eines Produkts, das zuvor von Anton Schwarzkopf angeboten wurde.
+
+[23 - Expert]
+Question: In welchem Jahr hat der Park die symbolische Marke von einer Million Besuchern überschritten ?
+A > 1980 *
+B > 1985
+C > 1975
+D > 1990
+Anecdote: Dieses Jahr war auch von einer grossen Marketingaktion mit dem auf Schokolade spezialisierten Unternehmen der Côte d'Or geprägt.
+
+[24 - Expert]
+Question: Wer schlug Eddy Meeús die Idee vor, einen Indoor-Wasserpark zu bauen ?
+A > Dominique Fallon *
+B > Xavier Lapère
+C > Frank Hrubetz
+D > Jean Roba
+Anecdote: Nach einer Marktstudie und diversen Besuchen an ähnlichen Orten in Europa nimmt das Projekt Gestalt an und heißt Aqualibi.
+
+[25 - Expert]
+Question: Welcher Minenzug mit 6 Millionen Euro erforderte 3 Jahre Bedenkzeit ?
+A > Colorado *
+B > Die Via Roma
+C > Kreissäge
+D > Spinnende Stimmung
+Anecdote: Die Attraktion wurde in einer Vonn-Kulisse gebaut, die von den Felsbergen des Grand Canyon inspiriert ist und bietet Platz für 1000 Personen pro Stunde.
+
+[26 - Expert]
+Question: Welcher neue Rundholzplatz ersetzte 1995 den Rio Grande ?
+A > Rückblende *
+B > Französischer Cancan
+C > Tempoangriff
+D > Tiki-Weg
+Anecdote: Die Attraktion wird mit Hilfe der belgischen Firma Original Factory thematisiert, die ihr eine Funktion verleiht : Es ist eine Fabrik, die verjüngt werden soll.
+
+[27 - Expert]
+Question: Um es in das Lucky Luke-Thema einzupassen, Wie wurde der Colorado umbenannt ?
+A > Unglücksmine *
+B > Dalton Terror
+C > Werwolf
+D > Schwindel
+Anecdote: Auch die Ponys werden renoviert, das Thema von Tim und Struppi in Amerika verschwindet zugunsten des treuen Begleiters von Lucky Luke.
+
+[28 - Expert]
+Question: Welche reduzierte Version der Flying Chairs wurde für die Kinder installiert ?
+A > Fliegende Bienen *
+B > Kleine Flugzeuge
+C > Tschou Tschou
+D > Fliegender Teppich
+Anecdote: Das ehemalige Fastfood-Restaurant im Futura-Gebiet, der Jumbo Burger, wird im Jahr 2000 zerstört und durch einen neuen Kinderbereich ersetzt.
+
+[29 - Expert]
+Question: Welche Attraktion liegt zwischen Achterbahn und Seilbahn ?
+A > Schwindel *
+B > Matterhorn
+C > Monaco
+D > Fallschirmjäger
+Anecdote: Der Rundkurs, bestehend aus einem Seil, an dem hängende Fahrzeuge zirkulieren, schlängelt sich in 55 Metern Höhe durch das Zentrum des Parks.
+
+[30 - Expert]
+Question: Welche Achterbahnen, die 2016 installiert wurden, können 100 km/h erreichen ?
+A > Pulsar *
+B > Piranha
+C > Sensorama
+D > Top Gun
+Anecdote: Die Strecke dieser neuen Attraktion des Power Splash-Modells, das am Samstag, 4. Juni 2016 eröffnet wurde, ist innovativ und einzigartig auf der Welt.
+
+* = Bonne réponse
+
+- - - - -
+ E S P A G N O L
+- - - - -
+
+[1 - Débutant]
+Question: ¿En qué año se inauguró el parque de atracciones Wailibi en Bélgica ?
+A > 1975 *
+B > 1980
+C > 1970
+D > 1965
+Anecdote: En el origen del Grupo Walibi, el parque y sus instalaciones han sido objeto de adquisiciones por parte de grupos extranjeros en varias ocasiones.
+
+[2 - Débutant]
+Question: ¿Qué empresario belga diseñó el parque de atracciones Walibi ?
+A > Eddy Meeùs *
+B > Christian Jourquin
+C > André Bricout
+D > Rudy Provoost
+Anecdote: Eddy Meeùs es un hombre de negocios de Amberes que hizo su fortuna en Zaire en las plantaciones de quina.
+
+[3 - Débutant]
+Question: ¿Qué animal representa a la mascota del parque de atracciones Walibi ?
+A > Canguro *
+B > León
+C > Bear
+D > Tortuga
+Anecdote: La palabra Walibi está bastante cerca de Wallaby, la mascota del parque adquiere la apariencia de un canguro naranja que se pone los esquís.
+
+[4 - Débutant]
+Question: ¿Qué complejo acuático descubierto en 1987 está asociado con el Parque Walibi ?
+A > Aqualibi *
+B > Oceade
+C > Splash Works
+D > Plospaqua
+Anecdote: Dominique Fallon, asistente de marketing y relaciones comerciales, propondrá a Eddy Meeùs la idea de construir un parque acuático.
+
+[5 - Débutant]
+Question: ¿Con qué nuevo nombre se cambió el nombre de Walibi Park en 2001 ?
+A > Six Flags Bélgica *
+B > Walibi Bélgica
+C > Oceade
+D > Europa-Park
+Anecdote: Los primeros parques de American Group (ahora Six Flags Inc.) agregaron aproximadamente quince atracciones y nuevos personajes.
+
+[6 - Débutant]
+Question: ¿Qué atracción fija representó el primer campo de troncos construido en Bélgica ?
+A > Río salvaje *
+B > Dino Splash
+C > Barco de Mississippi
+D > Rio Bravo
+Anecdote: Como estas nuevas atracciones ahora están arregladas, Meeùs pudo comenzar a desarrollar el parque y plantar árboles allí.
+
+[7 - Débutant]
+Question: ¿Qué atracción de 220 metros de largo te catapulta a 85 km / h ?
+A > Sirocco *
+B > Colorado
+C > Tornado
+D > Calypso
+Anecdote: El tren es catapultado a 85 km / h hacia un bucle vertical antes de encontrarse frente a un tramo inclinado a 70 ° y 42 metros de altura.
+
+[8 - Débutant]
+Question: ¿Qué estación te permite ir rápidamente al parque Walibi ?
+A > Bierges *
+B > Dirigido
+C > Sprimont
+D > Aywaille
+Anecdote: En 1994, el punto de parada fue remodelado con la construcción de un pasaje subterráneo debajo de las vías que conducen al parque.
+
+[9 - Débutant]
+Question: ¿Qué atracción hizo que la gente hablara de ello en 1997 tras un fallo técnico ?
+A > Sirocco *
+B > Pulpo
+C > Tornado
+D > Recompensa
+Anecdote: Los hallazgos de la investigación revelarán que una parte de seguridad del sistema de lanzamiento se ha roto, un evento mecánico normal.
+
+[10 - Débutant]
+Question: ¿En qué montaña rusa los pasajeros tienen los pies en el aire ?
+A > Vampiro *
+B > Screamer
+C > Cobra
+D > Calypso
+Anecdote: Los pasajeros tienen los pies en el aire y se someten a aceleraciones de 4G para una velocidad máxima de 80 km / h.
+
+[11 - Confirmé]
+Question: ¿Cuántos autómatas poblaron la atracción « El Templo del Sol » ?
+A > 35 *
+B > 26
+C > 48
+D > 53
+Anecdote: A bordo de un barco, los pasajeros pudieron descubrir diferentes escenas con los personajes y animales de las aventuras de Tintín.
+
+[12 - Confirmé]
+Question: ¿Qué montañas rusas se compraron en 1978 en el recinto ferial de Kinzler ?
+A > Jumbo Jet *
+B > Explosia divertida
+C > Inferno
+D > Insomnio ","Insomnia
+Anecdote: En funcionamiento en Wavre desde 1978 hasta 1991, Jumbo Jet son montañas rusas Jet Star 3 del fabricante alemán Schwarzkopf.
+
+[13 - Confirmé]
+Question: ¿Qué princesa belga inauguró la atracción « El secreto del unicornio » ?
+A > Paola *
+B > Mathilde
+C > Fabiola
+D > Astrid
+Anecdote: Con una capacidad de 1,000 personas por hora, la idea de Meeùs de decidir reemplazar « El Templo del Sol » ha dado sus frutos.
+
+[14 - Confirmé]
+Question: ¿Qué paratower de 35 metros instaló Vekoma en 1981 ?
+A > Big Yoyo *
+B > Himalaya
+C > Laserama
+D > El Bidule
+Anecdote: La atracción se cerrará en 1998 y será reemplazada por Les Barriques folles, un tiovivo tipo Breakdance del fabricante Huss Rides.
+
+[15 - Confirmé]
+Question: ¿Qué atracción se integró en el área de Ali Baba e inauguró en 1988 ?
+A > Río Radja *
+B > Wave Swinger
+C > Barcos del dragón
+D > Melody Road
+Anecdote: Construido en un área de 2,5 hectáreas, el río Radja se destaca como uno de los atractivos más importantes de Europa.
+
+[16 - Confirmé]
+Question: ¿A cuántos visitantes se estableció el umbral de capacidad máxima establecido en 1991 ?
+A > 20.000 visitantes *
+B > 10.000 visitantes
+C > 30.000 visitantes
+D > 40.000 visitantes
+Anecdote: En 1991, se organizó una importante campaña de marketing con la cadena de supermercados GB, lo que generó una marea inesperada.
+
+[17 - Confirmé]
+Question: ¿Qué montaña rusa ofreció dos giros en un circuito de 730 metros de largo ?
+A > Tornado *
+B > Asilo
+C > Cuarentena
+D > Tornalloween
+Anecdote: Esta atracción de 23 metros de altura se convirtió rápidamente en objeto de atención y despertó la curiosidad de muchos visitantes.
+
+[18 - Confirmé]
+Question: ¿Cuál fue la torre de caída libre más alta del mundo que se inauguró en 1998 ?
+A > Terror de Dalton *
+B > Sky Diver
+C > Little Swing
+D > Tour SkunX
+Anecdote: Solo esta torre de caída libre del fabricante suizo Intamin costó 125 millones de francos belgas, o unos 3 millones de euros.
+
+[19 - Confirmé]
+Question: ¿Qué circuito de montaña rusa de madera se encuentra parcialmente en un lago ?
+A > Hombre lobo *
+B > Himalaya
+C > Inferno
+D > Jumbo Jet
+Anecdote: Primero en Bélgica, el circuito tiene 1,028 metros de largo y su cumbre culmina a 32 metros por una velocidad de 80 km/h.
+
+[20 - Confirmé]
+Question: ¿Cuántos visitantes llegaron al parque en el primer año de su funcionamiento ?
+A > 47,000 *
+B > 32,000
+C > 58,000
+D > 69,000
+Anecdote: El número de visitantes durante esta primera temporada permitió cubrir los gastos de publicidad, pero no los de la plantilla.
+
+[21 - Expert]
+Question: ¿Quién dio un concierto en 1976 para la inauguración de la segunda temporada del parque ?
+A > Claude Francois *
+B > Alain Chamfort
+C > Johnny Hallyday
+D > Eddy Mitchell
+Anecdote: A pesar de un aumento en la asistencia en 1976 y 1977 (450.000 visitantes), Eddy Meeùs está enredado en preocupaciones financieras.
+
+[22 - Expert]
+Question: ¿Qué emocionante paseo proporcionó Huss Rides en 1979 ?
+A > Enterprise *
+B > Bala de plata
+C > G-Force
+D > Zodíaco
+Anecdote: Diseñado en 1972, el tiovivo es una adaptación mejorada de un producto ofrecido anteriormente por Anton Schwarzkopf.
+
+[23 - Expert]
+Question: ¿En qué año superó el parque la marca simbólica del millón de visitantes ?
+A > 1980 *
+B > 1985
+C > 1975
+D > 1990
+Anecdote: Este año también estuvo marcado por una importante operación de marketing con la empresa Côte d'Or especializada en chocolate.
+
+[24 - Expert]
+Question: ¿Quién le propuso a Eddy Meeús la idea de construir un parque acuático cubierto ?
+A > Dominique Fallon *
+B > Xavier Lapère
+C > Frank Hrubetz
+D > Jean Roba
+Anecdote: Tras un estudio de mercado y varias visitas a lugares similares de Europa, el proyecto toma forma y se llama Aqualibi.
+
+[25 - Expert]
+Question: ¿Qué tren minero a 6 millones de euros requirió 3 años de reflexión ?
+A > Colorado *
+B > La Via Roma
+C > Buzzsaw
+D > Spinning Vibe
+Anecdote: Construida en un entorno inspirado en las montañas rocosas del Gran Cañón, la atracción tiene capacidad para 1000 personas por hora.
+
+[26 - Expert]
+Question: ¿Qué nuevo curso de troncos reemplazó al Río Grande en 1995 ?
+A > Flash Back *
+B > Cancan francés
+C > Ataque de tempo
+D > Tiki Trail
+Anecdote: La atracción está tematizada con la ayuda de una empresa belga, Original Factory, que le da una función : es una fábrica para rejuvenecer.
+
+[27 - Expert]
+Question: Para encajarlo en el tema de Lucky Luke, ¿cómo se renombró el Colorado ?
+A > Mina Calamity *
+B > Terror de Dalton
+C > Hombre lobo
+D > Vértigo
+Anecdote: Los Ponis también son renovados, el tema de Tintin en América desapareciendo a favor del fiel compañero de Lucky Luke.
+
+[28 - Expert]
+Question: ¿Qué versión reducida de las sillas voladoras se instaló para los niños ?
+A > Abejas voladoras *
+B > Pequeños aviones
+C > Tchou Tchou
+D > Alfombra voladora
+Anecdote: El antiguo restaurante de comida rápida en el área de Futura, el Jumbo Burger, será destruido en 2000 para ser reemplazado por una nueva área para niños.
+
+[29 - Expert]
+Question: ¿Qué atracción hay entre la montaña rusa y el teleférico ?
+A > Vértigo *
+B > Matterhorn
+C > Mónaco
+D > Paracaidista
+Anecdote: El circuito, formado por un cable por el que circulan vehículos suspendidos, serpentea por el centro del parque a una altitud de 55 metros.
+
+[30 - Expert]
+Question: ¿Qué montañas rusas instaladas en 2016 pueden alcanzar los 100 km / h ?
+A > Pulsar *
+B > Piraña
+C > Sensorama
+D > Top Gun
+Anecdote: El recorrido de esta nueva atracción del modelo Power Splash abierto el sábado 4 de junio de 2016 es innovador y único en el mundo.
+
+* = Bonne réponse
+
+- - - - -
+ I T A L I E N
+- - - - -
+
+[1 - Débutant]
+Question: In che anno è stato inaugurato il parco divertimenti Wailibi in Belgio ?
+A > 1975 *
+B > 1980
+C > 1970
+D > 1965
+Anecdote: All'origine del Gruppo Walibi, il parco e le sue strutture sono stati più volte oggetto di acquisizioni da parte di gruppi esteri.
+
+[2 - Débutant]
+Question: Da quale uomo d'affari belga è stato progettato il parco divertimenti Walibi ?
+A > Eddy Meeùs *
+B > Christian Jourquin
+C > André Bricout
+D > Rudy Provoost
+Anecdote: Eddy Meeùs è un uomo d'affari di Anversa che ha fatto fortuna nello Zaire nelle piantagioni di china.
+
+[3 - Débutant]
+Question: Quale animale rappresenta la mascotte del parco divertimenti Walibi ?
+A > Canguro *
+B > Leone
+C > Orso
+D > Tartaruga
+Anecdote: La parola Walibi è abbastanza vicina a Wallaby, la mascotte del parco assume l'aspetto di un canguro arancione che indossa gli sci.
+
+[4 - Débutant]
+Question: Quale complesso acquatico scoperto nel 1987 è associato al Walibi Park ?
+A > Aqualibi *
+B > Oceade
+C > Splash Works
+D > Plospaqua
+Anecdote: Dominique Fallon, assistente marketing e relazioni commerciali, proporrà a Eddy Meeùs l'idea di realizzare un parco acquatico.
+
+[5 - Débutant]
+Question: Con quale nuovo nome è stato ribattezzato Walibi Park nel 2001 ?
+A > Six Flags Belgio *
+B > Walibi Belgio
+C > Oceade
+D > Parco Europa
+Anecdote: The American Group First Parks (ora Six Flags Inc.) ha aggiunto circa quindici attrazioni e nuovi personaggi.
+
+[6 - Débutant]
+Question: Quale attrazione fissa ha rappresentato il primo percorso di tronchi costruito in Belgio ?
+A > Fiume selvaggio *
+B > Dino Splash
+C > Barca Mississippi
+D > Rio Bravo
+Anecdote: Poiché queste nuove attrazioni sono state sistemate, Meeùs ha potuto iniziare a sviluppare il parco e piantarvi alberi.
+
+[7 - Débutant]
+Question: Quale attrazione lunga 220 metri ti catapulta a 85 km/h ?
+A > Scirocco *
+B > Colorado
+C > Tornado
+D > Calipso
+Anecdote: Il treno viene catapultato a 85 km/h verso un anello verticale prima di trovarsi di fronte ad un tratto inclinato di 70° e alto 42 metri.
+
+[8 - Débutant]
+Question: Quale stazione ti permette di andare velocemente al Walibi Park ?
+A > Bierges *
+B > Mirato
+C > Sprimont
+D > Aywaille
+Anecdote: Nel 1994 il punto di sosta è stato riqualificato con la realizzazione di un passaggio sotterraneo sotto i binari che portano al parco.
+
+[9 - Débutant]
+Question: Quale attrazione ne ha fatto parlare nel 1997 a seguito di un guasto tecnico ?
+A > Scirocco *
+B > Polpo
+C > Tornado
+D > Taglia
+Anecdote: I risultati delle indagini riveleranno che una parte di sicurezza del sistema di lancio si è rotta, un normale evento meccanico.
+
+[10 - Débutant]
+Question: In quali montagne russe i passeggeri hanno i piedi per aria ?
+A > Vampiro *
+B > Urlatore
+C > Cobra
+D > Calipso
+Anecdote: I passeggeri hanno i piedi per aria e subiscono accelerazioni di 4G per una velocità massima di 80 km/h.
+
+[11 - Confirmé]
+Question: Quanti automi sono stati popolati dall'attrazione « Il Tempio del Sole » ?
+A > 35 *
+B > 26
+C > 48
+D > 53
+Anecdote: A bordo di una barca, i passeggeri potevano scoprire diverse scene con i personaggi e gli animali delle avventure di Tintin.
+
+[12 - Confirmé]
+Question: Quali montagne russe sono state acquistate nel 1978 dalla fiera Kinzler ?
+A > Jumbo Jet *
+B > Divertimento Explosia
+C > Inferno
+D > Insonnia
+Anecdote: In funzione a Wavre dal 1978 al 1991, Jumbo Jet sono montagne russe Jet Star 3 del produttore tedesco Schwarzkopf.
+
+[13 - Confirmé]
+Question: Quale principessa belga ha inaugurato l'attrazione « Il segreto dell'Unicorno » ?
+A > Paola *
+B > Matilde
+C > Fabiola
+D > Astrid
+Anecdote: Con una capacità oraria a 1.000 persone, l'idea di Mee, decidere di sostituire « Il tempio del Sole » si è dimostrato da pagare.
+
+[14 - Confirmé]
+Question: Quale paratore di 35 metri è stato installato nel 1981 da Vekoma ?
+A > Grande Yoyo *
+B > Himalaya
+C > Laserama
+D > Il Bidule
+Anecdote: L'attrazione sarà chiusa nel 1998 e sostituita da Les Barriques folles, una giostra tipo Breakdance del produttore Huss Rides.
+
+[15 - Confirmé]
+Question: Quale attrazione è stata integrata nell'area di Ali Baba e inaugurata nel 1988 ?
+A > Fiume Radja *
+B > onda scambista
+C > Dragon Boat
+D > Melody Road
+Anecdote: Costruito su un'area di 2,5 ettari, il fiume Radja si distingue come una delle attrazioni più importanti d'Europa.
+
+[16 - Confirmé]
+Question: Quanti visitatori era la soglia massima di capacità fissata nel 1991 ?
+A > 20.000 visitatori *
+B > 10.000 visitatori
+C > 30.000 visitatori
+D > 40.000 visitatori
+Anecdote: Nel 1991 è stata organizzata un'importante campagna di marketing con la catena di supermercati GB, generando una marea inaspettata.
+
+[17 - Confirmé]
+Question: Quale ottovolante ha offerto due colpi di scena su un circuito lungo 730 metri ?
+A > Tornado *
+B > Asilo
+C > Quarantena
+D > Tornalloween
+Anecdote: Questa attrazione alta 23 metri è diventata rapidamente oggetto di attenzione e ha suscitato la curiosità di molti visitatori.
+
+[18 - Confirmé]
+Question: Qual è stata la Free Fall Tower più alta del mondo ad essere inaugurata nel 1998 ?
+A > Dalton terrore *
+B > Sky Diver
+C > Piccola altalena
+D > SkunX Tour
+Anecdote: Questa torre a caduta libera del produttore svizzero Intamin è costata da sola 125 milioni di franchi belgi, ovvero circa 3 milioni di euro.
+
+[19 - Confirmé]
+Question: Quale circuito di montagne russe in legno è parzialmente posizionato su un lago ?
+A > lupo mannaro *
+B > Himalaya
+C > Inferno
+D > Jumbo Jet
+Anecdote: Primo in Belgio, il circuito è lungo 1.028 metri e il suo vertice culmina 32 metri per una velocità di 80 km/h.
+
+[20 - Confirmé]
+Question: Quanti visitatori sono venuti al parco nel primo anno di attività ?
+A > 47.000 *
+B > 32.000
+C > 58.000
+D > 69.000
+Anecdote: Il numero di visitatori di questa prima stagione ha permesso di coprire le spese pubblicitarie, ma non quelle del personale.
+
+[21 - Expert]
+Question: Chi ha tenuto un concerto nel 1976 per l'inaugurazione della seconda stagione del parco ?
+A > Claude Francois *
+B > Alain Chamfort
+C > Johnny Hallyday
+D > Eddy Mitchell
+Anecdote: Nonostante l'aumento delle presenze nel 1976 e nel 1977 (450.000 visitatori), Eddy Meeùs è impigliato in preoccupazioni finanziarie.
+
+[22 - Expert]
+Question: Quale corsa da brivido è stata fornita da Huss Rides nel 1979 ?
+A > Impresa *
+B > Pallottola d'argento
+C > Forza G
+D > Zodiaco
+Anecdote: Progettata nel 1972, la giostra è un adattamento migliorato di un prodotto precedentemente offerto da Anton Schwarzkopf.
+
+[23 - Expert]
+Question: In quale anno il parco ha superato la cifra simbolica di un milione di visitatori ?
+A > 1980 *
+B > 1985
+C > 1975
+D > 1990
+Anecdote: Quest'anno è stato anche caratterizzato da un'importante operazione di marketing con l'azienda Côte d'Or specializzata in cioccolato.
+
+[24 - Expert]
+Question: Chi ha proposto a Eddy Meeús l'idea di costruire un parco acquatico al coperto ?
+A > Dominique Fallon *
+B > Xavier Lapère
+C > Frank Hrubetz
+D > Jean Roba
+Anecdote: Dopo uno studio di mercato e varie visite in luoghi simili in Europa, il progetto prende forma e si chiama Aqualibi.
+
+[25 - Expert]
+Question: Quale treno da miniera a 6 milioni di euro ha richiesto 3 anni di riflessione ?
+A > Colorado *
+B > La Via Roma
+C > Buzzsaw
+D > Vibrazione rotante
+Anecdote: Costruita in un ambiente ispirato alle montagne rocciose del Grand Canyon, l'attrazione può ospitare 1.000 persone all'ora.
+
+[26 - Expert]
+Question: Quale nuovo corso di tronchi ha sostituito il Rio Grande nel 1995 ?
+A > Flash Back *
+B > Cancan francese
+C > Attacco a tempo
+D > Tiki Trail
+Anecdote: L'attrazione è a tema con l'aiuto di un'azienda belga, Original Factory, che le conferisce una funzione : è una fabbrica da ringiovanire.
+
+[27 - Expert]
+Question: Per adattarlo al tema Lucky Luke, come è stato rinominato il Colorado ?
+A > Calamità mia *
+B > Dalton terrore
+C > lupo mannaro
+D > vertigini
+Anecdote: Anche i Pony vengono rinnovati, il tema di Tintin in America scompare a favore del fedele compagno di Lucky Luke.
+
+[28 - Expert]
+Question: Quale versione ridotta delle sedie volanti è stata installata per i bambini ?
+A > Api volanti *
+B > Piccoli aerei
+C > Tchou Tchou
+D > Tappeto volante
+Anecdote: L'ex fast food in zona Futura, il Jumbo Burger, sarà distrutto nel 2000 per essere sostituito da una nuova area bambini.
+
+[29 - Expert]
+Question: Quale attrazione c'è tra le montagne russe e la funivia ?
+A > vertigini *
+B > Cervino
+C > Monaco
+D > Paracadutisti
+Anecdote: Il circuito, costituito da un cavo su cui circolano veicoli sospesi, si snoda al centro del parco a quota 55 metri.
+
+[30 - Expert]
+Question: Quali montagne russe installate nel 2016 possono raggiungere i 100 km/h ?
+A > Pulsar *
+B > Piranha
+C > Sensorama
+D > Top Gun
+Anecdote: Il percorso di questa nuova attrazione del modello Power Splash aperta sabato 4 giugno 2016 è innovativo e unico al mondo.
+
+* = Bonne réponse
+
+- - - - -
+ N E E R L A N D A I S
+- - - - -
+
+[1 - Débutant]
+Question: In welk jaar werd het pretpark Wailibi in België ingehuldigd ?
+A > 1975 *
+B > 1980
+C > 1970
+D > 1965
+Anecdote: Aan de oorsprong van de Walibi Group zijn het park en zijn faciliteiten meermaals het voorwerp geweest van overnames door buitenlandse groepen.
+
+[2 - Débutant]
+Question: Door welke Belgische zakenman is het pretpark Walibi ontworpen ?
+A > Eddy Meeùs *
+B > Christian Jourquin
+C > André Bricout
+D > Rudy Provoost
+Anecdote: Eddy Meeùs is een zakenman uit Antwerpen die zijn fortuin verdiende in Zaïre op de kinaplantages.
+
+[3 - Débutant]
+Question: Welk dier vertegenwoordigt de mascotte van attractiepark Walibi ?
+A > Kangoeroe *
+B > Leeuw
+C > Beer
+D > Schildpad
+Anecdote: Omdat het woord Walibi vrij dicht bij Wallaby ligt, lijkt de mascotte van het park op een oranje kangoeroe die ski's aantrekt.
+
+[4 - Débutant]
+Question: Welk watercomplex dat in 1987 werd blootgelegd, hoort bij Walibi Park ?
+A > Aqualibi *
+B > Oceade
+C > Splash Works
+D > Plospaqua
+Anecdote: Dominique Fallon, assistent marketing en commerciële relaties, zal Eddy Meeùs het idee voorleggen om een waterpark te bouwen.
+
+[5 - Débutant]
+Question: Onder welke nieuwe naam werd Walibi Park in 2001 omgedoopt ?
+A > Six Flags België *
+B > Walibi België
+C > Oceade
+D > Europa-Park
+Anecdote: De First Parks van de Amerikaanse groep (nu Six Flags Inc.) heeft ongeveer vijftien attracties en nieuwe tekens toegevoegd.
+
+[6 - Débutant]
+Question: Welke vaste attractie vertegenwoordigde de eerste boomstambaan die in België werd gebouwd ?
+A > Wilde rivier *
+B > Dino Splash
+C > Mississippi Boot
+D > Rio Bravo
+Anecdote: Omdat deze nieuwe attracties nu vast staan, kon Meeùs beginnen met de ontwikkeling van het park en het planten van bomen daar.
+
+[7 - Débutant]
+Question: Welke 220 meter lange attractie katapulteert jou met 85 km/u ?
+A > Sirocco *
+B > Colorado
+C > Tornado
+D > Calypso
+Anecdote: De trein wordt met 85 km / u naar een verticale lus gekatapulteerd voordat hij wordt geconfronteerd met een gedeelte dat 70 ° en 42 meter hoog is.
+
+[8 - Débutant]
+Question: Met welk station ga je snel naar het Walibi Park ?
+A > Bierges *
+B > Gericht
+C > Sprimont
+D > Aywaille
+Anecdote: In 1994 werd de stopplaats herontwikkeld met de aanleg van een ondergrondse doorgang onder de sporen die naar het park leiden.
+
+[9 - Débutant]
+Question: Welke attractie deed mensen er in 1997 over praten na een technische storing ?
+A > Sirocco *
+B > Octopus
+C > Tornado
+D > Bounty
+Anecdote: De bevindingen van het onderzoek zullen uitwijzen dat een veiligheidsonderdeel van het lanceersysteem kapot is, een normale mechanische gebeurtenis.
+
+[10 - Débutant]
+Question: In welke achtbaan hebben passagiers hun voeten in de lucht ?
+A > Vampier *
+B > Schreeuwer
+C > Cobra
+D > Calypso
+Anecdote: Passagiers staan met de voeten in de lucht en ondergaan versnellingen van 4G voor een maximale snelheid van 80 km/u.
+
+[11 - Confirmé]
+Question: Hoeveel automaten werden bevolkt door de attractie « The Temple of the Sun » ?
+A > 35 *
+B > 26
+C > 48
+D > 53
+Anecdote: Aan boord van een boot konden passagiers verschillende scènes ontdekken met de personages en dieren van de avonturen van Kuifje.
+
+[12 - Confirmé]
+Question: Welke achtbanen zijn in 1978 gekocht van de Kinzler-kermis ?
+A > Jumbojet *
+B > Leuke explosie
+C > Inferno
+D > Slapeloosheid
+Anecdote: Jumbo Jet, in gebruik in Waver van 1978 tot 1991, zijn Jet Star 3 achtbanen van de Duitse fabrikant Schwarzkopf.
+
+[13 - Confirmé]
+Question: Welke Belgische prinses heeft de attractie « Geheim van de Eenhoorn » ingehuldigd ?
+A > Paola *
+B > Mathilde
+C > Fabiola
+D > Astrid
+Anecdote: Met een uurcapaciteit bij 1.000 mensen, het idee van Meeùs om te besluiten om « De tempel van de zon » te vervangen, bleek te worden betaald.
+
+[14 - Confirmé]
+Question: Welke 35 meter hoge paratoren is in 1981 door Vekoma geplaatst ?
+A > Grote jojo *
+B > Himalaya
+C > Laserama
+D > De Bidule
+Anecdote: De attractie wordt in 1998 gesloten en vervangen door Les Barriques folles, een Breakdance-achtige draaimolen van de fabrikant Huss Rides.
+
+[15 - Confirmé]
+Question: Welke attractie werd geïntegreerd in het Ali Baba-gebied en ingehuldigd in 1988 ?
+A > Radja Rivier *
+B > Wave Swinger
+C > Drakenboten
+D > Melody Road
+Anecdote: Gebouwd op een oppervlakte van 2,5 hectare, onderscheidt de Radja-rivier zich als een van de belangrijkste attracties in Europa.
+
+[16 - Confirmé]
+Question: Hoeveel bezoekers was in 1991 de maximale capaciteitsdrempel ?
+A > 20.000 bezoekers *
+B > 10.000 bezoekers
+C > 30.000 bezoekers
+D > 40.000 bezoekers
+Anecdote: In 1991 werd een grote marketingcampagne met de GB-supermarktketen georganiseerd, wat een onverwacht tij veroorzaakte.
+
+[17 - Confirmé]
+Question: Welke achtbaan bood twee wendingen op een circuit van 730 meter lang ?
+A > Tornado *
+B > Asiel
+C > Quarantaine
+D > Tornalloween
+Anecdote: Deze 23 meter hoge attractie werd al snel het voorwerp van aandacht en wekte de nieuwsgierigheid van veel bezoekers.
+
+[18 - Confirmé]
+Question: Wat was de hoogste Free Fall Tower ter wereld die in 1998 werd ingehuldigd ?
+A > Dalton Terror *
+B > Luchtduiker
+C > Kleine schommel
+D > SkunX-tour
+Anecdote: Deze Free Fall Tower van de Zwitserse fabrikant Intamin alleen al kostte 125 miljoen Belgische frank, of zo'n 3 miljoen euro.
+
+[19 - Confirmé]
+Question: Welk houten achtbaancircuit ligt gedeeltelijk op een meer ?
+A > Weerwolf *
+B > Himalaya
+C > Inferno
+D > Jumbojet
+Anecdote: Eerst in België is het circuit 1.028 meter lang en de top culmineert 32 meter voor een snelheid van 80 km/h.
+
+[20 - Confirmé]
+Question: Hoeveel bezoekers kwamen er in het eerste jaar van zijn werking naar het park ?
+A > 47.000 *
+B > 32.000
+C > 58.000
+D > 69.000
+Anecdote: Het aantal bezoekers tijdens dit eerste seizoen maakte het mogelijk om de advertentiekosten te dekken, maar niet die van het personeel.
+
+[21 - Expert]
+Question: Wie gaf er in 1976 een concert voor de inhuldiging van het tweede seizoen van het park ?
+A > Claude François *
+B > Alain Chamfort
+C > Johnny Hallyday
+D > Eddy Mitchell
+Anecdote: Ondanks een toename van de opkomst in 1976 en 1977 (450.000 bezoekers) is Eddy Meeùs verstrikt in financiële zorgen.
+
+[22 - Expert]
+Question: Welke spannende rit werd in 1979 door Huss Rides verzorgd ?
+A > Onderneming *
+B > Zilveren Kogel
+C > G-kracht
+D > Dierenriem
+Anecdote: De draaimolen, ontworpen in 1972, is een verbeterde aanpassing van een eerder door Anton Schwarzkopf aangeboden product.
+
+[23 - Expert]
+Question: In welk jaar overschreed het park de symbolische grens van een miljoen bezoekers ?
+A > 1980 *
+B > 1985
+C > 1975
+D > 1990
+Anecdote: Dit jaar stond ook in het teken van een grote marketingactie met het bedrijf Côte d'Or, gespecialiseerd in chocolade.
+
+[24 - Expert]
+Question: Wie heeft Eddy Meeús op het idee gebracht om een indoor waterpark te bouwen ?
+A > Dominique Fallon *
+B > Xavier Lapère
+C > Frank Hrubetz
+D > Jean Roba
+Anecdote: Na een marktonderzoek en verschillende bezoeken aan vergelijkbare plaatsen in Europa, krijgt het project vorm en heet het Aqualibi.
+
+[25 - Expert]
+Question: Welke mijntrein van 6 miljoen euro vergde 3 jaar reflectie ?
+A > Colorado *
+B > De Via Roma
+C > Zoemer
+D > Draaiende sfeer
+Anecdote: Gebouwd in een omgeving geïnspireerd op de rotsachtige bergen van de Grand Canyon, biedt de attractie plaats aan 1.000 mensen per uur.
+
+[26 - Expert]
+Question: Welke nieuwe boomstambaan verving de Rio Grande in 1995 ?
+A > Flash Terug *
+B > Franse Cancan
+C > Tempo-aanval
+D > Tiki-pad
+Anecdote: De attractie is gethematiseerd met de hulp van een Belgisch bedrijf, Original Factory, dat het een functie geeft : het is een fabriek om te verjongen.
+
+[27 - Expert]
+Question: Om het in het Lucky Luke-thema te passen, hoe werd de Colorado hernoemd ?
+A > Calamiteitenmijn *
+B > Dalton Terror
+C > Weerwolf
+D > Duizeligheid
+Anecdote: De pony's worden ook opgeknapt, het thema van Kuifje in Amerika verdwijnt ten gunste van de trouwe metgezel van Lucky Luke.
+
+[28 - Expert]
+Question: Welke gereduceerde versie van de vliegende stoelen werd geïnstalleerd voor de kinderen ?
+A > Vliegende bijen *
+B > Kleine vliegtuigen
+C > Tchou Tchou
+D > Vliegend tapijt
+Anecdote: Het voormalige fastfoodrestaurant in de wijk Futura, de Jumbo Burger, wordt in 2000 gesloopt om plaats te maken voor een nieuwe kinderruimte.
+
+[29 - Expert]
+Question: Welke attractie zit er tussen de achtbaan en de kabelbaan ?
+A > Duizeligheid *
+B > Matterhorn
+C > Monaco
+D > Parachutist
+Anecdote: Het circuit, bestaande uit een kabel waaraan hangende voertuigen circuleren, slingert zich op 55 meter hoogte door het centrum van het park.
+
+[30 - Expert]
+Question: Welke achtbanen die in 2016 zijn geïnstalleerd, kunnen 100 km / u halen ?
+A > Pulsar *
+B > Piranha
+C > Sensorama
+D > Top Gun
+Anecdote: Het parcours van deze nieuwe attractie van het model Power Splash die op zaterdag 4 juni 2016 opengaat is vernieuwend en uniek in de wereld.
+
+* = Bonne réponse
